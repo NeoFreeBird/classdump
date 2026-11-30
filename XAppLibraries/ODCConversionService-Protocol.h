@@ -11,13 +11,18 @@
 
 @required
 
-@property (readonly, nonatomic) NSString *versionString;
+@property (readonly, copy, nonatomic) NSString *versionString;
 @property (readonly, nonatomic) long long versionNumber;
 
 /* required instance methods */
+- (void)resetAndWipeData;
 - (void)setFirstLaunchTime:(id)time;
 - (void)fetchAggregateConversionInfoForInteraction:(long long)interaction completion:(id /* block */)completion;
 - (void)fetchMeasurementInfoForInteraction:(long long)interaction completion:(id /* block */)completion;
+- (void)fetchODFAppInstallationIDWithCompletion:(id /* block */)completion;
+- (void)fetchODFMatchingIDWithCompletion:(id /* block */)completion;
+- (void)fetchGroupInfoWithCompletion:(id /* block */)completion;
+- (void)fetchSBTWithCompletion:(id /* block */)completion;
 
 @optional
 

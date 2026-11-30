@@ -7,11 +7,12 @@
 #include "NSCopying-Protocol.h"
 #include "TTMAssetCompositeVideo.h"
 #include "TTMAssetDurationProviding-Protocol.h"
+#include "TTMAssetSaveToLibrary-Protocol.h"
 #include "TTMPersistentStringConvertible-Protocol.h"
 
-@class NSString, UIImage;
+@class NSDictionary, NSString, UIImage;
 
-@interface XVEVideoProjectAsset : TTMAssetCompositeVideo <TTMAssetDurationProviding> { // (Swift)
+@interface XVEVideoProjectAsset : TTMAssetCompositeVideo <TTMAssetSaveToLibrary, TTMAssetDurationProviding> { // (Swift)
     /* instance variables */
     @40@0:8:16@24@32 content;
     @40@0:8:16@24@32 clipSources;
@@ -21,8 +22,11 @@
     @40@0:8:16@24@32 _cachedPreview;
     @40@0:8:16@24@32 _pendingPreviewCompletions;
     @40@0:8:16@24@32 _renderCoordinator;
+    @40@0:8:16@24@32 _isSavedToLibrary;
 }
 
+@property (nonatomic, readonly) _Bool hasBurnedInCaptions;
+@property (nonatomic, readonly) NSDictionary *mediaMetadata;
 @property (nonatomic) unsigned long long sourceType;
 @property (nonatomic, readonly) NSString *uploadFlowLoggerComponentPrefix;
 @property (nonatomic, readonly) unsigned long long attachmentType;
@@ -31,11 +35,13 @@
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } assetDimensions;
 @property (nonatomic, readonly) UIImage *deprecatedPreview;
 @property (nonatomic, readonly) double duration;
+@property (nonatomic) _Bool assetSavedToLibrary;
 
 /* class methods */
 + (id)classFallbacksForKeyedArchiver;
 
 /* instance methods */
+- (void)saveAssetToLibraryWithOptions:(id)options completion:(id /* block */)completion;
 - (void)renderFinalDataWithOptions:(id)options completion:(id /* block */)completion;
 - (void)_clipSourceAISignatureDetectionDidComplete:(id)complete;
 - (id)localBackupAssets;

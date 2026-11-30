@@ -15,6 +15,7 @@
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
 - (void)viewWillDisappear:(_Bool)disappear;
+- (void)close;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

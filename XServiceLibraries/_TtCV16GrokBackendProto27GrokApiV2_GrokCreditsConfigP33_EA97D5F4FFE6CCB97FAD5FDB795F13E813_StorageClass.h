@@ -16,6 +16,8 @@
     B24@0:8@"NSString"16 _isUnifiedBillingUser;
     B24@0:8@"NSString"16 _prepaidBalance;
     B24@0:8@"NSString"16 _topUpMethod;
+    B24@0:8@"NSString"16 _additionalUsageLimit;
+    B24@0:8@"NSString"16 _additionalUsageLimitUnknown;
     B24@0:8@"NSString"16 _billingPeriodStart;
     B24@0:8@"NSString"16 _billingPeriodEnd;
 }

@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation30MessageBookingLinkScheduleView_h
 @import Foundation;
 
-@class ChatConversation.MessageBookingLinkDayChipsView, ChatConversation.MessageBookingLinkOwnerBookingsView, ChatConversation.MessageBookingLinkOwnerHeaderView, ChatConversation.MessageBookingLinkScheduleView.CellLabels, ChatConversation.MessageBookingLinkScheduleView.CellLabels _$s6labels_SaySo6UIFontCG5fonts _$s12CoreGraphics7CGFloatVMn widthtSg, ChatConversation.MessageBookingLinkScheduleView.Configuration, ChatConversation.MessageBookingLinkScheduleViewListener ?, ChatConversation.MessageBookingLinkTimePillsView, ChatModels.MessageBookingLinkSelection ?, UIView, _$s10Foundation4DateVMn ?, _$sSSSg, _$sSa -> _$s10Foundation4DateVMn, _$sSaySSG, _$sSaySa -> _$s10Foundation4DateVMn, _$sSo7UILabelC;
+@class ChatConversation.MessageBookingLinkDayChipsView, ChatConversation.MessageBookingLinkOwnerBookingsView, ChatConversation.MessageBookingLinkOwnerHeaderView, ChatConversation.MessageBookingLinkScheduleHighlight ?, ChatConversation.MessageBookingLinkScheduleView.CellLabels, ChatConversation.MessageBookingLinkScheduleView.CellLabels _$s6labels_SaySo6UIFontCG5fonts _$s12CoreGraphics7CGFloatVMn widthtSg, ChatConversation.MessageBookingLinkScheduleView.Configuration, ChatConversation.MessageBookingLinkScheduleViewListener ?, ChatConversation.MessageBookingLinkTimePillsView, ChatModels.MessageBookingLinkSelection ?, UIView, _$s10Foundation4DateVMn ?, _$sSSSg, _$sSa -> _$s10Foundation4DateVMn, _$sSaySSG, _$sSaySa -> _$s10Foundation4DateVMn, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageBookingLinkScheduleView : UIView { // (Swift)
     /* instance variables */
@@ -19,6 +19,7 @@
     ChatConversation.MessageBookingLinkTimePillsView timePillsView;
     Swift.String? bookingLinkID;
     ChatConversation.MessageBookingLinkScheduleView.CellLabels cellLabels;
+    ChatConversation.MessageBookingLinkScheduleHighlight ? highlight;
     ChatModels.MessageBookingLinkSelection ? selection;
     Swift.Array -> nominal type descriptor for Foundation.Date shownTimes;
     [Swift.String] summaryLines;

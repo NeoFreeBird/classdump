@@ -10,9 +10,9 @@
     (() -> ())? onStateChange;
     XArticles.ArticleReaderEvent _$scSg -> onEvent;
     XArticles.ArticleSummaryState state;
-    Swift.Bool isExpanded;
     Swift.String? cachedSummary;
     XArticles.ArticleSummaryProviding ? provider;
+    Swift.Bool isExpanded;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? task;
 }
 

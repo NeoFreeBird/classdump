@@ -13,6 +13,7 @@
 @property (nonatomic) _Bool isManuallySet;
 @property (nonatomic) _Bool isManuallyTracked;
 @property (nonatomic) double eventTimestamp;
+@property (nonatomic) _Bool isSwiftUI;
 
 /* instance methods */
 - (id)initWithName:(id)name className:(id)name instanceID:(long long)id;

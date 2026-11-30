@@ -3,14 +3,16 @@
 #define _TtC7XSports21SportsHubTitleControl_h
 @import Foundation;
 
-@class Swift.Bool, UIControl, _$sSo11UIImageViewC, _$sSo11UIImageViewCSg, _$sSo22UIAccessibilityElementCSg, _$sSo7UILabelC;
+@class Swift.Bool, UIControl, _$sSo11UIImageViewC, _$sSo11UIImageViewCSg, _$sSo22UIAccessibilityElementCSg, _$sSo6UIViewC, _$sSo7UILabelC, __C.CGSize;
 
 @interface XSports.SportsHubTitleControl : UIControl { // (Swift)
     /* instance variables */
     Swift.Bool showsBack;
     __C.UIImageView backIconView;
     __C.UIImageView? logoView;
+    __C.CGSize logoSize;
     __C.UILabel titleLabel;
+    __C.UIView titleElement;
     __C.UIAccessibilityElement? $__lazy_storage_$_backElement;
 }
 

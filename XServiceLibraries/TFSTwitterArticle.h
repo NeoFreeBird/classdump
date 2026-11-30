@@ -6,6 +6,7 @@
 #include "NSCoding-Protocol.h"
 #include "NSCopying-Protocol.h"
 #include "TFSTwitterEntityMedia.h"
+#include "TFSTwitterMediaColorPalette.h"
 #include "TFSTwitterMediaInfo.h"
 
 @class NSObject, NSString, NSURL;
@@ -21,6 +22,7 @@
 @property (nonatomic, readonly) NSString *previewText;
 @property (nonatomic, readonly) NSURL *coverImageURL;
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } coverImageSize;
+@property (nonatomic, readonly) TFSTwitterMediaColorPalette *coverImagePalette;
 @property (nonatomic, readonly) TFSTwitterMediaInfo *coverMediaInfo;
 @property (nonatomic, readonly) TFSTwitterEntityMedia *entityMedia;
 @property (nonatomic, readonly) long long hash;

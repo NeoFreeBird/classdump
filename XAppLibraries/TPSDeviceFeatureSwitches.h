@@ -52,6 +52,7 @@
 + (double)scribeLingerFairViewTimeUpperBound;
 + (double)scribeLingerFairViewTimeLowerBound;
 + (_Bool)isBackgroundScribeFlushDisabled;
++ (_Bool)isScribeSurfaceUASEnabled;
 + (_Bool)isArticleShareCaptionVisibleEnabled;
 + (_Bool)deviceAttestationTokensEnabled;
 + (_Bool)deviceGuestAttestationTokensEnabled;

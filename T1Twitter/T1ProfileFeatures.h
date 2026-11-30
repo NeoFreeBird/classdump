@@ -15,7 +15,6 @@
 @property (readonly, nonatomic) _Bool photoPickerCancelDismissEnabled;
 @property (readonly, nonatomic) _Bool profileModuleViewingEnabled;
 @property (readonly, nonatomic) _Bool aboutModuleEnabled;
-@property (readonly, nonatomic) _Bool aboutModuleDesignV2Enabled;
 @property (readonly, nonatomic) _Bool profileModuleEditingEnabled;
 @property (readonly, nonatomic) _Bool communitiesModuleCreationFeatureEnabled;
 @property (readonly, nonatomic) _Bool professionalProfileHoldbackEnabled;
@@ -25,8 +24,6 @@
 @property (readonly, nonatomic) _Bool professionalProfileModuleSettingsGoogleMapsEnabled;
 @property (readonly, nonatomic) _Bool linkModuleEnabled;
 @property (readonly, nonatomic) _Bool jobsModuleEnabled;
-@property (readonly, nonatomic) _Bool spotlightConfigurationPageEnabled;
-@property (readonly, nonatomic) _Bool profileAboutModuleSharingEnabled;
 @property (readonly, nonatomic) _Bool profileSocialProofClickDisabled;
 @property (readonly, nonatomic) _Bool professionalHomeEnabled;
 @property (readonly, nonatomic) long long professionalOffboardingDisclaimerVariant;
@@ -35,6 +32,7 @@
 @property (readonly, nonatomic) _Bool PCFSettingsEnabled;
 @property (readonly, nonatomic) _Bool PCFLabelInProfileEnabled;
 @property (readonly, nonatomic) _Bool mediaTabProfileVideosTabSkipCompositionInjectionEnabled;
+@property (readonly, nonatomic) _Bool mediaTabProfilePhotosDefaultEnabled;
 @property (readonly, nonatomic) _Bool creatorSubscriptionsEmailShareEnabled;
 @property (readonly, nonatomic) _Bool creatorPaymentSourceEnabled;
 @property (readonly, nonatomic) _Bool viewBlockedByProfileEnabled;
@@ -53,7 +51,6 @@
 @property (readonly, nonatomic) double profileUpsellSwapperIntervalSeconds;
 @property (readonly, nonatomic) double profileUpsellSwapperFatigueSeconds;
 @property (readonly, nonatomic) _Bool profileAboutPrivacyControlsEnabled;
-@property (readonly, nonatomic) _Bool trayProfileAboutEnabled;
 @property (readonly, nonatomic) _Bool miniProfileEnabled;
 @property (readonly, nonatomic) _Bool miniProfileLongPressEnabled;
 @property (readonly, nonatomic) _Bool miniProfileShowPostsEnabled;
@@ -70,7 +67,6 @@
 - (_Bool)isPhotoPickerCancelDismissEnabled;
 - (_Bool)isProfileModuleViewingEnabled;
 - (_Bool)isAboutModuleEnabled;
-- (_Bool)isAboutModuleDesignV2Enabled;
 - (_Bool)isProfileModuleEditingEnabled;
 - (_Bool)isCommunitiesModuleCreationFeatureEnabled;
 - (_Bool)isProfessionalProfileHoldbackEnabled;
@@ -79,8 +75,6 @@
 - (_Bool)isProfessionalSelfSelectedCategoryEnabled;
 - (_Bool)isProfessionalProfileModuleSettingsGoogleMapsEnabled;
 - (_Bool)isLinkModuleEnabled;
-- (_Bool)isSpotlightConfigurationPageEnabled;
-- (_Bool)isProfileAboutModuleSharingEnabled;
 - (_Bool)isJobsModuleEnabled;
 - (_Bool)isProfileSocialProofClickDisabled;
 - (_Bool)isProfessionalHomeEnabled;
@@ -89,6 +83,7 @@
 - (_Bool)isPCFLabelInProfileEnabled;
 - (_Bool)isPCFEditProfileEnabled;
 - (_Bool)isMediaTabProfileVideosTabSkipCompositionInjectionEnabled;
+- (_Bool)isMediaTabProfilePhotosDefaultEnabled;
 - (_Bool)isProfileCreatorPaymentSourceEnabled;
 - (_Bool)isViewBlockedByProfileEnabled;
 - (_Bool)isProfileUnavailableNonexistentEnabled;

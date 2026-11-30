@@ -8,7 +8,7 @@
 @interface T1StandardStatusAskGrokButtonViewLayoutState : TFNComposableViewLayoutState
 
 @property (copy, nonatomic) NSString *askGrokButtonTitle;
-@property (nonatomic) _Bool isBotAccountReply;
+@property (nonatomic) _Bool usesBotCTAButton;
 
 /* instance methods */
 

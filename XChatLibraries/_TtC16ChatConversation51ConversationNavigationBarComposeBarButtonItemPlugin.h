@@ -10,6 +10,9 @@
     ChatConversation.ConversationNavigationBarLeftBarButtonItemPluginContext context;
 }
 
+/* instance methods */
+- (void)didTapCompose;
+
 @end
 
 #endif /* _TtC16ChatConversation51ConversationNavigationBarComposeBarButtonItemPlugin_h */

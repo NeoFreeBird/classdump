@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatConversation.MessageAttachmentStackView ?, ChatConversation.MessageAttachmentView _$s_ -> __C.CGPoint _$stcSg, ChatConversation.MessageAvatarView, ChatConversation.MessageBookingLinkCardView ?, ChatConversation.MessageCallToActionView ?, ChatConversation.MessageCallView ?, ChatConversation.MessageCellActionHandler ?, ChatConversation.MessageContextMenuInteraction ?, ChatConversation.MessageHeaderView, ChatConversation.MessageQuoteView ?, ChatConversation.MessageReactionView, ChatConversation.MessageSwipeInteraction ?, ChatConversation.MessageTextView, ChatConversationServices.MessageFooterView, ChatGrokBot.GrokBotCardSurfaceView ?, ChatModels.ChatMessageItem ?, ChatModels.ChatMessageItem _$s_ -> ChatModelsCore.AttachmentID _$sSgtcSg, ChatModels.ChatMessageItem _$scSg ->, ChatModels.MessageBookingLinkSelection ?, ChatUI.ChatColorProviding ?, ChatUI.ChatImageLoading ?, ChatUI.MessageDoubleTapInteraction ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, NSArray, Swift.Bool, UIView, _$s10Foundation4DateVMn, _$sSo12UIScrollViewCSgXw, _$sSo22UIAccessibilityElementCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSgXw;
+@class ChatConversation.MessageAttachmentStackView ?, ChatConversation.MessageAttachmentView _$s_ -> __C.CGPoint _$stcSg, ChatConversation.MessageAvatarView, ChatConversation.MessageBookingLinkCardView ?, ChatConversation.MessageCallToActionView ?, ChatConversation.MessageCallView ?, ChatConversation.MessageCellActionHandler ?, ChatConversation.MessageContextMenuInteraction ?, ChatConversation.MessageHeaderView, ChatConversation.MessageQuoteView ?, ChatConversation.MessageReactionView, ChatConversation.MessageSwipeInteraction ?, ChatConversation.MessageTextView, ChatConversationServices.MessageFooterView, ChatGrokBot.GrokBotCardSurfaceView ?, ChatModels.ChatMessageItem ?, ChatModels.ChatMessageItem _$s_ -> ChatModelsCore.AttachmentID _$sSgtcSg, ChatModels.ChatMessageItem _$scSg ->, ChatModels.MessageBookingLinkSelection ?, ChatUI.ChatColorProviding ?, ChatUI.ChatImageLoading ?, ChatUI.MessageDoubleTapInteraction ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, NSArray, Swift.Bool, UIView, _$s10Foundation4DateVMn, _$sSo12UIScrollViewCSgXw, _$sSo22UIAccessibilityElementCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSgXw, _$sySScSg;
 
 @interface ChatConversation.MessageContentView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -23,6 +23,7 @@
     ChatUI.ChatColorProviding ? colorProvider;
     weak __C.UIScrollView? scrollView;
     ChatConversation.MessageAttachmentView  first-element-marker  -> __C.CGPoint _$stcSg onAttachmentTap;
+    ((Swift.String) -> ())? onBookingLinkHeightChange;
     ChatModels.ChatMessageItem  first-element-marker  -> ChatModelsCore.AttachmentID _$sSgtcSg onReplySwipe;
     ChatModels.ChatMessageItem _$scSg -> onInfoSwipe;
     ChatModels.ChatMessageItem _$scSg -> onLikeSwipe;

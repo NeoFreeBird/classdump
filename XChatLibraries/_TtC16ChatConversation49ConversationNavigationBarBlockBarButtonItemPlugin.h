@@ -14,6 +14,9 @@
     ChatModels.ChatToastActionTriggerStream toastActionTriggerStream;
 }
 
+/* instance methods */
+- (void)didTapBlock;
+
 @end
 
 #endif /* _TtC16ChatConversation49ConversationNavigationBarBlockBarButtonItemPlugin_h */

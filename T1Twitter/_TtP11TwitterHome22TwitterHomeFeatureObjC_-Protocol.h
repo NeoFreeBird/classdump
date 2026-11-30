@@ -17,7 +17,6 @@
 - (id)pinnedTimelinesRepositoryWithAccount:(id)account;
 - (id)pinnedTimelineViewControllerWithAccount:(id)account pinnedTimeline:(id)timeline;
 - (id)editPinnedTimelinesViewControllerWithAccount:(id)account;
-- (id)tabManagementSheetViewControllerWithAccount:(id)account scribePage:(id)page scribeSection:(id)section;
 
 @optional
 

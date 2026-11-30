@@ -668,6 +668,8 @@
 - (_Bool)passthroughOnTransmuxEnabled;
 - (id /* block */)availableFileTransmuxEnabledWithSourceType:(unsigned long long)type;
 - (id /* block */)hevcTransmuxEnabledWithSourceType:(unsigned long long)type;
+- (id)availableFileMaxFileSize;
+- (id /* block */)extendedAvailableFileExportEnabled;
 - (id)tavVideoCodec;
 - (long long)tavVideoKeyFrameInterval;
 - (double)tavVideoKeyFrameIntervalDuration;

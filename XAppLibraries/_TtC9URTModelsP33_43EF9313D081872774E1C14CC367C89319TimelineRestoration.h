@@ -9,6 +9,7 @@
     /* instance variables */
     @40@0:8:16@24@32 urtTimelineUID;
     @40@0:8:16@24@32 content;
+    @40@0:8:16@24@32 keepsReplacedList;
 }
 
 @end

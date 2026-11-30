@@ -32,6 +32,7 @@
 @property (nonatomic) _Bool allowsBackgroundAudioPlayback;
 @property (nonatomic) long long zoomBehavior;
 @property (nonatomic) _Bool allowsRaisedMaximumResolution;
+@property (nonatomic) _Bool keepsMaximumResolutionWhenShrunk;
 
 /* instance methods */
 - (id)copyWithZone:(struct _NSZone *)zone;

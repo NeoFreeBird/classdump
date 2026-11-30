@@ -5,7 +5,7 @@
 
 #include "UICollectionViewDelegate-Protocol.h"
 
-@class NSObject, Swift.Bool _$s10Foundation9IndexPathVMn _$scSg, _$s10Foundation9IndexPathVMn _$scSg ->, _$syycSg;
+@class NSObject, _$sySo20UICollectionViewCellCcSg, _$syycSg;
 
 @interface XArticles.ArticleReaderCollectionViewDelegate : NSObject <UICollectionViewDelegate> { // (Swift)
     /* instance variables */
@@ -13,18 +13,15 @@
     (() -> ())? onDidScroll;
     (() -> ())? onDidEndDragging;
     (() -> ())? onDidEndDecelerating;
-    Swift.Bool nominal type descriptor for Foundation.IndexPath _$scSg isSelectable;
-    nominal type descriptor for Foundation.IndexPath _$scSg -> onSelect;
+    ((__C.UICollectionViewCell) -> ())? onWillDisplayCell;
 }
 
 /* instance methods */
+- (void)collectionView:(id)view willDisplayCell:(id)cell forItemAtIndexPath:(id)path;
 - (void)scrollViewWillBeginDragging:(id)dragging;
 - (void)scrollViewDidScroll:(id)scroll;
 - (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;
 - (void)scrollViewDidEndDecelerating:(id)decelerating;
-- (_Bool)collectionView:(id)view shouldHighlightItemAtIndexPath:(id)path;
-- (_Bool)collectionView:(id)view shouldSelectItemAtIndexPath:(id)path;
-- (void)collectionView:(id)view didSelectItemAtIndexPath:(id)path;
 - (id)init;
 
 @end

@@ -35,16 +35,12 @@
 + (id)NegativeRed;
 + (id)LightRed;
 + (id)Yellow;
-+ (id)YellowWarning;
 + (id)Background;
 + (id)WhiteBoxBorder;
 + (id)White;
-+ (id)BroadcastControlsBackground;
 + (id)BroadcastSubtitleBackground;
 + (id)VideoBackgroundColor;
 + (id)BlueReplay;
-+ (id)PreBroadcastBlack;
-+ (id)GlobalListBackground;
 + (id)OrangeChat;
 + (id)PurpleChat;
 + (id)GreenChat;
@@ -68,10 +64,7 @@
 + (id)LightBlueBackground;
 + (id)TwitterBlue;
 + (id)TwitterBlueHighlighted;
-+ (id)FacebookBlue;
-+ (id)FacebookBlueHighlighted;
 + (id)GoogleGray;
-+ (id)GoogleGrayHighlighted;
 + (id)BroadcastStatsGradientStart;
 + (id)BroadcastStatsGradientEnd;
 + (id)CameraGridExactLineColor;
@@ -88,16 +81,6 @@
 + (id)Gray60;
 + (id)Gray75;
 + (id)Gray80;
-+ (id)NotificationsPermissionsPeriscopeLabel;
-+ (id)NotificationsPermissionsNotificationLabel;
-+ (id)LoginViewPhoneButton;
-+ (id)LoginViewPhoneButtonHighlighted;
-+ (id)SegmentedButtonColor;
-+ (id)WhiteCardBorderColor;
-+ (id)UserCollectionSocialContextLabelColor;
-+ (id)UnreadActivityBackgroundColor;
-+ (id)ProfileLimitedBannerLabelColor;
-+ (id)ProfileLimitedBannerBackgroundColor;
 + (id)BackgroundShadeColor;
 
 /* instance methods */

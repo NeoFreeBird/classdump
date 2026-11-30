@@ -27,6 +27,7 @@
     @40@0:8:16@24@32 _nationality;
     @40@0:8:16@24@32 _nationalityTaxID;
     @40@0:8:16@24@32 _taxResidencies;
+    @40@0:8:16@24@32 _socureSessionToken;
 }
 
 @end

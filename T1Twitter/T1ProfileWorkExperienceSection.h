@@ -13,6 +13,7 @@
 @property (nonatomic, weak) UIViewController *presenter;
 @property (nonatomic, copy) id /* block */ heightDidChange;
 @property (nonatomic, readonly) UIView *view;
+@property (nonatomic, readonly) UIView *addChipView;
 @property (nonatomic, readonly) _Bool wantsHeightAppliedAsIs;
 @property (nonatomic, readonly) double appearanceProgress;
 @property (nonatomic, readonly) UIFont *firstAndLastLineFont;

@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot28GrokBotUserFormFieldListView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotUserForm.Field _$s_ -> ChatGrokBot.GrokBotUserFormAddressAutofill _$stcSg, ChatGrokBot.GrokBotUserForm.Field _$s_SSySSctcSg ->, ChatGrokBot.GrokBotUserFormAddressAutofill ?, ChatGrokBot.GrokBotUserFormAddressSuggestionsView, ChatGrokBot.GrokBotUserFormFieldView ?, ChatGrokBot.GrokBotUserFormKeyboardToolbar ?, ChatGrokBot.GrokBotUserFormValues ?, ChatGrokBot.GrokBotUserFormWebFieldsView ?, Swift.Bool, UIView, _$sSa -> ChatGrokBot.GrokBotUserForm.Field, _$sSa -> ChatGrokBot.GrokBotUserFormFieldView, _$sSaySaySo6UIViewCGG, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$syycSg;
+@class ChatGrokBot.GrokBotUserForm.Field _$s_ -> ChatGrokBot.GrokBotUserFormAddressAutofill _$stcSg, ChatGrokBot.GrokBotUserForm.Field _$s_SSySSctcSg ->, ChatGrokBot.GrokBotUserFormAddressAutofill ?, ChatGrokBot.GrokBotUserFormAddressSuggestionsView, ChatGrokBot.GrokBotUserFormFieldView ?, ChatGrokBot.GrokBotUserFormKeyboardToolbar ?, ChatGrokBot.GrokBotUserFormValues ?, ChatGrokBot.GrokBotUserFormWebFieldsView ?, Swift.Bool, UIView, _$sSa -> ChatGrokBot.GrokBotUserForm.Field, _$sSa -> ChatGrokBot.GrokBotUserFormFieldView, _$sSaySSSgG, _$sSaySaySo6UIViewCGG, _$sSaySo6UIViewCG, _$sSaySo7UILabelCSgG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$syycSg;
 
 @interface ChatGrokBot.GrokBotUserFormFieldListView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     ChatGrokBot.GrokBotUserForm.Field  first-element-marker  -> ChatGrokBot.GrokBotUserFormAddressAutofill _$stcSg onOpenAddressSearch;
     ChatGrokBot.GrokBotUserForm.Field _$s_SSySSctcSg -> onOpenPicker;
     Swift.Bool showsKeyboardToolbar;
+    Swift.Bool showsProblems;
     Swift.Bool takesNegativeNumbers;
     ChatGrokBot.GrokBotUserFormAddressSuggestionsView addressSuggestionsView;
     ChatGrokBot.GrokBotUserFormAddressAutofill ? addressAutofill;
@@ -20,6 +21,8 @@
     Swift.Array -> ChatGrokBot.GrokBotUserFormFieldView fieldViews;
     Swift.Array -> ChatGrokBot.GrokBotUserForm.Field fields;
     Swift.Bool isStackingRows;
+    [__C.UILabel?] rowProblemLabels;
+    [Swift.String?] shownProblems;
     ChatGrokBot.GrokBotUserFormKeyboardToolbar ? $__lazy_storage_$_keyboardToolbar;
     ChatGrokBot.GrokBotUserFormFieldView ? streetFieldView;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;

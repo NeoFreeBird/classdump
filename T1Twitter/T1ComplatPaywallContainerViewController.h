@@ -25,6 +25,7 @@
     NSNumber"16@0:8 *hostViewController;
     NSNumber"16@0:8 *embedsHost;
     NSNumber"16@0:8 *onPaywallPresented;
+    NSNumber"16@0:8 *onDismissed;
     NSNumber"16@0:8 *onPurchaseCompleted;
     NSNumber"16@0:8 *fid;
     NSNumber"16@0:8 *didAppear;

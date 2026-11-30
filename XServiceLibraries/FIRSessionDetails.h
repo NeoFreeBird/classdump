@@ -3,11 +3,11 @@
 #define FIRSessionDetails_h
 @import Foundation;
 
-@class HasMalware, NSObject, NSString;
+@class NSObject, NSString;
 
 @interface FIRSessionDetails : NSObject // (Swift)
 
-@property (nonatomic, copy) NSString *sessionId;
+@property (nonatomic, readonly) NSString *sessionId;
 
 /* instance methods */
 - (id)init;

@@ -7,7 +7,7 @@
 #include "TFSAssetExportSessionManager-Protocol.h"
 #include "TFSAssetTAVTranscoderConfiguration.h"
 
-@class AVAsset, NSObject, NSString, NSURL;
+@class AVAsset, NSNumber, NSObject, NSString, NSURL;
 @protocol TFSAssetExportSessionLogger;
 
 @interface TFSAssetExportSession : NSObject {
@@ -33,6 +33,8 @@
 @property (nonatomic) _Bool passthroughOnTransmuxEnabled;
 @property (copy, nonatomic) id /* block */ availableFileTransmuxEnabled;
 @property (copy, nonatomic) id /* block */ hevcTransmuxEnabled;
+@property (retain, nonatomic) NSNumber *availableFileMaxFileSize;
+@property (copy, nonatomic) id /* block */ extendedAvailableFileExportEnabled;
 @property (copy, nonatomic) id /* block */ shouldDisableTransmuxingBlock;
 @property (retain, nonatomic) TFSAssetTAVTranscoderConfiguration *tavTranscoderConfiguration;
 @property (nonatomic) _Bool shouldPreferDecodableAudioTrack;
@@ -47,7 +49,10 @@
 - (id)initWithAsset:(id)asset outputURL:(id)url;
 - (id)initWithAsset:(id)asset outputURL:(id)url timeRange:(struct { struct { long long x0; int x1; unsigned int x2; long long x3; } x0; struct { long long x0; int x1; unsigned int x2; long long x3; } x1; })range;
 - (_Bool)_tfs_shouldTranscodeToNormalizeFrameRate;
-- (_Bool)_tfs_allVideoTracksH264;
+- (_Bool)_tfs_allVideoTracksH264OrHEVC;
+- (_Bool)_tfs_allVideoTracksH264AllowingHEVC:(id /* block */)hevc;
+- (_Bool)_tfs_canExportAvailableFileAtURL:(id)url canUseFileDirectly:(_Bool)directly eligibleForTransmux:(_Bool)transmux composition:(id)composition;
+- (_Bool)_tfs_availableFileWithinExtendedLimitsAtURL:(id)url composition:(id)composition;
 - (_Bool)_tfs_allAudioTracksAACOrMP3;
 - (id)_tfs_enabledAudioTrackIDs;
 - (_Bool)_tfs_anyVideoTrackIsHDR;

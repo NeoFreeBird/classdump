@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot22GrokBotMessageTextView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotDetectedTextView, ChatGrokBot.GrokBotMarkdownView, ChatGrokBot.GrokBotMessageTextView.Configuration ?, ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotTextInteractionContext, UIView, _$syycSg;
+@class ChatGrokBot.GrokBotDetectedTextView, ChatGrokBot.GrokBotMarkdownView, ChatGrokBot.GrokBotMessageTextView.Configuration ?, ChatGrokBot.GrokBotSharedMarkdownHosting ?, ChatGrokBot.GrokBotSharedMarkdownRendering ?, ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotTextInteractionContext, UIView, _$syycSg;
 
 @interface ChatGrokBot.GrokBotMessageTextView : UIView { // (Swift)
     /* instance variables */
@@ -11,9 +11,11 @@
     ChatGrokBot.GrokBotTextEntityHit _$scSg -> onEntityLongPress;
     ChatGrokBot.GrokBotTextEntityHit _$scSg -> onEntityTap;
     (() -> ())? onExpand;
+    ChatGrokBot.GrokBotSharedMarkdownRendering ? markdownRenders;
     ChatGrokBot.GrokBotDetectedTextView detectedTextView;
     ChatGrokBot.GrokBotMarkdownView markdownView;
     ChatGrokBot.GrokBotMessageTextView.Configuration ? configuration;
+    ChatGrokBot.GrokBotSharedMarkdownHosting ? sharedMarkdownView;
 }
 
 /* instance methods */

@@ -23,6 +23,7 @@
 - (id)initWithCoder:(id)coder;
 - (void)invalidateIntrinsicWidth;
 - (_Bool)becomeFirstResponder;
+- (_Bool)resignFirstResponder;
 - (void)deleteBackward;
 
 @end

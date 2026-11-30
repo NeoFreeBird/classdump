@@ -11,6 +11,7 @@
     /* instance variables */
     ChatGrokBot.GrokBotMcpApp app;
     weak Swift.AnyObject? inlineHost;
+    (() -> ())? onAppChanged;
     (() -> ())? onContentHeightChanged;
     (() -> ())? onExitFullscreenRequest;
     ((__C.UIView) -> ())? onFullscreenRequest;

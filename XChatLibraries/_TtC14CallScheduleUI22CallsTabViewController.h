@@ -23,6 +23,8 @@
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidDisappear:(_Bool)disappear;
+- (void)showNewCall;
+- (void)showJumpToDatePicker;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

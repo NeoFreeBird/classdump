@@ -23,6 +23,9 @@
 - (_Bool)keepDbWhenProcessingInboxResponse;
 - (_Bool)inboxNewMessagesPreviewEnabled;
 - (_Bool)inboxNotificationsNudgeEnabled;
+- (_Bool)inboxSearchActivityRankingEnabled;
+- (_Bool)inboxSearchTypeaheadEnabled;
+- (int)inboxSearchTypeaheadTimeoutMs;
 - (_Bool)ckceSignatureVersionFloorEnabled;
 - (_Bool)cKeyRecoveryEnabled;
 - (_Bool)coldInboxFindFriendsEnabled;
@@ -32,12 +35,12 @@
 - (int)coldInboxSuggestionsCount;
 - (_Bool)coldInboxSuggestionsEnabled;
 - (int)coldInboxSuggestionsMaxConvos;
+- (_Bool)coldInboxSuggestionsRefreshNextSession;
 - (_Bool)conversationDetailsMediaTabsEnabled;
 - (int)conversationEventLimit;
 - (_Bool)dmMediaStreamingUploadEnabled;
 - (int)dmMediaUploadParallelismGood;
 - (int)dmMediaUploadParallelismGreat;
-- (_Bool)dropMessagesFailingFrankingVerification;
 - (long long)dropSigsAfterSeqNum;
 - (_Bool)earlyAttachmentProcessingEnabled;
 - (_Bool)emptyChatWaveEnabled;
@@ -60,7 +63,6 @@
 - (int)forwardMediaMaxConversations;
 - (double)forwardMediaMaxSizeMb;
 - (_Bool)forwardSheetV2Enabled;
-- (long long)frankingRequiredAfterSeqNum;
 - (_Bool)grokBotsConnectOnStartEnabled;
 - (_Bool)grokBotsEnabled;
 - (_Bool)grokBotsInboxAvatarAnimationEnabled;
@@ -68,7 +70,6 @@
 - (int)grokBotsTranscriptPageSize;
 - (_Bool)groupSeenCountsEnabled;
 - (_Bool)historyDownloadEnabled;
-- (int)hybridPullEagerlyFetchHistoryAfterSeconds;
 - (_Bool)imageAlphaMatteEnabled;
 - (long long)invalidSigLogAfterSeqNum;
 - (int)inboxConversationEventLimit;
@@ -102,7 +103,6 @@
 - (_Bool)meetLinkEnabled;
 - (_Bool)messageDateTapEnabled;
 - (int)messageGroupingWindowSeconds;
-- (_Bool)messageListV2Enabled;
 - (_Bool)messageSelectionEnabled;
 - (_Bool)moleculeEnabled;
 - (_Bool)notifyOnMessageEditEnabled;
@@ -136,7 +136,6 @@
 - (_Bool)validatePrivPubOnLoad;
 - (_Bool)verifiedToPremiumEnabled;
 - (_Bool)voiceMessagesTranscriptionEnabled;
-- (_Bool)xdsTrayMigrationEnabled;
 - (_Bool)xNumberSearchResultsEnabled;
 
 @end

@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor24VideoEditorBoundedSlider_h
 @import Foundation;
 
-@class Swift.Bool, TwitterAVCoreAVRKit.AVRPixelBufferView, UIControl, XVideoEditor.VideoEditorBoundedSlider.BackdropImageRequest ?, XVideoEditor.VideoEditorBoundedSlider.BackdropRequestKey ?, XVideoEditor.VideoEditorBoundedSlider.PlayheadStyle, XVideoEditor.VideoEditorBoundedSlider.ScrollingBackdropKey ?, XVideoEditor.VideoEditorBoundedSlider.TrackingMode, XVideoEditor.VideoEditorBoundedSliderThumbView, XVideoEditor.VideoEditorBoundedSliderTrackView, _$s12CoreGraphics7CGFloatVMn, _$s7Combine18PassthroughSubjectCMn XVideoEditor.VideoEditorBoundedSlider.BackdropImageRequest _$ss5NeverOMn, _$sSaySd9timestamp_ _$s12CoreGraphics7CGFloatVMn xt, _$sSd, _$sShySiG, _$sSi, _$sSo12CAShapeLayerC, _$sSo13CADisplayLinkCSg, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$syycSg, __C.CGImagePropertyOrientation ?, __C.CGRect, __C.CGSize, __C.CVBuffer pixelBuffer_ __C.CMTime timetSg;
+@class Swift.Bool, TwitterAVCoreAVRKit.AVRPixelBufferView, UIControl, XVideoEditor.VideoEditorBoundedSlider.BackdropImageRequest ?, XVideoEditor.VideoEditorBoundedSlider.BackdropRequestKey ?, XVideoEditor.VideoEditorBoundedSlider.BackdropSlotOrder ?, XVideoEditor.VideoEditorBoundedSlider.PlayheadStyle, XVideoEditor.VideoEditorBoundedSlider.ScrollingBackdropKey ?, XVideoEditor.VideoEditorBoundedSlider.TrackingMode, XVideoEditor.VideoEditorBoundedSliderThumbView, XVideoEditor.VideoEditorBoundedSliderTrackView, _$s12CoreGraphics7CGFloatVMn, _$s7Combine18PassthroughSubjectCMn XVideoEditor.VideoEditorBoundedSlider.BackdropImageRequest _$ss5NeverOMn, _$sSaySd9timestamp_ _$s12CoreGraphics7CGFloatVMn xt, _$sSaySo6UIViewCG, _$sSd, _$sShySiG, _$sSi, _$sSo12CAShapeLayerC, _$sSo13CADisplayLinkCSg, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$syycSg, __C.CGImagePropertyOrientation ?, __C.CGRect, __C.CGSize, __C.CVBuffer pixelBuffer_ __C.CMTime timetSg;
 
 @interface XVideoEditor.VideoEditorBoundedSlider : UIControl { // (Swift)
     /* instance variables */
@@ -13,6 +13,8 @@
     Swift.Bool animatesPlayheadDuringPlayback;
     Swift.Bool isScrubbingPlayhead;
     Swift.Bool fadesInBackdropImages;
+    Swift.Bool asksForBackdropSlotsOnScreenFirst;
+    Swift.Bool showsBackdropSlotPlaceholders;
     Swift.Bool stopsThumbsAtMaximumBoundsRange;
     (() -> ())? onThumbDragBeyondMaximumBoundsRange;
     (() -> ())? onDecelerationDidEnd;
@@ -35,6 +37,8 @@
     XVideoEditor.VideoEditorBoundedSlider.ScrollingBackdropKey ? _scrollingBackdropKey;
     Swift.Set<Swift.Int> _loadedBackdropSlots;
     Swift.Set<Swift.Int> _requestedBackdropSlots;
+    XVideoEditor.VideoEditorBoundedSlider.BackdropSlotOrder ? _requestedBackdropSlotOrder;
+    [__C.UIView] _backdropSlotPlaceholderViews;
     __C.CADisplayLink? _decelerationDisplayLink;
     nominal type descriptor for CoreGraphics.CGFloat _decelerationVelocity;
     Swift.Array empty-list Swift.Doubletimestamp first-element-marker  nominal type descriptor for CoreGraphics.CGFloat xt _trackingSamples;

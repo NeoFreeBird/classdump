@@ -5,7 +5,7 @@
 
 #include "_TtC13XDesignSystem30StackTrayContentViewController.h"
 
-@class XDesignSystem.ListItems, XDesignSystem.TrayActionButtonStripConfiguration ?, XDesignSystem.TrayEdge, XDesignSystem.TrayHeaderConfiguration ?, XDesignSystem.TraySizing, _$syycSg;
+@class XDesignSystem.ListItems, XDesignSystem.TrayActionButtonStripConfiguration ?, XDesignSystem.TrayEdge, XDesignSystem.TrayHeaderConfiguration ?, XDesignSystem.TrayListContentViewController.Body ?, XDesignSystem.TraySizing, _$syycSg;
 
 @interface XDesignSystem.TrayListContentViewController : XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     XDesignSystem.TrayActionButtonStripConfiguration ? actionStripConfiguration;
     XDesignSystem.TraySizing sizing;
     XDesignSystem.TrayEdge fullBleedEdges;
+    XDesignSystem.TrayListContentViewController.Body ? body;
 }
 
 /* instance methods */

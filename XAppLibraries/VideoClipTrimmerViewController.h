@@ -35,6 +35,7 @@
     @40@0:8:16@24@32 $__lazy_storage_$_playheadScrubGesture;
     @40@0:8:16@24@32 playPauseButton;
     @40@0:8:16@24@32 progressBar;
+    @40@0:8:16@24@32 handleTimestampsView;
     @40@0:8:16@24@32 lengthLimitHapticGenerator;
     @40@0:8:16@24@32 audioSessionToken;
     @40@0:8:16@24@32 playerView;

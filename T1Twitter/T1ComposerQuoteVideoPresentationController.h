@@ -23,6 +23,7 @@
     NSNumber"16@0:8 *pendingToggleStatusID;
     NSNumber"16@0:8 *quotedStatusBeforeEmbedToggle;
     NSNumber"16@0:8 *quotedStatusBeforeEmbedToggleEmbedStatusID;
+    NSNumber"16@0:8 *collapsedCarouselEmbed;
     NSNumber"16@0:8 *clipToggleMemory;
     NSNumber"16@0:8 *host;
 }
@@ -35,10 +36,14 @@
 /* instance methods */
 - (id)initWithAccount:(id)account host:(id)host;
 - (void)updateFromLayoutPass;
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })scrollQuotedMediaIntoViewForCollapse;
 - (void)prepareForPendingToggleWithStatusID:(long long)id;
 - (_Bool)consumePendingToggleForStatusID:(long long)id;
 - (void)rememberQuotedStatusForEmbedToggle:(id)toggle embedStatusID:(long long)id;
 - (id)quotedStatusToRestoreForPreviewStatus:(id)status;
+- (void)rememberCollapsedEmbedURLString:(id)urlstring previewStatus:(id)status mediaEntity:(id)entity quotedStatus:(id)status;
+- (id)collapsedCarouselEmbedURLStringForQuotedStatus:(id)status;
+- (id)collapsedCarouselEmbedPreviewStatusForQuotedStatus:(id)status;
 - (void)rememberClipRangeFromEmbedURLString:(id)urlstring embedStatusID:(long long)id;
 - (id)embedURLStringByRestoringRememberedClipRangeTo:(id)to embedStatusID:(long long)id;
 - (id)beginToggleTransitionWithSnapshotting:(id)snapshotting;

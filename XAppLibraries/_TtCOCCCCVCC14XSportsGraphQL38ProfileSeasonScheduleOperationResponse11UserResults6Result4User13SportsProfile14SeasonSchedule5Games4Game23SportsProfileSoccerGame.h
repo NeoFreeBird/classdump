@@ -1,0 +1,15 @@
+//
+#ifndef _TtCOCCCCVCC14XSportsGraphQL38ProfileSeasonScheduleOperationResponse11UserResults6Result4User13SportsProfile14SeasonSchedule5Games4Game23SportsProfileSoccerGame_h
+#define _TtCOCCCCVCC14XSportsGraphQL38ProfileSeasonScheduleOperationResponse11UserResults6Result4User13SportsProfile14SeasonSchedule5Games4Game23SportsProfileSoccerGame_h
+@import Foundation;
+
+@class XSportsGraphQL.SoccerScheduleGameFragment, _TtCs12_SwiftObject;
+
+@interface XSportsGraphQL.ProfileSeasonScheduleOperationResponse.UserResults.Result.User.SportsProfile.SeasonSchedule.Games.Game.SportsProfileSoccerGame : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    XSportsGraphQL.SoccerScheduleGameFragment soccerMatch;
+}
+
+@end
+
+#endif /* _TtCOCCCCVCC14XSportsGraphQL38ProfileSeasonScheduleOperationResponse11UserResults6Result4User13SportsProfile14SeasonSchedule5Games4Game23SportsProfileSoccerGame_h */

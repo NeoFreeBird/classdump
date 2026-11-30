@@ -19,11 +19,12 @@
 @property (nonatomic) _Bool reportingEnabled;
 @property (nonatomic) double timeoutSessionInterval;
 @property (readonly, nonatomic) _Bool sessionExpired;
+@property (readonly, nonatomic) _Bool shouldStartNewSession;
 
 /* instance methods */
 - (id)initWithPersistedConfig:(id)config;
 - (void)dealloc;
-- (_Bool)shouldStartNewSession;
+- (_Bool)hasReachedSessionTimeout;
 - (_Bool)isSessionExpired;
 - (_Bool)extendSession;
 - (id)sessionIDPropertyWithTimestamp:(double)timestamp;

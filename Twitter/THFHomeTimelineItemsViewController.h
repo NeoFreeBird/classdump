@@ -13,6 +13,7 @@
 #include "THFActiveContentViewControllerDelegate-Protocol.h"
 #include "THFHomePullToRefreshLandingDelegate-Protocol.h"
 #include "THFHomeShimmerCrossfade.h"
+#include "THFHomeTimelineRefreshFade.h"
 #include "THFHomeTimelineUndoOffer.h"
 #include "THMHomeTimelineItemsViewControllerProtocol-Protocol.h"
 #include "TUIErrorDataViewAdapterDelegate-Protocol.h"
@@ -38,8 +39,6 @@
     _Bool _hasCompletedInitialHomeLoadThisSession;
     _Bool _hasAlreadyClearedCacheAfterManualJumpToTopThisSession;
     _Bool _hasReportedHomeWithoutStatuses;
-    long long _inFlightTopLoadCount;
-    _Bool _hasDeferredClearCacheAutoloadBottom;
     _Bool _isTopRowVisible;
     TFNItemsSectionTransformer *_sectionTransformer;
     _Bool _shouldNotifyTableUpdatedFromStreamAPIUpdate;
@@ -48,10 +47,12 @@
     _Bool _isShowingPullToRefreshAnimation;
     TwitterHome.ShimmerFirstColdStartHandler *_shimmerFirstColdStartHandler;
     THFHomeShimmerCrossfade *_shimmerCrossfade;
+    THFHomeTimelineRefreshFade *_refreshFade;
     NSMutableDictionary *_didDisableHomeScrollPositionRestorationOnColdLaunchByAccountID;
     UIImpactFeedbackGenerator *_impactFeedbackGenerator;
     _Bool _userIsPullingToRefresh;
     THFHomeTimelineUndoOffer *_undoOffer;
+    _Bool _rowsWithoutVerticalSafeArea;
 }
 
 @property (readonly, copy, nonatomic) TFSTwitterScribeContext *timelineScribeContext;
@@ -123,6 +124,7 @@
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)viewDidLayoutSubviews;
 - (void)performHapticFeedback:(unsigned long long)feedback;
+- (_Bool)hidesVerticalSafeAreaFromRows;
 - (_Bool)tfn_prefersNavigationBarShadowHidden;
 - (id)tfn_navigationBarAccessoryView;
 - (_Bool)tui_showsActionButton;
@@ -131,7 +133,7 @@
 - (void)_t1_processInitialHomeLoadWithLoadSource:(long long)source;
 - (void)_t1_setInitialClearCacheAfterManualJumpToTopState;
 - (void)_t1_clearCacheAfterManualJumpToTopIfAppropriate;
-- (void)_t1_attemptClearCacheWithMinEntries:(long long)entries autoloadBottom:(_Bool)bottom;
+- (void)_t1_attemptClearCacheWithMinEntries:(long long)entries;
 - (void)_t1_clearSeenEntriesFromCacheWithMaxCount:(long long)count completion:(id /* block */)completion;
 - (void)_t1_scribeClearSeenEntriesFromCacheWithResult:(long long)result;
 - (id)t1_feedbackActionsFromURTStreamForStatus:(id)status includeChildren:(_Bool)children;
@@ -139,7 +141,6 @@
 - (id /* block */)didProvideShowLessOftenFeedbackForStatus:(id)status;
 - (void)loadTop:(id)top;
 - (void)_loadTopWithSource:(long long)source;
-- (void)_topLoadDidComplete;
 - (_Bool)isLoadingTop;
 - (id)_urtStream;
 - (_Bool)canShowUpdateIndicator:(id)indicator withContentNotification:(id)notification;

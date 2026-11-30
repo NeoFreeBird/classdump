@@ -20,10 +20,12 @@
     NSNumber"16@0:8 *hostScribePage;
     NSNumber"16@0:8 *excludesPromotedContent;
     NSNumber"16@0:8 *usesVerticalEngagementBarChrome;
+    NSNumber"16@0:8 *replyBarHost;
     NSNumber"16@0:8 *usesGlassNavigationBar;
     NSNumber"16@0:8 *state;
     NSNumber"16@0:8 *viewModel;
     NSNumber"16@0:8 *glassBarTopFill;
+    NSNumber"16@0:8 *emptyStateView;
 }
 
 @property (nonatomic, readonly) UIScrollView *tfn_contentScrollView;

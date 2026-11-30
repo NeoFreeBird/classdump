@@ -37,6 +37,7 @@
     NSNumber"16@0:8 *morphMaskEndCenter;
     NSNumber"16@0:8 *morphMaskScaleKeyedRect;
     NSNumber"16@0:8 *morphMaskProgressRunsToSource;
+    NSNumber"16@0:8 *morphMaskMediaFillsPlayer;
     NSNumber"16@0:8 *morphMaskCornerDrivenPage;
     NSNumber"16@0:8 *morphBorderView;
     NSNumber"16@0:8 *scrollFollowDisplayLink;

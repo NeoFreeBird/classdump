@@ -3,11 +3,11 @@
 #define _TtC7DMInbox49InboxNavigationBarConnectionStatusTitleViewPlugin_h
 @import Foundation;
 
-@class DMModels.WebSocketConnectionStateStreaming, DMModels.WebSocketReconnecting, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
+@class DMModels.WebSocketConnectionStateStreaming, DMModels.WebSocketReconnecting ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
 
 @interface DMInbox.InboxNavigationBarConnectionStatusTitleViewPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    DMModels.WebSocketReconnecting webSocketReconnector;
+    DMModels.WebSocketReconnecting ? webSocketReconnector;
     DMModels.WebSocketConnectionStateStreaming webSocketConnectionStateStream;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }

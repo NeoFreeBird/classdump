@@ -12,6 +12,7 @@
 - (void)clearEntriesAndMetadataTearDownAppSocketType:(id)type;
 - (void)clearEntriesAndMetadataAndKeypairsTearDownAppSocketType:(id)type;
 - (void)clearEntriesAndMetadataAndKeypairsTearDownAppSocketType:(id)type;
+- (void)clearEntriesAndMetadataAndKeypairsAndMaterial;
 - (void)clearUserCache;
 - (void)doBackgroundFetch;
 - (void)fetchMessageRequests;

@@ -9,11 +9,8 @@
 
 /* class methods */
 + (id)addSecuriyKeyDataViewItemWithPresentationVC:(id)vc;
-+ (id)alertControllerForAccount:(id)account error:(id)error completion:(id /* block */)completion;
 + (id)alertDismissActionWithTitle:(id)title completion:(id /* block */)completion;
-+ (id)alertOpenURLActionWithTitle:(id)title url:(id)url completion:(id /* block */)completion;
 + (id)alertOpenURLInSafariActionWithTitle:(id)title url:(id)url presentationController:(id)controller completion:(id /* block */)completion;
-+ (id)alertAddPhoneErrorActionWithTitle:(id)title completion:(id /* block */)completion;
 + (void)scribeLoginVerificationForAccount:(id)account action:(id)action withElement:(id)element;
 
 @end

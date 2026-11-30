@@ -3,12 +3,11 @@
 #define _TtC19ChatMessageRequests56MessageRequestsNavigationBarRightBarButtonItemMenuPlugin_h
 @import Foundation;
 
-@class ChatMessageRequests.MessageRequestsListActionTriggerStream, ChatModelsCore.MessageRequestsTab, _$sSo15UIBarButtonItemCSg, _TtCs12_SwiftObject;
+@class ChatMessageRequests.MessageRequestsListActionTriggerStream, _$sSo15UIBarButtonItemCSg, _TtCs12_SwiftObject;
 
 @interface ChatMessageRequests.MessageRequestsNavigationBarRightBarButtonItemMenuPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatMessageRequests.MessageRequestsListActionTriggerStream actionTriggerStream;
-    ChatModelsCore.MessageRequestsTab messageRequestsTab;
     __C.UIBarButtonItem? $__lazy_storage_$_barButtonItem;
 }
 

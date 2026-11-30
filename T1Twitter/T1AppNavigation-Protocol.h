@@ -3,6 +3,7 @@
 #define T1AppNavigation_Protocol_h
 @import Foundation;
 
+#include "T1ComposePresenter.h"
 #include "T1LiveEventLegacyFloatingMiniPlayerController.h"
 #include "T1PanelNavigationController-Protocol.h"
 #include "T1SignedOutNavigation-Protocol.h"
@@ -18,6 +19,7 @@
 @property (nonatomic, readonly) long long currentPanelID;
 @property (nonatomic, readonly) T1LiveEventLegacyFloatingMiniPlayerController *dockingController;
 @property (nonatomic, readonly) NSArray *visiblePanelIDs;
+@property (nonatomic, readonly) T1ComposePresenter *composePresenter;
 
 /* required instance methods */
 - (void)setCurrentPanel:(long long)panel animated:(_Bool)animated completion:(id /* block */)completion;

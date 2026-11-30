@@ -1,0 +1,16 @@
+//
+#ifndef _TtCVCCCCC11ChatGraphQL31TypeaheadXChatOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser25FollowRelationshipResults6Result4User_h
+#define _TtCVCCCCC11ChatGraphQL31TypeaheadXChatOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser25FollowRelationshipResults6Result4User_h
+@import Foundation;
+
+@class ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User.RelationshipPerspectives ?, _$s14GraphQLScalars13NumericStringVMn, _TtCs12_SwiftObject;
+
+@interface ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User.RelationshipPerspectives ? relationshipPerspectives;
+    nominal type descriptor for GraphQLScalars.NumericString restId;
+}
+
+@end
+
+#endif /* _TtCVCCCCC11ChatGraphQL31TypeaheadXChatOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser25FollowRelationshipResults6Result4User_h */

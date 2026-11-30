@@ -3,12 +3,16 @@
 #define _TtC11ChatGrokBot27GrokBotShoppingOfferRowView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotConnectorIconTileView, Swift.Bool, UIView, _$s13XDesignSystem6ButtonCMn, _$sSo7UILabelC, _$syycSg;
+#include "UIGestureRecognizerDelegate-Protocol.h"
 
-@interface ChatGrokBot.GrokBotShoppingOfferRowView : UIView { // (Swift)
+@class ChatGrokBot.GrokBotConnectorIconTileView, ChatGrokBot.GrokBotShoppingDealChipView, Swift.Bool, UIView, _$s13XDesignSystem6ButtonCMn, _$sSo7UILabelC, _$syycSg;
+
+@interface ChatGrokBot.GrokBotShoppingOfferRowView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     (() -> ())? onSelect;
     (() -> ())? onView;
+    ChatGrokBot.GrokBotShoppingDealChipView dealChipView;
+    __C.UILabel dealConditionLabel;
     __C.UILabel detailsLabel;
     __C.UILabel priceLabel;
     ChatGrokBot.GrokBotConnectorIconTileView sellerIconView;
@@ -19,6 +23,7 @@
 }
 
 /* instance methods */
+- (_Bool)gestureRecognizer:(id)recognizer shouldReceiveTouch:(id)touch;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;

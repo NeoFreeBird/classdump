@@ -6,13 +6,14 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "_TtC11ChatGrokBot21GrokBotCardChromeView.h"
 
-@class ChatGrokBot.GrokBotCardSurfaceView.Padding, Swift.Bool, _$sSo6UIViewC;
+@class ChatGrokBot.GrokBotCardSurfaceView.Padding, Swift.Bool, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC;
 
 @interface ChatGrokBot.GrokBotCardSurfaceView : ChatGrokBot.GrokBotCardChromeView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     Swift.Bool ownsHorizontalPans;
     __C.UIView wrappedContentView;
     ChatGrokBot.GrokBotCardSurfaceView.Padding padding;
+    __C.UITapGestureRecognizer? $__lazy_storage_$_tapRecognizer;
 }
 
 /* instance methods */

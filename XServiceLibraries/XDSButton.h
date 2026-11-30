@@ -48,6 +48,7 @@
 @property (nonatomic, retain) XDSButtonConfiguration *currentConfiguration;
 @property (nonatomic, readonly) _Bool isTransitioning;
 @property (nonatomic, weak) id <XDSButtonLayoutDelegate> layoutDelegate;
+@property (nonatomic) _Bool ownsPans;
 @property (nonatomic) _Bool isGlassMaterialized;
 @property (nonatomic, readonly) long long availability;
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } intrinsicContentSize;

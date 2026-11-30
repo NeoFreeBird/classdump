@@ -16,6 +16,8 @@
 @property (readonly, nonatomic) _Bool hasURL;
 @property (copy, nonatomic) id /* block */ displayTextOptionsOverride;
 @property (copy, nonatomic) id /* block */ attachmentTypeOverride;
+@property (copy, nonatomic) id /* block */ shouldRenderAsAttachmentTombstoneOverride;
+@property (nonatomic) _Bool resolvesTextColorsInViewHierarchy;
 @property (readonly, nonatomic) unsigned long long displayType;
 @property (readonly, nonatomic) unsigned long long displayLocation;
 @property (readonly) unsigned long long hash;

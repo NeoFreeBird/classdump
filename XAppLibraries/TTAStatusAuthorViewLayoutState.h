@@ -70,6 +70,7 @@
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } adLabelFrame;
 @property (nonatomic) _Bool hidesAdLabel;
 @property (nonatomic) _Bool hidesFullName;
+@property (nonatomic) _Bool hidesFollowControl;
 @property (nonatomic) struct CGSize { double x0; double x1; } size;
 @property (nonatomic) struct CGSize { double x0; double x1; } scribableTweetClickAuthorViewSize;
 

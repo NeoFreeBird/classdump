@@ -16,6 +16,7 @@
 - (id)IIDPublicKeyData;
 - (_Bool)deleteIID:(id *)iid;
 - (_Bool)deleteKeychainKeyWithTagPrefix:(id)prefix error:(id *)error;
+- (id)keyQueryForKeyWithTagPrefix:(id)prefix;
 - (id)keyPairQueryWithTag:(id)tag returnData:(_Bool)data;
 - (id)keychainKeyTagWithPrefix:(id)prefix;
 - (id)mainbundleIdentifier;

@@ -50,6 +50,7 @@
 @property (nonatomic, readonly) double bottomBackoffNetworkFailureRetryInterval;
 @property (nonatomic, readonly) _Bool isBottomBackoffReachabilityResetEnabled;
 @property (nonatomic, readonly) _Bool isCompositionInjectionActiveTabOnlyEnabled;
+@property (nonatomic, readonly) _Bool isHomeTimelineUndoEnabled;
 
 @optional
 

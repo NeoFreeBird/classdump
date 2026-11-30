@@ -30,7 +30,6 @@
 
 /* instance methods */
 - (void)viewControllerViewDidFullyAppear:(id)appear;
-- (void)withdrawOffer;
 - (void)handleTap;
 - (id)init;
 

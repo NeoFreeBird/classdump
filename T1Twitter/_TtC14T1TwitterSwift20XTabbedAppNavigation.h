@@ -4,6 +4,7 @@
 @import Foundation;
 
 #include "T1AppNavigation-Protocol.h"
+#include "T1ComposePresenter.h"
 #include "T1ComposePresenterDelegate-Protocol.h"
 #include "T1LiveEventLegacyFloatingMiniPlayerController.h"
 #include "T1PanelNavigationController-Protocol.h"
@@ -21,7 +22,6 @@
     nominal type descriptor for XNavigation.TabBarController tabBarController;
     Swift.Array -> T1TwitterSwift.XTabbedAppNavigationTab tabs;
     T1TwitterSwift.XTabbedAppNavigationViewController ? provider;
-    __C.T1ComposePresenter? composePresenter;
     T1TwitterSwift.SubscriptionTiersFetcherItem ? subscriptionFetcherItem;
     __C.T1SettingsOnboardingFlowPresenter? $__lazy_storage_$_settingsOnboardingFlowPresenter;
     __C.T1OnboardingFlowLauncher onboardingFlowLauncher;
@@ -39,6 +39,7 @@
 @property (nonatomic, readonly) UIViewController<T1PanelNavigationController> *currentPanelNavigationController;
 @property (nonatomic, readonly) T1LiveEventLegacyFloatingMiniPlayerController *dockingController;
 @property (nonatomic, readonly) TFNTwitterAccount *account;
+@property (nonatomic, retain) T1ComposePresenter *composePresenter;
 
 /* instance methods */
 - (void)showRadarWithAccount:(id)account radarURLParams:(id)urlparams source:(long long)source completion:(id /* block */)completion;

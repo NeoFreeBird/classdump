@@ -15,6 +15,7 @@
     weak __C.UIViewController? pendingHost;
     (() -> ())? pendingCompletion;
     Swift.Bool keepsHeightWhenContentGrows;
+    Swift.Bool reportsContentLayoutImmediately;
     nominal type descriptor for CoreGraphics.CGFloat ? presentedHeight;
     Swift.Bool scrollsOnRequest;
     __C.UIScrollView scrollView;

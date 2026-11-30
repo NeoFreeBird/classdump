@@ -5,12 +5,13 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSObject, Swift.Bool, T1TwitterSwift.PostComposerContent, _$s12CoreGraphics7CGFloatVMn, _$s13QuickComposer0aB27OutsideTapGestureRecognizerCMn, _$s13QuickComposer0aB6SystemCMn ?, _$s13QuickComposer0aB9PlacementCMn ?, _$sSo16UIViewControllerCSgXw, _$sSo18NSLayoutConstraintCSg, _$sSo22UIPanGestureRecognizerC, _$syycSg, __C.CGRect _$scSg ->;
+@class NSObject, Swift.Bool, T1TwitterSwift.PostComposerContent, T1TwitterSwift.QuickReplyBarRestingHost ?, _$s12CoreGraphics7CGFloatVMn, _$s13QuickComposer0aB27OutsideTapGestureRecognizerCMn, _$s13QuickComposer0aB6SystemCMn ?, _$s13QuickComposer0aB9PlacementCMn ?, _$sSo16UIViewControllerCSgXw, _$sSo18NSLayoutConstraintCSg, _$sSo22UIPanGestureRecognizerC, _$syycSg, __C.CGRect _$scSg ->;
 
 @interface T1TwitterSwift.QuickComposerPresenter : NSObject <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     Swift.Bool isTabBarHosted;
     Swift.Bool restsAboveBottomSafeArea;
+    T1TwitterSwift.QuickReplyBarRestingHost ? restingHost;
     nominal type descriptor for QuickComposer.QuickComposerSystem ? sharedSystem;
     T1TwitterSwift.PostComposerContent composeView;
     weak __C.UIViewController? containerViewController;

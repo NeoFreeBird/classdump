@@ -19,6 +19,7 @@
     long long _libraryVersion;
     APMUserDefaults *_monitorUserDefaults;
     _Bool _deferToFIRLogger;
+    _Bool _isDebugModeAllowed;
 }
 
 @property (nonatomic) _Bool debugModeEnabled;
@@ -39,6 +40,9 @@
 /* instance methods */
 - (id)initWithLibraryVersion:(long long)version;
 - (id)initWithLogLevel:(long long)level logger:(id)logger libraryVersion:(long long)version;
+- (id)initWithLogLevel:(long long)level logger:(id)logger libraryVersion:(long long)version arguments:(id)arguments;
+- (void)processLaunchArgumentsOnMonitorQueue:(id)queue;
+- (_Bool)isDebugModeAllowed;
 - (void)setLogLevel:(long long)level;
 - (void)setSGTMDebugModeEnabled:(_Bool)enabled;
 - (void)logWithLevel:(long long)level messageCode:(long long)code message:(id)message;

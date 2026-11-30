@@ -22,6 +22,7 @@
 @property (readonly, nonatomic) unsigned long long maximumEntries;
 @property (readonly, nonatomic) unsigned long long minimumEntriesForEstimation;
 @property (weak, nonatomic) id <T1BandwidthAggregatorDelegate> delegate;
+@property (nonatomic) _Bool windowThroughputEstimateEnabled;
 @property (readonly, nonatomic) long long quality;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -40,6 +41,7 @@
 - (void)_updateQuality:(long long)quality;
 - (unsigned long long)_estimate;
 - (long long)_calculateQualityWithEstimate:(unsigned long long)estimate;
+- (_Bool)isWindowThroughputEstimateEnabled;
 
 @end
 

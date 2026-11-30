@@ -4,10 +4,10 @@
 @import Foundation;
 
 #include "T1TwitterSocialContext-Protocol.h"
+#include "TFSTwitterCanonicalUser-Protocol.h"
 #include "_TtP14TFSTwitterCore23TFSTwitterScribableItem_-Protocol.h"
 
 @class NSString, TFSPCFLabel, TFSTwitterEntityMedia, TFSTwitterGrokTranslation, TFSTwitterRelationship, TFSTwitterUserReference, TFSURTRichText, TUITwitterUserContext, _TtC14TFSTwitterCore25TFSTwitterPromotedContent;
-@protocol TFSTwitterCanonicalUser;
 
 @protocol T1UserViewModel <TFSTwitterCore.TFSTwitterScribableItem>
 

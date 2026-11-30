@@ -5,7 +5,7 @@
 
 #include "UICollectionViewDelegateFlowLayout-Protocol.h"
 
-@class ChatGrokBot.GrokBotAttention, ChatGrokBot.GrokBotAttentionPillView, ChatGrokBot.GrokBotMcpAppInstanceCache ?, ChatGrokBot.GrokBotMessageListContent, ChatGrokBot.GrokBotMessageListContent ?, ChatGrokBot.GrokBotMessageListPlaceholderView, ChatGrokBot.GrokBotMessageListSizer, ChatGrokBot.GrokBotMessageListView.ScrollToTopPhase, ChatGrokBot.GrokBotMessageListViewListener ?, ChatUI.MessageListScrollToBottomButtonView, Swift.Bool, UIView, _$s10Foundation21NSKeyValueObservationCMn ?, _$s12CoreGraphics7CGFloatVMn, _$s5UIKit34UICollectionViewDiffableDataSourceCMn ChatGrokBot.GrokBotMessageListView.Section String?, _$s7Combine14AnyCancellableCMn ?, _$sSDySS ChatGrokBot.GrokBotMessageListRow, _$sSDySS _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sScTyyt _$ss5NeverOMn ?, _$sShySSG, _$sSo16UICollectionViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewCSg;
+@class CallSharedUI.MessageListScrollCoordinator _$sySSGSg, ChatGrokBot.GrokBotAttention, ChatGrokBot.GrokBotAttentionPillView, ChatGrokBot.GrokBotMcpAppInstanceCache ?, ChatGrokBot.GrokBotMessageListContent, ChatGrokBot.GrokBotMessageListContent ?, ChatGrokBot.GrokBotMessageListPlaceholderView, ChatGrokBot.GrokBotMessageListSizer ?, ChatGrokBot.GrokBotMessageListViewListener ?, ChatGrokBot.GrokBotSharedMarkdownRendering ??, ChatUI.MessageListScrollToBottomButtonView, Swift.Bool, UIView, _$s5UIKit34UICollectionViewDiffableDataSourceCMn ChatGrokBot.GrokBotMessageListView.Section String?, _$s7Combine14AnyCancellableCMn ?, _$sSDySS ChatGrokBot.GrokBotMessageListRow, _$sSDySS _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSaySSG, _$sShySSG, _$sSo16UICollectionViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewCSg, __C.CGSize;
 
 @interface ChatGrokBot.GrokBotMessageListView : UIView <UICollectionViewDelegateFlowLayout> { // (Swift)
     /* instance variables */
@@ -18,7 +18,9 @@
     ChatGrokBot.GrokBotAttentionPillView attentionPillView;
     ChatGrokBot.GrokBotMessageListPlaceholderView placeholderView;
     ChatUI.MessageListScrollToBottomButtonView scrollToBottomButton;
-    ChatGrokBot.GrokBotMessageListSizer sizer;
+    ChatGrokBot.GrokBotSharedMarkdownRendering ?? $__lazy_storage_$_markdownRenders;
+    ChatGrokBot.GrokBotMessageListSizer ? $__lazy_storage_$_sizer;
+    CallSharedUI.MessageListScrollCoordinator _$sySSGSg $__lazy_storage_$_scrollCoordinator;
     ChatGrokBot.GrokBotMcpAppInstanceCache ? $__lazy_storage_$_mcpApps;
     ChatGrokBot.GrokBotAttention attention;
     __C.NSLayoutConstraint? attentionPillAboveScrollToBottomConstraint;
@@ -26,22 +28,19 @@
     __C.NSLayoutConstraint? accessoryBesideScrollToBottomConstraint;
     __C.NSLayoutConstraint? accessoryTrailingConstraint;
     __C.NSLayoutConstraint? attentionPillAvoidsAccessoryConstraint;
-    nominal type descriptor for Foundation.NSKeyValueObservation ? contentSizeObservation;
     nominal type descriptor for UIKit.UICollectionViewDiffableDataSource ChatGrokBot.GrokBotMessageListView.Section String? dataSource;
+    [Swift.String] displayedItemIDs;
     Swift.Bool hasAppliedContent;
     ChatGrokBot.GrokBotMessageListContent ? heldContent;
-    Swift.Task empty-list () nominal type descriptor for Swift.Never ? heldPageFallbackTask;
     Swift.Dictionary empty-list Swift.String nominal type descriptor for CoreGraphics.CGFloat heightCache;
     Swift.Bool isAwaitingLoadedContent;
     Swift.Bool isUnreadDividerRevealPending;
     Swift.Bool isWithinOlderPageThreshold;
-    nominal type descriptor for CoreGraphics.CGFloat lastWidth;
+    __C.CGSize lastSize;
+    nominal type descriptor for Combine.AnyCancellable ? markdownRenderSubscription;
     Swift.String? olderPageStartRowID;
     Swift.Set<Swift.String> pendingHeightRefreshIDs;
-    Swift.Bool pinToBottom;
     Swift.Dictionary empty-list Swift.String ChatGrokBot.GrokBotMessageListRow rowsByID;
-    ChatGrokBot.GrokBotMessageListView.ScrollToTopPhase scrollToTopPhase;
-    Swift.Task empty-list () nominal type descriptor for Swift.Never ? scrollToTopReleaseTask;
     nominal type descriptor for Combine.AnyCancellable ? signatureImageSubscription;
 }
 

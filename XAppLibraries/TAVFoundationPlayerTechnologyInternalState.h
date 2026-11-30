@@ -28,6 +28,7 @@
 @property (copy, nonatomic) NSArray *cachedAccessLogEvents;
 @property (nonatomic) double cachedAccessLogReadTime;
 @property (retain, nonatomic) id <NSObject> accessLogEntryObserver;
+@property (nonatomic) unsigned long long reportedErrorLogEventCount;
 
 /* instance methods */
 - (id)init;

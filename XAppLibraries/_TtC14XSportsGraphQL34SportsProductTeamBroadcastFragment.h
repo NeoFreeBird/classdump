@@ -3,7 +3,7 @@
 #define _TtC14XSportsGraphQL34SportsProductTeamBroadcastFragment_h
 @import Foundation;
 
-@class Swift.Bool, _$s13GraphQLModels11EnumerationOMn _$s14GraphQLScalars26SportsProductBroadcastTypeOMn, _$s13GraphQLModels20TweetResultsFragmentCMn, _$s13GraphQLModels5UnionOMn XSportsGraphQL.SportsProductTeamBroadcastFragment.Team, _$s14GraphQLScalars13NumericStringVMn, _$s14GraphQLScalars13NumericStringVMn ?, _$sSS, _TtCs12_SwiftObject;
+@class Swift.Bool, _$s13GraphQLModels11EnumerationOMn _$s14GraphQLScalars26SportsProductBroadcastTypeOMn, _$s13GraphQLModels20TweetResultsFragmentCMn, _$s13GraphQLModels5UnionOMn XSportsGraphQL.SportsProductLeagueTeamFragment, _$s14GraphQLScalars13NumericStringVMn, _$s14GraphQLScalars13NumericStringVMn ?, _$sSS, _TtCs12_SwiftObject;
 
 @interface XSportsGraphQL.SportsProductTeamBroadcastFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -14,7 +14,7 @@
     nominal type descriptor for GraphQLModels.TweetResultsFragment post;
     Swift.Bool replayAvailable;
     nominal type descriptor for GraphQLScalars.NumericString startedAtMs;
-    nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductTeamBroadcastFragment.Team team;
+    nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductLeagueTeamFragment team;
 }
 
 @end

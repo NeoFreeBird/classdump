@@ -9,7 +9,7 @@
 #include "GDTCORStoragePromiseProtocol-Protocol.h"
 #include "NSURLSessionDelegate-Protocol.h"
 
-@class NSObject, NSOperation, NSString, NSURL, NSURLSession, NSURLSessionUploadTask;
+@class NSObject, NSOperation, NSString, NSURL, NSURLSession;
 @protocol OS_dispatch_queue;
 
 @interface GDTCCTUploadOperation : NSOperation <NSURLSessionDelegate>
@@ -26,7 +26,6 @@
 @property (nonatomic) _Bool finished;
 @property (nonatomic) _Bool uploadAttempted;
 @property (readonly, nonatomic) NSObject<OS_dispatch_queue> *uploaderQueue;
-@property (readonly, nonatomic) NSURLSessionUploadTask *currentTask;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;

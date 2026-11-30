@@ -3,7 +3,7 @@
 #define _TtC8ChatSync14ChatProjection_h
 @import Foundation;
 
-@class Builtin.DefaultActorStorage, ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatConversationKeyIndex, ChatModelsCore.UserID, ChatSync.ChatConversationSummaryBuilder, ChatSync.ChatGroupAvatarFiles, ChatSync.ChatGroupAvatarStream, ChatSync.ChatGroupMetadataRepairStream, ChatSync.ChatKeyRotationStream, ChatSync.ChatMessageFailureStream, ChatSync.ChatPendingMutationsStream, ChatSync.ChatProjectionReader, ChatSync.ChatSQLiteOutboxStore, ChatSync.ChatSQLiteProjectionStore, ChatSync.ChatTypingExpirationStream, ChatSyncState.ChatConversationMetadataStream, ChatSyncState.ChatInboxStream, ChatSyncState.ChatMessageRequestsStream, ChatSyncState.ChatMessageRequestsSummaryStream, ChatSyncState.ChatOngoingGroupCallsStream, ChatSyncState.ChatOutboxStream, ChatSyncState.ChatPinnedMessagesStream, ChatSyncState.ChatSelfUserStream, ChatSyncState.ChatTimelineStream, ChatSyncState.ChatTypingStream, ChatSyncState.ChatUserChangesStream, ChatSyncState.ChatVerifiedUsersStream, Swift.Bool, _$sSD -> ChatModelsCore.ConversationID ChatSync.ChatGroupAvatarRequest, _$sSD -> ChatModelsCore.ConversationID ChatSync.MessageRequestConversationToken, _$sSD -> ChatModelsCore.ConversationID ChatSync.TimelineWindow, _$sSD -> ChatModelsCore.ConversationID ChatSyncState.ChatConversationSummary, _$sSD -> ChatModelsCore.ConversationID ChatSyncState.ChatMessageRequest, _$sSD -> ChatModelsCore.ConversationID _$sSi, _$sSa -> ChatSync.PendingChanges, _$sSh -> ChatModelsCore.ConversationID, _$sSh -> ChatSync.ChatGroupAvatarRequest, _$sSi, _TtCs12_SwiftObject;
+@class Builtin.DefaultActorStorage, ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatConversationKeyIndex, ChatModelsCore.UserID, ChatSync.ChatConversationSummaryBuilder, ChatSync.ChatGroupAvatarFiles, ChatSync.ChatGroupAvatarStream, ChatSync.ChatGroupMetadataRepairStream, ChatSync.ChatKeyRotationStream, ChatSync.ChatMessageFailureStream, ChatSync.ChatPendingMutationsStream, ChatSync.ChatProjectionReader, ChatSync.ChatSQLiteOutboxStore, ChatSync.ChatSQLiteProjectionStore, ChatSync.ChatTypingExpirationStream, ChatSyncState.ChatConversationMetadataStream, ChatSyncState.ChatInboxStream, ChatSyncState.ChatMessageRequestsStream, ChatSyncState.ChatMessageRequestsSummaryStream, ChatSyncState.ChatOngoingGroupCallsStream, ChatSyncState.ChatOutboxStream, ChatSyncState.ChatPinnedMessagesStream, ChatSyncState.ChatSelfUserStream, ChatSyncState.ChatTimelineStream, ChatSyncState.ChatTypingStream, ChatSyncState.ChatUserChangesStream, ChatSyncState.ChatVerifiedUsersStream, Swift.Bool, _$sSD -> ChatModelsCore.ConversationID ChatSync.ChatGroupAvatarRequest, _$sSD -> ChatModelsCore.ConversationID ChatSync.MessageRequestConversationToken, _$sSD -> ChatModelsCore.ConversationID ChatSync.TimelineWindow, _$sSD -> ChatModelsCore.ConversationID ChatSyncState.ChatConversationSummary, _$sSD -> ChatModelsCore.ConversationID ChatSyncState.ChatMessageRequest, _$sSD -> ChatModelsCore.ConversationID _$sSi, _$sSa -> ChatSync.PendingChanges, _$sSayScCyyt _$ss5NeverOMn, _$sSh -> ChatModelsCore.ConversationID, _$sSh -> ChatSync.ChatGroupAvatarRequest, _$sSi, _TtCs12_SwiftObject;
 
 @interface ChatSync.ChatProjection : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -39,11 +39,15 @@
     Swift.Int unreadCountHoldCount;
     Swift.Bool hasLoadedFromStore;
     Swift.Bool hasCompleteInboxSnapshot;
+    Swift.Int wipeCount;
     Swift.Dictionary -> ChatModelsCore.ConversationID ChatSyncState.ChatMessageRequest messageRequests;
     Swift.Dictionary -> ChatModelsCore.ConversationID ChatSync.MessageRequestConversationToken messageRequestConversationTokens;
     Swift.Int messageRequestsSummaryWriteCount;
     Swift.Dictionary -> ChatModelsCore.ConversationID ChatSync.TimelineWindow timelineWindows;
     Swift.Set -> ChatModelsCore.ConversationID reloadingTimelineIDs;
+    Swift.Set -> ChatModelsCore.ConversationID summaryConversationIDsToRebuild;
+    Swift.Bool isRebuildingSummaries;
+    Swift.Array empty-list Swift.CheckedContinuation empty-list () nominal type descriptor for Swift.Never summaryRebuildWaiters;
     Swift.Array -> ChatSync.PendingChanges pendingChanges;
     Swift.Dictionary -> ChatModelsCore.ConversationID ChatSync.ChatGroupAvatarRequest pendingGroupAvatarRequests;
     Swift.Set -> ChatSync.ChatGroupAvatarRequest failedGroupAvatarRequests;

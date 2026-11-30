@@ -35,7 +35,8 @@
 - (id)displayTextContentMatchedAnimatedHashflagsForOptions:(unsigned long long)options;
 - (_Bool)displayTextMayHaveUndetectedHashflagsForOptions:(unsigned long long)options;
 - (long long)customMaxLinesForOptions:(id)options;
-- (long long)_tfn_lineBreakFallbackMaxLinesForOptions:(unsigned long long)options;
+- (long long)_tfn_customMaxLinesForOptions:(id)options isPromotedCap:(_Bool *)cap consultedLineBreakFallbackMaxTextLines:(long long *)lines;
+- (long long)_tfn_lineBreakFallbackMaxLinesForOptions:(unsigned long long)options maxTextLines:(long long)lines;
 - (unsigned long long)_tfn_effectiveMaxLinesForOptions:(id)options;
 - (long long)attributedTextModelHeightForOptions:(id)options;
 - (id)attributedTextModelForOptions:(id)options;

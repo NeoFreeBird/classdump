@@ -8,7 +8,6 @@
 /* class methods */
 + (_Bool)isJapanesePreferredOverChinese;
 + (id)languagesToIsoCodes;
-+ (void)setLanguagesToIsoCodes:(id)codes;
 
 @end
 

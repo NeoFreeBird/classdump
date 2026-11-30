@@ -11,8 +11,8 @@
 
 @required
 
-@property (readonly, nonatomic) UIView *autoplayableView;
-@property (readonly, nonatomic) long long autoplayableType;
+@property (nonatomic, readonly) UIView *autoplayableView;
+@property (nonatomic, readonly) long long autoplayableType;
 
 /* required instance methods */
 - (void)didBecomeActiveAutoplayableWithManager:(id)manager;

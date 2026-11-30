@@ -42,6 +42,7 @@
 - (void)isCurrentUserInGroupConvId:(id)id completionHandler:(id /* block */)handler;
 - (void)muteConversationConvId:(id)id completionHandler:(id /* block */)handler;
 - (void)muteConversationConvId:(id)id completionHandler:(id /* block */)handler;
+- (void)onCreateGroupFlowEntered;
 - (void)rejectJoinGroupConvId:(id)id userId:(id)id completionHandler:(id /* block */)handler;
 - (void)rejectJoinGroupConvId:(id)id userId:(id)id completionHandler:(id /* block */)handler;
 - (void)removeAsAdminConvId:(id)id userId:(id)id completionHandler:(id /* block */)handler;

@@ -3,7 +3,7 @@
 #define _TtC11XNavigation16TabBarController_h
 @import Foundation;
 
-@class Swift.Bool, UIViewController, XNavigation.ColumnFABPlacement ?, XNavigation.NativeVerticalTabBar ?, XNavigation.TabBarAccessoryCoordinator, XNavigation.TabBarChromeContainerView, XNavigation.TabBarChromeLayout.VerticalTabBarAccessoryRow ?, XNavigation.TabBarCollapseDriver ?, XNavigation.TabBarController.AppearanceState, XNavigation.TabBarController.ColumnRoomKey ?, XNavigation.TabBarController.TabIdentifier, XNavigation.TabBarEventRelay, XNavigation.TabBarNativeBarPresentation ?, XNavigation.TabBarPlacementView, XNavigation.TabBarView ?, XNavigation.VerticalColumnBarItems.Arrangement, XNavigation.VerticalTabBarPressStage, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabBadge, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabState, _$sSN -> _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> XNavigation.TabBarController.Tab, _$sSbSg, _$sSi, _$sSo10NSMapTableCySo16UIViewControllerC XNavigation.TabBarController.ColumnArrangement, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo7UIColorC, _$sySa -> XNavigation.TabBarController.TabIdentifier _$sGcSg, __C.CGSize, __C.UIEdgeInsets, __C.UIUserInterfaceLayoutDirection;
+@class Swift.Bool, UIViewController, XNavigation.ColumnFABPlacement ?, XNavigation.NativeVerticalTabBar ?, XNavigation.TabBarAccessoryCoordinator, XNavigation.TabBarChromeContainerView, XNavigation.TabBarChromeLayout.VerticalTabBarAccessoryRow ?, XNavigation.TabBarCollapseDriver ?, XNavigation.TabBarController.AppearanceState, XNavigation.TabBarController.ColumnRoomKey ?, XNavigation.TabBarController.TabIdentifier, XNavigation.TabBarEventRelay, XNavigation.TabBarNativeBarPresentation ?, XNavigation.TabBarPlacementView, XNavigation.TabBarView ?, XNavigation.VerticalColumnBarItems.Arrangement, XNavigation.VerticalTabBarPressStage, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabBadge, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabState, _$sSN -> _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> XNavigation.TabBarController.Tab, _$sSbSg, _$sSi, _$sSo10NSMapTableCySo16UIViewControllerC XNavigation.TabBarController.ColumnArrangement, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo7UIColorC, _$sySa -> XNavigation.TabBarController.TabIdentifier _$sGcSg, _$syycSg, __C.CGSize, __C.UIEdgeInsets, __C.UIUserInterfaceLayoutDirection;
 
 @interface XNavigation.TabBarController : UIViewController { // (Swift)
     /* instance variables */
@@ -38,6 +38,9 @@
     __C.UIColor badgeColor;
     nominal type descriptor for CoreGraphics.CGFloat verticalTabBarContentMargin;
     Swift.ClosedRange -> nominal type descriptor for CoreGraphics.CGFloat ? contentColumn;
+    (() -> ())? onWidthChange;
+    nominal type descriptor for CoreGraphics.CGFloat lastLayoutWidth;
+    Swift.ClosedRange -> nominal type descriptor for CoreGraphics.CGFloat ? screenContentColumn;
     Swift.Bool isTabBarVertical;
     XNavigation.VerticalTabBarPressStage verticalTabBarPressStage;
     XNavigation.TabBarAccessoryCoordinator accessoryCoordinator;

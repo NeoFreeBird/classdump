@@ -3,7 +3,7 @@
 #define FIRRolloutsState_h
 @import Foundation;
 
-@class HasMalware, NSObject, NSSet;
+@class NSObject, NSSet;
 
 @interface FIRRolloutsState : NSObject // (Swift)
 

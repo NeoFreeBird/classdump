@@ -44,6 +44,7 @@
     NSNumber"16@0:8 *upgradeNavigation;
     NSNumber"16@0:8 *appearanceWaiters;
     NSNumber"16@0:8 *trayHosting;
+    NSNumber"16@0:8 *isLiquidGlassEnabled;
     NSNumber"16@0:8 *hasHostFinishedPresenting;
 }
 

@@ -14,7 +14,6 @@
 #include "FIRCLSFileManager.h"
 #include "FIRCLSInstallIdentifierModel.h"
 #include "FIRCLSLaunchMarkerModel.h"
-#include "FIRCLSMetricKitManager.h"
 #include "FIRCLSNotificationManager.h"
 #include "FIRCLSSettings.h"
 #include "FIRCLSSettingsManager.h"
@@ -47,14 +46,12 @@
 @property (retain, nonatomic) FIRCLSContextManager *contextManager;
 @property (retain, nonatomic) FIRCLSSettingsManager *settingsManager;
 @property (retain, nonatomic) FIRCLSNotificationManager *notificationManager;
-@property (retain, nonatomic) FIRCLSMetricKitManager *metricKitManager;
 @property (retain, nonatomic) NSOperationQueue *operationQueue;
 @property (retain, nonatomic) FIRCLSFileManager *fileManager;
 
 /* instance methods */
 - (id)initWithManagerData:(id)data existingReportManager:(id)manager analyticsManager:(id)manager;
 - (id)waitForReportAction;
-- (id)waitForMetricKitData;
 - (id)checkForUnsentReports;
 - (id)sendUnsentReports;
 - (id)deleteUnsentReports;

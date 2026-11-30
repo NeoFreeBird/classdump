@@ -26,6 +26,7 @@
 - (id)pageViewController:(id)controller viewControllerAfterViewController:(id)controller;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)didTapClose;
 - (void)shareCurrentProduct;
 - (id)initWithTransitionStyle:(long long)style navigationOrientation:(long long)orientation options:(id)options;
 

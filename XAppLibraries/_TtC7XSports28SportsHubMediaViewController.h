@@ -3,14 +3,14 @@
 #define _TtC7XSports28SportsHubMediaViewController_h
 @import Foundation;
 
-@class UIViewController, XDiffableCollection.DiffableView, XSports.SportsHubMediaStore, XSports.SportsInlineVideoSession _$sSgSS_So6UIViewCSo12UIScrollViewCtc, XSports.SportsScribe, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn ?, _$s14GraphQLScalars26SportsProductBroadcastTypeOMn _$s_SSSbSo16UIViewControllerCtc, _$sSa -> XSports.SportsBroadcast, _$sSa -> XSports.SportsMediaSeries, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sySa -> XSports.SportsPlayVideoChapter _$sG_SiSo16UIViewControllerCtc;
+@class UIViewController, XDiffableCollection.DiffableView, XSports.SportsHubMediaStore, XSports.SportsInlineVideoSession _$sSgSS_So6UIViewCSo12UIScrollViewCtc, XSports.SportsScribe, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn ?, _$s14GraphQLScalars26SportsProductBroadcastTypeOMn _$s_SSSbSo16UIViewControllerCtc, _$sSa -> XSports.SportsBroadcast, _$sSa -> XSports.SportsMediaSeries, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sySS_Sa -> XSports.SportsPlayVideoChapter _$sGSiSo16UIViewControllerCtc;
 
 @interface XSports.SportsHubMediaViewController : UIViewController { // (Swift)
     /* instance variables */
     XSports.SportsHubMediaStore store;
     XSports.SportsScribe scribe;
     XSports.SportsInlineVideoSession _$sSgSS_So6UIViewCSo12UIScrollViewCtc installPlayVideo;
-     empty-list Swift.Array -> XSports.SportsPlayVideoChapter _$sG_SiSo16UIViewControllerCtc presentPlaylist;
+     empty-list Swift.String first-element-marker Swift.Array -> XSports.SportsPlayVideoChapter _$sGSiSo16UIViewControllerCtc presentPlaylist;
     nominal type descriptor for GraphQLScalars.SportsProductBroadcastType _$s_SSSbSo16UIViewControllerCtc openBroadcast;
     __C.TIPImagePipeline? imagePipeline;
     XDiffableCollection.DiffableView diffableView;

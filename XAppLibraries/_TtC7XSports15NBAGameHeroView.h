@@ -5,13 +5,12 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.BasketballCourtView, XSports.BasketballRunView, XSports.BasketballShotClockView, XSports.SportsGameScoreboardView XSports.NBAGameState, XSports.SportsHeroHighlightsPill ?, XSports.SportsLastPlayBarView, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSo13CADisplayLinkCSg, _$sSo16TIPImagePipelineCSg, _$sySScSg;
+@class Swift.Bool, XSports.BasketballCourtView, XSports.BasketballRunView, XSports.SportsGameScoreboardView XSports.NBAGameState, XSports.SportsHeroHighlightsPill ?, XSports.SportsLastPlayBarView, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSo13CADisplayLinkCSg, _$sSo16TIPImagePipelineCSg, _$sySScSg;
 
 @interface XSports.NBAGameHeroView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     __C.TIPImagePipeline? imagePipeline;
     ((Swift.String) -> ())? onOpenPlay;
-    XSports.BasketballShotClockView shotClockView;
     XSports.BasketballRunView runView;
     XSports.SportsGameScoreboardView XSports.NBAGameState scoreboard;
     XSports.BasketballCourtView courtView;

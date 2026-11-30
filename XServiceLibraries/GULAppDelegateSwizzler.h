@@ -19,6 +19,9 @@
 + (void)reassignAppDelegate;
 + (id)interceptors;
 + (id)originalImplementationForSelector:(SEL)selector object:(id)object;
++ (id)forwardingTargetForProxiedSelector:(SEL)selector object:(id)object;
++ (id)forwardSelector:(SEL)selector fromObject:(id)object argumentSetter:(id /* block */)setter;
++ (_Bool)boolReturnValueOfInvocation:(id)invocation;
 + (void)proxyDestinationSelector:(SEL)selector implementationsFromSourceSelector:(SEL)selector fromClass:(Class)_class toClass:(Class)_class realClass:(Class)_class storeDestinationImplementationTo:(id)to;
 + (void)addInstanceMethodWithSelector:(SEL)selector fromClass:(Class)_class toClass:(Class)_class;
 + (void)addInstanceMethodWithDestinationSelector:(SEL)selector withImplementationFromSourceSelector:(SEL)selector fromClass:(Class)_class toClass:(Class)_class;

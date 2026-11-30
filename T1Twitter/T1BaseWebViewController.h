@@ -46,6 +46,7 @@
 @property (readonly, nonatomic) _Bool usingNonPersistentDataStore;
 @property (readonly, nonatomic) _Bool continueOnDisappear;
 @property (readonly, nonatomic) _Bool webviewFullSized;
+@property (readonly, nonatomic) _Bool webviewExtendsUnderTopSafeArea;
 @property (readonly, nonatomic) _Bool hideInputAccessoryView;
 @property (retain, nonatomic) UIBarButtonItem *backItem;
 @property (retain, nonatomic) UIBarButtonItem *forwardItem;
@@ -81,8 +82,10 @@
 - (void)dealloc;
 - (void)loadView;
 - (void)viewDidLayoutSubviews;
+- (void)viewSafeAreaInsetsDidChange;
 - (unsigned long long)tfn_supportedInterfaceOrientations;
 - (_Bool)extendedLayoutIncludesOpaqueBars;
+- (_Bool)shouldWebviewExtendUnderTopSafeArea;
 - (void)didReceiveMemoryWarning;
 - (void)applicationDidBecomeActive:(id)active;
 - (void)viewWillAppear:(_Bool)appear;

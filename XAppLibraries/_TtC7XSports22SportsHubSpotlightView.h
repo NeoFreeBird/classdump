@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.SportsHubAdSlot, XSports.SportsHubSpotlight.Actions, XSports.SportsHubSpotlightScribe, XSports.SportsHubSpotlightScribe.Variant, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession ?, _$s10Foundation3URLVMn ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn cardWidth_ XSports.SportsHubSpotlightView.ExpandedMetrics metricstSg, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo9UIControlC;
+@class Swift.Bool, XSports.SportsHubAdSlot, XSports.SportsHubSpotlight.Actions, XSports.SportsHubSpotlightScribe, XSports.SportsHubSpotlightScribe.Variant, XSports.SportsHubSpotlightView.CachedMetrics ?, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession ?, _$s10Foundation3URLVMn ?, _$s12CoreGraphics7CGFloatVMn, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo9UIControlC;
 
 @interface XSports.SportsHubSpotlightView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -40,7 +40,7 @@
     XSports.SportsInlineVideoSession ? videoSession;
     Swift.Bool isScrollVisible;
     nominal type descriptor for CoreGraphics.CGFloat collapseProgress;
-    nominal type descriptor for CoreGraphics.CGFloat cardWidth_ XSports.SportsHubSpotlightView.ExpandedMetrics metricstSg cachedMetrics;
+    XSports.SportsHubSpotlightView.CachedMetrics ? cachedMetrics;
 }
 
 /* instance methods */

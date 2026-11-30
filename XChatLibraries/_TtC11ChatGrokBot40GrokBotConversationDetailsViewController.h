@@ -24,6 +24,7 @@
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
 - (void)viewDidAppear:(_Bool)appear;
+- (void)didTapEdit;
 
 @end
 

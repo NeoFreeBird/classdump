@@ -5,7 +5,7 @@
 
 #include "TIPImageFetchTransformer-Protocol.h"
 
-@class NSArray, NSData, NSObject, NSURL, T1TwitterSwift.StandaloneMediaType, UIImage, _$s10Foundation3URLVMn ?, _$s10Foundation4DataVMn ?, _$s12CoreGraphics7CGFloatVMn, _$sSD -> _$s10Foundation4UUIDVMn _$syc, _$sSa -> T1TwitterSwift.StandaloneMediaAction, _$sSo24TIPImageFetchTransformer_pSg, _$sSo7UIImageCSg, _$syycSg, __C.CGSize;
+@class NSArray, NSData, NSObject, NSURL, T1TwitterSwift.StandaloneMediaType, TAVPlayerSessionProducer, UIImage, _$s10Foundation3URLVMn ?, _$s10Foundation4DataVMn ?, _$s12CoreGraphics7CGFloatVMn, _$sSD -> _$s10Foundation4UUIDVMn _$syc, _$sSa -> T1TwitterSwift.StandaloneMediaAction, _$sSo24TAVPlayerSessionProducerCSg, _$sSo24TIPImageFetchTransformer_pSg, _$sSo7UIImageCSg, _$syycSg, __C.CGSize;
 
 @interface T1TwitterSwift.StandaloneMediaItem : NSObject { // (Swift)
     /* instance variables */
@@ -22,6 +22,9 @@
 @property (nonatomic, readonly) double contentCornerRadiusRatio;
 @property (nonatomic, readonly) long long mediaType;
 @property (nonatomic, readonly) NSURL *localVideoURL;
+@property (nonatomic, readonly) TAVPlayerSessionProducer *playerSessionProducer;
+@property (nonatomic, readonly) NSURL *previewImageURL;
+@property (nonatomic, readonly) NSURL *thumbnailURL;
 @property (nonatomic, copy) NSArray *actions;
 @property (nonatomic, copy) id /* block */ prepareSourceView;
 

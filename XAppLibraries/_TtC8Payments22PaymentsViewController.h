@@ -6,7 +6,7 @@
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 #include "TFNModalSheetViewControllerLayoutDelegate-Protocol.h"
 
-@class NSString, Payments.PaymentsContext, Payments.PaymentsSettingsStyle, _$s10TFNUISwift20TFNHostingControllerCN, _$s12CoreGraphics7CGFloatVMn ?, _$sSh -> Payments.PaymentsPresenterOptions, _$sypSg, _$syycSg;
+@class NSString, Payments.PaymentsContext, Swift.Bool, _$s10TFNUISwift20TFNHostingControllerCN, _$s12CoreGraphics7CGFloatVMn ?, _$sSh -> Payments.PaymentsPresenterOptions, _$sypSg, _$syycSg;
 
 @interface Payments.PaymentsViewController : type metadata for TFNUISwift.TFNHostingController <TFNModalSheetViewControllerLayoutDelegate, TFNJumpBackToHomeTimelineBehavior> { // (Swift)
     /* instance variables */
@@ -14,7 +14,7 @@
     nominal type descriptor for CoreGraphics.CGFloat ? brightness;
     Swift.Set -> Payments.PaymentsPresenterOptions options;
     (() -> ())? dismissHandler;
-    Payments.PaymentsSettingsStyle settingsStyle;
+    Swift.Bool usesSettingsTitle;
     Any? brightnessToken;
     Any? bouncerSuppressionToken;
     Any? privacyToken;

@@ -13,6 +13,7 @@
 + (double)photoVideoCornerRadiusForOptions:(unsigned long long)options insetMediaStyle:(_Bool)style contentInset:(double)inset;
 + (double)carouselItemCornerRadiusForOptions:(unsigned long long)options contentInset:(double)inset;
 + (_Bool)isQuoteTweetAspectFitVideoForViewModel:(id)model options:(unsigned long long)options attachmentType:(unsigned long long)type account:(id)account;
++ (_Bool)isQuoteTweetInsetArticleCardForViewModel:(id)model options:(unsigned long long)options attachmentType:(unsigned long long)type account:(id)account;
 + (_Bool)hasMultipleCarouselMediaForViewModel:(id)model;
 + (_Bool)_t1_isEligibleForQuoteTweetCarouselMediaViewModel:(id)model options:(unsigned long long)options attachmentType:(unsigned long long)type account:(id)account;
 + (_Bool)isQuoteTweetCarouselMediaForViewModel:(id)model options:(unsigned long long)options attachmentType:(unsigned long long)type account:(id)account;

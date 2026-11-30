@@ -33,6 +33,7 @@
 - (void)showFollowersWithTab:(unsigned long long)tab;
 - (void)showFollowConfirmation;
 - (void)showHighlightsTab;
+- (void)showArticlesTab;
 - (void)showExpandedBioModal;
 - (void)showJobListModal;
 - (void)showTweetsWithRepliesTab;

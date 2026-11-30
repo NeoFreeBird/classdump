@@ -15,9 +15,11 @@
 @property (readonly, nonatomic) _Bool fullyRead;
 @property (readonly, nonatomic) NSString *liveVideoBroadcastID;
 @property (readonly, nonatomic) TFSTwitterSportsEvent *sportsEvent;
+@property (readonly, nonatomic) long long liveVideoCohostUserID;
 
 /* instance methods */
 - (id)initWithFleetThreadID:(id)id fullyRead:(_Bool)read spaceID:(id)id isExclusiveSpace:(_Bool)space liveVideoBroadcastID:(id)id sportsEvent:(id)event;
+- (id)initWithFleetThreadID:(id)id fullyRead:(_Bool)read spaceID:(id)id isExclusiveSpace:(_Bool)space liveVideoBroadcastID:(id)id sportsEvent:(id)event liveVideoCohostUserID:(long long)id;
 - (id)description;
 - (_Bool)isEmpty;
 - (unsigned long long)hash;

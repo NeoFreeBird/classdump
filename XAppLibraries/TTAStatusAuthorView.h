@@ -59,6 +59,7 @@
 @property (readonly, nonatomic) TUIFollowControl *followControl;
 @property (nonatomic) _Bool followControlHugsAuthor;
 @property (nonatomic) _Bool hidesFullName;
+@property (nonatomic) _Bool hidesFollowControl;
 @property (readonly, nonatomic) double contentMaxX;
 @property (readonly, nonatomic) TFNButton *promoteButton;
 @property (nonatomic) struct CGSize { double x0; double x1; } scribableTweetClickAuthorViewSize;

@@ -3,7 +3,7 @@
 #define UIViewController_T1ModalProfileViewControllerPrivate_h
 @import Foundation;
 
-@interface UIViewController (T1ModalProfileViewControllerPrivate) <T1TwitterSwift.BottomSegmentControllerProviding, T1LiveEventLegacyFloatingMiniPlayer, CNContactPickerDelegate, CNContactViewControllerDelegate, T1DashContentItem, TAVVisibilityExceptionProvider>
+@interface UIViewController (T1ModalProfileViewControllerPrivate) <T1TwitterSwift.BottomSegmentControllerProviding, T1LiveEventLegacyFloatingMiniPlayer, T1DashContentItem, TAVVisibilityExceptionProvider>
 
 /* class methods */
 + (id)currentNavigationMetadataViewController;
@@ -266,22 +266,6 @@
 - (id /* block */)_t1_openSpeedbumpActionForURL:(id)url account:(id)account completion:(id /* block */)completion;
 - (void)t1_showTweetActivityForStatus:(id)status account:(id)account scribeContext:(id)context quickPromoteStatus:(id)status scribeElement:(id)element;
 - (id)_t1_engagementNudgeFrom:(id)from account:(id)account scribePage:(id)page scribeSection:(id)section parameters:(id)parameters;
-- (void)contactPickerDidCancel:(id)cancel;
-- (void)contactPicker:(id)picker didSelectContact:(id)contact;
-- (_Bool)contactViewController:(id)controller shouldPerformDefaultActionForContactProperty:(id)property;
-- (void)contactViewController:(id)controller didCompleteWithContact:(id)contact;
-- (_Bool)_hasDuplicateUsernameInPeoplePicker:(id)picker forSocialProfiles:(id)profiles;
-- (id)t1_contactsMenuSheetWithUserReference:(id)reference avatar:(id)avatar source:(id)source scribeContext:(id)context account:(id)account;
-- (id)_t1_contactsMenuSheetWithActionItems:(id)items source:(id)source;
-- (id)t1_contactsMenuActionItemsWithUserReference:(id)reference avatar:(id)avatar source:(id)source scribeContext:(id)context account:(id)account;
-- (id)_t1_createNewContactActionItemWithUserReference:(id)reference avatar:(id)avatar scribeContext:(id)context account:(id)account;
-- (id)_t1_editExistingContactActionItemForUserReference:(id)reference withAvatar:(id)avatar scribeContext:(id)context;
-- (void)_t1_performAuthorizedContactsAction:(id /* block */)action;
-- (void)_createNewContactWithUserReference:(id)reference avatar:(id)avatar scribeContext:(id)context account:(id)account;
-- (void)_addToExistingContact:(id)contact withAvatar:(id)avatar scribeContext:(id)context;
-- (void)_t1_presentNewPersonViewControllerForPerson:(id)person scribeContext:(id)context;
-- (void)_t1_showContactsPermissionErrorAlert;
-- (id)_t1_fullNameComponentsForName:(id)name;
 - (long long)dashContentItemType;
 - (_Bool)switchToDashContentItemType:(long long)type;
 - (_Bool)tav_isPlayerViewAlwaysVisibile;

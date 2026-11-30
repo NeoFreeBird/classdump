@@ -7,6 +7,8 @@
 
 @interface ChatGrokBot.GrokBotShoppingProductPreviewView : UIView { // (Swift)
     /* instance variables */
+    __C.UILabel dealDetailsLabel;
+    __C.UILabel dealLabel;
     __C.UILabel nameLabel;
     ChatGrokBot.GrokBotShoppingPhotoView photoView;
     __C.UILabel priceLabel;

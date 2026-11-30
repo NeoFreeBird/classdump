@@ -6,7 +6,7 @@
 #include "UIScrollViewDelegate-Protocol.h"
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.Athlete _$scSg ->, XSports.SportsGameBoxScoreGroup ?, XSports.SportsGamePlayerStatCardView.PlayerColumnLayout, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.SportsGamePlayerStatCardView.Row, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSaySo6UIViewCG, _$sSaySo7UILabelCG, _$sSo12CAShapeLayerC, _$sSo12UIScrollViewC, _$sSo15CAGradientLayerC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC;
+@class XSports.Athlete _$scSg ->, XSports.SportsGameBoxScoreGroup ?, XSports.SportsGamePlayerStatCardView.PlayerColumnLayout, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.SportsGamePlayerStatCardView.Row, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSaySo6UIViewCG, _$sSaySo7UILabelCG, _$sSiSg, _$sSo12CAShapeLayerC, _$sSo12UIScrollViewC, _$sSo15CAGradientLayerC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface XSports.SportsGamePlayerStatCardView : XSports.MeasurableView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
@@ -24,6 +24,7 @@
     __C.CAGradientLayer edgeFadeMask;
     __C.CAShapeLayer connectorLayer;
     [__C.UILabel] columnHeaderLabels;
+    Swift.Int? scrollResetKey;
     Swift.Array -> XSports.SportsGamePlayerStatCardView.Row rows;
     [__C.UIView] playerRowDividers;
     [__C.UIView] statRowDividers;

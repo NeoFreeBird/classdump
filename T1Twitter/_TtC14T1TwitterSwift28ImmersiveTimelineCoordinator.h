@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift28ImmersiveTimelineCoordinator_h
 @import Foundation;
 
-@class NSObject, Swift.Bool, T1TwitterSwift.GoogleAdPage, T1TwitterSwift.ImmersionErrorType ?, T1TwitterSwift.ImmersiveBroadcastCardViewModel ?, T1TwitterSwift.ImmersiveCardViewModelDelegate ?, T1TwitterSwift.ImmersivePlaylistStatusResolver ?, T1TwitterSwift.ImmersiveThreadContinuationCoordinator, T1TwitterSwift.ImmersiveTimelineCoordinator.PendingOrientationRefetch ?, T1TwitterSwift.ImmersiveTimelineCoordinatorDelegate ?, T1TwitterSwift.URTTimelineHydration, _$s10Foundation4DateVMn ?, _$s10TwitterURT18URTTimelineUpdaterCMn, _$s10TwitterURT31URTTimelineCommonEventsObserverCMn, _$s14TFSTwitterCore11URTTimelineCMn ?, _$s14TFSTwitterCore16TwitterBroadcastCMn ?, _$sSS, _$sSSSg, _$sSa -> T1TwitterSwift.ImmersiveCardViewModelProtocol, _$sSa -> T1TwitterSwift.StandaloneMediaItem ?, _$sSayypG, _$sSi, _$sSnySiG, _$sSo16TFNTwitterStatusCSg, _$sSo17TFNTwitterAccountC, _$sSo19T1ImmersivePlaylistCSg, _$sSo23TFSTwitterScribeContextC, _$sSo25T1ExploreRelaunchFeaturesC, _$ss5Int64VMn, __C.ImmersiveViewSource;
+@class NSObject, Swift.Bool, T1TwitterSwift.GoogleAdPage, T1TwitterSwift.ImmersionErrorType ?, T1TwitterSwift.ImmersiveBroadcastCardViewModel ?, T1TwitterSwift.ImmersiveCardViewModelDelegate ?, T1TwitterSwift.ImmersivePlaylistStatusResolver ?, T1TwitterSwift.ImmersiveThreadContinuationCoordinator, T1TwitterSwift.ImmersiveTimelineCoordinator.PendingOrientationRefetch ?, T1TwitterSwift.ImmersiveTimelineCoordinatorDelegate ?, T1TwitterSwift.URTTimelineHydration, _$s10Foundation4DateVMn ?, _$s10TwitterURT18URTTimelineUpdaterCMn, _$s10TwitterURT31URTTimelineCommonEventsObserverCMn, _$s14TFSTwitterCore11URTTimelineCMn ?, _$s14TFSTwitterCore16TwitterBroadcastCMn ?, _$sSS, _$sSSSg, _$sSa -> T1TwitterSwift.ImmersiveCardViewModelProtocol, _$sSa -> T1TwitterSwift.StandaloneMediaItem ?, _$sSayypG, _$sSi, _$sSi5index_ySiSgc10completiontSg, _$sSnySiG, _$sSo16TFNTwitterStatusCSg, _$sSo17TFNTwitterAccountC, _$sSo19T1ImmersivePlaylistCSg, _$sSo23TFSTwitterScribeContextC, _$sSo25T1ExploreRelaunchFeaturesC, _$ss5Int64VMn, __C.ImmersiveViewSource;
 
 @interface T1TwitterSwift.ImmersiveTimelineCoordinator : NSObject { // (Swift)
     /* instance variables */
@@ -25,6 +25,7 @@
     T1TwitterSwift.ImmersivePlaylistStatusResolver ? playlistStatusResolver;
     Swift.Range<Swift.Int> resolvedPlaylistChapters;
     Swift.Int playlistCardCount;
+    (index: Swift.Int, completion: (Swift.Int?) -> ())? pendingPlaylistChapter;
     __C.TFNTwitterStatus? initialStatus;
     nominal type descriptor for TFSTwitterCore.TwitterBroadcast ? initialBroadcast;
     Swift.String? initialBroadcastID;

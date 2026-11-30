@@ -3,10 +3,11 @@
 #define _TtC23TwitterProfileModulesUI28AboutProfileModuleViewLegacy_h
 @import Foundation;
 
-@class NSArray, TwitterProfileModules.AboutProfileModule ?, TwitterProfileModules.ProfileModulesContext ?, TwitterProfileModulesUI.AboutProfileModuleViewDelegateLegacy ?, UIView, _$sSS, _$sSSSg, _$sSo11UIImageViewCSg, _$sSo11UIImageViewCSgSg, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg, _$sSo9TFNButtonCSg, __C.CGSize, __C.UIEdgeInsets;
+@class NSArray, Swift.Bool, TwitterProfileModules.AboutProfileModule ?, TwitterProfileModules.ProfileModulesContext ?, TwitterProfileModulesUI.AboutProfileModuleViewDelegateLegacy ?, UIView, _$sSS, _$sSSSg, _$sSo11UIImageViewCSg, _$sSo11UIImageViewCSgSg, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg, _$sSo8UIButtonCSg, _$sSo9TFNButtonCSg, __C.CGSize, __C.UIEdgeInsets;
 
 @interface TwitterProfileModulesUI.AboutProfileModuleViewLegacy : UIView { // (Swift)
     /* instance variables */
+    Swift.Bool locationActionsEnabled;
     TwitterProfileModules.ProfileModulesContext ? profileModulesContext;
     __C.TIPImagePipeline? imagePipeline;
     TwitterProfileModules.AboutProfileModule ? viewModel;
@@ -17,7 +18,7 @@
     __C.UILabel? $__lazy_storage_$_titleLabel;
     __C.UIView? $__lazy_storage_$_bodyView;
     __C.CGSize mapSize;
-    __C.UIView? $__lazy_storage_$_mapContainerView;
+    __C.UIButton? $__lazy_storage_$_mapContainerView;
     __C.UIImageView? $__lazy_storage_$_mapView;
     __C.UIImageView?? $__lazy_storage_$_mapPlaceholderView;
     __C.UIView? $__lazy_storage_$_detailsView;
@@ -38,10 +39,7 @@
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
-- (void)didTapMapWithSender:(id)sender;
-- (void)didTapWebsiteURLWithSender:(id)sender;
-- (void)didSelectDirectionsButtonWithSender:(id)sender;
-- (void)didSelectContactButtonWithSender:(id)sender;
+- (void)didTapWebsiteURL;
 
 @end
 

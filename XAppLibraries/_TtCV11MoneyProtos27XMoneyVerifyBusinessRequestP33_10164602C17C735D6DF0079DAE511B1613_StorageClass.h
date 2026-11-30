@@ -20,6 +20,7 @@
     @40@0:8:16@24@32 _activityDescription;
     @40@0:8:16@24@32 _expectedMonthlyVolume;
     @40@0:8:16@24@32 _xHandle;
+    @40@0:8:16@24@32 _contactEmail;
     @40@0:8:16@24@32 _noQualifyingOwners;
     @40@0:8:16@24@32 _owners;
     @40@0:8:16@24@32 _controlPerson;

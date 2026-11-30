@@ -60,6 +60,7 @@
 - (id)_topParentViewController;
 - (void)dismissComposerWithCompletion:(id /* block */)completion;
 - (void)saveDraftAndDismissComposerWithCompletion:(id /* block */)completion;
+- (void)addSharedAttachment:(id)attachment completion:(id /* block */)completion;
 - (void)_t1_captureViewController:(id)controller didFinishWithAttachments:(id)attachments liveBroadcasted:(_Bool)broadcasted;
 - (void)tweetComposeContainerViewController:(id)controller dismissWithResult:(id)result;
 - (void)nativeCameraViewController:(id)controller didCaptureAttachment:(id)attachment;

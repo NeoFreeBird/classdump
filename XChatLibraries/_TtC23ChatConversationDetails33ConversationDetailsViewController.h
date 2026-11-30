@@ -3,7 +3,7 @@
 #define _TtC23ChatConversationDetails33ConversationDetailsViewController_h
 @import Foundation;
 
-@class ChatAttachmentViewer.AttachmentViewerBuilder, ChatConversationDetails.AddParticipantBuilder, ChatConversationDetails.ConversationAttachmentMessageBuilding, ChatConversationDetails.ConversationAttachmentTabsBuilder, ChatConversationDetails.ConversationDetailsListener ?, ChatConversationDetails.ConversationDetailsNavigation, ChatConversationDetails.ConversationDetailsViewModel, ChatConversationDetails.ConversationDetailsWorkerPluginPoint, ChatConversationDetails.ConversationEditBuilder, ChatConversationDetails.ConversationEditGroupBuilder, ChatConversationDetails.ConversationEditNicknameTrayBuilder, ChatConversationDetails.ConversationEncryptionUpsellBuilder, ChatConversationDetails.ConversationParticipantListBuilder, ChatConversationDetails.GroupPhotoPickerFlow, ChatConversationDetails.ParticipantSheetBuilder, ChatConversationDetails.SafetyNumberBuilder, ChatConversationDetails.VanishingModeBuilder, ChatConversationServices.ChatLinkWarningPresenter, ChatKotlin.ConversationObjectGraphProvider, ChatMessageComposer.MessageComposerSendCoordinating, ChatModels.ChatToastActionTriggerStream, ChatModels.ConversationMetadataStream, ChatSyncState.ChatContentProviding, ChatSyncState.ChatConversationProviding, ChatSyncState.ChatMediaDownloading, ChatUI.ChatPinnedHostingController _$s7SwiftUI7AnyViewVMn, ChatUI.ChatProviders, Swift.Bool, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatAttachmentViewer.AttachmentViewerBuilder, ChatConversationDetails.AddParticipantBuilder, ChatConversationDetails.ConversationAttachmentMessageBuilding, ChatConversationDetails.ConversationAttachmentTabsBuilder, ChatConversationDetails.ConversationDetailsListener ?, ChatConversationDetails.ConversationDetailsNavigation, ChatConversationDetails.ConversationDetailsViewModel, ChatConversationDetails.ConversationDetailsWorkerPluginPoint, ChatConversationDetails.ConversationEditGroupBuilder, ChatConversationDetails.ConversationEditNicknameTrayBuilder, ChatConversationDetails.ConversationEncryptionUpsellBuilder, ChatConversationDetails.ConversationParticipantListBuilder, ChatConversationDetails.GroupPhotoPickerFlow, ChatConversationDetails.ParticipantSheetBuilder, ChatConversationDetails.SafetyNumberBuilder, ChatConversationDetails.VanishingModeBuilder, ChatConversationServices.ChatLinkWarningPresenter, ChatKotlin.ConversationObjectGraphProvider, ChatMessageComposer.MessageComposerSendCoordinating, ChatModels.ChatToastActionTriggerStream, ChatModels.ConversationMetadataStream, ChatSyncState.ChatContentProviding, ChatSyncState.ChatConversationProviding, ChatSyncState.ChatMediaDownloading, ChatUI.ChatPinnedHostingController _$s7SwiftUI7AnyViewVMn, ChatUI.ChatProviders, Swift.Bool, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatConversationDetails.ConversationDetailsViewController : ChatUI.ChatPinnedHostingController nominal type descriptor for SwiftUI.AnyView { // (Swift)
     /* instance variables */
@@ -15,7 +15,6 @@
     ChatUI.ChatProviders chatProviders;
     ChatConversationDetails.ConversationAttachmentMessageBuilding conversationAttachmentMessageBuilder;
     ChatConversationDetails.ConversationDetailsNavigation conversationDetailsNavigation;
-    ChatConversationDetails.ConversationEditBuilder conversationEditBuilder;
     ChatConversationDetails.ConversationEditGroupBuilder conversationEditGroupBuilder;
     ChatConversationDetails.ConversationEditNicknameTrayBuilder conversationEditNicknameTrayBuilder;
     ChatConversationDetails.ConversationEncryptionUpsellBuilder conversationEncryptionUpsellBuilder;
@@ -41,6 +40,8 @@
 /* instance methods */
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
+- (void)didTapClose;
+- (void)didTapEdit;
 
 @end
 

@@ -8,6 +8,8 @@
 @interface T1URTConversationTimelineViewController : T1URTViewController { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *rankingModeDelegate;
+    NSNumber"16@0:8 *cellConfigurationHandler;
+    NSNumber"16@0:8 *onShowsNoRepliesChange;
     NSNumber"16@0:8 *didAnchorConversationOnThreadHeader;
     NSNumber"16@0:8 *timelineUpdatesEnabled;
     NSNumber"16@0:8 *fetchCacheEnabled;
@@ -30,6 +32,7 @@
 /* instance methods */
 - (void)viewDidLayoutSubviews;
 - (void)didEndScrolling;
+- (id)tableViewCellForItem:(id)item atIndexPath:(id)path;
 - (void)setSections:(id)sections restoreScrollPosition:(_Bool)position;
 - (void)cancelInitialCachedContentPreparation;
 - (void)willDisplayCell:(id)cell forItem:(id)item atIndexPath:(id)path;

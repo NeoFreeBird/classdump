@@ -9,7 +9,6 @@
     /* instance variables */
     TwitterProfileModules.ProfileModulesContext profileModulesContext;
     TwitterProfileModules.LinkModuleDataSource dataSource;
-    Swift.Bool visibleOnCreation;
     Swift.Bool shouldShowPromptToPublishOnSave;
     TwitterProfileModules.LinkProfileModule ? initialModule;
     nominal type descriptor for Swift.Int64 ? moduleID;

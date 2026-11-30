@@ -11,6 +11,7 @@
     struct __CTFrame * _coreTextFrame;
     struct __CTLine * _truncatedLastLine;
     struct CGPoint { double x; double y; } _truncatedLastLineOrigin;
+    unsigned long long _trailingStringLineCap;
     UIView *_colorProviderView;
 }
 
@@ -19,7 +20,10 @@
 @property (nonatomic) unsigned long long maxLines;
 @property (retain, nonatomic) NSAttributedString *attributedTrailingString;
 @property (nonatomic) _Bool shouldAlwaysSuffixTrailingString;
+@property (nonatomic) _Bool prefixesAlwaysSuffixedTrailingStringWithEllipsis;
 @property (nonatomic) _Bool truncatesAtWordBoundary;
+@property (nonatomic) _Bool keepsTextThatFitsBeforeTrailingString;
+@property (nonatomic) _Bool truncatesToKeepTrailingStringOnLastLine;
 @property (readonly, nonatomic) struct CGSize { double x0; double x1; } actualSize;
 @property (readonly, nonatomic) NSAttributedString *renderedAttributedString;
 @property (readonly, nonatomic) NSArray *lineRanges;
@@ -51,6 +55,7 @@
 - (void)_tfn_resetTextProperties;
 - (void)_tfn_buildTextProperties;
 - (void)_tfn_buildTextPropertiesWithTrailingString;
+- (void)_tfn_cutTextToKeepTrailingStringOnLastLine;
 - (void)_tfn_buildTextPropertiesInMultiLinesWithoutTrailingString;
 - (void)_tfn_buildTextPropertiesInSingleLineWithoutTrailingString;
 - (void)_tfn_updateTextPropertiesWithRenderedAttributedString:(id)string;

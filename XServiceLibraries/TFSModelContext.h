@@ -21,6 +21,7 @@
     B24@0:8@"NSString"16 logger;
     B24@0:8@"NSString"16 initializationDurationSeconds;
     B24@0:8@"NSString"16 scriberStorage;
+    B24@0:8@"NSString"16 assimilatedChangesSubject;
 }
 
 @property (nonatomic, readonly) NSString *diagnosticMetadata;

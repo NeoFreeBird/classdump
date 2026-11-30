@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class UIView, XDesignSystem.GlassContainer, XNavigation.FrameDriver, XNavigation.FrameTicker, XNavigation.NavigationBarColumnView ?, XNavigation.NavigationBarMetrics ?, XNavigation.NavigationBarScrollPose, XNavigation.NavigationBarScrollPose ?, XNavigation.NavigationBarState, XNavigation.NavigationBarView.CoverageChase ?, XNavigation.NavigationBarView.CoverageSnap ?, XNavigation.NavigationBarView.Elements, XNavigation.NavigationBarView.Pass ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSa -> _$s12CoreGraphics7CGFloatVMn _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg, _$sSbycSg, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC, _$syycSg;
+@class UIView, XDesignSystem.GlassContainer, XNavigation.FrameDriver, XNavigation.FrameTicker, XNavigation.NavigationBarColumnView ?, XNavigation.NavigationBarMetrics ?, XNavigation.NavigationBarScrollPose, XNavigation.NavigationBarScrollPose ?, XNavigation.NavigationBarState, XNavigation.NavigationBarView.CoverageChase ?, XNavigation.NavigationBarView.CoverageSnap ?, XNavigation.NavigationBarView.Elements, XNavigation.NavigationBarView.Pass ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSa -> _$s12CoreGraphics7CGFloatVMn _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg, _$sSbycSg, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC, _$syycSg;
 
 @interface XNavigation.NavigationBarView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -17,9 +17,12 @@
     Swift.Array -> nominal type descriptor for CoreGraphics.CGFloat _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg coverageMeasure;
     Swift.Array -> nominal type descriptor for CoreGraphics.CGFloat _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg arrivingCoverageMeasure;
     nominal type descriptor for CoreGraphics.CGFloat _$scSg -> onBarCoverageChange;
+    (() -> ())? onScrollProgressChange;
     XNavigation.NavigationBarState state;
     XNavigation.NavigationBarMetrics ? metrics;
     nominal type descriptor for CoreGraphics.CGFloat barCoverage;
+    Swift.Int coverageRevision;
+    Swift.Array -> nominal type descriptor for CoreGraphics.CGFloat measuredCoverage;
     XNavigation.NavigationBarView.CoverageChase ? coverageChase;
     XNavigation.NavigationBarView.CoverageSnap ? pendingCoverageSnap;
     XNavigation.FrameTicker coverageTicker;

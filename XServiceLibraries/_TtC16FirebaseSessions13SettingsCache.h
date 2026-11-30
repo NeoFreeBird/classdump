@@ -3,11 +3,14 @@
 #define _TtC16FirebaseSessions13SettingsCache_h
 @import Foundation;
 
-@class _$sSo15GULUserDefaultsC, _TtCs12_SwiftObject;
+@class FirebaseCoreInternal.UnfairLock FirebaseSessions.CacheKey ?, FirebaseCoreInternal.UnfairLock _$sSDySSypG, _$sSS, _$sSo15GULUserDefaultsC, _TtCs12_SwiftObject;
 
 @interface FirebaseSessions.SettingsCache : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    __C.GULUserDefaults cache;
+    __C.GULUserDefaults diskCache;
+    Swift.String namespace;
+    FirebaseCoreInternal.UnfairLock [Swift.String : Any] memoryCache;
+    FirebaseCoreInternal.UnfairLock FirebaseSessions.CacheKey ? memoryCacheKey;
 }
 
 @end

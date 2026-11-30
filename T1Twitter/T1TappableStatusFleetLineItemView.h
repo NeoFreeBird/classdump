@@ -39,6 +39,7 @@
 - (_Bool)_t1_showsSpacesLiveNestedBorders;
 - (void)_t1_refreshTimelineActiveLineItemType;
 - (void)updateAvatarPresence:(id)presence;
+- (long long)_t1_faceBadgeUserID;
 - (void)_t1_logAvatarWithPresenceImpression;
 - (void)layoutSubviews;
 - (void)resetUsers;

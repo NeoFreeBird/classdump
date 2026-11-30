@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.Athlete _$scSg ->, XSports.SportsAvatarView _$s_AAt, _$sSa -> XSports.FormulaRacingConstructorHeadToHeadView.Row, _$sSo22UIAccessibilityElementC, _$sSo7UIColorC4fill_AB6accentt, _$sSo7UILabelC_ABt, _$sSo9UIControlC_ABt;
+@class XSports.Athlete _$scSg ->, XSports.FormulaRacingTeamColors.Palette, XSports.SportsAvatarView _$s_AAt, _$sSa -> XSports.FormulaRacingConstructorHeadToHeadView.Row, _$sSo22UIAccessibilityElementC, _$sSo7UILabelC_ABt, _$sSo9UIControlC_ABt;
 
 @interface XSports.FormulaRacingConstructorHeadToHeadView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -16,7 +16,7 @@
     (__C.UIControl, __C.UIControl) controls;
     __C.UIAccessibilityElement summaryElement;
     Swift.Array -> XSports.FormulaRacingConstructorHeadToHeadView.Row rows;
-    (fill: __C.UIColor, accent: __C.UIColor) colors;
+    XSports.FormulaRacingTeamColors.Palette colors;
 }
 
 /* instance methods */

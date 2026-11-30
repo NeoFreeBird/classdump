@@ -21,6 +21,8 @@
 - (_Bool)application:(id)application didFinishLaunchingWithOptions:(id)options;
 - (void)applicationDidBecomeActive:(id)active;
 - (void)applicationWillResignActive:(id)active;
+- (void)applicationDidEnterBackground:(id)background;
+- (void)applicationWillEnterForeground:(id)foreground;
 - (_Bool)application:(id)application handleOpenURL:(id)url;
 - (_Bool)application:(id)application openURL:(id)url sourceApplication:(id)application annotation:(id)annotation;
 - (_Bool)application:(id)application openURL:(id)url options:(id)options;
@@ -48,8 +50,6 @@
 - (void)applicationShouldRequestHealthAuthorization:(id)authorization;
 - (id)application:(id)application handlerForIntent:(id)intent;
 - (void)application:(id)application handleIntent:(id)intent completionHandler:(id /* block */)handler;
-- (void)applicationDidEnterBackground:(id)background;
-- (void)applicationWillEnterForeground:(id)foreground;
 - (void)applicationProtectedDataWillBecomeUnavailable:(id)unavailable;
 - (void)applicationProtectedDataDidBecomeAvailable:(id)available;
 - (unsigned long long)application:(id)application supportedInterfaceOrientationsForWindow:(id)window;

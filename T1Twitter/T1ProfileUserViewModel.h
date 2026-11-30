@@ -21,6 +21,7 @@
     _Bool _creatorSubscriptionsEmailShareEnabled;
     _Bool _hiddenSubscriptionsCountEnabled;
     _Bool _articlesTabEnabled;
+    NSNumber *_articleComposerEnabledValue;
     T1ProfileLiveAvailability *_liveAvailability;
     _Bool _grokTranslatedBioEnabled;
     _Bool _deferFriendsFollowingUntilRelationship;
@@ -141,6 +142,7 @@
 - (_Bool)isViewingOwnProfile;
 - (_Bool)shouldDisplayHighlightsTab;
 - (_Bool)shouldDisplayArticlesTab;
+- (_Bool)_isArticleComposerEnabled;
 - (_Bool)shouldDisplayScheduleCarousel;
 - (_Bool)shouldDisplayPhotosTab;
 - (_Bool)shouldDisplayVideosTab;

@@ -50,7 +50,6 @@
 @property (retain, nonatomic) UIViewController *modalContentViewController;
 @property (nonatomic) _Bool shouldSendAppearanceTransitionsToPresentingViewController;
 @property (weak, nonatomic) id <TFNModalSheetViewControllerLayoutDelegate> layoutDelegate;
-@property (nonatomic) _Bool shouldUsePreferredContentSizeForPreferredHeight;
 @property (nonatomic) _Bool expandable;
 @property (nonatomic) _Bool fullScreenExpansionDisabled;
 @property (readonly, nonatomic) _Bool expanded;
@@ -158,7 +157,6 @@
 - (void)willTransitionToTraitCollection:(id)collection withTransitionCoordinator:(id)coordinator;
 - (void)traitCollectionDidChange:(id)change;
 - (void)_updateModalContentViewControllerTraitCollection:(id)collection;
-- (void)preferredContentSizeDidChangeForChildContentContainer:(id)container;
 - (void)dismissWithGesture;
 - (void)setTapEmptyAreaToDismiss;
 - (void)tapToDismiss;

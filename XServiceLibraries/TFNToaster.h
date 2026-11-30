@@ -27,6 +27,7 @@
 @property (retain, nonatomic) UINotificationFeedbackGenerator *notificationFeedbackGenerator;
 @property (weak, nonatomic) UIViewController<TFNViewControllerVisibility, TFNToasterContextDelegate> *contextDelegate;
 @property (retain, nonatomic) id <TFNScribeSink> scribeSink;
+@property (readonly, nonatomic) _Bool isDisplayingToast;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -40,6 +41,7 @@
 /* instance methods */
 - (id)init;
 - (void)dealloc;
+- (void)_tfn_isDisplayingToastDidChangeFrom:(_Bool)from;
 - (void)resetToaster;
 - (void)registerToastViewController:(id)controller;
 - (void)pushToast:(id)toast;

@@ -6,7 +6,7 @@
 #include "TFSTwitterAPIEndpointRequest.h"
 #include "TNLRequestConfiguration.h"
 
-@class GraphQLRequests.GraphQLRequestParameters, Swift.Bool, _$sSS, _$sSdSg, __C.TNUTransactionMetricsType ?;
+@class GraphQLRequests.GraphQLRequestParameters, Swift.Bool, _$sSS, _$sSd4idle_Sd7attemptSd9operationtSg, _$sSdSg, _$sSo27TNUServiceHTTPConfigurationCSg, __C.TNUTransactionMetricsType ?;
 
 @interface GraphQLActions.GraphQLEndpointRequest : TFSTwitterAPIEndpointRequest { // (Swift)
     /* instance variables */
@@ -15,6 +15,9 @@
     GraphQLRequests.GraphQLRequestParameters graphQLParameters;
     Swift.Bool attestRequestPayload;
     Swift.Double? operationTimeout;
+    (idle: Swift.Double, attempt: Swift.Double, operation: Swift.Double)? anatomyTimeouts;
+    __C.TNUServiceHTTPConfiguration? retryConfiguration;
+    Swift.Bool firesEdgeProbes;
     __C.TNUTransactionMetricsType ? transactionMetricsType;
 }
 

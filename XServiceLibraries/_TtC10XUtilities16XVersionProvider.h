@@ -5,11 +5,11 @@
 
 #include "_TtP15XAppAttestation32AttestationClientVersionProvider_-Protocol.h"
 
-@class NSObject, _$sSSSg;
+@class NSObject, _$sSS;
 
 @interface XUtilities.XVersionProvider : NSObject <XAppAttestation.AttestationClientVersionProvider> { // (Swift)
     /* instance variables */
-    Swift.String? $__lazy_storage_$_cachedClientVersion;
+    Swift.String cachedClientVersion;
 }
 
 /* class methods */

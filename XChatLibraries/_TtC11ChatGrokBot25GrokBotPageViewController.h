@@ -19,6 +19,7 @@
 /* instance methods */
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)didTapClose;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

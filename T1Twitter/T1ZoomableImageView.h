@@ -22,7 +22,6 @@
 @property (readonly, nonatomic) UIImageView *imageView;
 @property (nonatomic) _Bool scrollViewIgnoresSafeArea;
 @property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } centeringInset;
-@property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } additionalZoomedContentInset;
 @property (nonatomic) long long displayMode;
 @property (nonatomic) double minimumZoomScale;
 @property (nonatomic) double maximumZoomScale;

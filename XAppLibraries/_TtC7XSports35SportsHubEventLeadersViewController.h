@@ -3,7 +3,7 @@
 #define _TtC7XSports35SportsHubEventLeadersViewController_h
 @import Foundation;
 
-@class UIViewController, XDiffableCollection.DiffableView, XSports.SportsHubEventContext, XSports.SportsHubEventTabStore, XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn ?, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo6UIViewC, _$sSo7UILabelC;
+@class UIViewController, XDiffableCollection.DiffableView, XSports.SportsHubEventContext, XSports.SportsHubEventTabFallback, XSports.SportsHubEventTabStore, XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn ?, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface XSports.SportsHubEventLeadersViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     __C.UIView skeletonView;
     nominal type descriptor for TFNUISwift.ShimmerView ? $__lazy_storage_$_loadingView;
     [__C.UIView] skeletonShapes;
+    XSports.SportsHubEventTabFallback fallback;
     XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders ? leaders;
     nominal type descriptor for CoreGraphics.CGFloat ? renderedWidth;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;

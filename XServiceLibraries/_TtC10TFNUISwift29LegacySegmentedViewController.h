@@ -84,6 +84,7 @@
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
 - (void)viewSafeAreaInsetsDidChange;
+- (void)viewDidDisappear:(_Bool)disappear;
 - (void)setSelectedIndex:(long long)index animated:(_Bool)animated;
 - (void)setSelectedIndexWithoutAnimation:(long long)animation;
 - (void)reloadData;

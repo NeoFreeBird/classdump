@@ -15,6 +15,7 @@
 
 /* instance methods */
 - (_Bool)isAlpha;
+- (_Bool)isBenchmark;
 - (_Bool)isBeta;
 - (_Bool)isDebug;
 - (_Bool)isDogfood;

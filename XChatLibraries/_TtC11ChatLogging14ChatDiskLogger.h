@@ -5,17 +5,11 @@
 
 #include "Subsystem_ios_iosArm64_mainXLogger-Protocol.h"
 
-@class ChatLogging.ChatLogFileNameFormatter, DispatchQueue, NSString, Subsystem_ios_iosArm64_mainLogLevel, Swift.Bool, _$s7XKotlin8LogLevelOMn, _$sSS, _$sSSyc, _$sSo13NSFileManagerC, _$sSo15NSDateFormatterC, _TtCs12_SwiftObject;
+@class ChatLogging.ChatLogFileWriter, NSString, Subsystem_ios_iosArm64_mainLogLevel, _$s7XKotlin8LogLevelOMn, _$sSS, _TtCs12_SwiftObject;
 
 @interface ChatLogging.ChatDiskLogger : Swift._SwiftObject <Subsystem_ios_iosArm64_mainXLogger> { // (Swift)
     /* instance variables */
-    __C.NSDateFormatter dateFormatter;
-    ChatLogging.ChatLogFileNameFormatter fileNameFormatter;
-    __C.NSFileManager fileManager;
-    DispatchQueue logQueue;
-    () -> Swift.String logsDirectory;
-    Swift.String prefix;
-    Swift.Bool isSuspended;
+    ChatLogging.ChatLogFileWriter writer;
 }
 
 @property (nonatomic, readonly) NSString *identifier;
@@ -28,8 +22,6 @@
 - (void)vTag:(id)tag message:(id)message;
 - (void)wTag:(id)tag throwable:(id)throwable message:(id)message;
 - (void)flush;
-- (void)applicationWillResignActive;
-- (void)applicationDidBecomeActive;
 
 @end
 

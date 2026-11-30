@@ -15,6 +15,7 @@
 }
 
 @property (nonatomic) _Bool searchAdReporterEnabled;
+@property (readonly, nonatomic) Class adClientInstance;
 
 /* instance methods */
 - (id)initWithWorkerQueue:(id)queue persistedConfig:(id)config;
@@ -24,7 +25,6 @@
 - (void)scheduleSearchAdReport;
 - (void)cancelScheduling;
 - (void)requestAttributionPayloadWithToken:(id)token;
-- (id)adClientInstance;
 - (void)logCampaignEventWithSearchAdCampaign:(_Bool)campaign campaign:(id)campaign term:(id)term;
 - (void)fetchAttributionDetails;
 - (_Bool)isSearchAdReporterEnabled;

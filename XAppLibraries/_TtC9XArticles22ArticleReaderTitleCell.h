@@ -3,11 +3,12 @@
 #define _TtC9XArticles22ArticleReaderTitleCell_h
 @import Foundation;
 
-@class UICollectionViewCell, _$sSo7UILabelC;
+@class UICollectionViewCell, _$s12CoreGraphics7CGFloatVMn, _$sSo7UILabelC;
 
 @interface XArticles.ArticleReaderTitleCell : UICollectionViewCell { // (Swift)
     /* instance variables */
     __C.UILabel titleLabel;
+    nominal type descriptor for CoreGraphics.CGFloat metaHeight;
 }
 
 /* instance methods */

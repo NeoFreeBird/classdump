@@ -3,13 +3,13 @@
 #define _TtC12XVideoEditor24VideoClipProgressBarView_h
 @import Foundation;
 
-@class UIControl, _$sSd, _$sSo6UIViewC, _$sSo7UILabelC;
+@class UIControl, XVideoEditor.VideoClipTimestampPillView, _$sSd, _$sSo6UIViewC;
 
 @interface XVideoEditor.VideoClipProgressBarView : UIControl { // (Swift)
     /* instance variables */
     Swift.Double duration;
     Swift.Double progress;
-    __C.UILabel timeLabel;
+    XVideoEditor.VideoClipTimestampPillView timestampPill;
     __C.UIView trackView;
     __C.UIView fillView;
 }

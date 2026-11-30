@@ -124,7 +124,6 @@
 - (void)handleDashPanelKeyCommand;
 - (_Bool)private_canHandleDashKeyCommand;
 - (void)handleSettingsKeyCommand;
-- (_Bool)private_canHandleSettingsKeyCommand;
 - (void)handleAccountListKeyCommand;
 - (void)handlePreviousAccountKeyCommand;
 - (void)handleNextAccountKeyCommand;

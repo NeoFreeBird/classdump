@@ -3,7 +3,9 @@
 #define FIRCrashlytics_h
 @import Foundation;
 
+#include "FBLPromise.h"
 #include "FIRCLSAnalyticsManager.h"
+#include "FIRCLSContextInitGate.h"
 #include "FIRCLSDataCollectionArbiter.h"
 #include "FIRCLSExistingReportManager.h"
 #include "FIRCLSFileManager.h"
@@ -17,6 +19,7 @@
 #include "FIRSessionsSubscriber-Protocol.h"
 
 @class NSObject, NSString;
+@protocol OS_dispatch_queue;
 
 @interface FIRCrashlytics : NSObject <FIRLibrary, FIRCrashlyticsInstanceProvider, FIRSessionsSubscriber, FIRRolloutsStateSubscriber>
 
@@ -30,6 +33,9 @@
 @property (retain, nonatomic) FIRCLSAnalyticsManager *analyticsManager;
 @property (retain, nonatomic) FIRCLSRemoteConfigManager *remoteConfigManager;
 @property (retain, nonatomic) FIRCLSManagerData *managerData;
+@property (retain, nonatomic) FIRCLSContextInitGate *contextInitGate;
+@property (retain, nonatomic) NSObject<OS_dispatch_queue> *preInitAPIDispatchQueue;
+@property (retain, nonatomic) FBLPromise *contextInitPromise;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -43,6 +49,7 @@
 + (id)crashlytics;
 + (void)setDevelopmentPlatformName:(id)name;
 + (void)setDevelopmentPlatformVersion:(id)version;
++ (void)resetInstanceForTesting;
 
 /* instance methods */
 - (id)initWithApp:(id)app appInfo:(id)info installations:(id)installations analytics:(id)analytics sessions:(id)sessions remoteConfig:(id)config;
@@ -70,6 +77,10 @@
 - (void)recordOnDemandExceptionModel:(id)model;
 - (void)onSessionChanged:(id)changed;
 - (void)rolloutsStateDidChange:(id)change;
+- (id)snapshotExceptionModel:(id)model;
+- (id)createPreInitAPIDispatchQueue;
+- (void)performWhenContextReady:(id)ready callback:(id /* block */)callback;
+- (void)resetContextInitPromiseForTesting:(id)testing;
 
 @end
 

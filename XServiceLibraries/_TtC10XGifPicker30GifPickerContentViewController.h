@@ -29,6 +29,7 @@
 - (void)viewDidLoad;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewDidDisappear:(_Bool)disappear;
+- (void)didTapClose;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

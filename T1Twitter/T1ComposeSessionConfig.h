@@ -31,6 +31,7 @@
 @property (nonatomic) _Bool wantFoundMediaTooltip;
 @property (nonatomic) _Bool wantStartFromPeriscopeBroadcast;
 @property (nonatomic) _Bool wantStartFromLocationPicker;
+@property (nonatomic) _Bool wantStartFromMediaEditor;
 @property (nonatomic) _Bool wantStartFromGraduatedAccessPrompt;
 @property (nonatomic) _Bool videoReactionStartsWithPostMediaOnly;
 @property (readonly, nonatomic) _Bool shouldAddPoll;

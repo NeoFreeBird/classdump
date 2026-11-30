@@ -5,15 +5,14 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.MLBBracketView, XSports.SportsHubEventBracketFinalsCardView, XSports.SportsHubEventBracketRegionPickerView, XSports.SportsHubEventBracketState ?, _$sSo12UIScrollViewC, _$sySScSg, __C.UIEdgeInsets;
+@class XSports.SportsHubEventBracketColumnsView, XSports.SportsHubEventBracketRegionPickerView, XSports.SportsHubEventBracketState ?, _$sSo12UIScrollViewC, _$sySScSg, __C.UIEdgeInsets;
 
 @interface XSports.SportsHubEventBracketView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     __C.UIEdgeInsets contentInsets;
     ((Swift.String) -> ())? onSelectMatchup;
     __C.UIScrollView scrollView;
-    XSports.MLBBracketView bracketView;
-    XSports.SportsHubEventBracketFinalsCardView finalsCardView;
+    XSports.SportsHubEventBracketColumnsView bracketView;
     XSports.SportsHubEventBracketRegionPickerView pickerView;
     XSports.SportsHubEventBracketState ? state;
 }

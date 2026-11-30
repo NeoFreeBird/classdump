@@ -15,6 +15,7 @@
     XSports.SportsFavoriteTeamsStore ? favoriteTeamsStore;
     XSports.SportsHubState.Header baseHeader;
     Swift.Bool showsHomeTab;
+    Swift.Bool showsGamesTab;
     XSports.SportsHubMediaStore ? mediaStore;
     () -> () refreshLeagueDetails;
     Swift.Bool loadsStandingsOnOpen;

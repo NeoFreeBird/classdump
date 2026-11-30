@@ -12,6 +12,7 @@
 + (_Bool)isToxicReplyFilterSettingsEnabled:(id)enabled;
 + (_Bool)isUCPDEnabled:(id)ucpdenabled;
 + (_Bool)isTweetMedialInterstitialEnabled:(id)enabled;
++ (_Bool)isMaxTransparencyShortLabelEnabled:(id)enabled;
 
 /* instance methods */
 - (id)init;

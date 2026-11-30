@@ -11,6 +11,7 @@
     Swift.Bool isQuoted;
     Swift.Bool isTentative;
     Swift.Bool forChat;
+    Swift.Bool isOnDarkBackground;
     TweetDetails.GrokTranslateButtonViewState ? translationState;
     TweetDetails.GrokTranslateButtonView.Config ? translationConfig;
     Swift.Bool isAutoTranslateEnabled;

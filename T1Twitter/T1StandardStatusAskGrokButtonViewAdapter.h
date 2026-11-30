@@ -17,7 +17,9 @@
 
 /* class methods */
 + (id)askGrokButtonTitleForViewModel:(id)model;
-+ (long long)downloadSurfaceForViewModel:(id)model;
++ (long long)downloadSurfaceForViewModel:(id)model featureAccess:(id)access;
++ (_Bool)isPlacedBelowInlineActionsForViewModel:(id)model;
++ (_Bool)usesBotCTAButtonForViewModel:(id)model;
 + (id)askGrokButtonScribeElementForViewModel:(id)model;
 + (_Bool)isEligibleForAskGrok:(id)grok isFocal:(_Bool)focal;
 

@@ -231,6 +231,7 @@
 - (id)debugPlayerDomainSwitchTo;
 - (_Bool)sendsCommonMediaClientDataAsHTTPHeaders;
 - (_Bool)retainsPiPController;
+- (unsigned long long)maxReportedPlaybackErrorLogEvents;
 - (_Bool)isImmersiveVODRaisedMaximumResolutionEnabled;
 - (_Bool)pausesVideoAfterInteractivePop;
 - (_Bool)videoFeaturesUpsellEnabled;

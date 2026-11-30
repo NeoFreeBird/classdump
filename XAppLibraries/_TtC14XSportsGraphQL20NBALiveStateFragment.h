@@ -20,7 +20,6 @@
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType ? periodType;
     XSportsGraphQL.NBALiveStateFragment.Possession ? possession;
     nominal type descriptor for Swift.Int32 ? quarter;
-    nominal type descriptor for Swift.Int32 ? shotClock;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAGameStatus status;
 }
 

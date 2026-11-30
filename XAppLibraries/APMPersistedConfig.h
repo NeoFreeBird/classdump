@@ -46,8 +46,14 @@
 @property (nonatomic) _Bool shouldSetLastAdvertisingIDResetUserProperty;
 @property (nonatomic) _Bool unmatchedFirstOpenWithoutIDFA;
 @property (copy, nonatomic) NSNumber *previousFirstOpenCount;
+@property (copy, nonatomic) NSNumber *previousFirstOpenTimestamp;
 @property (copy, nonatomic) NSString *previousBundledConsentSignals;
 @property (copy, nonatomic) NSData *adCampaignInfoBuffer;
+@property (copy, nonatomic) NSNumber *ODM2FirstOpenTimestampValue;
+@property (copy, nonatomic) NSNumber *ODFFirstOpenTimestampValue;
+@property (copy, nonatomic) NSData *PSMHashedInputData;
+@property (nonatomic) long long PSMInputType;
+@property (copy, nonatomic) NSNumber *PSMCurrentDay;
 @property (nonatomic) double lastSessionActivityClockTime;
 @property (nonatomic) long long sessionNumber;
 @property (copy, nonatomic) NSNumber *sessionTimeoutValue;

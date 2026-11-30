@@ -15,6 +15,7 @@
     __C.UILabel errorDetailLabel;
     __C.UILabel errorTitleLabel;
     __C.UILabel headerLabel;
+    __C.UILabel headerToolLabel;
     __C.UIView separatorView;
     __C.UIActivityIndicatorView spinnerView;
     ChatGrokBot.GrokBotMcpAppCardView.HostContext ? appliedHostContext;

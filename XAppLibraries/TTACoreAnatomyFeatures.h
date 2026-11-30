@@ -103,6 +103,8 @@
 @property (readonly, nonatomic) _Bool isAudioArticlesEnabled;
 @property (readonly, nonatomic) _Bool isArticleViewerReaderCoverSizingDisabled;
 @property (readonly, nonatomic) _Bool isNativeArticlesEnabled;
+@property (readonly, nonatomic) _Bool isNativeArticlesEnabledNoImpression;
+@property (readonly, nonatomic) _Bool isNativeArticleComposerEnabled;
 @property (readonly, nonatomic) double audioArticlesFloatingBarCollapseSpeed;
 @property (readonly, nonatomic) _Bool isAudioArticleProgressRestorationEnabled;
 @property (readonly, nonatomic) _Bool isDashHistoryFeedBookmarksEnabled;

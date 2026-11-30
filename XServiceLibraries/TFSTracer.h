@@ -18,7 +18,6 @@
 /* class methods */
 + (id)shared;
 + (id)mainQueueOnly;
-+ (void)setMainQueueOnly:(id)only;
 + (id)loggingChannel;
 
 /* instance methods */

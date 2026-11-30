@@ -79,6 +79,10 @@
     __C.NSLayoutConstraint? $__lazy_storage_$_leadingTopConstraint;
     nominal type descriptor for CoreGraphics.CGFloat leadingBoxHeight;
     __C.UIView pressContainer;
+    __C.UIView currentMarkView;
+    __C.NSLayoutConstraint? $__lazy_storage_$_currentMarkLeadingConstraint;
+    __C.NSLayoutConstraint? $__lazy_storage_$_currentMarkTrailingConstraint;
+    __C.NSLayoutConstraint? $__lazy_storage_$_currentMarkBottomConstraint;
     XDesignSystem.PressEffect ? $__lazy_storage_$_pressEffect;
     __C.NSLayoutConstraint? $__lazy_storage_$_pressLeadingConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_pressTrailingConstraint;

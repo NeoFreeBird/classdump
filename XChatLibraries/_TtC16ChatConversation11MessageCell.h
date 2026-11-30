@@ -3,10 +3,11 @@
 #define _TtC16ChatConversation11MessageCell_h
 @import Foundation;
 
-@class ChatConversation.MessageCellActionHandler ?, ChatConversation.MessageContentView, ChatModels.ChatMessageItem ?, UICollectionViewCell, XVideo.AutoplayManager ?, _$sSaySo17TAVUIAutoplayable_pG;
+@class ChatConversation.MessageCellActionHandler ?, ChatConversation.MessageContentView, ChatModels.ChatMessageItem ?, UICollectionViewCell, XVideo.AutoplayManager ?, _$sSaySo17TAVUIAutoplayable_pG, _$sySScSg;
 
 @interface ChatConversation.MessageCell : UICollectionViewCell { // (Swift)
     /* instance variables */
+    ((Swift.String) -> ())? onBookingLinkHeightChange;
     ChatConversation.MessageContentView messageContentView;
     ChatModels.ChatMessageItem ? message;
     ChatConversation.MessageCellActionHandler ? actionHandler;

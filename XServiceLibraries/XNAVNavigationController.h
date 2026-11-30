@@ -17,6 +17,7 @@
     B24@0:8@"NSString"16 columnRoom;
     B24@0:8@"NSString"16 onColumnArrangementChange;
     B24@0:8@"NSString"16 chromeFrozenScreen;
+    B24@0:8@"NSString"16 paneRow;
     B24@0:8@"NSString"16 eventSubject;
     B24@0:8@"NSString"16 hostView;
     B24@0:8@"NSString"16 $__lazy_storage_$_interactivePopDriver;
@@ -26,6 +27,10 @@
     B24@0:8@"NSString"16 contentTitles;
     B24@0:8@"NSString"16 awaitingContent;
     B24@0:8@"NSString"16 undeclaredScrollView;
+    B24@0:8@"NSString"16 measuredScrollView;
+    B24@0:8@"NSString"16 coverageStamp;
+    B24@0:8@"NSString"16 coverageSettlesAt;
+    B24@0:8@"NSString"16 restingCoverageDueAt;
     B24@0:8@"NSString"16 $__lazy_storage_$_safeArea;
     B24@0:8@"NSString"16 appliedConfiguration;
     B24@0:8@"NSString"16 columnFABScreen;
@@ -54,7 +59,7 @@
     B24@0:8@"NSString"16 configurationApplications;
     B24@0:8@"NSString"16 appliedSearchController;
     B24@0:8@"NSString"16 searchPresentationRequest;
-    B24@0:8@"NSString"16 applicationObservations;
+    B24@0:8@"NSString"16 notificationObservations;
     B24@0:8@"NSString"16 restingPageInsets;
     B24@0:8@"NSString"16 reportedDisablingVerticalBar;
 }
@@ -79,6 +84,7 @@
 - (void)pushViewController:(id)controller animated:(_Bool)animated;
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;
+- (void)viewIsAppearing:(_Bool)appearing;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)viewWillLayoutSubviews;

@@ -15,6 +15,7 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* instance methods */
+- (id)_redirectScribingHandlerWithHandler:(id)handler presentable:(id)presentable;
 - (id)openHandlerForURL:(id)url withPresentable:(id)presentable;
 - (void)openURL:(id)url withPresentable:(id)presentable;
 - (void)openURL:(id)url withPresentable:(id)presentable sourceView:(id)view;

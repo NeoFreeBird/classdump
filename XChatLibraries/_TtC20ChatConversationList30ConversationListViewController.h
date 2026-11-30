@@ -10,6 +10,7 @@
 @interface ChatConversationList.ConversationListViewController : UITableViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     ChatUI.ChatColorProviding colorProvider;
+    Swift.Bool highlightsRowsOnLongPress;
     ChatUI.ChatImageLoading imageLoader;
     ChatConversationList.ConversationListStateStream listStateStream;
     ChatConversationList.ConversationListListener ? listener;

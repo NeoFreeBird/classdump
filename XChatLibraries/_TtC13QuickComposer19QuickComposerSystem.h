@@ -3,11 +3,12 @@
 #define _TtC13QuickComposer19QuickComposerSystem_h
 @import Foundation;
 
-@class QuickComposer.QuickComposerBindingDecision _$sSO, QuickComposer.QuickComposerBindingTarget ?, QuickComposer.QuickComposerSlotView, QuickComposer.QuickComposerSystem.ViewSource ?, QuickComposer.QuickComposerView ?, Swift.Bool, _$s11XNavigation16TabBarControllerCMn ?, _$sSa -> QuickComposer.QuickComposerSystem.WeakTarget, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _TtCs12_SwiftObject;
+@class QuickComposer.QuickComposerBindingDecision _$sSO, QuickComposer.QuickComposerBindingTarget ?, QuickComposer.QuickComposerHandoff, QuickComposer.QuickComposerSlotView, QuickComposer.QuickComposerSystem.ViewSource ?, QuickComposer.QuickComposerView ?, Swift.Bool, _$s11XNavigation16TabBarControllerCMn ?, _$sSa -> QuickComposer.QuickComposerSystem.WeakTarget, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _TtCs12_SwiftObject;
 
 @interface QuickComposer.QuickComposerSystem : Swift._SwiftObject { // (Swift)
     /* instance variables */
     QuickComposer.QuickComposerSlotView slotView;
+    QuickComposer.QuickComposerHandoff standaloneHandoff;
     nominal type descriptor for XNavigation.TabBarController ? tabBarController;
     QuickComposer.QuickComposerView ? createdView;
     QuickComposer.QuickComposerSystem.ViewSource ? viewSource;

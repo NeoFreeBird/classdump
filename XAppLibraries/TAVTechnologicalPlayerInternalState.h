@@ -42,6 +42,8 @@
 @property (nonatomic) struct { long long x0; int x1; unsigned int x2; long long x3; } forwardPlaybackEndTime;
 @property (nonatomic) struct CGSize { double x0; double x1; } playerViewSizeInPixels;
 @property (nonatomic) _Bool allowsRaisedMaximumResolution;
+@property (nonatomic) _Bool keepsMaximumResolutionWhenShrunk;
+@property (nonatomic) struct CGSize { double x0; double x1; } largestVisibleVideoSizeInPixels;
 @property (nonatomic) _Bool techNeedsUpdate;
 @property (retain, nonatomic) TAVSharedAudioSessionConfigurationToken *sharedAudioSessionToken;
 @property (nonatomic) _Bool audioInterruptsOtherApps;

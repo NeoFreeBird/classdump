@@ -17,6 +17,10 @@
     NSNumber"16@0:8 *insetAvatar;
     NSNumber"16@0:8 *accessoryParentView;
     NSNumber"16@0:8 *delegate;
+    NSNumber"16@0:8 *faceBadgeUser;
+    NSNumber"16@0:8 *faceBadgeUserID;
+    NSNumber"16@0:8 *faceBadgeView;
+    NSNumber"16@0:8 *wantsAccessory;
     NSNumber"16@0:8 *usesLiveRingStyle;
     NSNumber"16@0:8 *bubbleColors;
     NSNumber"16@0:8 *labelColor;
@@ -29,6 +33,8 @@
     NSNumber"16@0:8 *timer;
     NSNumber"16@0:8 *cycleTransitionAnimator;
     NSNumber"16@0:8 *pendingTextScroll;
+    NSNumber"16@0:8 *keepsAvatarsExpanded;
+    NSNumber"16@0:8 *isShowingInfoText;
     NSNumber"16@0:8 *bubbleAvatars;
     NSNumber"16@0:8 *plusNumLabel;
     NSNumber"16@0:8 *community;
@@ -37,6 +43,8 @@
     NSNumber"16@0:8 *needsTalkingIndicator;
     NSNumber"16@0:8 *marqueeLabel;
     NSNumber"16@0:8 *marqueeLabelText;
+    NSNumber"16@0:8 *areAccessoriesHidden;
+    NSNumber"16@0:8 *accessoriesAlpha;
 }
 
 @property (nonatomic, copy) NSArray *users;
@@ -44,6 +52,7 @@
 
 /* instance methods */
 - (void)animationDidStop:(id)stop finished:(_Bool)finished;
+- (void)setFaceBadgeUserID:(long long)id account:(id)account;
 - (void)setAsBasicVoiceItemForUser:(id)user isExclusiveSpace:(_Bool)space showLiveNestedBorders:(_Bool)borders;
 - (void)setAsBasicVoiceItemForUser:(id)user showLiveNestedBorders:(_Bool)borders;
 - (void)setAsLiveItemForUser:(id)user showLiveNestedBorders:(_Bool)borders;

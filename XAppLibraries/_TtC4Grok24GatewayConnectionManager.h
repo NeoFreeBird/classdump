@@ -3,7 +3,7 @@
 #define _TtC4Grok24GatewayConnectionManager_h
 @import Foundation;
 
-@class Grok.GatewayClientToolCallHandling ? Grok.GatewayCredentials _$sScMYccSg, Grok.GatewayConnectionResumeMonitor ?, Grok.GatewayCredentials _$s_ -> Grok.Gateway.ServerEvent _$stcSg, Grok.GatewayCredentials _$s_S2S -> Grok.Gateway.ResponsePersistStatus _$stcSg, Grok.GatewayCredentials _$s_SitcSg ->, Grok.GatewayPendingCreateRegistry, _$s7Combine14AnyCancellableCMn ?, _$s7Combine19CurrentValueSubjectCMn Grok.GatewayCredentials ? _$ss5NeverOMn _$sGSgXw ->, _$sSDySS Grok.GatewayConnection, _TtCs12_SwiftObject;
+@class Grok.GatewayBackgroundParkCoordinator ?, Grok.GatewayClientToolCallHandling ? Grok.GatewayCredentials _$sScMYccSg, Grok.GatewayConnectionResumeMonitor ?, Grok.GatewayCredentials _$s_ -> Grok.Gateway.ServerEvent _$stcSg, Grok.GatewayCredentials _$s_S2S -> Grok.Gateway.ResponsePersistStatus _$stcSg, Grok.GatewayCredentials _$s_SitcSg ->, Grok.GatewayPendingCreateRegistry, _$s7Combine14AnyCancellableCMn ?, _$s7Combine19CurrentValueSubjectCMn Grok.GatewayCredentials ? _$ss5NeverOMn _$sGSgXw ->, _$sSDySS Grok.GatewayConnection, _TtCs12_SwiftObject;
 
 @interface Grok.GatewayConnectionManager : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     nominal type descriptor for Combine.AnyCancellable ? credentialsCancellable;
     nominal type descriptor for Combine.CurrentValueSubject Grok.GatewayCredentials ? nominal type descriptor for Swift.Never _$sGSgXw -> observedCredentials;
     Grok.GatewayConnectionResumeMonitor ? resumeMonitor;
+    Grok.GatewayBackgroundParkCoordinator ? backgroundPark;
 }
 
 @end

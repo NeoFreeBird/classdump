@@ -25,9 +25,12 @@
     NSNumber"16@0:8 *t1Host;
     NSNumber"16@0:8 *hostSession;
     NSNumber"16@0:8 *screenURL;
+    NSNumber"16@0:8 *committedDocumentURL;
     NSNumber"16@0:8 *contentReadyTimeoutTimer;
     NSNumber"16@0:8 *storefrontState;
     NSNumber"16@0:8 *storefrontResolutionTask;
+    NSNumber"16@0:8 *appleAppTransactionJws;
+    NSNumber"16@0:8 *appTransactionReadTask;
     NSNumber"16@0:8 *sessionProbeTask;
     NSNumber"16@0:8 *isAwaitingSessionProbe;
     NSNumber"16@0:8 *hasDeferredContentReady;
@@ -51,6 +54,9 @@
     NSNumber"16@0:8 *storeKind;
     NSNumber"16@0:8 *currentPurchaseIsPlanChange;
     NSNumber"16@0:8 *didReportAcquireFailure;
+    NSNumber"16@0:8 *isAwaitingVerdictAfterTimeout;
+    NSNumber"16@0:8 *startedPurchaseRequestID;
+    NSNumber"16@0:8 *didLogPurchaseResult;
     NSNumber"16@0:8 *didReportDroppedMessage;
     NSNumber"16@0:8 *sawPurchase;
     NSNumber"16@0:8 *loadStartedAt;

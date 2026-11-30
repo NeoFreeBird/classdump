@@ -22,7 +22,7 @@
 + (void)captureOpenSceneSessions;
 + (void)removeStoredData;
 + (void)noteLaunchOptions:(id)options;
-+ (void)noteBackgroundEntry:(id)entry;
++ (void)noteBackgroundEntry:(long long)entry;
 
 /* instance methods */
 - (void)didReceiveDiagnosticPayloads:(id)payloads;

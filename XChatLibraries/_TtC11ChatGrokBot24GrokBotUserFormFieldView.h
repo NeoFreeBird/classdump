@@ -6,10 +6,11 @@
 #include "UITextFieldDelegate-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
 
-@class ChatGrokBot.GrokBotAutofillCredential ?, ChatGrokBot.GrokBotCardNetworkMarkView, ChatGrokBot.GrokBotSecureTextField, ChatGrokBot.GrokBotUserForm.Field ?, ChatGrokBot.GrokBotUserFormAddressSlot ?, ChatGrokBot.GrokBotUserFormCardSlot ?, Swift.Bool, UIView, _$sSS, _$sSo10UITextViewC, _$sSo11UIImageViewC, _$sSo12UIDatePickerC, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$sSo8UIButtonC, _$sSo8UISwitchC, _$sySScSg, _$syycSg, __C.UIReturnKeyType;
+@class ChatGrokBot.GrokBotAutofillCredential ?, ChatGrokBot.GrokBotCardNetworkMarkView, ChatGrokBot.GrokBotSecureTextField, ChatGrokBot.GrokBotUserForm.Field ?, ChatGrokBot.GrokBotUserFormAddressSlot ?, ChatGrokBot.GrokBotUserFormCardSlot ?, Swift.Bool, UIView, _$sSS, _$sSS ChatGrokBot.GrokBotUserForm.Field.Option _$scSg, _$sSSSg, _$sSo10UITextViewC, _$sSo11UIImageViewC, _$sSo12UIDatePickerC, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$sSo8UIButtonC, _$sSo8UISwitchC, _$sySScSg, _$syycSg, __C.UIReturnKeyType;
 
 @interface ChatGrokBot.GrokBotUserFormFieldView : UIView <UITextViewDelegate, UITextFieldDelegate> { // (Swift)
     /* instance variables */
+    Swift.String ChatGrokBot.GrokBotUserForm.Field.Option _$scSg closedLabel;
     (() -> ())? onEditingChange;
     (() -> ())? onOpenPicker;
     (() -> ())? onReturn;
@@ -17,12 +18,15 @@
     Swift.Bool opensAddressSearch;
     Swift.Bool opensSelectPicker;
     Swift.Bool takesNegativeNumbers;
+    Swift.String? problem;
+    Swift.Bool showsProblemLabel;
     __C.UIView? keyboardAccessoryView;
     __C.UIReturnKeyType returnKeyType;
     __C.UIImageView chevronView;
     __C.UIDatePicker datePicker;
     __C.UILabel labelView;
     ChatGrokBot.GrokBotCardNetworkMarkView networkMarkView;
+    __C.UILabel problemLabel;
     __C.UILabel placeholderLabel;
     __C.UIButton selectButton;
     ChatGrokBot.GrokBotSecureTextField textField;

@@ -5,15 +5,15 @@
 
 #include "AVCapturePhotoCaptureDelegate-Protocol.h"
 
-@class DispatchQueue, Payments.CreateCheckDepositViewModel, Payments.PaymentsContext, PaymentsModels.XPaymentsCheckImageSide, TFNViewController, _$s13XDesignSystem4BlurCMn, _$sSo11UIImageViewC, _$sSo11UIImageViewCSg, _$sSo12CAShapeLayerC, _$sSo16AVCaptureSessionCSg, _$sSo16TFNBarButtonItemCSg, _$sSo20AVCaptureDeviceInputCSgSg, _$sSo20AVCapturePhotoOutputCSg, _$sSo23UIActivityIndicatorViewC, _$sSo25UIImpactFeedbackGeneratorC, _$sSo26AVCaptureVideoPreviewLayerCSg, _$sSo31UINotificationFeedbackGeneratorC, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UIButtonCSg, _$syyc;
+@class DispatchQueue, Payments.CreateCheckDepositViewModel, Payments.PaymentsContext, PaymentsModels.XPaymentsCheckImageSide, TFNViewController, _$s13XDesignSystem4BlurCMn, _$sSo11UIImageViewC, _$sSo11UIImageViewCSg, _$sSo12CAShapeLayerC, _$sSo15UIBarButtonItemCSg, _$sSo16AVCaptureSessionCSg, _$sSo20AVCaptureDeviceInputCSgSg, _$sSo20AVCapturePhotoOutputCSg, _$sSo23UIActivityIndicatorViewC, _$sSo25UIImpactFeedbackGeneratorC, _$sSo26AVCaptureVideoPreviewLayerCSg, _$sSo31UINotificationFeedbackGeneratorC, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UIButtonCSg, _$syyc;
 
 @interface Payments.CreateCheckDepositCaptureViewController : TFNViewController <AVCapturePhotoCaptureDelegate> { // (Swift)
     /* instance variables */
     Payments.CreateCheckDepositViewModel viewModel;
     Payments.PaymentsContext context;
     () -> () completion;
-    __C.TFNBarButtonItem? $__lazy_storage_$_torchOnButton;
-    __C.TFNBarButtonItem? $__lazy_storage_$_torchOffButton;
+    __C.UIBarButtonItem? $__lazy_storage_$_torchOnButton;
+    __C.UIBarButtonItem? $__lazy_storage_$_torchOffButton;
     __C.UIButton? $__lazy_storage_$_captureButton;
     __C.UIView toolsContainerView;
     nominal type descriptor for XDesignSystem.Blur blurEffectView;

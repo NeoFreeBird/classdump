@@ -4,14 +4,15 @@
 @import Foundation;
 
 #include "UIContextMenuInteractionDelegate-Protocol.h"
+#include "_TtC6ChatUI15PassthroughView.h"
 
-@class ChatConversation.PinnedMessageHeaderContentCubeView ?, ChatConversation.PinnedMessageHeaderViewDelegate ?, ChatConversation.PinnedMessageHeaderViewModel ?, ChatConversation.PinnedMessageIndexRailing _$s_So6UIViewCXc, ChatUI.ChatImageLoading, ChatUtilities.VideoImageLoader, UIView, _$s4XGif14GifImageLoaderCMn, _$sSo8UIButtonC, _$sSo9UIControlC;
+@class ChatConversation.ConversationHeaderBannerView, ChatConversation.PinnedMessageHeaderContentCubeView ?, ChatConversation.PinnedMessageHeaderViewDelegate ?, ChatConversation.PinnedMessageHeaderViewModel ?, ChatConversation.PinnedMessageIndexRailing _$s_So6UIViewCXc, ChatUI.ChatImageLoading, ChatUtilities.VideoImageLoader, _$s4XGif14GifImageLoaderCMn, _$sSo8UIButtonC;
 
-@interface ChatConversation.PinnedMessageHeaderView : UIView <UIContextMenuInteractionDelegate> { // (Swift)
+@interface ChatConversation.PinnedMessageHeaderView : ChatUI.PassthroughView <UIContextMenuInteractionDelegate> { // (Swift)
     /* instance variables */
     ChatConversation.PinnedMessageHeaderViewDelegate ? delegate;
     ChatConversation.PinnedMessageHeaderViewModel ? viewModel;
-    __C.UIControl containerView;
+    ChatConversation.ConversationHeaderBannerView containerView;
     ChatConversation.PinnedMessageHeaderContentCubeView ? $__lazy_storage_$_contentCubeView;
     __C.UIButton trailingButton;
     nominal type descriptor for XGif.GifImageLoader gifImageLoader;

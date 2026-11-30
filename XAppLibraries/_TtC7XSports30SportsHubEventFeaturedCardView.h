@@ -3,25 +3,26 @@
 #define _TtC7XSports30SportsHubEventFeaturedCardView_h
 @import Foundation;
 
-@class UIView, XSports.SportsImageLoader ?, XSports.SportsScorecard, XSports.SportsScorecardCell, XSportsGraphQL.SportsHubEventCardFragment, XSportsGraphQL.SportsHubEventFragment.Branding, _$s12CoreGraphics7CGFloatVMn, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+#include "UIGestureRecognizerDelegate-Protocol.h"
 
-@interface XSports.SportsHubEventFeaturedCardView : UIView { // (Swift)
+@class UIView, XSports.SportsHubEventFeaturedGameView, XSports.SportsImageLoader, XSports.SportsScorecard, _$s12CoreGraphics7CGFloatVMn, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+
+@interface XSports.SportsHubEventFeaturedCardView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     (() -> ())? onSelect;
+    (() -> ())? onExpandedHeightChange;
     nominal type descriptor for CoreGraphics.CGFloat collapse;
-    XSportsGraphQL.SportsHubEventCardFragment card;
-    XSportsGraphQL.SportsHubEventFragment.Branding branding;
-    __C.TIPImagePipeline? imagePipeline;
     XSports.SportsScorecard scorecard;
     __C.UIView surfaceView;
     __C.UIView pillBackgroundView;
-    XSports.SportsScorecardCell cell;
+    XSports.SportsHubEventFeaturedGameView gameView;
     __C.UIImageView collapsedLogoView;
     __C.UILabel collapsedLabel;
-    XSports.SportsImageLoader ? $__lazy_storage_$_collapsedLogoLoader;
+    XSports.SportsImageLoader collapsedLogoLoader;
 }
 
 /* instance methods */
+- (_Bool)gestureRecognizer:(id)recognizer shouldReceiveTouch:(id)touch;
 - (id)initWithCoder:(id)coder;
 - (void)traitCollectionDidChange:(id)change;
 - (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;

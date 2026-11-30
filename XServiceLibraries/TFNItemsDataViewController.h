@@ -9,6 +9,7 @@
 #include "TFNItemsDataViewAssociation-Protocol.h"
 #include "TFNItemsDataViewBackingStore-Protocol.h"
 #include "TFNItemsDataViewDelegate-Protocol.h"
+#include "TFNItemsDataViewKeptCell.h"
 
 @class NSArray, NSDictionary, NSHashTable, NSIndexPath, NSMapTable, NSMutableArray, NSString;
 
@@ -22,11 +23,24 @@
     NSDictionary *_previousInconsistentCellLayoutObjectIdentifierCounts;
     TFNDataViewCellLayout *_lastCellRequestCellLayout;
     NSIndexPath *_lastCellRequestIndexPath;
+    TFNItemsDataViewKeptCell *_keptCell;
+    NSIndexPath *_keptCellLastBuiltIndexPath;
+    NSIndexPath *_keptCellFarthestBuiltIndexPathTowardsEnd;
+    NSIndexPath *_keptCellFarthestBuiltIndexPathTowardsStart;
+    double _keptCellLastOffsetY;
+    double _keptCellLastScrollStepTime;
+    double _keptCellScrollSpeed;
+    unsigned long long _keptCellUpdateCount;
+    _Bool _keptCellScrollsTowardsStart;
+    _Bool _keptCellBuildIsPending;
+    _Bool _keptCellIsBeingBuilt;
 }
 
 @property (readonly, nonatomic) id <TFNItemsDataViewBackingStore> backingStore;
 @property (copy, nonatomic) NSArray *sections;
 @property (nonatomic) _Bool flashesScrollIndicatorsOnUpdate;
+@property (nonatomic) _Bool nextRowCellKeptBuiltEnabled;
+@property (nonatomic) double nextRowCellBuildMaximumScrollSpeed;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -72,6 +86,9 @@
 - (void)dataViewDidUpdate:(long long)update animated:(_Bool)animated;
 - (void)dataViewDidDisplay;
 - (void)dataViewDidEndDisplaying;
+- (void)viewDidDisappear:(_Bool)disappear;
+- (void)didReceiveMemoryWarning;
+- (void)scrollViewDidScroll:(id)scroll;
 - (void)scrollViewWillBeginDragging:(id)dragging;
 - (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;
 - (void)scrollViewDidEndDecelerating:(id)decelerating;
@@ -185,6 +202,7 @@
 - (void)itemsInternalEnumerateDataViewItemsUsingBlock:(id /* block */)block;
 - (id)itemsInternalDataViewItemAtValidIndexPath:(id)path;
 - (id)itemsInternalVisibleDataViewItems;
+- (_Bool)isNextRowCellKeptBuiltEnabled;
 
 @end
 

@@ -4,9 +4,9 @@
 @import Foundation;
 
 #include "APMAlarm.h"
-#include "APMAudience.h"
 #include "APMDatabase.h"
 #include "APMEManager.h"
+#include "APMGroupContext.h"
 #include "APMIdentity.h"
 #include "APMPSMContext.h"
 #include "APMPersistedConfig.h"
@@ -42,7 +42,6 @@
 @property (nonatomic) _Bool isAnalyticsCollectionEnabled;
 @property (nonatomic) _Bool isAnalyticsCollectionDeactivated;
 @property (readonly, nonatomic) APMAlarm *alarm;
-@property (readonly, nonatomic) APMAudience *audience;
 @property (readonly, nonatomic) GULNetwork *network;
 @property (nonatomic) _Bool isNetworkRequestPending;
 @property (readonly, nonatomic) APMPersistedConfig *persistedConfig;
@@ -50,8 +49,11 @@
 @property (weak, nonatomic) id <APMMeasurementDelegate> measurementDelegate;
 @property (nonatomic) _Bool shouldUpdateNPAUserProperty;
 @property (retain, nonatomic) APMPSMContext *ODM1Context;
+@property (retain, nonatomic) APMGroupContext *ODM1GroupContext;
 @property (readonly, nonatomic) double initTimestamp;
+@property (nonatomic) long long sbtMicros;
 @property (retain, nonatomic) id <ODCConversionService> conversionService;
+@property (nonatomic) _Bool isUploadOnAppResignInProgress;
 @property (readonly, nonatomic) NSString *appID;
 @property (nonatomic) _Bool isSKANRequestInProgress;
 @property (nonatomic) _Bool fetchSKANWhenNetworkConnected;
@@ -66,6 +68,7 @@
 @property (readonly, nonatomic) APMDatabase *database;
 @property (readonly, nonatomic) APMSessionReporter *sessionReporter;
 @property (copy, nonatomic) NSString *previousFirstOpenCount;
+@property (copy, nonatomic) NSString *previousFirstOpenTimestamp;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -93,8 +96,10 @@
 - (void)handleDeferredDeepLinkInfo:(id)info;
 - (_Bool)sendDeepLinkURLToAppDelegateOnMainThread:(id)thread extraInfo:(id)info;
 - (void)handleNonFirstOpenEventURL:(id)url eventTimestampInSeconds:(double)seconds;
-- (void)handleOpenURL:(id)url clickTimestampInMs:(id)ms eventTimestampInSeconds:(double)seconds;
+- (void)handleNonFirstOpenEventURL:(id)url eventTimestampInSeconds:(double)seconds referrerURL:(id)url;
+- (void)handleOpenURL:(id)url clickTimestampInMs:(id)ms eventTimestampInSeconds:(double)seconds referrerURL:(id)url;
 - (void)handleDeepLink:(id)link clickTimestampInMs:(id)ms eventTimestampInSeconds:(double)seconds;
+- (void)handleDeepLink:(id)link clickTimestampInMs:(id)ms eventTimestampInSeconds:(double)seconds referrerURL:(id)url;
 - (_Bool)shouldAllowClickID;
 - (void)handleOpenURLOnWorkerQueue:(id)queue clickTimestampInMs:(id)ms eventTimestampInSeconds:(double)seconds extraParameters:(id)parameters;
 - (void)handleDebugModeWithURL:(id)url;
@@ -114,23 +119,42 @@
 - (void)maybeScheduleSKANCVFetchRetry;
 - (void)stopProcessingSKANResponseAndResetRetryCount;
 - (void)maybeFetchSKANCVAfterReachabilityChange;
+- (_Bool)isSBTSupported:(id)sbtsupported;
+- (void)fetchSBT;
+- (void)handleFetchSBTResult:(long long)sbtresult error:(id)error;
 - (_Bool)isEventBundledAfterRoll:(int)roll;
 - (id)sampleEvents:(id)events error:(id *)error;
 - (_Bool)canEventBeSampled:(id)sampled;
+- (_Bool)isODMGroupInfoSupported:(id)supported;
+- (void)updateAdsOnDeviceConversionGroupInfo;
+- (void)handleAdsOnDeviceConversionGroupInfoValue:(id)value error:(id)error;
 - (id)conversionServiceClass;
 - (_Bool)isAdsOnDeviceConversionLinked;
 - (_Bool)isAlphaAppAdsOnDeviceConversionLinked;
 - (_Bool)isGoogleAdsOnDeviceConversionLinked;
 - (_Bool)isAdsOnDeviceConversionEnabled;
+- (_Bool)areCommonConversionServiceConditionsSatisfied;
 - (id)conversionServiceFromReflection;
+- (_Bool)isODM2EnabledInPlist;
+- (_Bool)isODM2SessionStartEnabledInPlist;
 - (id)firstLaunchDate;
 - (void)checkODM2DependencyOnWorkerQueue;
+- (void)setupODM2ConversionService;
+- (void)migrateODM2Value;
+- (void)migrateODM2ValueFromPSMValueGADS;
+- (void)migrateODM2ValueToCohort;
+- (void)resetAndWipeAdsOnDeviceConversionData;
 - (void)updateAdsOnDeviceConversionMeasurement;
 - (void)handleAdsOnDeviceConversionValue:(id)value error:(id)error;
+- (_Bool)isAdsOnDeviceConversionForSessionStartEnabled;
+- (void)updateAdsOnDeviceConversionMeasurementForSession;
+- (void)handleAdsOnDeviceConversionSessionValue:(id)value error:(id)error;
 - (void)initiateODM1ProtocolWithUserData:(id)data;
 - (id)PSMClientClass;
 - (_Bool)isAPMPrivateSetMembershipClientLinked;
 - (void)checkPSMDependencyOnWorkerQueue;
+- (_Bool)shouldAllowODMFeature;
+- (_Bool)ODM1ValueExists;
 - (_Bool)shouldRetrievePSMResponse;
 - (_Bool)shouldRetrievePSMResponseWithEmailAddress:(id)address;
 - (id)PSMClientWithEmailAddress:(id)address;
@@ -139,12 +163,29 @@
 - (_Bool)shouldRetrievePSMResponseWithHashedIdentifier:(id)identifier;
 - (id)PSMClientWithHashedEmailAddress:(id)address;
 - (id)PSMClientWithHashedPhoneNumber:(id)number;
+- (id)PSMClientWithCachedInputs;
+- (void)cachePSMInputsFromClient:(id)client;
+- (void)clearCachedPSMInputs;
+- (void)initiateODMSessionStartProtocolWithTimestamp:(double)timestamp;
+- (id)PSMGroupClientClass;
+- (id)PSMGroupClientWithCachedInputs;
+- (void)initiateODMGroupIDProtocol;
+- (void)handleODMGroupIDOnWorkerQueue:(id)queue;
 - (id)PSMRequestURL;
-- (void)retrievePSMResponse;
-- (void)maybeSchedulePSMRetry;
+- (void)retrievePSMResponse:(id)psmresponse;
+- (void)maybeSchedulePSMRetry:(id)psmretry;
 - (void)handlePSMValueOnWorkerQueue:(id)queue isSessionValue:(_Bool)value;
 - (void)incrementPSMCountOnWorkerQueueWithName:(id)name;
+- (_Bool)isExpiredODMValueWithName:(id)name;
 - (void)maybeDeleteExpiredPSMValueOnWorkerQueue;
+- (_Bool)isODFEnabled;
+- (_Bool)isODFSupported:(id)odfsupported;
+- (void)updateODFIDs;
+- (void)updateODFAppInstallationID;
+- (void)handleODFAppInstallationID:(id)id;
+- (void)updateODFMatchingID;
+- (void)handleODFMatchingID:(id)id error:(id)error;
+- (void)logODFDeferredFirstOpenEventwithTimestamp:(double)timestamp;
 - (void)handleInternalEventOnWorkerQueue:(id)queue;
 - (void)handleEventOnWorkerQueue:(id)queue;
 - (void)writeEventOnWorkerQueue:(id)queue;
@@ -157,21 +198,26 @@
 - (id)appExceptionEventWithFirebaseFeatureRollouts:(id)rollouts;
 - (void)writeSessionStartEventOnWorkerQueue:(id)queue;
 - (_Bool)updateLifetimeValueWithEvent:(id)event;
-- (_Bool)shouldProcessEvent:(id)event dailyCounts:(id)counts isPublicEvent:(_Bool)event;
+- (_Bool)shouldProcessEvent:(id)event dailyCounts:(id)counts isPublicEvent:(_Bool)event isNewEventType:(_Bool)type;
 - (_Bool)isRealtimeEvent:(id)event dailyCounts:(id)counts;
 - (_Bool)writeEvent:(id)event isPublicEvent:(_Bool)event isRealtime:(_Bool)realtime;
 - (void)maybeAddDebugAndRealtimeParameters:(id)parameters;
 - (void)logFirstOpenConsentedEvent:(double)event;
+- (void)incrementOnWorkerQueueDiagnosticsSignal:(id)signal metadata:(id)metadata;
+- (void)incrementOnWorkerQueueByCount:(long long)count diagnosticsSignal:(id)signal metadata:(id)metadata;
 - (_Bool)bundleRawEvents;
 - (void)handleAnalyticsStorageConsentTransitions:(id)transitions;
 - (_Bool)checkConversion:(id)conversion dailyCounts:(id)counts;
 - (_Bool)checkRealtime:(id)realtime dailyCounts:(id)counts;
 - (id)internalEventFromPublicEvent:(id)event;
-- (id)validatePurchaseEvent:(id)event;
+- (id)processInAppPurchaseEvent:(id)event;
+- (id)stripDeepLinkParametersFromEventData:(id)data;
+- (id)validateAutomaticInAppPurchaseEvent:(id)event;
+- (id)processManualInAppPurchaseEvent:(id)event;
 - (id)processRawEvents:(id)events metadata:(long long)metadata;
-- (id)evaluationTimeFromRawEvents:(id)events bundle:(id)bundle;
+- (void)updateUserEngagementFromRawEvents:(id)events bundle:(id)bundle;
 - (id)rawEventsWithMetadataFingerprint:(long long)fingerprint;
-- (id)eventsAfterUpdatingEventAggregates:(id)aggregates audienceTimestampsCache:(id)cache allowEventFilterEvaluation:(_Bool)evaluation;
+- (id)eventsAfterUpdatingEventAggregates:(id)aggregates;
 - (id)purchaseEventWithCustomerTypeParam:(id)param;
 - (_Bool)updateAppMetadataForBundle:(id)bundle bundleStartTimestamp:(double)timestamp bundleEndTimestamp:(double)timestamp;
 - (_Bool)updateUserEngagement:(long long)engagement bundle:(id)bundle sessionScoped:(_Bool)scoped;
@@ -190,6 +236,7 @@
 - (void)reportSessionStartOnWorkerQueueWithTimestamp:(double)timestamp appInBackground:(_Bool)background;
 - (void)reportSessionStart;
 - (void)reportSessionStartWhenSceneWillConnectOnWorkerQueue;
+- (void)removeSessionUserPropertiesOnWorkerQueue;
 - (void)reportFirstOpenOnWorkerQueue;
 - (void)reportAppUpdateOnWorkerQueue;
 - (void)reportOSUpdateOnWorkerQueue;
@@ -197,6 +244,7 @@
 - (void)updateAdPersonalizationConsentFromNPAValue:(id)npavalue;
 - (void)updateConsentSettingsUtilWithRemoteConfig;
 - (void)updateCachedAdCampaignInfoWithExistingGBRAIDProperty;
+- (void)removeLegacyGBRAIDUserProperty;
 - (long long)timestampMillisRoundedUpToNextHour:(long long)hour;
 - (id)fileAttributesForPath:(id)path;
 - (_Bool)isVersionSameAsOriginalVersion;
@@ -221,9 +269,11 @@
 - (_Bool)shouldBackfillEvents;
 - (void)backfillEventsWithParameters:(id)parameters isPublic:(_Bool)_public eventFilter:(id /* block */)filter;
 - (double)backfillStartTimestampForSessionID:(id)id;
-- (_Bool)shouldBackfillSessionID:(id)id onEvent:(id)event;
+- (_Bool)shouldBackfillSessionID:(id)id startTimestamp:(double)timestamp fingerprintToSessionIDExistence:(id)idexistence onEvent:(id)event;
 - (void)backfillSessionID:(id)id sessionNumber:(id)number;
 - (id)parametersWithAddedDefaultEventParameters:(id)parameters;
+- (id)paramsWithAddedFirstOpenConsentedEventParams:(id)params;
+- (id)firstOpenConsentedEventParams;
 - (void)removeUserAttribute:(id)attribute;
 - (void)removeUserAttributeOnWorkerQueue:(id)queue;
 - (void)setUserAttribute:(id)attribute;
@@ -237,8 +287,11 @@
 - (void)setLastAdvertisingIDResetUserPropertyOnWorkerQueue;
 - (_Bool)hasUserPropertyUserIDOnWorkerQueue;
 - (void)sessionIDWithCompletion:(id /* block */)completion;
-- (void)setUserData:(id)data;
-- (void)setUserDataOnWorkerQueue:(id)queue;
+- (void)setODMUserData:(id)data;
+- (void)setODMUserDataOnWorkerQueue:(id)queue;
+- (void)incrementDiagnosticsSignal:(id)signal metadata:(id)metadata;
+- (void)checkAppConfigDiagnosticsOnWorkerQueue;
+- (_Bool)isObjCFlagPresent;
 - (_Bool)resetAnalyticsDataWithAppInstanceID:(id)id;
 - (_Bool)wipeoutAnalyticsDataAndResetComponents;
 - (_Bool)hasDataToUpload;
@@ -253,6 +306,7 @@
 - (void)handleAppWillEnterForegroundNotification:(id)notification;
 - (void)terminateBackgroundTask;
 - (void)handleAppWillResignActiveEvent:(id)event;
+- (void)readBackgroundRefreshStatusWithCompletion:(id /* block */)completion;
 - (_Bool)isFirebaseRemoteConfigSDKPresent;
 - (void)GULNetwork_logWithLevel:(long long)level messageCode:(long long)code message:(id)message;
 - (void)GULNetwork_logWithLevel:(long long)level messageCode:(long long)code message:(id)message context:(id)context;

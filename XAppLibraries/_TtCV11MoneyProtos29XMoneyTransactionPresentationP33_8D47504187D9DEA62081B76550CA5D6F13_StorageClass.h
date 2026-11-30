@@ -28,6 +28,7 @@
     @40@0:8:16@24@32 _completionTitle;
     @40@0:8:16@24@32 _completionSubtitle;
     @40@0:8:16@24@32 _completionStatus;
+    @40@0:8:16@24@32 _completionAmount;
     @40@0:8:16@24@32 _initiator;
     @40@0:8:16@24@32 _accountAmountContexts;
     @40@0:8:16@24@32 _customDetailsTitle;

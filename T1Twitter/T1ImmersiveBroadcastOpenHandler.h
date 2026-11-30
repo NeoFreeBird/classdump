@@ -12,6 +12,9 @@
     NSNumber"16@0:8 *viewControllerBuilder;
 }
 
+/* class methods */
++ (void)didOpenLinkToBroadcastID:(id)id account:(id)account;
+
 /* instance methods */
 - (id)initWithInitialBroadcastID:(id)id account:(id)account scribeContext:(id)context;
 - (id)initWithInitialBroadcast:(id)broadcast status:(id)status mediaOriginView:(id)view mediaOriginCoordinator:(id)coordinator mediaAnimationOriginCornerRadius:(double)radius mediaAnimationInitialFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame account:(id)account scribeContext:(id)context;

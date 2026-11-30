@@ -10,7 +10,7 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal ??, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$s12TweetDetails28GrokTranslateButtonViewStateCMn ?, _$sSaySo28TUIAccessibilityCustomActionCG, _$sSo12UIScrollViewCSg, _$sSo15CAGradientLayerCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIAvatarImageViewCSg, _$sSo19TTAStatusAuthorViewCSg, _$sSo21TTAStatusBodyTextViewCSg, _$sSo24TFNTwitterUserDataSourceCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg;
+@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostInviteButton ?, T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal ??, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$s12TweetDetails28GrokTranslateButtonViewStateCMn ?, _$sSa -> _$ss5Int64VMn, _$sSaySo28TUIAccessibilityCustomActionCG, _$sSi, _$sSo12UIScrollViewCSg, _$sSo15CAGradientLayerCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIAvatarImageViewCSg, _$sSo19TTAStatusAuthorViewCSg, _$sSo19TUIUserFacepileViewCSg, _$sSo21TTAStatusBodyTextViewCSg, _$sSo24TFNTwitterUserDataSourceCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg;
 
 @interface T1TwitterSwift.ImmersiveStatusPluginView : UIView <UIScrollViewDelegate, TTAStatusAuthorViewDelegate, UIContextMenuInteractionDelegate, TTAStatusBodyTextViewDelegate, TFNLayoutMetricsEnvironment, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -31,12 +31,19 @@
     __C.TUIAvatarImageView? $__lazy_storage_$_avatarView;
     __C.TTAStatusAuthorView? $__lazy_storage_$_authorView;
     T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ? notificationsBell;
+    __C.TUIUserFacepileView? cohostFacepile;
+    Swift.Array -> nominal type descriptor for Swift.Int64 cohostFaceUserIDs;
+    Swift.Bool didApplyCohostFaces;
+    Swift.Int cohostFacesTransitionCount;
+    Swift.Bool isHidingCohostFaces;
+    T1TwitterSwift.ImmersiveBroadcastCohostInviteButton ? cohostInviteButton;
     nominal type descriptor for TweetDetails.GrokTranslateButtonView ? $__lazy_storage_$_autoTranslateToggle;
     __C.UIView? $__lazy_storage_$_bodyContainerView;
     __C.UIScrollView? $__lazy_storage_$_bodyScrollView;
     __C.CAGradientLayer? $__lazy_storage_$_bodyScrollFadeLayer;
     __C.TTAStatusBodyTextView? $__lazy_storage_$_tweetBodyView;
     __C.UILabel? $__lazy_storage_$_emptyBodyPlaceholderLabel;
+    __C.UILabel? cohostWaitingLabel;
     __C.UILabel? $__lazy_storage_$_timestampLabel;
 }
 

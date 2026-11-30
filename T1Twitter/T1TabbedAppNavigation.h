@@ -72,9 +72,6 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* instance methods */
-- (_Bool)t1_grokShare_isPromptInProgress;
-- (void)t1_grokShare_setPromptInProgress:(_Bool)progress;
-- (void)handleGrokShareWithSessionConfig:(id)config;
 - (id)initWithAccount:(id)account delegate:(id)delegate;
 - (id)init;
 - (_Bool)_t1_useSharedNavigationHelpers;
@@ -142,7 +139,7 @@
 - (void)switchToContributorForTeamsAccount:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)_showSettingsWithHierarchy:(id)hierarchy source:(long long)source targetPanel:(long long)panel completion:(id /* block */)completion;
 - (void)_showSettingsWithHierarchy:(id)hierarchy includeRootSettings:(_Bool)settings source:(long long)source targetPanel:(long long)panel completion:(id /* block */)completion;
-- (_Bool)_showRedesignSettingsForDeeplink:(id)deeplink source:(long long)source targetPanel:(long long)panel completion:(id /* block */)completion;
+- (void)_showSettingsForDeeplink:(id)deeplink source:(long long)source targetPanel:(long long)panel completion:(id /* block */)completion;
 - (void)showTimelineSettingsWithSource:(long long)source completion:(id /* block */)completion;
 - (void)showSportsSettingsWithSource:(long long)source completion:(id /* block */)completion;
 - (void)showTrendsSettingsWithSource:(long long)source completion:(id /* block */)completion;

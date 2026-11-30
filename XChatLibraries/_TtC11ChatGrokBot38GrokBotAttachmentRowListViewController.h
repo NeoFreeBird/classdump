@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot38GrokBotAttachmentRowListViewController_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationAttachmentTab, ChatConversationServices.ConversationNavigation, ChatGrokBot.GrokBotAttachmentTabViewerPresenter, ChatGrokBot.GrokBotConversationAttachmentsLoadMoreStream, ChatGrokBot.GrokBotConversationAttachmentsStream, ChatGrokBot.GrokBotPageActions, ChatGrokBot.GrokBotPagesStream, ChatUI.ChatProviders, Swift.Bool, UICollectionViewController, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatGrokBot.GrokBotPage, _$sSDySSSo7UIImageCG, _$sSa -> ChatGrokBot.GrokBotConversationAttachment, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatConversationDetails.ConversationAttachmentTab, ChatConversationServices.ConversationNavigation, ChatGrokBot.GrokBotAttachmentTabViewerPresenter, ChatGrokBot.GrokBotConversationAttachmentsLoadMoreStream, ChatGrokBot.GrokBotConversationAttachmentsStream, ChatGrokBot.GrokBotPageActions, ChatGrokBot.GrokBotPagesStream, ChatModelsCore.ChatUser ?, ChatUI.ChatProviders, Swift.Bool, UICollectionViewController, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatGrokBot.GrokBotPage, _$sSDySSSo7UIImageCG, _$sSa -> ChatGrokBot.GrokBotConversationAttachment, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatGrokBot.GrokBotAttachmentRowListViewController : UICollectionViewController { // (Swift)
     /* instance variables */
@@ -21,6 +21,7 @@
     Swift.Dictionary empty-list Swift.String ChatGrokBot.GrokBotPage pages;
     [Swift.String : __C.UIImage] senderAvatars;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
+    ChatModelsCore.ChatUser ? viewer;
 }
 
 /* instance methods */

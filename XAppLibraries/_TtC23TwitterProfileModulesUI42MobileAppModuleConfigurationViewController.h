@@ -11,7 +11,6 @@
     TwitterProfileModulesUI.MobileAppModuleConfigurationViewController.ViewModel initialViewModel;
     TwitterProfileModules.ProfileScribingCapability ? $__lazy_storage_$_scribeCapability;
     TwitterProfileModules.MobileAppModuleDataSource mobileAppModulesDataSource;
-    Swift.Bool visibleOnCreation;
     Swift.Bool shouldShowPromptToPublishOnSave;
     __C.TFSTwitterScribeContext? $__lazy_storage_$_scribeContext;
     TwitterProfileModulesUI.MobileAppModuleConfigurationViewController.ViewModel editedViewModel;

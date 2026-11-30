@@ -34,6 +34,7 @@
 - (void)_t1_verifiedCreditOfferDidChange:(id)change;
 - (void)_t1_updateFocalStatusCellsIfLayoutIsInvalidForCoreViewModel:(id)model;
 - (void)_t1_updateFocalStatusCellIfLayoutIsInvalidForViewModel:(id)model;
+- (void)_t1_cacheCellLayoutsBeforeReloadingRowsAtIndexPaths:(id)paths;
 
 @end
 

@@ -5,16 +5,13 @@
 
 #include "_TtC23TwitterProfileModulesUI20HighlightableControl.h"
 
-@class NSArray, _$sSaySo6UIViewCG, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo6UIViewCSgSg;
+@class NSArray, _$sSo6UIViewC, _$sSo6UIViewCSg;
 
 @interface TwitterProfileModulesUI.SpotlightCardControl : TwitterProfileModulesUI.HighlightableControl { // (Swift)
     /* instance variables */
     __C.UIView? $__lazy_storage_$_contentView;
     __C.UIView? $__lazy_storage_$_containerView;
     __C.UIView cardView;
-    __C.UIView?? $__lazy_storage_$_horizontalSeparatorView;
-    __C.UIView?? $__lazy_storage_$_actionBarView;
-    [__C.UIView] accessibilityActionButtons;
 }
 
 @property (nonatomic, copy) NSArray *accessibilityElements;

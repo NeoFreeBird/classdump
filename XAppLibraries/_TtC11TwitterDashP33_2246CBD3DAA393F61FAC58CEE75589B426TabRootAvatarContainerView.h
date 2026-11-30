@@ -9,6 +9,9 @@
     /* instance variables */
     @40@0:8:16@24@32 avatarView;
     @40@0:8:16@24@32 badgeView;
+    @40@0:8:16@24@32 liveRingView;
+    @40@0:8:16@24@32 liveFaceBadgeView;
+    @40@0:8:16@24@32 liveCohostUser;
     @40@0:8:16@24@32 isInVerticalColumn;
 }
 

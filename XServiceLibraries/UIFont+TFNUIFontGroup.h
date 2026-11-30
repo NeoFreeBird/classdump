@@ -21,6 +21,7 @@
 + (id)xds_spoofingResistantUsername_headline2;
 + (id)xds_monospaceFixed_body;
 + (id)xds_monospaceFixed_headline1;
++ (id)xds_nonScaling_subtext3Medium;
 + (id)xds_tabularDigitsFontOfSize:(double)size weight:(double)weight;
 + (id)xds_content_body;
 + (id)xds_content_bodyBold;
@@ -71,6 +72,7 @@
 + (id)xds_customFontOfSize:(double)size weight:(long long)weight scalesWithDynamicType:(_Bool)type;
 + (_Bool)tfn_isChirpFontEnabled;
 + (void)tfn_setContentFontSize:(double)size minimum:(double)minimum maximum:(double)maximum maximumDynamic:(double)dynamic;
++ (void)tfn_setContentFontSize:(double)size nonScalingFontSize:(double)size minimum:(double)minimum maximum:(double)maximum maximumDynamic:(double)dynamic;
 + (void)tfn_fontDidChange;
 + (void)tfn_setTransitionDestinationContentFontSize:(double)size;
 + (double)tfn_minimumFontSize;
@@ -82,6 +84,7 @@
 + (double)tfn_transitionDestinationContentFontSize;
 + (double)tfn_contentFontSizeOffsetBy:(double)by;
 + (double)tfn_dynamicFontSizeOffsetBy:(double)by;
++ (double)tfn_nonScalingFontSizeOffsetBy:(double)by;
 + (double)tfn_defaultFontSizeOffsetBy:(double)by;
 + (id)tfn_fontWithName:(id)name size:(double)size;
 + (id)_tfn_uncachedFontWithName:(id)name size:(double)size;

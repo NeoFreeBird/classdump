@@ -3,13 +3,16 @@
 #define _TtC16ChatConversation19InfoListItemBuilder_h
 @import Foundation;
 
-@class ChatConversation.ConversationActionTriggerStreamV2, ChatConversationServices.ConversationNavigation, _$s10Foundation4DateV11FormatStyleVMn, _$sSo014Subsystem_ios_B16Arm64_mainXClock_p, _TtCs12_SwiftObject;
+@class ChatConversation.ConversationActionTriggerStreamV2, ChatConversationServices.ConversationNavigation, ChatUtilities.ChatDateFormatter, ChatUtilities.ChatDateFormatter.Context ?, _$s10Foundation4DateV11FormatStyleVMn, _$s10XUtilities11UnfairQueueCMn, _$sSD -> ChatConversation.InfoListItemBuilder.DateBoundary ChatConversation.InfoItem, _TtCs12_SwiftObject;
 
 @interface ChatConversation.InfoListItemBuilder : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    __C.Subsystem_ios_iosArm64_mainXClock clock;
     ChatConversation.ConversationActionTriggerStreamV2 conversationActionTriggerStreamV2;
     ChatConversationServices.ConversationNavigation conversationNavigation;
+    Swift.Dictionary -> ChatConversation.InfoListItemBuilder.DateBoundary ChatConversation.InfoItem dateBoundaryItems;
+    ChatUtilities.ChatDateFormatter.Context ? dateBoundaryItemsContext;
+    nominal type descriptor for XUtilities.UnfairQueue dateBoundaryQueue;
+    ChatUtilities.ChatDateFormatter dateFormatter;
     nominal type descriptor for Foundation.Date.FormatStyle timeStyle;
 }
 

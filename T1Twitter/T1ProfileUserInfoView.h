@@ -74,6 +74,7 @@
 - (void)updateFontSize;
 - (void)setBio:(id)bio entities:(id)entities;
 - (void)_t1_insertWorkExperienceSectionBeforeProfessionalCategoryButton:(id)button;
+- (void)_t1_insertWorkExperienceAddChipAfterCreatedDateButton:(id)button;
 - (id)miniProfileTransitionBioView;
 - (id)miniProfileTransitionMetadataViews;
 - (void)attributedTextView:(id)view didTapRange:(id)range rect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;
@@ -96,6 +97,7 @@
 - (id)_t1_layoutItemForTranslateBioButton:(id)button;
 - (id)_t1_layoutItemForTranslatingBioIndicator:(id)indicator;
 - (id)_t1_layoutItemForWorkExperienceSection:(id)section;
+- (id)_t1_layoutItemForWorkExperienceAddChip:(id)chip;
 - (id)_t1_layoutItemForBulletpointButton:(id)button;
 - (id)_t1_layoutItemForCreatedDateButton:(id)button;
 - (id)_t1_layoutItemForContributorView:(id)view;

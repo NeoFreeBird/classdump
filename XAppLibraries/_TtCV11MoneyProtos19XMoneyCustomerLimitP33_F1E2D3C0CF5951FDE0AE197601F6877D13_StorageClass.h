@@ -16,6 +16,7 @@
     @40@0:8:16@24@32 _overrideAmount;
     @40@0:8:16@24@32 _overrideExpiryTimeMillis;
     @40@0:8:16@24@32 _exceededMessage;
+    @40@0:8:16@24@32 _window;
 }
 
 @end

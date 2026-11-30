@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot40GrokBotAttachmentMediaGridViewController_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotAttachmentTabThumbnailLoader, ChatGrokBot.GrokBotAttachmentTabViewerPresenter, ChatGrokBot.GrokBotConversationAttachmentsLoadMoreStream, ChatGrokBot.GrokBotConversationAttachmentsStream, ChatUI.ChatProviders, Swift.Bool, UICollectionViewController, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySSSo7UIImageCG, _$sSa -> ChatGrokBot.GrokBotConversationAttachment, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatGrokBot.GrokBotAttachmentTabThumbnailLoader, ChatGrokBot.GrokBotAttachmentTabViewerPresenter, ChatGrokBot.GrokBotConversationAttachmentsLoadMoreStream, ChatGrokBot.GrokBotConversationAttachmentsStream, ChatModelsCore.ChatUser ?, ChatUI.ChatProviders, Swift.Bool, UICollectionViewController, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySSSo7UIImageCG, _$sSa -> ChatGrokBot.GrokBotConversationAttachment, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatGrokBot.GrokBotAttachmentMediaGridViewController : UICollectionViewController { // (Swift)
     /* instance variables */
@@ -17,6 +17,7 @@
     Swift.Bool hasMore;
     [Swift.String : __C.UIImage] senderAvatars;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
+    ChatModelsCore.ChatUser ? viewer;
 }
 
 /* instance methods */

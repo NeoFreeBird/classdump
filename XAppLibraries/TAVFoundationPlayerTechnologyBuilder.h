@@ -26,6 +26,7 @@
 @property (nonatomic) _Bool useSeekableRangeForDurationIfNeeded;
 @property (nonatomic) _Bool sendsCommonMediaClientDataAsHTTPHeaders;
 @property (nonatomic) _Bool retainsPiPController;
+@property (nonatomic) unsigned long long maxReportedErrorLogEvents;
 @property (nonatomic) _Bool isLive;
 @property (nonatomic) _Bool isLLHLSTuningEnabled;
 

@@ -3,9 +3,8 @@
 #define PTVGuestCallInstructionsView_h
 @import Foundation;
 
-#include "PTVGuestCallInstructionsViewDelegate-Protocol.h"
-
 @class NSAttributedString, NSString, UILabel, UIView;
+@protocol PTVGuestCallInstructionsViewDelegate;
 
 @interface PTVGuestCallInstructionsView : UIView {
     /* instance variables */

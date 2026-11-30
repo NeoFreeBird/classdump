@@ -3,7 +3,7 @@
 #define _TtC12XPhotoEditor24MediaContentSettingsView_h
 @import Foundation;
 
-@class UIView, XPhotoEditor.MediaContentFlags, XPhotoEditor.MediaContentFlags _$s_ -> XPhotoEditor.MediaContentPermissions _$stcSg, XPhotoEditor.MediaContentPermissions, XPhotoEditor.MediaContentSettingsConfiguration, _$sSa -> XPhotoEditor.MediaContentSettingsRowView, _$sSo11UIImageViewCSg, _$sSo11UIStackViewC, _$sSo12UIScrollViewC;
+@class UIView, XPhotoEditor.MediaContentFlags, XPhotoEditor.MediaContentFlags _$s_ -> XPhotoEditor.MediaContentPermissions _$stcSg, XPhotoEditor.MediaContentPermissions, XPhotoEditor.MediaContentSettingsConfiguration, _$sSo11UIImageViewCSg, _$sSo11UIStackViewC, _$sSo12UIScrollViewC;
 
 @interface XPhotoEditor.MediaContentSettingsView : UIView { // (Swift)
     /* instance variables */
@@ -12,7 +12,6 @@
     XPhotoEditor.MediaContentPermissions permissions;
     XPhotoEditor.MediaContentSettingsConfiguration configuration;
     __C.UIImageView? previewImageView;
-    Swift.Array -> XPhotoEditor.MediaContentSettingsRowView rows;
     __C.UIScrollView scrollView;
     __C.UIStackView stackView;
 }

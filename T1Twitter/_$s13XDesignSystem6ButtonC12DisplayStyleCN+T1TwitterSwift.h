@@ -6,7 +6,9 @@
 @interface type metadata for XDesignSystem.Button.DisplayStyle (T1TwitterSwift)
 
 /* class methods */
++ (id)immersiveFaintFillWithForegroundColor:(id)color;
 + (id)immersiveFrosted;
++ (id)immersiveGlassControl;
 + (id)immersiveLiveFilled;
 + (id)immersiveRepliesBlur;
 + (id)immersiveTransportRowControl;

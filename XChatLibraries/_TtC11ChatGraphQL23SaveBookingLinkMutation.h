@@ -20,6 +20,7 @@
     nominal type descriptor for Swift.Int32 ? noticeMin;
     nominal type descriptor for Swift.Int32 ? horizonDays;
     Swift.Bool trustedOnly;
+    Swift.String? pin;
 }
 
 @end

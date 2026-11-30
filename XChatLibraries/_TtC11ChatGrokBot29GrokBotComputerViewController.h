@@ -23,6 +23,9 @@
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;
+- (void)didTapClose;
+- (void)presentHelp;
+- (void)dismissHelp;
 
 @end
 

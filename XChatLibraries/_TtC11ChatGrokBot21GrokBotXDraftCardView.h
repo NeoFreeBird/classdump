@@ -13,6 +13,7 @@
     ChatGrokBot.GrokBotCardButton discardButton;
     ChatGrokBot.GrokBotXDraftHeaderView headerView;
     ChatGrokBot.GrokBotXMediaGridView mediaGridView;
+    ChatGrokBot.GrokBotCardButton openButton;
     __C.UILabel outcomeLabel;
     ChatGrokBot.GrokBotXDraftRecipientView recipientView;
     ChatGrokBot.GrokBotXDraftReplyView replyView;

@@ -12,9 +12,7 @@
 + (_Bool)redesignHandlesDeeplinkWithLink:(id)link account:(id)account;
 + (id)redesignPushNotificationSettingsStackForAccount:(id)account highlightRowIdentifier:(id)identifier;
 + (id)redesignPushNotificationSettingsForAccount:(id)account;
-+ (id)timelineForAccount:(id)account;
 + (id)notificationsForAccount:(id)account;
-+ (id)accessibilityAndDisplayForAccount:(id)account;
 + (id)navigationStackForDeeplinkStringWithLink:(id)link account:(id)account referringPage:(id)page;
 
 /* instance methods */

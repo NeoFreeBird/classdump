@@ -3,7 +3,7 @@
 #define _TtC7CallSFU16CallMediaSession_h
 @import Foundation;
 
-@class Builtin.DefaultActorStorage, CallMedia.CallAudioRedundancy, CallMedia.CallDiagnosticsStream, CallMedia.CallIceCheckRate, CallMedia.CallMediaRuntime, CallMedia.CallNetworkPreference _$syYbcSg, CallMedia.CallRequestHeaderProvider, CallMedia.CallStateChannelStream, CallMedia.CallVideoLayers, CallMedia.CallVideoTrackStream, CallMedia.LocalParticipantMedia, CallModels.CallConnectionConfiguration ?, CallModels.FeedID, CallModels.LocalMediaStateStream, CallSFU.CallMediaSession.Negotiation, CallSFU.CallMediaSession.Phase, CallSFU.CallSlotConfiguration, CallSFU.CallSlotLayoutStream, CallSFU.CallSlotPinsStream, CallSFU.RtcPollConfiguration, CallSFU.RtcPublisher ?, CallSFU.RtcSignalingClient ?, CallSFU.RtcSubscriber ?, _$s7Combine12AnyPublisherVMn _$syyt _$ss5NeverOMn, _$s7Combine18PassthroughSubjectCMn CallMedia.CallMediaEvent _$ss5NeverOMn, _$sSSSg, _$sScT -> CallSFU.RtcPublisher ? _$ss5NeverOMn ?, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> CallMedia.CallPeerConnectionRole, _$sSh -> CallModels.FeedID, _TtCs12_SwiftObject;
+@class Builtin.DefaultActorStorage, CallMedia.CallAudioRedundancy, CallMedia.CallDiagnosticsStream, CallMedia.CallIceCheckRate, CallMedia.CallMediaRuntime, CallMedia.CallNetworkPreference _$syYbcSg, CallMedia.CallRequestHeaderProvider, CallMedia.CallStateChannelStream, CallMedia.CallVideoLayers, CallMedia.CallVideoTrackStream, CallMedia.LocalParticipantMedia, CallModels.CallConnectionConfiguration ?, CallModels.FeedID, CallModels.LocalMediaStateStream, CallSFU.CallMediaSession.Negotiation, CallSFU.CallMediaSession.Phase, CallSFU.CallSlotConfiguration, CallSFU.CallSlotLayoutStream, CallSFU.CallSlotPinsStream, CallSFU.RtcPollConfiguration, CallSFU.RtcPublisher ?, CallSFU.RtcSignalingClient ?, CallSFU.RtcSubscriber ?, Swift.Bool, _$s7Combine12AnyPublisherVMn _$syyt _$ss5NeverOMn, _$s7Combine18PassthroughSubjectCMn CallMedia.CallMediaEvent _$ss5NeverOMn, _$sSSSg, _$sScT -> CallSFU.RtcPublisher ? _$ss5NeverOMn ?, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> CallMedia.CallPeerConnectionRole, _$sSh -> CallModels.FeedID, _TtCs12_SwiftObject;
 
 @interface CallSFU.CallMediaSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -23,6 +23,7 @@
     CallMedia.CallVideoLayers videoLayers;
     CallMedia.CallAudioRedundancy audioRedundancy;
     CallSFU.RtcPollConfiguration pollConfiguration;
+    Swift.Bool closesForRebuild;
     Swift.String? http3Host;
     CallMedia.CallNetworkPreference _$syYbcSg networkPreference;
     CallMedia.CallIceCheckRate iceCheckRate;
@@ -34,6 +35,7 @@
     CallModels.CallConnectionConfiguration ? configuration;
     Swift.Task -> CallSFU.RtcPublisher ? nominal type descriptor for Swift.Never ? preparation;
     CallSFU.RtcSignalingClient ? client;
+    CallSFU.RtcSignalingClient ? rebuiltClient;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? signalingTask;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? networkChangesTask;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? remoteVideoTracksTask;

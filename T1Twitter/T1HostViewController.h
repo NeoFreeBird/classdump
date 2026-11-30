@@ -11,13 +11,14 @@
 #include "T1OnboardingFlowMonitor.h"
 #include "T1SignedOutNavigation-Protocol.h"
 #include "T1URLProtocolDefaultHandlerEvent.h"
+#include "TFNLaunchScreenAnimating-Protocol.h"
 #include "TFNPresentationInterceptor-Protocol.h"
 #include "TFNTwitterRecurringTaskContextPanelIDProvider-Protocol.h"
 #include "_TtP24TwitterOnboardingFeature31TwitterOnboardingFlowController_-Protocol.h"
 
 @class NSString, TFNTwitterAdsTPMIdSyncManager, TFNWindowRootViewController, UIViewController;
 
-@interface T1HostViewController : TFNWindowRootViewController <TFNTwitterRecurringTaskContextPanelIDProvider, OCFFlowStateObserver, TFNPresentationInterceptor, T1SignedOutNavigation>
+@interface T1HostViewController : TFNWindowRootViewController <TFNTwitterRecurringTaskContextPanelIDProvider, OCFFlowStateObserver, TFNPresentationInterceptor, TFNLaunchScreenAnimating, T1SignedOutNavigation>
 
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -44,6 +45,7 @@
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
+@property (readonly, nonatomic) _Bool launchScreenAnimationInProgress;
 
 /* class methods */
 + (void)createSharedHostViewControllerForAppEventHandler:(id)handler fromSelector:(SEL)selector appNavigationProviderFactory:(id)factory;
@@ -56,6 +58,7 @@
 - (void)presentViewController:(id)controller animated:(_Bool)animated completion:(id /* block */)completion;
 - (void)_useViewController:(id)controller forAccount:(id)account animated:(_Bool)animated completion:(id /* block */)completion;
 - (void)_t1_showAnimatedLaunchScreenIfNeeded;
+- (_Bool)isLaunchScreenAnimationInProgress;
 - (void)_t1_updateBackgroundColor;
 - (id)currentAccount;
 - (id)appNavigation;

@@ -12,7 +12,7 @@
 #include "TUIUpdateIndicatorDelegate-Protocol.h"
 #include "URTDisplayActionsManagerDelegate-Protocol.h"
 
-@class GrokImagineTimelineImagePeek, NSString, Swift.Bool, TFNItemsDataViewController, TFNTwitterAccount, TFNTwitterHomeTimeline, TUIUpdateIndicator, TwitterHomeFeatureImplementation.HomeShimmerCrossfade, TwitterHomeFeatureImplementation.HomeTimelineUndoOffer ?, TwitterHomeFeatureImplementation.TimelineEngineEmptyStateScribe, TwitterHomeFeatureImplementation.TimelineEnginePostContextChips, TwitterHomeFeatureImplementation.TimelineEngineRows, TwitterHomeFeatureImplementation.TimelineEngineShimmerScribe, TwitterHomeFeatureImplementation.TimelineEngineStream, TwitterHomeFeatureImplementation.TimelineEngineViewController.Layout, TwitterHomeFeatureImplementation.TimelineEngineViewController.OwnPostPin, TwitterHomeFeatureImplementation.TimelineEngineViewController.Rendering, TwitterHomeFeatureImplementation.TimelineEngineViewController.ScrollRestore, TwitterHomeFeatureImplementation.TimelineEngineViewController.StreamAPIUpdate, UIView, _$s10TwitterURT26SportsPostContextDecisionsCMn, _$s11TwitterHome24URTHoistingDetectionTaskCMn ?, _$s11TwitterHome28GrokImagineTimelineImagePeekCMn ?, _$s14T1TwitterSwift17URTCoverPresenterCMn ?, _$s14T1TwitterSwift20ScrollDistanceLoggerCMn ?, _$s15XTimelineEngine08TimelineB0O7DisplayV10TopSpinnerOMn, _$s15XTimelineEngine08TimelineB0O7RuntimeO11ObservationCMn ?, _$s22TwitterHomePerformance0b10ControllerC7MonitorCMn, _$sSaySSG, _$sSiSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIUpdateIndicatorCSg, _$sSo21TFNMarkAsViewedHelperCSg, _$sSo22T1FleetLineControlling_pSg, _$sSo22TFNTwitterHomeTimelineC, _$sSo26TFNItemsSectionTransformerC, _$syycSg;
+@class GrokImagineTimelineImagePeek, NSString, Swift.Bool, TFNItemsDataViewController, TFNTwitterAccount, TFNTwitterHomeTimeline, TUIUpdateIndicator, TwitterHomeFeatureImplementation.HomeShimmerCrossfade, TwitterHomeFeatureImplementation.HomeTimelineRefreshFade, TwitterHomeFeatureImplementation.HomeTimelineUndoOffer ?, TwitterHomeFeatureImplementation.TimelineEngineEmptyStateScribe, TwitterHomeFeatureImplementation.TimelineEnginePostContextChips, TwitterHomeFeatureImplementation.TimelineEngineRows, TwitterHomeFeatureImplementation.TimelineEngineShimmerScribe, TwitterHomeFeatureImplementation.TimelineEngineStream, TwitterHomeFeatureImplementation.TimelineEngineViewController.Layout, TwitterHomeFeatureImplementation.TimelineEngineViewController.OwnPostPin, TwitterHomeFeatureImplementation.TimelineEngineViewController.Rendering, TwitterHomeFeatureImplementation.TimelineEngineViewController.ScrollRestore, TwitterHomeFeatureImplementation.TimelineEngineViewController.StreamAPIUpdate, UIView, _$s10TwitterURT26SportsPostContextDecisionsCMn, _$s11TwitterHome24URTHoistingDetectionTaskCMn ?, _$s11TwitterHome28GrokImagineTimelineImagePeekCMn ?, _$s14T1TwitterSwift17URTCoverPresenterCMn ?, _$s14T1TwitterSwift20ScrollDistanceLoggerCMn ?, _$s15XTimelineEngine08TimelineB0O7DisplayV10TopSpinnerOMn, _$s15XTimelineEngine08TimelineB0O7RuntimeO11ObservationCMn ?, _$s22TwitterHomePerformance0b10ControllerC7MonitorCMn, _$sSaySSG, _$sSaySo8NSObject_pGSg, _$sSiSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIUpdateIndicatorCSg, _$sSo21TFNMarkAsViewedHelperCSg, _$sSo22T1FleetLineControlling_pSg, _$sSo22TFNTwitterHomeTimelineC, _$sSo26TFNItemsSectionTransformerC, _$syycSg;
 
 @interface TwitterHomeFeatureImplementation.TimelineEngineViewController : TFNItemsDataViewController <HUIGraduatedAccessUserPromptDelegate, TUIErrorDataViewAdapterDelegate, T1TimelineDismissedItemDelegate, T1FeedbackActionProvider, URTDisplayActionsManagerDelegate, TUIUpdateIndicatorDelegate, TFNMarkAsViewedDelegate, THMHomeTimelineItemsViewControllerProtocol> { // (Swift)
     /* instance variables */
@@ -24,9 +24,13 @@
     nominal type descriptor for TwitterHomePerformance.HomeControllerPerformanceMonitor performanceMonitor;
     TwitterHomeFeatureImplementation.TimelineEngineShimmerScribe shimmerScribe;
     TwitterHomeFeatureImplementation.HomeShimmerCrossfade shimmerCrossfade;
+    [__C.NSObject]? $__lazy_storage_$_bottomLoaderPlaceholders;
+    Swift.Bool rowsWithoutVerticalSafeArea;
+    TwitterHomeFeatureImplementation.HomeTimelineRefreshFade refreshFade;
     TwitterHomeFeatureImplementation.TimelineEnginePostContextChips postContextChips;
     nominal type descriptor for TwitterURT.SportsPostContextDecisions sportsPostContextDecisions;
     __C.TUIUpdateIndicator? installedUpdateIndicator;
+    __C.TUIUpdateIndicator? freshPostsIndicator;
     nominal type descriptor for T1TwitterSwift.URTCoverPresenter ? coverPresenter;
     __C.TFNMarkAsViewedHelper? markAsViewedHelper;
     nominal type descriptor for T1TwitterSwift.ScrollDistanceLogger ? scrollDistanceLogger;
@@ -35,6 +39,7 @@
     nominal type descriptor for XTimelineEngine.TimelineEngine.Runtime.Observation ? observation;
     TwitterHomeFeatureImplementation.TimelineEngineViewController.Rendering rendering;
     TwitterHomeFeatureImplementation.TimelineEngineViewController.Layout layout;
+    Swift.Bool isLaunchClockStarted;
     nominal type descriptor for XTimelineEngine.TimelineEngine.Display.TopSpinner shownSpinner;
     TwitterHomeFeatureImplementation.TimelineEngineViewController.StreamAPIUpdate streamAPIUpdate;
     TwitterHomeFeatureImplementation.TimelineEngineViewController.ScrollRestore nextScrollRestore;
@@ -55,6 +60,7 @@
 @property (nonatomic, readonly) UIView *fleetLineAccessoryView;
 @property (nonatomic, readonly) _Bool isRestoringPersistedScrollPosition;
 @property (nonatomic, readonly) UIView *tfn_navigationBarAccessoryView;
+@property (nonatomic, readonly) _Bool hidesVerticalSafeAreaFromRows;
 @property (nonatomic, readonly) _Bool tfn_prefersNavigationBarShadowHidden;
 
 /* instance methods */
@@ -74,6 +80,7 @@
 - (id)t1_feedbackActionsFromURTStreamForStatus:(id)status includeChildren:(_Bool)children;
 - (_Bool)urtDisplayActionsManager:(id)manager hasAvailableContentNotifications:(id)notifications;
 - (_Bool)canShowUpdateIndicator:(id)indicator withContentNotification:(id)notification;
+- (_Bool)isEntryIDVisibleInViewport:(id)viewport forUpdateIndicator:(id)indicator;
 - (_Bool)dataViewController:(id)controller canNavigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
 - (void)navigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
 - (id)createScrollPerformanceMetricsWithDelegate:(id)delegate;
@@ -97,6 +104,7 @@
 - (_Bool)scrollViewShouldScrollToTop:(id)top;
 - (void)tfn_contentScrollViewDidScrollToTop:(id)top;
 - (id)scrollPositionIdentifierForElementAtIndexPath:(id)path inView:(id)view;
+- (void)launchClockMayStart:(id)start;
 - (void)applicationWillEnterForegroundFromBackground:(id)background;
 - (void)streamDidUpdateFromAPI:(id)api;
 - (void)streamPlaceholdersDidChange:(id)change;

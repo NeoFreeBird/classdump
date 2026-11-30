@@ -9,6 +9,7 @@
 
 /* class methods */
 + (id)fontForToken:(long long)token;
++ (id)nonScalingFontForToken:(long long)token;
 + (id)customFontOfSize:(double)size weight:(long long)weight scalesWithDynamicType:(_Bool)type;
 + (id)spoofingResistantUsernameFontForToken:(long long)token;
 + (id)monospaceFixedFontOfSize:(double)size;

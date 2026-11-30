@@ -10,7 +10,7 @@
     B24@0:8@"NSString"16 accountIDToUserIDDictionary;
     B24@0:8@"NSString"16 activeAccountID;
     B24@0:8@"NSString"16 removedAccountIDs;
-    B24@0:8@"NSString"16 $__lazy_storage_$_accessQueue;
+    B24@0:8@"NSString"16 accessQueue;
 }
 
 /* class methods */

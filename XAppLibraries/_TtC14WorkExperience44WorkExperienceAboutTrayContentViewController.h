@@ -8,7 +8,6 @@
 @interface WorkExperience.WorkExperienceAboutTrayContentViewController : type metadata for XDesignSystem.StackTrayContentViewController // (Swift)
 
 /* instance methods */
-- (id)init;
 - (id)initWithCoder:(id)coder;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 

@@ -102,6 +102,7 @@
 @property (nonatomic, retain) id <URTDisplayActionsManagerDelegate> displayActionsManagerDelegate;
 @property (nonatomic, retain) T1URTCoverPresenter *coverPresenter;
 @property (nonatomic, readonly) NSString *urtTimelineUID;
+@property (nonatomic) long long userRefreshUpdateCount;
 @property (nonatomic, weak) id <THFActiveContentViewControllerDelegate> activeContentViewControllerDelegate;
 @property (nonatomic, weak) id <T1URTTimelinePagedCarouselAdapterScrollPositionOverrideDelegate> pagedCarouselScrollPositionRestoreOverrideDelegate;
 @property (nonatomic, readonly) TwitterURT.URTStatusFromPermalinkViewModel *pendingPermalinkInjectionPlaceholder;

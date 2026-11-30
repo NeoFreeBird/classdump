@@ -79,6 +79,8 @@
 @property (nonatomic) _Bool shouldShowDeferredSubscriptions;
 @property (nonatomic) _Bool shouldShowDeferredSuperFollowsTweets;
 @property (nonatomic) _Bool shouldShowDeferredHighlights;
+@property (nonatomic) _Bool persistProfileArticles;
+@property (nonatomic) _Bool shouldShowDeferredArticles;
 @property (nonatomic) _Bool shouldShowDeferredExpandedBio;
 @property (nonatomic) _Bool shouldShowDeferredJobList;
 @property (nonatomic) _Bool shouldShowDeferredProfileAboutPage;
@@ -181,7 +183,7 @@
 - (void)setNeedsModalDisplayHeightUpdateAnimated:(_Bool)animated;
 - (void)showFollowersWithTab:(unsigned long long)tab;
 - (void)showFollowConfirmation;
-- (_Bool)_t1_presentFollowConfirmationTray;
+- (void)_t1_presentFollowConfirmationTray;
 - (id)_t1_flatMainEntriesForProvider:(id)provider;
 - (unsigned long long)_t1_outerTabIndexForEntry:(id)entry;
 - (void)_t1_selectMainEntry:(id)entry;
@@ -189,6 +191,8 @@
 - (void)showTweetsWithRepliesTab;
 - (void)showSubscriptionsTab;
 - (void)showHighlightsTab;
+- (void)showArticlesTab;
+- (id)_t1_landingEntryForProvider:(id)provider;
 - (void)showExpandedBioModal;
 - (void)showProfileAboutPage;
 - (void)showAffiliatesList;
@@ -233,7 +237,6 @@
 - (void)profileHeaderViewControllerDidTapClose:(id)close;
 - (void)profileHeaderViewControllerDidTapSearch:(id)search;
 - (void)_updateCountAtIndex:(long long)index;
-- (id)_confirmFollowMenuSheet;
 - (_Bool)tui_showsActionButton;
 - (long long)dashContentItemType;
 - (void)presentComposer;

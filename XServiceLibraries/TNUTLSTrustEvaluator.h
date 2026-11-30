@@ -24,6 +24,7 @@
 
 /* class methods */
 + (id)defaultEvaluator;
++ (void)addPinnedDefaultEvaluatorToGlobalConfiguration;
 
 /* instance methods */
 - (id)init;

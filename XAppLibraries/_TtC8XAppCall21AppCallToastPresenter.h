@@ -3,9 +3,12 @@
 #define _TtC8XAppCall21AppCallToastPresenter_h
 @import Foundation;
 
-@class _TtCs12_SwiftObject;
+@class _$s10CallModels0A12ImageLoadingMp, _TtCs12_SwiftObject;
 
-@interface XAppCall.AppCallToastPresenter : Swift._SwiftObject // (Swift)
+@interface XAppCall.AppCallToastPresenter : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    protocol descriptor for CallModels.CallImageLoading imageLoader;
+}
 
 @end
 

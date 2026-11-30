@@ -14,6 +14,7 @@
 /* instance methods */
 - (void)viewDidLoad;
 - (void)viewDidAppear:(_Bool)appear;
+- (void)didTapCancel;
 - (void)didTapCreate;
 
 @end

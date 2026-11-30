@@ -3,7 +3,7 @@
 #define FIRCLSEncodedRolloutsState_h
 @import Foundation;
 
-@class HasMalware, NSArray, NSObject;
+@class NSArray, NSObject;
 
 @interface FIRCLSEncodedRolloutsState : NSObject // (Swift)
 

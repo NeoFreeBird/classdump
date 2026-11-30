@@ -3,11 +3,11 @@
 #define _TtC14DMConversation56ConversationNavigationBarConnectionStatusTitleViewPlugin_h
 @import Foundation;
 
-@class DMConversation.ConversationNavigationBarTitleViewPluginContext, DMModels.WebSocketConnectionStateStreaming, DMModels.WebSocketReconnecting, DMUI.AvatarViewModelBuilder, _$s10ChatModels26ConversationMetadataStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
+@class DMConversation.ConversationNavigationBarTitleViewPluginContext, DMModels.WebSocketConnectionStateStreaming, DMModels.WebSocketReconnecting ?, DMUI.AvatarViewModelBuilder, _$s10ChatModels26ConversationMetadataStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
 
 @interface DMConversation.ConversationNavigationBarConnectionStatusTitleViewPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    DMModels.WebSocketReconnecting webSocketReconnector;
+    DMModels.WebSocketReconnecting ? webSocketReconnector;
     DMUI.AvatarViewModelBuilder avatarViewModelBuilder;
     DMConversation.ConversationNavigationBarTitleViewPluginContext context;
     nominal type descriptor for ChatModels.ConversationMetadataStream conversationMetadataStream;

@@ -3,11 +3,12 @@
 #define _TtC6CallUI23CallParticipantTileView_h
 @import Foundation;
 
-@class CallModels.CallAvatarViewProviding ?, CallModels.CallUserID ?, CallModels.FeedID ?, CallUI.CallAvatarView, CallUI.CallParticipantTileView.BadgePosition, CallUI.CallParticipantTileView.Content ?, CallUI.CallParticipantTileView.Size, CallUI.CallParticipantTileView.Surface, CallUI.CallRaisedHandBadgeView, CallUI.CallTileBorderView, CallUI.CallVideoFraming, Swift.Bool, UIView, _$s13XDesignSystem11PressEffectCMn ?, _$sSSSg, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$syycSg, __C.UIEdgeInsets;
+@class CallModels.CallAvatarViewProviding ?, CallModels.CallUserID ?, CallModels.FeedID ?, CallUI.CallAvatarView, CallUI.CallParticipantTileView.BadgePosition, CallUI.CallParticipantTileView.Content ?, CallUI.CallParticipantTileView.Size, CallUI.CallParticipantTileView.Surface, CallUI.CallRaisedHandBadgeView, CallUI.CallTileBorderView, CallUI.CallVideoFraming, Swift.Bool, UIView, _$s13XDesignSystem11PressEffectCMn ?, _$s7Combine14AnyCancellableCMn ?, _$sSSSg, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$syycSg, __C.UIEdgeInsets;
 
 @interface CallUI.CallParticipantTileView : UIView { // (Swift)
     /* instance variables */
     CallUI.CallParticipantTileView.Content ? content;
+    __C.UIView contentView;
     __C.UIView videoContainerView;
     __C.UIImageView flipCameraIndicatorView;
     CallUI.CallAvatarView avatarView;
@@ -28,6 +29,8 @@
     CallModels.CallAvatarViewProviding ? avatarViewProvider;
     Swift.String? avatarAccountID;
     CallModels.CallUserID ? customAvatarUserID;
+    __C.UIView? outgoingContentView;
+    nominal type descriptor for Combine.AnyCancellable ? outgoingContentTimeout;
     (() -> ())? didTapFlipCamera;
     __C.UIEdgeInsets overlayInsets;
     CallUI.CallVideoFraming videoFraming;

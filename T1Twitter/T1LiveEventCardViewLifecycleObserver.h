@@ -21,7 +21,6 @@
 
 @property (weak, nonatomic) id <TAVPlayback> observedPlayer;
 @property (retain, nonatomic) TFSTimer *pendingFinishTimer;
-@property (nonatomic) _Bool continuesLifecycleInFullscreen;
 
 /* instance methods */
 - (id)init;

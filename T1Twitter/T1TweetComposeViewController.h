@@ -29,7 +29,6 @@
 #include "TCRTweetComposerTimerViewDelegate-Protocol.h"
 #include "TFNTooltipDelegate-Protocol.h"
 #include "TFNTwitterCompositionAttachmentsDelegate-Protocol.h"
-#include "TSAComposerBoostUpsellHost-Protocol.h"
 #include "TTDTweetDraftListViewControllerDelegate-Protocol.h"
 #include "TUINativePhotoPickerDelegate-Protocol.h"
 #include "TUITweetAudienceSelectionModelObserver-Protocol.h"
@@ -42,9 +41,9 @@
 #include "_TtP20TwitterCommunitiesUI41UnableToTweetPromptViewControllerDelegate_-Protocol.h"
 #include "_TtP4Grok38GrokImaginePresentationManagerDelegate_-Protocol.h"
 
-@class NSArray, NSLayoutConstraint, NSMutableArray, NSNumber, NSString, TCMCommunityTweetInfoView, TCMCommunityTweetVisibilityPromptInteraction, TCRAudienceTweetInfoView, TCRAutocompleteController, TCRComposeUndoView, TCRComposerAddToThreadView, TCRComposerGlassHeader, TCRComposerGlassHeaderPost, TCRComposerHeaderAccessorySlot, TCRComposerInlineUpsellBannerView, TCRComposerKeyboardLayoutGuideFollower, TCRComposerSchedulePickerPresenter, TCRComposerScheduledBannerView, TCRComposerToolbarView, TCRCompositionState, TCRTweetComposeAutocompleteViewController, TCRTweetComposeTimerView, TCRTweetComposeTooltipper, TFNButton, TFNButtonBarView, TFNCircularCountProgressView, TFNDragDropIndicationView, TFNDualPhaseCircularProgressView, TFNInlineCalloutView, TFNTwitterAccount, TFNTwitterComposition, TFNTwitterStatus, TFNViewController, TSAComposerBoostUpsell, TSAQuickPromoteDraftRestrictions, TTDTweetDraftListViewController, TTMAsset, TUITweetAudienceSelectionModel, UIBarButtonItem, UIButton, UIScrollView, UIView, UIViewController, XDSButton, XNAVConfiguration, _TtC4Grok17GrokFeatureAccess, _TtC4Grok30GrokImaginePresentationManager, _TtC4Grok38GrokImagineLightboxPresentationManager;
+@class NSArray, NSLayoutConstraint, NSMutableArray, NSNumber, NSString, TCMCommunityTweetInfoView, TCMCommunityTweetVisibilityPromptInteraction, TCRAudienceTweetInfoView, TCRAutocompleteController, TCRComposeUndoView, TCRComposerAddToThreadView, TCRComposerGlassHeader, TCRComposerGlassHeaderPost, TCRComposerHeaderAccessorySlot, TCRComposerInlineUpsellBannerView, TCRComposerKeyboardLayoutGuideFollower, TCRComposerSchedulePickerPresenter, TCRComposerScheduledBannerView, TCRComposerToolbarView, TCRCompositionState, TCRTweetComposeAutocompleteViewController, TCRTweetComposeTimerView, TCRTweetComposeTooltipper, TFNButton, TFNButtonBarView, TFNCircularCountProgressView, TFNDragDropIndicationView, TFNDualPhaseCircularProgressView, TFNInlineCalloutView, TFNTwitterAccount, TFNTwitterComposition, TFNTwitterStatus, TFNViewController, TSAQuickPromoteDraftRestrictions, TTDTweetDraftListViewController, TTMAsset, TUITweetAudienceSelectionModel, UIBarButtonItem, UIButton, UIScrollView, UIView, UIViewController, XDSButton, XNAVConfiguration, _TtC4Grok17GrokFeatureAccess, _TtC4Grok30GrokImaginePresentationManager, _TtC4Grok38GrokImagineLightboxPresentationManager;
 
-@interface T1TweetComposeViewController : TFNViewController <XNAVConfigurationProviding, T1AltTextViewControllerDelegate, TCRAutocompleteControllerDelegate, TCMCommunityTweetInfoViewDelegate, TUITweetAudienceSelectionModelObserver, T1CameraCaptureViewControllerDelegate, T1ComposeDropManagerDelegate, T1ComposerAttachmentDelegate, XPhotoEditorPhotoEditorViewControllerDelegate, TCRComposerGlassHeaderDelegate, MASMediaAttachmentSettingsViewControllerDelegate, T1SimpleQuickPromoteFlowPresenterDelegate, TSAComposerBoostUpsellHost, TCRTweetComposeAutocompleteViewControllerDelegate, T1TweetComposeScriberDelegate, TwitterComposer.TweetComposeTableViewControllerDelegate, TCRTweetComposerTimerViewDelegate, XVEVideoEditorHostDelegate, TCRComposeUndoViewDelegate, TCRComposerToolbarViewDelegate, TCRComposerAddToThreadViewDelegate, TUINativePhotoPickerDelegate, TwitterCommunitiesUI.UnableToTweetPromptViewControllerDelegate, TFNTwitterCompositionAttachmentsDelegate, TFNTooltipDelegate, TTDTweetDraftListViewControllerDelegate, Grok.GrokImaginePresentationManagerDelegate, T1AISignatureDetectionScribeSink, T1ComposeMorphDestination> {
+@interface T1TweetComposeViewController : TFNViewController <XNAVConfigurationProviding, T1AltTextViewControllerDelegate, TCRAutocompleteControllerDelegate, TCMCommunityTweetInfoViewDelegate, TUITweetAudienceSelectionModelObserver, T1CameraCaptureViewControllerDelegate, T1ComposeDropManagerDelegate, T1ComposerAttachmentDelegate, XPhotoEditorPhotoEditorViewControllerDelegate, TCRComposerGlassHeaderDelegate, MASMediaAttachmentSettingsViewControllerDelegate, T1SimpleQuickPromoteFlowPresenterDelegate, TCRTweetComposeAutocompleteViewControllerDelegate, T1TweetComposeScriberDelegate, TwitterComposer.TweetComposeTableViewControllerDelegate, TCRTweetComposerTimerViewDelegate, XVEVideoEditorHostDelegate, TCRComposeUndoViewDelegate, TCRComposerToolbarViewDelegate, TCRComposerAddToThreadViewDelegate, TUINativePhotoPickerDelegate, TwitterCommunitiesUI.UnableToTweetPromptViewControllerDelegate, TFNTwitterCompositionAttachmentsDelegate, TFNTooltipDelegate, TTDTweetDraftListViewControllerDelegate, Grok.GrokImaginePresentationManagerDelegate, T1AISignatureDetectionScribeSink, T1ComposeMorphDestination> {
     /* instance variables */
     T1TweetComposeScriber *_scriber;
     NSLayoutConstraint *_tableViewTopAnchorConstraint;
@@ -185,7 +184,6 @@
 @property (retain, nonatomic) NSNumber *composerQuotePostPickerEnabledValue;
 @property (nonatomic) _Bool isVideoDownloadPrivacySettingEnabled;
 @property (retain, nonatomic) TSAQuickPromoteDraftRestrictions *boostRestrictions;
-@property (retain, nonatomic) TSAComposerBoostUpsell *boostUpsell;
 @property (nonatomic) _Bool boostAllowsUnverifiedUsers;
 @property (nonatomic) _Bool isSendingBoostedPost;
 @property (nonatomic) unsigned long long boostedSendStage;
@@ -207,7 +205,6 @@
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
-@property (readonly, nonatomic) UIView *composerBoostUpsellPromoteButton;
 @property (retain, nonatomic) TFNTwitterStatus *repliedToStatus;
 @property (readonly, nonatomic) UIView *morphRootView;
 @property (readonly, nonatomic) UIView *morphAvatarView;
@@ -385,7 +382,6 @@
 - (void)_t1_updateSendButton;
 - (void)_t1_updateDraftsButton;
 - (void)_t1_updateBoostButton;
-- (_Bool)_t1_isBoostButtonActive;
 - (void)_t1_updateCloseButton;
 - (unsigned long long)_t1_sendButtonState;
 - (id)_t1_sendButtonTitleForSendButtonState:(unsigned long long)state;
@@ -417,8 +413,8 @@
 - (void)_t1_didTapDraftsButton:(id)button;
 - (void)_t1_didTapScheduledDraftsButton:(id)button;
 - (void)_t1_presentDraftsListWithInitialTab:(long long)tab;
-- (void)_t1_presentBoostFlowAfterTransitionFromUpsell:(_Bool)upsell;
-- (void)_t1_presentBoostFlowFromUpsell:(_Bool)upsell;
+- (void)_t1_presentBoostFlowAfterTransition;
+- (void)_t1_presentBoostFlow;
 - (void)_t1_didTapBoostButton:(id)button;
 - (void)_t1_didTapFoundMediaButton:(id)button;
 - (void)_t1_didTapCameraButton:(id)button;
@@ -529,7 +525,6 @@
 - (void)_t1_setPinnedPostBarItem:(id)item secondaryItems:(id)items;
 - (id)_t1_overflowMenuRepresentationForSecondaryItem:(id)item;
 - (id)_t1_boostBarItemForFit:(long long)fit;
-- (id)_t1_boostButtonForFit:(long long)fit;
 - (id)_t1_closeBarItemForFit:(long long)fit;
 - (_Bool)_t1_headerFitShowsSecondaryInBar:(long long)bar;
 - (double)_t1_fittingWidthOfView:(id)view;
@@ -566,8 +561,6 @@
 - (id)_t1_promoteScribeParameters;
 - (void)_t1_verifiedCreditOfferDidChange:(id)change;
 - (id)_t1_boostTextRestrictionExplanation;
-- (void)composerBoostUpsellDidAppear;
-- (void)composerBoostUpsellDidDisappear:(long long)disappear;
 - (_Bool)_t1_shouldShowEditTimer;
 - (void)_t1_editTimerViewDidUpdate;
 - (void)_t1_presentCameraFromContext:(unsigned long long)context;
@@ -585,6 +578,7 @@
 - (_Bool)_t1_shouldAutoOpenEditorForAttachment:(id)attachment;
 - (_Bool)_t1_shouldAutoOpenVideoEditorForAttachment:(id)attachment;
 - (_Bool)_t1_shouldAutoOpenPhotoEditorForAttachment:(id)attachment;
+- (void)_t1_openEditorForInitialAttachment;
 - (void)_t1_autoOpenEditorForAttachment:(id)attachment fromViewController:(id)controller;
 - (void)_t1_setAttachments:(id)attachments scribeWithSource:(id)source;
 - (void)addOrReplaceAttachment:(id)attachment scribeWithSource:(id)source;

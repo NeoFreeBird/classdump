@@ -47,6 +47,7 @@
 + (_Bool)isGesturesByDefaultEnabled;
 + (long long)tweetCustomMaxTextLines;
 + (long long)tweetLineBreakFallbackMaxTextLines;
++ (_Bool)isTweetBackendPreviewShowMoreNoWrapEnabled;
 + (long long)quotedTweetCustomMaxTextLines;
 + (long long)promotedTweetCustomMaxTextLines;
 + (_Bool)expandTruncatedPostOnTextBodyEnabled;

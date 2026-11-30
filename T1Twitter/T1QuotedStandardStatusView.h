@@ -39,6 +39,7 @@
 @property (readonly, nonatomic) _Bool usesMediaFirstLayout;
 @property (nonatomic) _Bool rendersBirdwatchPivotInChat;
 @property (copy, nonatomic) NSString *quotingPermalinkURLStringForClipRange;
+@property (nonatomic) _Bool resolvesBodyTextColorsInViewHierarchy;
 @property (nonatomic) _Bool loading;
 @property (readonly, nonatomic) TFNComposableViewSet *viewSet;
 @property (readonly) unsigned long long hash;

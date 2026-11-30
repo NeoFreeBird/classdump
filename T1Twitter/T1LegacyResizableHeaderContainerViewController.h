@@ -119,6 +119,7 @@
 - (id)private_contentScrollViewFromController:(id)controller;
 - (id)private_contentScrollViewAtIndex:(long long)index;
 - (void)_t1_setOffsetY:(double)y forContentScrollView:(id)view animated:(_Bool)animated;
+- (void)_t1_closeGapBelowHeaderInScrollView:(id)view;
 - (double)_t1_topLayoutGuideAdjustment;
 - (double)_t1_minimumOffsetYForHeaderHeight:(double)height inScrollView:(id)view;
 - (double)_t1_maximumOffsetYForContentInScrollView:(id)view;

@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatConversation.ConversationFooterPlugin ?, ChatConversation.ConversationFooterPluginPoint, ChatConversation.ConversationHeaderPluginPoint, ChatConversation.ConversationNavigationBarBuilder, ChatConversation.ConversationNavigationBarWorkerPluginPoint ?, ChatConversation.ConversationTargetMessageStream, ChatConversation.ConversationView ?, ChatConversation.ConversationViewVisibilityStream, ChatConversation.ConversationWorkerPluginPoint, ChatConversation.MessageListBuilder, ChatConversation.MessageListViewControllable _$s_So16UIViewControllerCXcSg, ChatConversationDetails.ConversationDetailsBuilder, ChatConversationServices.TargetMessage ?, ChatCreateConversation.CreateConversationBuilder, ChatInboxServices.InboxActionTriggerStream, ChatUI.ChatNavigationStackFactory, ChatUI.UITraitCollectionStream, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg;
+@class ChatConversation.ConversationFooterPlugin ?, ChatConversation.ConversationFooterPluginPoint, ChatConversation.ConversationHeaderPluginPoint, ChatConversation.ConversationNavigationBarBuilder, ChatConversation.ConversationNavigationBarDeclarationStream, ChatConversation.ConversationNavigationBarWorkerPluginPoint ?, ChatConversation.ConversationTargetMessageStream, ChatConversation.ConversationView ?, ChatConversation.ConversationViewVisibilityStream, ChatConversation.ConversationWorkerPluginPoint, ChatConversation.MessageListBuilder, ChatConversation.MessageListViewControllable _$s_So16UIViewControllerCXcSg, ChatConversationDetails.ConversationDetailsBuilder, ChatConversationServices.TargetMessage ?, ChatCreateConversation.CreateConversationBuilder, ChatInboxServices.InboxActionTriggerStream, ChatUI.ChatNavigationStackFactory, ChatUI.UITraitCollectionStream, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg;
 
 @interface ChatConversation.ConversationViewController : UIViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -20,6 +20,7 @@
     ChatCreateConversation.CreateConversationBuilder createConversationBuilder;
     ChatInboxServices.InboxActionTriggerStream inboxActionTriggerStream;
     ChatConversation.MessageListBuilder messageListBuilder;
+    ChatConversation.ConversationNavigationBarDeclarationStream navigationBarDeclarationStream;
     ChatUI.ChatNavigationStackFactory navigationStackFactory;
     ChatConversationServices.TargetMessage ? targetMessage;
     ChatConversation.ConversationTargetMessageStream targetMessageStream;

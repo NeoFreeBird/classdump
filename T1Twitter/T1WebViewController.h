@@ -122,8 +122,10 @@
 - (void)didMoveToParentViewController:(id)controller;
 - (void)tfn_previewingStateDidChange;
 - (void)_setupSubviews;
+- (void)_t1_attachProgressView;
 - (void)_setupAntiSpamHitTestView;
 - (void)_setupTitleView;
+- (_Bool)shouldWebviewExtendUnderTopSafeArea;
 - (void)_t1_applyInsets;
 - (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;
 - (void)_updateNavbarItems:(_Bool)items;

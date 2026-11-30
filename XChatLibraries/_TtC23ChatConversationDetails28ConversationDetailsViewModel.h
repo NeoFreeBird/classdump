@@ -3,7 +3,7 @@
 #define _TtC23ChatConversationDetails28ConversationDetailsViewModel_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationDetailsActionSending, ChatConversationDetails.ConversationDetailsContactsStream, ChatConversationDetails.ConversationDetailsHeaderActionPluginPoint, ChatConversationDetails.ConversationDetailsNavigation, ChatConversationDetails.ConversationDetailsViewModelListener ?, ChatConversationDetails.ConversationInfoStream, ChatConversationDetails.ConversationParticipantActionPluginPoint, ChatKotlin.ObjectGraphProvider, ChatModels.CallStatusStream, ChatModels.ChatToastActionTriggerStream, ChatModelsCore.ConversationID, ChatModelsCore.UserID, Swift.Bool, _$s7Combine9PublishedVMn ChatConversationDetails.ConversationDetailsInfo ?, _$s7Combine9PublishedVMn ChatModelsCore.CallStatus, _$s7Combine9PublishedVMn ChatModelsCore.ChatConversationInfoDisabledReason ?, _$s7Combine9PublishedVMn ChatModelsCore.ChatConversationMetadata ?, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sSbSg, _$s7Combine9PublishedVMn _$sSi, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _$ss5Int32VMn, _TtCs12_SwiftObject;
+@class ChatConversationDetails.ConversationDetailsActionSending, ChatConversationDetails.ConversationDetailsContactsStream, ChatConversationDetails.ConversationDetailsHeaderActionPluginPoint, ChatConversationDetails.ConversationDetailsNavigation, ChatConversationDetails.ConversationDetailsViewModelListener ?, ChatConversationDetails.ConversationInfoStream, ChatConversationDetails.ConversationParticipantActionPluginPoint, ChatModels.CallStatusStream, ChatModels.ChatToastActionTriggerStream, ChatModelsCore.ConversationID, ChatModelsCore.UserID, Swift.Bool, _$s7Combine9PublishedVMn ChatConversationDetails.ConversationDetailsInfo ?, _$s7Combine9PublishedVMn ChatModelsCore.CallStatus, _$s7Combine9PublishedVMn ChatModelsCore.ChatConversationInfoDisabledReason ?, _$s7Combine9PublishedVMn ChatModelsCore.ChatConversationMetadata ?, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sSbSg, _$s7Combine9PublishedVMn _$sSi, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _$ss5Int32VMn, _TtCs12_SwiftObject;
 
 @interface ChatConversationDetails.ConversationDetailsViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,8 +15,6 @@
     ChatConversationDetails.ConversationDetailsHeaderActionPluginPoint headerActionPluginPoint;
     ChatConversationDetails.ConversationDetailsActionSending actionSender;
     Swift.Bool isAttachmentTabsEnabled;
-    Swift.Bool isNativeRewrite;
-    ChatKotlin.ObjectGraphProvider objectGraphProvider;
     ChatModelsCore.UserID owner;
     weak __C.UIViewController? presenter;
     ChatConversationDetails.ConversationInfoStream conversationInfoStream;
@@ -34,13 +32,10 @@
     nominal type descriptor for Combine.Published Swift.Bool? _isSafetyNumberVerified;
     nominal type descriptor for Combine.Published Swift.Int _pendingMembersCount;
     nominal type descriptor for Combine.Published Swift.String _title;
-    nominal type descriptor for Combine.Published Swift.Bool _showEditView;
-    nominal type descriptor for Combine.Published Swift.Bool _showEditGroupName;
     nominal type descriptor for Combine.Published Swift.Bool _showFeatureDisabledAlert;
     nominal type descriptor for Combine.Published Swift.Bool _showAdminOnlyEditGroupAlert;
     nominal type descriptor for Combine.Published Swift.Bool _showAddMembersDisabledReason;
     nominal type descriptor for Combine.Published ChatModelsCore.ChatConversationInfoDisabledReason ? _addMembersDisabledReason;
-    nominal type descriptor for Combine.Published Swift.Bool _showParticipantList;
 }
 
 @end

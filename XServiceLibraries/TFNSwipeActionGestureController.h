@@ -6,7 +6,7 @@
 #include "TFNTableView.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class CAShapeLayer, NSIndexPath, NSObject, NSString, UIImpactFeedbackGenerator, UIPanGestureRecognizer, UIView;
+@class CALayer, CAShapeLayer, NSIndexPath, NSObject, NSString, UIImpactFeedbackGenerator, UIPanGestureRecognizer, UIView;
 @protocol TFNSwipeActionDelegate;
 
 @interface TFNSwipeActionGestureController : NSObject <UIGestureRecognizerDelegate>
@@ -29,6 +29,11 @@
 @property (nonatomic) struct CGPoint { double x0; double x1; } restingContentCenter;
 @property (retain, nonatomic) CAShapeLayer *topCornerMask;
 @property (retain, nonatomic) CAShapeLayer *bottomCornerMask;
+@property (nonatomic) _Bool keepsSwipeRightActionInsideBackground;
+@property (nonatomic) _Bool keepsSwipeLeftActionInsideBackground;
+@property (weak, nonatomic) UIView *maskedInnerContentView;
+@property (retain, nonatomic) CALayer *innerContentOverflowMask;
+@property (retain, nonatomic) CALayer *innerContentBackgroundMask;
 @property (weak, nonatomic) NSIndexPath *currentIndexPath;
 @property (nonatomic) _Bool isActivelySwiping;
 @property (readonly, nonatomic) _Bool isTrackingSwipeRight;
@@ -52,6 +57,11 @@
 - (_Bool)gestureRecognizer:(id)recognizer shouldReceiveTouch:(id)touch;
 - (void)didSwipe:(id)swipe;
 - (void)resetSwipeWithActionPerformed:(_Bool)performed;
+- (double)swipeRightActionCenterXForContentTransform:(double)transform;
+- (double)swipeLeftActionCenterXForContentTransform:(double)transform;
+- (void)installInnerContentMask;
+- (void)updateInnerContentMaskWithCornerRadius:(double)radius overflowOpacity:(float)opacity animationDuration:(double)duration;
+- (void)removeInnerContentMask;
 - (void)initializeSwipeNotificationObserver;
 - (void)removeCornerRadiusObserver;
 - (void)notifySwipeUpdate:(float)update reset:(_Bool)reset;

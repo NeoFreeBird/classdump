@@ -12,6 +12,8 @@
 + (void)setIsActive:(_Bool)active;
 + (_Bool)isPlaybackPollingReduced;
 + (void)setIsPlaybackPollingReduced:(_Bool)reduced;
++ (_Bool)isCaptionSelectionReadOnce;
++ (void)setIsCaptionSelectionReadOnce:(_Bool)once;
 + (id)tav_delayedReadsQueue;
 + (void)submitWriteBlock:(id /* block */)block;
 + (void)submitReadBlock:(id /* block */)block;

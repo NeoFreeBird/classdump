@@ -18,13 +18,13 @@
     _Bool _previousShouldShowHighlightsTimeline;
     _Bool _previousShouldShowArticlesTimeline;
     _Bool _previousShouldShowLiveTimeline;
+    _Bool _mediaTabPhotosDefaultEnabled;
 }
 
 @property (retain, nonatomic) T1ProfileContentMainEntry *allPostsEntry;
 @property (retain, nonatomic) T1ProfileContentMainEntry *repostsEntry;
 @property (retain, nonatomic) T1ProfileContentMainEntry *photoEntry;
 @property (retain, nonatomic) T1ProfileContentMainEntry *liveEntry;
-@property (retain, nonatomic) T1ProfileContentMainEntry *articlesEntry;
 @property (copy, nonatomic) id /* block */ loadTopCompletionHandler;
 @property (copy, nonatomic) id /* block */ userTimelineDataReadyBlock;
 @property (nonatomic) _Bool timelinesSortedByPopular;
@@ -33,6 +33,7 @@
 @property (readonly, nonatomic) T1ProfileContentMainEntry *videoEntry;
 @property (readonly, nonatomic) T1ProfileContentMainEntry *superFollowEntry;
 @property (readonly, nonatomic) T1ProfileContentMainEntry *highlightsEntry;
+@property (readonly, nonatomic) T1ProfileContentMainEntry *articlesEntry;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;

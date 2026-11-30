@@ -6,7 +6,7 @@
 #include "TAVPlaybackObserver-Protocol.h"
 #include "TAVPlayerViewZoomDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.ExternalPlaybackOverlayView, T1TwitterSwift.ImmersiveInitialSeek ?, T1TwitterSwift.ImmersiveVideoPageView.Input, T1TwitterSwift.ImmersiveVideoResolutionScriber ?, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo13TAVPlayerViewCSg, _$sSo9TAVPlayerCSg, _$sySbcSg, _$sySo11TAVPlayback_p_So0A5StateCtcSg;
+@class Swift.Bool, T1TwitterSwift.ExternalPlaybackOverlayView, T1TwitterSwift.ImmersiveInitialSeek ?, T1TwitterSwift.ImmersiveVideoPageView.Input, T1TwitterSwift.ImmersiveVideoResolutionScriber ?, T1TwitterSwift.ImmersiveVideoScaling ?, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo13TAVPlayerViewCSg, _$sSo9TAVPlayerCSg, _$sySbcSg, _$sySo11TAVPlayback_p_So0A5StateCtcSg;
 
 @interface T1TwitterSwift.ImmersiveVideoPageView : UIView <TAVPlayerViewZoomDelegate, TAVPlaybackObserver> { // (Swift)
     /* instance variables */
@@ -21,6 +21,7 @@
     T1TwitterSwift.ImmersiveVideoResolutionScriber ? resolutionScriber;
     T1TwitterSwift.ExternalPlaybackOverlayView externalPlaybackOverlayView;
     nominal type descriptor for CoreGraphics.CGFloat bottomBarInset;
+    T1TwitterSwift.ImmersiveVideoScaling ? videoScaling;
 }
 
 /* instance methods */

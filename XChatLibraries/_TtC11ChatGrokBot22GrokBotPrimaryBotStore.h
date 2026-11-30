@@ -3,15 +3,19 @@
 #define _TtC11ChatGrokBot22GrokBotPrimaryBotStore_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotPrimaryBotStore.Hold ?, ChatUtilities.ChatAccountUserDefaulting, GrokBotRelay.GrokBotRepository ?, Swift.Bool, _$s7Combine18PassthroughSubjectCMn _$sySS _$ss5NeverOMn, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotPrimaryBotState, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sySa -> GrokBotRelay.SandAgentSummary, _$sSDySiScTyyt _$ss5NeverOMn, _$sScTyyt _$ss5NeverOMn ?, _$sShySSG, _$sSi, _TtCs12_SwiftObject;
+@class ChatGrokBot.GrokBotPrimaryBotState, ChatGrokBot.GrokBotPrimaryBotStore.Hold ?, ChatUtilities.ChatAccountUserDefaulting, ChatUtilities.UnfairLock, GrokBotRelay.GrokBotRepository ?, Swift.Bool, _$s7Combine18PassthroughSubjectCMn _$sySS _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn ChatGrokBot.GrokBotPrimaryBotState _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySa -> GrokBotRelay.SandAgentSummary _$sG _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySb _$ss5NeverOMn, _$sSDySiScTyyt _$ss5NeverOMn, _$sSa -> GrokBotRelay.SandAgentSummary, _$sScTyyt _$ss5NeverOMn ?, _$sShySSG, _$sSi, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotPrimaryBotStore : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Combine.Published  empty-list Swift.Array -> GrokBotRelay.SandAgentSummary _candidates;
-    nominal type descriptor for Combine.Published Swift.Bool _hasFailedWrite;
-    nominal type descriptor for Combine.Published ChatGrokBot.GrokBotPrimaryBotState _state;
+    nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Array -> GrokBotRelay.SandAgentSummary _$sG nominal type descriptor for Swift.Never candidatesSubject;
     ChatUtilities.ChatAccountUserDefaulting chatAccountDefaults;
+    nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never hasFailedWriteSubject;
+    ChatUtilities.UnfairLock lock;
     nominal type descriptor for Combine.PassthroughSubject  empty-list Swift.String nominal type descriptor for Swift.Never promotionSubject;
+    nominal type descriptor for Combine.CurrentValueSubject ChatGrokBot.GrokBotPrimaryBotState nominal type descriptor for Swift.Never stateSubject;
+    Swift.Array -> GrokBotRelay.SandAgentSummary currentCandidates;
+    ChatGrokBot.GrokBotPrimaryBotState currentState;
+    Swift.Bool failedWrite;
     Swift.Int generation;
     ChatGrokBot.GrokBotPrimaryBotStore.Hold ? held;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? invalidationTask;

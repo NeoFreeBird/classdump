@@ -15,6 +15,7 @@
 @property (copy, nonatomic) NSString *betaToken;
 @property (nonatomic) _Bool errorsEnabled;
 @property (nonatomic) _Bool customExceptionsEnabled;
+@property (nonatomic) _Bool machExceptionDefaultBehavior;
 @property (nonatomic) unsigned int maxCustomExceptions;
 @property (nonatomic) unsigned int maxErrorLogSize;
 @property (nonatomic) unsigned int maxLogSize;

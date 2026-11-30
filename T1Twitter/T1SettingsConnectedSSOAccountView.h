@@ -4,10 +4,10 @@
 @import Foundation;
 
 #include "T1SettingsConnectedSSOAccountItem.h"
-#include "T1SettingsConnectedSSOAccountViewDelegate-Protocol.h"
 #include "_TtP24TwitterOnboardingFeature30TwitterOnboardingFlowAssistant_-Protocol.h"
 
 @class NSArray, UIView;
+@protocol T1SettingsConnectedSSOAccountViewDelegate;
 
 @interface T1SettingsConnectedSSOAccountView : UIView
 

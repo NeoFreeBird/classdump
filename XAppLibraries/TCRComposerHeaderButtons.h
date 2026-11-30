@@ -8,6 +8,7 @@
 @interface TCRComposerHeaderButtons : NSObject // (Swift)
 
 /* class methods */
++ (id)promoteColorWhenRestricted:(_Bool)restricted;
 + (id)makeUnplatteredCloseButtonWithAccessibilityLabel:(id)label;
 + (id)makeCancelButtonWithTitle:(id)title;
 + (id)makeTitleMenuButtonWithTitle:(id)title showsMenu:(_Bool)menu;

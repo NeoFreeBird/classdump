@@ -6,7 +6,7 @@
 #include "UISearchControllerDelegate-Protocol.h"
 #include "UISearchResultsUpdating-Protocol.h"
 
-@class ChatConversation.MessageForwardSheetCompletionStream, ChatConversation.MessageForwardSheetEligibilityStream, ChatConversation.MessageForwardSheetSearchBarStyle, ChatConversation.MessageForwardSheetWorkerPluginPoint, ChatConversationList.ConversationListBuilder, ChatConversationServices.ConversationBuildable, ChatInboxServices.InboxSelectedConversationStream, ChatModels.ChatSourceMessage, ChatModelsCore.AttachmentID ?, ChatModelsCore.ConversationID, ChatSearch.SearchQueryStream, UIView, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, _$sSo18UISearchControllerCSg, _$sSo6UIViewCSgSg;
+@class ChatConversation.MessageForwardSheetCompletionStream, ChatConversation.MessageForwardSheetEligibilityStream, ChatConversation.MessageForwardSheetInviteActionStream, ChatConversation.MessageForwardSheetSearchBarStyle, ChatConversation.MessageForwardSheetWorkerPluginPoint, ChatConversationList.ConversationListBuilder, ChatConversationServices.ConversationBuildable, ChatInboxServices.InboxSelectedConversationStream, ChatModels.ChatSourceMessage, ChatModelsCore.AttachmentID ?, ChatModelsCore.ConversationID, ChatSearch.SearchQueryStream, UIView, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, _$sSo18UISearchControllerCSg, _$sSo6UIViewCSgSg;
 
 @interface ChatConversation.MessageForwardSheetListViewController : UIViewController <UISearchControllerDelegate, UISearchResultsUpdating> { // (Swift)
     /* instance variables */
@@ -17,6 +17,7 @@
     ChatModelsCore.AttachmentID ? forwardedAttachmentId;
     ChatModels.ChatSourceMessage forwardedMessage;
     ChatInboxServices.InboxSelectedConversationStream inboxSelectedConversationStream;
+    ChatConversation.MessageForwardSheetInviteActionStream inviteActionStream;
     ChatConversation.MessageForwardSheetSearchBarStyle searchBarStyle;
     ChatSearch.SearchQueryStream searchQueryStream;
     ChatModelsCore.ConversationID sourceConversationID;

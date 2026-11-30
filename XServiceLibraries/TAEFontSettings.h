@@ -28,6 +28,7 @@
 + (void)_initializeWithWindow:(id)window;
 + (_Bool)_updateStaticStateForWindow:(id)window;
 + (void)_fontSizeSettingsDidChange;
++ (double)_nonScalingFontSize;
 + (void)_boldTextStatusDidChange;
 + (void)_prepareChangeObserversForWindow:(id)window;
 

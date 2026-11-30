@@ -5,12 +5,13 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class CallEngine.Call, CallModels.CallCaptureConsentRequest ?, CallModels.CallImageLoading, CallScreen.CallActionTrayAvailabilityStream, CallScreen.CallActionTrayBuilder, CallScreen.CallDebugVisibilityStream, CallScreen.CallImmersionStream, CallScreen.CallParticipantTrayBuilder, CallScreen.CallPictureInPictureCornerStream, CallScreen.CallScreenShareFullScreenStream, CallScreen.CallScreenTopBarButtonPluginPoint, CallScreen.CallScreenView, Swift.Bool, UIViewController, _$s13XDesignSystem19AlertViewControllerCMn ?, _$sSa -> CallScreen.CallScreenTopBarButtonPlugin, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo22UITapGestureRecognizerC;
+@class CallEngine.Call, CallModels.CallCaptureConsentRequest ?, CallModels.CallImageLoading, CallScreen.CallActionTrayAvailabilityStream, CallScreen.CallActionTrayBuilder, CallScreen.CallChatBuilder, CallScreen.CallDebugVisibilityStream, CallScreen.CallImmersionStream, CallScreen.CallParticipantTrayBuilder, CallScreen.CallPictureInPictureCornerStream, CallScreen.CallScreenShareFullScreenStream, CallScreen.CallScreenTopBarButtonPluginPoint, CallScreen.CallScreenView, Swift.Bool, UIViewController, _$s13XDesignSystem19AlertViewControllerCMn ?, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$sSa -> CallScreen.CallScreenTopBarButtonPlugin, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo22UITapGestureRecognizerC;
 
 @interface CallScreen.CallScreenContentViewController : UIViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     CallEngine.Call call;
     CallScreen.CallActionTrayBuilder callActionTrayBuilder;
+    CallScreen.CallChatBuilder callChatBuilder;
     CallScreen.CallParticipantTrayBuilder callParticipantTrayBuilder;
     CallScreen.CallPictureInPictureCornerStream callPictureInPictureCornerStream;
     CallScreen.CallImmersionStream callImmersionStream;
@@ -27,6 +28,8 @@
     CallModels.CallCaptureConsentRequest ? captureConsentRequest;
     CallModels.CallCaptureConsentRequest ? captureConsentAlertRequest;
     nominal type descriptor for XDesignSystem.AlertViewController ? captureConsentAlert;
+    nominal type descriptor for XDesignSystem.TrayManagerViewController ? chatTray;
+    nominal type descriptor for XDesignSystem.TrayManagerViewController ? actionTray;
 }
 
 @property (nonatomic, readonly) _Bool prefersStatusBarHidden;

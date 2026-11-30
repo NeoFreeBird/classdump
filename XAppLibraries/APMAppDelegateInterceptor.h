@@ -20,7 +20,6 @@
 
 /* instance methods */
 - (_Bool)application:(id)application openURL:(id)url options:(id)options;
-- (_Bool)application:(id)application openURL:(id)url sourceApplication:(id)application annotation:(id)annotation;
 - (void)application:(id)application handleEventsForBackgroundURLSession:(id)urlsession completionHandler:(id /* block */)handler;
 - (_Bool)application:(id)application continueUserActivity:(id)activity restorationHandler:(id /* block */)handler;
 

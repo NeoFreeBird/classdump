@@ -14,6 +14,7 @@
 /* instance methods */
 - (id)initWithFeatureSwitches:(id)switches;
 - (void)crossfadeFromShimmerInTableView:(id)view;
+- (void)crossfadeFromReplacedRowsInTableView:(id)view;
 - (id)init;
 
 @end

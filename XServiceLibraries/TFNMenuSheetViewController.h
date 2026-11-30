@@ -52,8 +52,6 @@
 @property (nonatomic) _Bool allowCenteredPresentationWithoutSource;
 
 /* class methods */
-+ (id)infoSheetWithTitle:(id)title message:(id)message dismissAction:(id /* block */)action;
-+ (id)infoSheetWithTitle:(id)title messageItem:(id)item dismissAction:(id /* block */)action;
 + (id)subtitleWithMessage:(id)message;
 + (id)subtitleWithFormat:(id)format insertions:(id)insertions;
 + (id)trayRenderer;

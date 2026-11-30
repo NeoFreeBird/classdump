@@ -11,23 +11,20 @@
 
 @property (retain, nonatomic) NSMutableDictionary *optionsDictionary;
 @property (readonly, nonatomic) NSDictionary *analyticsOptionsDictionary;
+@property (nonatomic) _Bool usingOptionsFromDefaultPlist;
+@property (readonly, nonatomic) _Bool isMeasurementEnabled;
 @property (readonly, nonatomic) _Bool isAnalyticsCollectionExplicitlySet;
 @property (readonly, nonatomic) _Bool isAnalyticsCollectionEnabled;
 @property (readonly, nonatomic) _Bool isAnalyticsCollectionDeactivated;
 @property (readonly, copy, nonatomic) NSString *libraryVersionID;
-@property (nonatomic) _Bool usingOptionsFromDefaultPlist;
-@property (readonly, nonatomic) _Bool isMeasurementEnabled;
 @property (nonatomic) _Bool editingLocked;
 @property (copy, nonatomic) NSString *APIKey;
 @property (copy, nonatomic) NSString *bundleID;
 @property (copy, nonatomic) NSString *clientID;
-@property (copy, nonatomic) NSString *trackingID;
 @property (copy, nonatomic) NSString *GCMSenderID;
 @property (copy, nonatomic) NSString *projectID;
-@property (copy, nonatomic) NSString *androidClientID;
 @property (copy, nonatomic) NSString *googleAppID;
 @property (copy, nonatomic) NSString *databaseURL;
-@property (copy, nonatomic) NSString *deepLinkURLScheme;
 @property (copy, nonatomic) NSString *storageBucket;
 @property (copy, nonatomic) NSString *appGroupID;
 

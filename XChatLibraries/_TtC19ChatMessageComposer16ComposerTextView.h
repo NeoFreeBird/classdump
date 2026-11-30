@@ -24,6 +24,8 @@
     Swift.Bool isApplyingViewModelText;
     Swift.Bool isEditing;
     nominal type descriptor for CoreGraphics.CGFloat lastLayoutHeight;
+    nominal type descriptor for CoreGraphics.CGFloat ? scrollingMaximumHeight;
+    nominal type descriptor for CoreGraphics.CGFloat scrollingWidth;
     nominal type descriptor for CoreGraphics.CGFloat ? layoutTextHeight;
     Swift.Array -> ChatMessageComposer.ComposerTextView.FittingSizeKey key_ __C.CGSize sizet fittingSizes;
     Swift.Int refusesFocusDepth;

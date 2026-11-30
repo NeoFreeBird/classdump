@@ -14,6 +14,9 @@
     ChatModelsCore.ConversationID conversationID;
 }
 
+/* instance methods */
+- (void)didTapJoinGroupCall;
+
 @end
 
 #endif /* _TtC16ChatConversation57ConversationNavigationBarJoinGroupCallBarButtonItemPlugin_h */

@@ -3,7 +3,7 @@
 #define _TtC4Grok17GatewayConnection_h
 @import Foundation;
 
-@class Builtin.DefaultActorStorage, Grok.Gateway.ServerEvent _$sYbScMYccSg ->, Grok.GatewayClientToolCallHandling ?, Grok.GatewayCredentials, Grok.GatewayPendingCreateRegistry, Grok.GatewayWebSocket, _$sSDySS Grok.GatewayConnection.Entry, _$sScTyyt _$ss5NeverOMn ?, _$sySS_SS Grok.Gateway.ResponsePersistStatus _$stYbScMYccSg, _TtCs12_SwiftObject;
+@class Builtin.DefaultActorStorage, Grok.Gateway.ServerEvent _$sYbScMYccSg ->, Grok.GatewayClientToolCallHandling ?, Grok.GatewayCredentials, Grok.GatewayPendingCreateRegistry, Grok.GatewayWebSocket, Swift.Bool, _$sSDySS Grok.GatewayConnection.Entry, _$sScTyyt _$ss5NeverOMn ?, _$sySS_SS Grok.Gateway.ResponsePersistStatus _$stYbScMYccSg, _TtCs12_SwiftObject;
 
 @interface Grok.GatewayConnection : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     Grok.GatewayPendingCreateRegistry pendingCreateRegistry;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? serverEventsReadTask;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? idleCloseTask;
+    Swift.Bool isParkedForBackground;
 }
 
 @end

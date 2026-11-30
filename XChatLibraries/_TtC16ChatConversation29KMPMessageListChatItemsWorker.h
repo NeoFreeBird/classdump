@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation29KMPMessageListChatItemsWorker_h
 @import Foundation;
 
-@class ChatConversationServices.TargetMessage ?, ChatModels.ConversationChatItemsStream, ChatModels.ConversationQuickReplyStream, _$s11XFoundation11AsyncWorkerCN, _$sSo014Subsystem_ios_B22Arm64_mainChatItemRepo_p;
+@class ChatConversationServices.TargetMessage ?, ChatModels.ConversationChatItemsStream, ChatModels.ConversationQuickReplyStream, ChatModelsCore.SequenceNumber ?, _$s11XFoundation11AsyncWorkerCN, _$sSo014Subsystem_ios_B22Arm64_mainChatItemRepo_p;
 
 @interface ChatConversation.KMPMessageListChatItemsWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     ChatModels.ConversationChatItemsStream conversationChatItemsStream;
     ChatModels.ConversationQuickReplyStream conversationQuickReplyStream;
     ChatConversationServices.TargetMessage ? initialTargetMessage;
+    ChatModelsCore.SequenceNumber ? readBoundarySequenceNumber;
 }
 
 @end

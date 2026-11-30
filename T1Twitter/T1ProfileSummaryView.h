@@ -17,6 +17,8 @@
     UITapGestureRecognizer *_badgesTapGestureRecognizer;
     _Bool _supportsCompactLayout;
     TFNButton *_getVerifiedButton;
+    _Bool _isUnderReviewButtonVisible;
+    _Bool _isProfileHeaderRenderingDebugEnabled;
 }
 
 @property (nonatomic) _Bool shouldUseCompactLayout;
@@ -37,6 +39,7 @@
 @property (weak, nonatomic) id <T1ProfileSummaryViewDelegate> delegate;
 @property (readonly, nonatomic) double avatarImageTopOffset;
 @property (readonly, nonatomic) double preferredHeight;
+@property (readonly, nonatomic) _Bool getVerifiedButtonVisible;
 @property (nonatomic) double collapsedTrailingClearance;
 @property (nonatomic) double collapsedLeadingClearance;
 @property (nonatomic) double collapsedTitleCenterOffset;
@@ -69,6 +72,7 @@
 - (id)miniProfileTransitionSubtitleLabel;
 - (id)miniProfileTransitionFollowsYouView;
 - (id)miniProfileTransitionAccountLabelView;
+- (void)updateVerificationButtonsVisibility;
 - (void)updateFontSize;
 - (id)_t1_buildPositionedElementsForPosition:(unsigned long long)position;
 - (long long)_t1_fullNameLineBreakModeForPosition:(unsigned long long)position;
@@ -112,6 +116,7 @@
 - (void)_t1_updateDesignatorBadgeForPosition:(unsigned long long)position;
 - (_Bool)shouldShowGetVerifiedButton;
 - (_Bool)shouldShowUnderReviewButton;
+- (_Bool)isGetVerifiedButtonVisible;
 
 @end
 

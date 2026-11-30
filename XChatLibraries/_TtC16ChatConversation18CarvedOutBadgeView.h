@@ -3,11 +3,12 @@
 #define _TtC16ChatConversation18CarvedOutBadgeView_h
 @import Foundation;
 
-@class UIView, _$sSSSg;
+@class UIView, _$sSSSg, __C.CGSize;
 
 @interface ChatConversation.CarvedOutBadgeView : UIView { // (Swift)
     /* instance variables */
     Swift.String? text;
+    __C.CGSize measuredTextSize;
 }
 
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } intrinsicContentSize;

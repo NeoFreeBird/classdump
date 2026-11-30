@@ -3,13 +3,14 @@
 #define _TtC11ChatGrokBot24GrokBotHostSettingsStore_h
 @import Foundation;
 
-@class ChatUtilities.ChatAccountUserDefaulting, GrokBotRelay.GrokBotRepository ?, Swift.Bool, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSaySSG, _$sSa -> ChatGrokBot.GrokBotHostSettingsStore.PendingPinChange, _$sSaySSG, _$sSaySSGSg, _$sScTyyt _$ss5NeverOMn ?, _$sSi, _TtCs12_SwiftObject;
+@class ChatGrokBot.GrokBotSubjectWriter Swift.Bool, ChatGrokBot.GrokBotSubjectWriter _$sSaySSG, ChatUtilities.ChatAccountUserDefaulting, ChatUtilities.UnfairLock, GrokBotRelay.GrokBotRepository ?, Swift.Bool, _$sSa -> ChatGrokBot.GrokBotHostSettingsStore.PendingPinChange, _$sSaySSG, _$sSaySSGSg, _$sScTyyt _$ss5NeverOMn ?, _$sSi, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotHostSettingsStore : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Combine.Published Swift.Bool _hasLoadedPinnedAgentIDs;
-    nominal type descriptor for Combine.Published [Swift.String] _pinnedAgentIds;
     ChatUtilities.ChatAccountUserDefaulting defaults;
+    ChatGrokBot.GrokBotSubjectWriter Swift.Bool hasLoadedPinnedAgentIDsWriter;
+    ChatUtilities.UnfairLock lock;
+    ChatGrokBot.GrokBotSubjectWriter [Swift.String] pinnedAgentIDsWriter;
     [Swift.String] cachedPinnedAgentIDs;
     Swift.Array -> ChatGrokBot.GrokBotHostSettingsStore.PendingPinChange heldPinChanges;
     Swift.Bool isRefreshQueued;

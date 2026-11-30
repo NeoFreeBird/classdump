@@ -3,7 +3,7 @@
 #define _TtC7XSports35SportsHubEventBracketViewController_h
 @import Foundation;
 
-@class UIViewController, XSports.SportsHubEventBracketState ?, XSports.SportsHubEventBracketView, XSports.SportsHubEventContext, XSports.SportsHubEventTabStore, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo23UIActivityIndicatorViewC, _$sSo7UILabelC;
+@class UIViewController, XSports.SportsHubEventBracketState ?, XSports.SportsHubEventBracketView, XSports.SportsHubEventContext, XSports.SportsHubEventTabFallback, XSports.SportsHubEventTabStore, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo23UIActivityIndicatorViewC, _$sSo7UILabelC;
 
 @interface XSports.SportsHubEventBracketViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     XSports.SportsHubEventBracketView bracketView;
     __C.UIActivityIndicatorView activityIndicator;
     __C.UILabel messageLabel;
+    XSports.SportsHubEventTabFallback fallback;
     XSports.SportsHubEventBracketState ? renderedState;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
 }

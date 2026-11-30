@@ -3,9 +3,8 @@
 #define T1SettingsConnectedSSOAccountItem_h
 @import Foundation;
 
-#include "T1SettingsConnectedSSOAccountViewDelegate-Protocol.h"
-
 @class NSObject, TFNTwitterAccount, UIViewController;
+@protocol T1SettingsConnectedSSOAccountViewDelegate;
 
 @interface T1SettingsConnectedSSOAccountItem : NSObject
 

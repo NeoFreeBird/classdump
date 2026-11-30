@@ -12,7 +12,6 @@
 
 /* instance methods */
 - (void)postNotificationName:(id)name value:(id)value;
-- (void)setAnalyticsCollectionEnabled:(_Bool)enabled;
 - (void)setAnalyticsCollectionEnabled:(_Bool)enabled persistSetting:(_Bool)setting;
 
 @end

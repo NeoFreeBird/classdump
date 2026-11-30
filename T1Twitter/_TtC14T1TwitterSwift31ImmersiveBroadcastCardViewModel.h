@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift31ImmersiveBroadcastCardViewModel_h
 @import Foundation;
 
-@class Swift.Bool, T1TwitterSwift.BroadcastPlaybackCoordinator, T1TwitterSwift.ImmersiveBroadcastPreviewImageBundle ?, T1TwitterSwift.ImmersiveCardType, T1TwitterSwift.ImmersiveCardViewModelDelegate ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersiveSingleItemProtocol ?, T1TwitterSwift.PlaybackWatchTimeAccumulator, T1TwitterSwift.TwitterCoreStatusViewModelAdapter ?, _$s10Foundation3URLVMn ?, _$s10Foundation4DateVMn ?, _$s11XLiveChatUI04LiveB9ViewModelCMn ?, _$s11XLiveChatUI9TXXXFrameVMn ?, _$s14TFSTwitterCore16TwitterBroadcastCMn ?, _$s14TFSTwitterCore22TwitterEntityTimestampCMn ?, _$s14TFSTwitterCore27TwitterEntityMediaVideoInfoCMn ?, _$sSS, _$sSSSg, _$sSdSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo16TAVPlaybackStateCSg, _$sSo17TFNTwitterAccountC, _$sSo22TUCMediaComponentModelCSg, _$sSo23TFSTwitterScribeContextC, _$sSo24TAVPlayerSessionProducerCSg, _$ss5ErrorMp ?, _$syycSg, _TtCs12_SwiftObject, __C.CMTime ?, __C.ImmersiveViewSource;
+@class Swift.Bool, T1TwitterSwift.BroadcastPlaybackCoordinator, T1TwitterSwift.ImmersiveBroadcastCardWatch, T1TwitterSwift.ImmersiveBroadcastCohostInvite ?, T1TwitterSwift.ImmersiveBroadcastCohosts ?, T1TwitterSwift.ImmersiveBroadcastPreviewImageBundle ?, T1TwitterSwift.ImmersiveCardType, T1TwitterSwift.ImmersiveCardViewModelDelegate ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersiveSingleItemProtocol ?, T1TwitterSwift.PlaybackWatchTimeAccumulator, T1TwitterSwift.TwitterCoreStatusViewModelAdapter ?, _$s10Foundation3URLVMn ?, _$s10Foundation4DateVMn ?, _$s11XLiveChatUI04LiveB9ViewModelCMn ?, _$s11XLiveChatUI9TXXXFrameVMn ?, _$s14TFSTwitterCore16TwitterBroadcastCMn ?, _$s14TFSTwitterCore22TwitterEntityTimestampCMn ?, _$s14TFSTwitterCore27TwitterEntityMediaVideoInfoCMn ?, _$sSS, _$sSSSg, _$sSdSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo16TAVPlaybackStateCSg, _$sSo17TFNTwitterAccountC, _$sSo22TUCMediaComponentModelCSg, _$sSo23TFSTwitterScribeContextC, _$sSo24TAVPlayerSessionProducerCSg, _$ss5ErrorMp ?, _$syycSg, _TtCs12_SwiftObject, __C.CMTime ?, __C.ImmersiveViewSource;
 
 @interface T1TwitterSwift.ImmersiveBroadcastCardViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -22,6 +22,9 @@
     Swift.Bool isChatConnectionAllowed;
     T1TwitterSwift.ImmersiveSingleItemProtocol ? broadcastStatusItemViewModel;
     T1TwitterSwift.BroadcastPlaybackCoordinator playbackCoordinator;
+    T1TwitterSwift.ImmersiveBroadcastCohosts ? cohosts;
+    T1TwitterSwift.ImmersiveBroadcastCohostInvite ? cohostInvite;
+    T1TwitterSwift.ImmersiveBroadcastCardWatch cohostsWatch;
     T1TwitterSwift.PlaybackWatchTimeAccumulator watchTimeAccumulator;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable coordinatorCancellables;
     Swift.String? getBroadcastToken;

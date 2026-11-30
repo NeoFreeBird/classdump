@@ -7,6 +7,7 @@
 #include "T1ImmersiveAnimatorDelegate-Protocol.h"
 #include "T1ImmersiveMediaOriginController.h"
 #include "T1ImmersiveMediaOriginSnapshot.h"
+#include "T1ImmersivePinnedBar-Protocol.h"
 #include "T1ImmersiveTransitionAnimating-Protocol.h"
 #include "T1ImmersiveViewControllerDelegate-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
@@ -46,6 +47,7 @@
 @property (nonatomic) double mediaAnimationOriginCornerRadius;
 @property (nonatomic) long long initialMediaIndex;
 @property (readonly, nonatomic) TFNTwitterAccount *account;
+@property (retain, nonatomic) id <T1ImmersivePinnedBar> pinnedBar;
 @property (nonatomic) _Bool defersPresentTransitionSettle;
 @property (readonly, nonatomic) UIView *currentCardPlayerView;
 @property (readonly, nonatomic) _Bool isDockingToBottomSegment;
@@ -92,10 +94,8 @@
 - (void)viewWillDisappear:(_Bool)disappear;
 - (_Bool)_t1_isOnXNavigationStack;
 - (void)viewDidAppear:(_Bool)appear;
-- (void)viewDidLayoutSubviews;
 - (void)_t1_notification_voiceOverStatusDidChange:(id)change;
-- (void)_t1_adoptXNavigationStack;
-- (void)_t1_updateSystemNavigationBar;
+- (void)_t1_adoptSystemNavigationBar;
 - (void)_t1_updateCollapsingNavigationBar;
 - (long long)currentMediaIndexForTransition;
 - (id)currentMediaOriginView;

@@ -13,7 +13,6 @@
 /* class methods */
 + (id)defaultLoggingChannel;
 + (id)sharedInstance;
-+ (void)setSharedInstance:(id)instance;
 
 /* instance methods */
 - (void)handleNonFatalEventWithNotification:(id)notification;

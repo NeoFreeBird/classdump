@@ -24,7 +24,6 @@
     __C.TFNDataViewItem? $__lazy_storage_$_disclaimerTextItem;
     __C.TFNDataViewItem? $__lazy_storage_$_clearAllDataItem;
     nominal type descriptor for Swift.Int64 ? moduleID;
-    Swift.Bool visibleOnCreation;
     Swift.Bool shouldShowPromptToPublishOnSave;
     Swift.Bool hasViewedMapsVisibilityToggleForNewModule;
 }

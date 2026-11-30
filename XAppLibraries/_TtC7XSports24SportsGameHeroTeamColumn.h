@@ -3,7 +3,7 @@
 #define _TtC7XSports24SportsGameHeroTeamColumn_h
 @import Foundation;
 
-@class NSObject, XSports.SportsAnimatedScoreLabel, XSports.SportsImageLoader ?, _$sSSSg, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIFontC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg, __C.CGSize score_AA4nameAA6recordtSg;
+@class NSObject, XSports.SportsAnimatedScoreLabel, XSports.SportsGameHeroTeamColumn.LabelSizes ?, XSports.SportsImageLoader ?, _$sSSSg, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIFontC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsGameHeroTeamColumn : NSObject { // (Swift)
     /* instance variables */
@@ -18,7 +18,7 @@
     XSports.SportsAnimatedScoreLabel scoreLabel;
     __C.UIFont scoreFont;
     Swift.String? lastScore;
-    __C.CGSize score_AA4nameAA6recordtSg labelSizes;
+    XSports.SportsGameHeroTeamColumn.LabelSizes ? labelSizes;
     XSports.SportsImageLoader ? $__lazy_storage_$_logoLoader;
 }
 

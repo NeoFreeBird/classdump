@@ -30,8 +30,6 @@
 + (void)resetApps;
 + (void)addAppToAppDictionary:(id)dictionary;
 + (void)sendNotificationsToSDKs:(id)sdks;
-+ (id)errorForMissingOptions;
-+ (id)errorForInvalidAppID;
 + (_Bool)isDefaultAppConfigured;
 + (void)registerLibrary:(id)library withVersion:(id)version;
 + (void)registerInternalLibrary:(Class)library withName:(id)name;

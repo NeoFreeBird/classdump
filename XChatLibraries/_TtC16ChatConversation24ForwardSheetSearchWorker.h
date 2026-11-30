@@ -3,12 +3,13 @@
 #define _TtC16ChatConversation24ForwardSheetSearchWorker_h
 @import Foundation;
 
-@class ChatConversation.MessageForwardSheetEligibilityStream, ChatConversationList.ConversationListStateStream, ChatModelsCore.ConversationID, ChatSearch.SearchQueryStream, ChatSyncState.ChatInboxProviding, ChatUtilities.ChatTypeaheadScriber, ChatUtilities.ShareSuggestionProvider, _$s11XFoundation11AsyncWorkerCN;
+@class ChatConversation.MessageForwardSheetEligibilityStream, ChatConversationList.ConversationListStateStream, ChatModelsCore.ConversationID, ChatModelsCore.UserID, ChatSearch.SearchQueryStream, ChatSyncState.ChatInboxProviding, ChatUtilities.ChatTypeaheadScriber, ChatUtilities.ShareSuggestionProvider, _$s11XFoundation11AsyncWorkerCN;
 
 @interface ChatConversation.ForwardSheetSearchWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
     ChatConversation.MessageForwardSheetEligibilityStream eligibilityStream;
     ChatConversationList.ConversationListStateStream listStateStream;
+    ChatModelsCore.UserID owner;
     ChatSearch.SearchQueryStream searchQueryStream;
     ChatModelsCore.ConversationID sourceConversationID;
     ChatUtilities.ShareSuggestionProvider suggestionProvider;

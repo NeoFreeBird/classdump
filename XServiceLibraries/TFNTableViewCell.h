@@ -23,9 +23,12 @@
     UIImageView *_accessoryImageView;
     _Bool _highlighted;
     TFNSwipeActionGestureController *_swipeActionController;
+    UIView *_swipeRevealView;
     UIView *_topCornerClipper;
     UIView *_bottomCornerClipper;
     UIView *_backgroundView;
+    _Bool _swipeRevealBackgroundVisible;
+    _Bool _hidesVerticalSafeArea;
 }
 
 @property (nonatomic) long long borderType;
@@ -89,6 +92,7 @@
 - (id)editingAccessoryView;
 - (void)setEditingAccessoryView:(id)view;
 - (void)prepareForReuse;
+- (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })safeAreaInsets;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })systemLayoutSizeFittingSize:(struct CGSize { double x0; double x1; })size withHorizontalFittingPriority:(float)priority verticalFittingPriority:(float)priority;
 - (_Bool)isHighlighted;

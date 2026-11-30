@@ -9,8 +9,8 @@
 
 /* required instance methods */
 - (void)dispose;
-- (void)expandWindowCurrentMin:(id)min target:(id)target completionHandler:(id /* block */)handler;
-- (void)expandWindowCurrentMin:(id)min target:(id)target completionHandler:(id /* block */)handler;
+- (void)expandWindowCurrentMin:(id)min completionHandler:(id /* block */)handler;
+- (void)expandWindowCurrentMin:(id)min completionHandler:(id /* block */)handler;
 - (void)getLatestSequenceNumberWithCompletionHandler:(id /* block */)handler;
 - (void)getLatestSequenceNumberWithCompletionHandler:(id /* block */)handler;
 - (void)getMessageItemsBySequenceNumbersSeqNums:(id)nums completionHandler:(id /* block */)handler;

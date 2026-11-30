@@ -5,12 +5,13 @@
 
 #include "UIPointerInteractionDelegate-Protocol.h"
 
-@class UIView, XDesignSystem.Button, XNavigation.TabBarAccessoryAction, _$sSSSg, _$sSo28UILongPressGestureRecognizerC, _$sySo28UILongPressGestureRecognizerCcSg, _$syycSg;
+@class Swift.Bool, UIView, XDesignSystem.Button, XNavigation.TabBarAccessoryAction, _$sSSSg, _$sSo28UILongPressGestureRecognizerC, _$sySo28UILongPressGestureRecognizerCcSg, _$syycSg;
 
 @interface XNavigation.TabBarAccessoryButtonView : UIView <UIPointerInteractionDelegate> { // (Swift)
     /* instance variables */
     ((__C.UILongPressGestureRecognizer) -> ())? onLongPress;
     (() -> ())? onTouchDown;
+    Swift.Bool takesNearMisses;
     XDesignSystem.Button button;
     __C.UILongPressGestureRecognizer longPressRecognizer;
     XNavigation.TabBarAccessoryAction action;

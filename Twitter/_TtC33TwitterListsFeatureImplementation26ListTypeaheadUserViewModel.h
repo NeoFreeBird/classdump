@@ -5,9 +5,9 @@
 
 #include "T1TwitterSocialContext-Protocol.h"
 #include "T1UserViewModel-Protocol.h"
+#include "TFSTwitterCanonicalUser-Protocol.h"
 
 @class NSDictionary, NSObject, NSString, TFSPCFLabel, TFSTwitterEntityMedia, TFSTwitterGrokTranslation, TFSTwitterRelationship, TFSTwitterUserReference, TFSURTRichText, TUITwitterUserContext, _$s12TwitterLists26ListTypeaheadCanonicalUserCMn, _$s14TFSTwitterCore20TwitterTypeaheadUserCMn, _TtC14TFSTwitterCore25TFSTwitterPromotedContent;
-@protocol TFSTwitterCanonicalUser;
 
 @interface TwitterListsFeatureImplementation.ListTypeaheadUserViewModel : NSObject <T1UserViewModel> { // (Swift)
     /* instance variables */

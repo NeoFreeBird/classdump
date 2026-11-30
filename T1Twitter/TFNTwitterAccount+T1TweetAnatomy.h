@@ -3,7 +3,7 @@
 #define TFNTwitterAccount_T1TweetAnatomy_h
 @import Foundation;
 
-@interface TFNTwitterAccount (T1TweetAnatomy) <TwitterNotifications.NotificationScribing, TwitterNotifications.NotificationInitiateMRPushLoggedInStatusUpdating, Grok.GrokAuthenticable, TFSAccountProtocol, TASVoiceAccountPerspective, TwitterAudiospaces.TASAccountPerspective, XPhotoEditorAccountPerspective, Grok.GrokAccountPerspective, Jobs.JobsAccountPerspective>
+@interface TFNTwitterAccount (T1TweetAnatomy) <Grok.GrokAuthenticable, TFSAccountProtocol, TASVoiceAccountPerspective, TwitterAudiospaces.TASAccountPerspective, XPhotoEditorAccountPerspective, Grok.GrokAccountPerspective, Jobs.JobsAccountPerspective>
 
 /* class methods */
 + (id)accountType;
@@ -21,8 +21,6 @@
 - (id)homeTimelineVariantCoordinator;
 - (id)notificationSettingsManager;
 - (id)addressBookService;
-- (void)scribeForCurrentAccountWithPage:(id)page section:(id)section component:(id)component element:(id)element action:(id)action;
-- (void)updateNotificationInitiateMRPushLoggedInStatusWith:(id /* block */)with;
 - (id)authenticateRequestWithSourceRequest:(id)request parameters:(id)parameters;
 - (_Bool)isAutomicVideoDockEnabled;
 - (_Bool)isSubscriptionsVerifiedToPremiumEnabled;
@@ -41,9 +39,7 @@
 - (_Bool)isBetaBugButtonEnabled;
 - (id)cardRegistry;
 - (long long)notificationsPermissionReengagementBannerRespawnInterval;
-- (_Bool)isNotificationsPermissionReengagementBannerEnabled;
 - (_Bool)isNotificationsGraphQLChromePageEnabled;
-- (_Bool)isNotificationsLastSeenCursorGraphQLEnabled;
 - (_Bool)isNotificationsBadgeCountGraphQLEnabled;
 - (_Bool)isLegacyVoiceRoomCardViewInNTabEnabled;
 - (_Bool)isNtabRedesignHideVerifiedTabEnabled;
@@ -51,15 +47,11 @@
 - (_Bool)isNtabRedesignPriorityInboxEnabled;
 - (long long)ntabRedesignMinimumFollowersToShowPriorityTab;
 - (_Bool)isNtabRedesignEqualTabsEnabled;
-- (_Bool)isNotificationsAuthorizationBgTaskEnabled;
-- (_Bool)isNotificationsClientInitiatedMRForLoggedInStateEnabled;
 - (_Bool)isNotificationsBlueVerifiedEnabled;
 - (_Bool)isNotificationsForceURTEmptyStatesEnabled;
 - (long long)verifiedNotificationTabIndex;
 - (_Bool)isNotificationsBlueIntroductoryOfferVisible;
 - (_Bool)isNotificationsBlueIntroductoryOfferPrefixVisible;
-- (double)notificationsEarliestBeginIntervalForClientInitiatedMRPush;
-- (long long)notificationsBackgroundTaskMaximumRunsPerBackgroundSession;
 - (double)baselineUrtNtabThrottleRate;
 - (double)pushReceiptUrtNtabThrottleRate;
 - (double)appDidBecomeActiveUrtNtabThrottleRate;
@@ -67,7 +59,6 @@
 - (_Bool)isNtabSuperFollowersTabEnabled;
 - (_Bool)isVerifiedNotificationsTabHidden;
 - (_Bool)isNtabTabStripSafeAreaEnabled;
-- (void)initiateMagicRecsPushForLoggedInStateWithCompletion:(id /* block */)completion;
 - (double)autoplayStartPlayerViewVisibleYFraction;
 - (_Bool)isVideoDynamicAdEnabled;
 - (_Bool)isPrecachingAllowedByLegacyAutoplaySystem;
@@ -80,6 +71,7 @@
 - (_Bool)shouldShowViewerCountOutsideVideoInBroadcastCards;
 - (_Bool)isVODInlineAudioToggleEnabled;
 - (_Bool)isPhotoPermalinkShareEnabled;
+- (_Bool)isPhotoPermalinkShareFromCarouselEnabled;
 - (_Bool)VODInlineHidePlayButton;
 - (_Bool)isPostPlaybackEnabled;
 - (double)viewThresholdContent;
@@ -123,7 +115,6 @@
 - (id)homeTopicFilteredTimeline;
 - (id)creatorSubscriptionsTimeline;
 - (long long)jumpToTopNavigationMinBackgroundMinutes;
-- (_Bool)clearCacheAutoloadBottomAfterManualJTTEnabled;
 - (long long)clearCacheAfterManualJTTMinEntries;
 - (long long)homeTimelineAdsMinimumSpacingPostHydration;
 - (_Bool)isTimelineAvatarDiscoveryExperimentEnabled;
@@ -203,8 +194,6 @@
 - (double)ncaafbGameBackgroundPollIntervalSeconds;
 - (double)ncaafbGameFeedAutoRefreshIntervalSeconds;
 - (_Bool)isSportsPostContextEnabledPeeking;
-- (_Bool)isSportsHubEventsEnabledPeeking;
-- (_Bool)isSportsHubEventsPreviewEnabledPeeking;
 - (_Bool)isSMS2faEnabled;
 - (_Bool)isTOTPGeneratorEnabled;
 - (_Bool)is2faStandaloneSecurityKeyEnabled;
@@ -260,6 +249,8 @@
 - (_Bool)isTabItemPixelAlignmentEnabled;
 - (_Bool)isHomeScribeImpressionParametersForVisibleIndexPathsEnabled;
 - (_Bool)isHomeLivePipelineFixEnabled;
+- (_Bool)isNextRowCellKeptBuiltEnabled;
+- (long long)nextRowCellBuildMaximumScrollSpeed;
 - (_Bool)isStatusViewLayoutStateGeneratorCachedViewAdapterSetEnabled;
 - (_Bool)isQuotedStatusViewReusesPrecomputedLayoutStateEnabled;
 - (_Bool)isDeferFleetlineLoadingUntilHomeTimelineIsLoadedEnabled;
@@ -267,14 +258,20 @@
 - (_Bool)isRecurringTaskServiceBadgesUpdateTriggerOnRegistrationEnabled;
 - (_Bool)isRecurringTaskServiceHashflagTriggerOnRegistrationEnabled;
 - (_Bool)isUserMuteCacheUpdateOnForegroundEnabled;
+- (_Bool)isTextGlyphWarmUpEnabled;
 - (_Bool)isImmersiveBackdropLowResolutionEnabled;
 - (_Bool)isComplatPrewarmSkipForPremiumUsersEnabled;
 - (_Bool)isFrameRateMonitorIdleWhenNotScrollingEnabled;
 - (_Bool)isTAVPlaybackPollingReducedEnabled;
+- (_Bool)isTAVCaptionSelectionReadOnceEnabled;
+- (_Bool)isImmersivePlaybackReportUpdatesOnChangeEnabled;
 - (_Bool)isContactsSyncBackgroundSkipWhenUnchangedEnabled;
 - (_Bool)isTimelineCellWorkReductionEnabled;
 - (void)evaluateTimelineCellWorkReductionEnabledOncePerProcess;
 - (_Bool)isInlineVideoLazyChromeEnabled;
+- (_Bool)isImmersivePlaybackProgressOnlyPassEnabled;
+- (_Bool)isImmersiveRepliesControlsUpdateOnlyWhenOpenEnabled;
+- (_Bool)isPostViewSkipsUnchangedLayoutEnabled;
 - (_Bool)isAppWidePreventSleepEnabled;
 - (double)appWidePreventSleepIdleSeconds;
 - (long long)memoryReliefTerminationToastMinimumPressure;
@@ -312,7 +309,6 @@
 - (_Bool)isU2FSecurityKeyAuthManagementEnabled;
 - (_Bool)isSensitiveTweetWarningsConsumeEnabled;
 - (_Bool)isSensitiveTweetWarningsComposeEnabled;
-- (_Bool)isSettingsSearchBarEnabled;
 - (_Bool)isSettingsHideLocationInUKEnabled;
 - (_Bool)isPreciseLocationSettingHidden;
 - (_Bool)isSettingsForYouRecommendationEnabled;
@@ -320,13 +316,11 @@
 - (_Bool)isSensitiveContentWebSettingsRowEnabled;
 - (_Bool)isDontMentionMeEnabled;
 - (_Bool)isGlobalMentionSettingsEnabled;
-- (_Bool)isAppealMisinfoEnabled;
 - (_Bool)isAppealSensitiveContentEnabled;
 - (_Bool)isMisinfoLabelRedesignEnabled;
 - (_Bool)isMisinfoLabelRedesignPofmaEnabled;
 - (_Bool)isCustomProfileTombstoneEnabled;
 - (_Bool)isTweetDeamplificationTransparencyCursorEnabled;
-- (_Bool)isNativeZazuReportDMsEnabled;
 - (_Bool)isNativeZazuReportListsEnabled;
 - (_Bool)isNativeZazuReportProfilesEnabled;
 - (_Bool)isNativeZazuReportSpacesEnabled;
@@ -365,7 +359,6 @@
 - (_Bool)isAdvertiser;
 - (_Bool)isAdsPromoteModeEnabled;
 - (_Bool)isAdsPromoteModeSMBServiceLevelEnabled;
-- (_Bool)isAdsPromoteModeAllowListingEnabled;
 - (_Bool)hasAdvertiserAccountSubscription;
 - (_Bool)hasSMBAccountServiceLevel;
 - (_Bool)canShowPromoteModeForAccount;
@@ -373,13 +366,11 @@
 - (_Bool)_tfn_canShowPromoteModeForSMBAccount;
 - (_Bool)clientNetworkEventsCESEndpointEnabled;
 - (_Bool)clientNetworkEventsCESEndpointEnabledWithoutImpression;
-- (_Bool)isSubscriptionsBlueVerifiedHideCheckmarkEnabled;
 - (_Bool)isSubscriptionsBlueVerifiedHideSubscriptionsEnabled;
 - (_Bool)isSubscriptionsBlueVerifiedEligibilityCheckEnabled;
 - (id)subscriptionsBlueVerifiedEligibilityCheckFlowNameOverride;
 - (_Bool)isSubscriptionsBlueVerifiedEditProfileEnabled;
 - (_Bool)isSubscriptionsBlueVerifiedEditProfileErrorMessageEnabled;
-- (_Bool)isSubscriptionsBlueBusinessSubscriptionsManagementPageUpdatesEnabled;
 - (_Bool)isSubscriptionsBlueVerifiedEditProfileBackendErrorMessageEnabled;
 - (_Bool)isSubscriptionsBlueBusinessGoldCheckmarkUsernameEditConfirmationEnabledKey;
 - (_Bool)isSubscriptionsAdvancedSearchEnabled;
@@ -391,8 +382,6 @@
 - (_Bool)isSubscriptionsCancelFlowFinalEnabled;
 - (_Bool)isSubscriptionsUpsellIsBlueVerifiedReviewStatusProfileEnabled;
 - (_Bool)isSubscriptionsOffersPromotionalEnabled;
-- (_Bool)isSubscriptionsUpsellsCreatorSupportPostConversationEnabled;
-- (_Bool)isSubscriptionsUpsellsReplyBoostEnabled;
 - (_Bool)isSubscriptionsUpsellsReplyBoostPopupEnabled;
 - (double)subscriptionsUpsellsReplyBoostShowForSeconds;
 - (double)subscriptionsUpsellsReplyBoostReappearAfterSeconds;

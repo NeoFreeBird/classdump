@@ -8,6 +8,7 @@
 @interface XArticlesGraphQL.DraftJsContentStateFragment.EntityMap.Value.Data : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? caption;
+    Swift.String? entityKey;
     Swift.String? markdown;
     Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.EntityMap.Value.Data.MediaItems ? mediaItems;
     Swift.String? tweetId;

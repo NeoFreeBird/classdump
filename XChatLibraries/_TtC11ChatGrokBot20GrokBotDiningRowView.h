@@ -3,11 +3,12 @@
 #define _TtC11ChatGrokBot20GrokBotDiningRowView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotDiningHeaderView, ChatGrokBot.GrokBotDiningTimesView, UIView, _$s10Foundation3URLVMn _$scSg ->, _$sSo7UILabelC;
+@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotDiningHeaderView, ChatGrokBot.GrokBotDiningTimesView, UIView, _$s10Foundation3URLVMn _$scSg ->, _$sSo7UILabelC, _$sySScSg;
 
 @interface ChatGrokBot.GrokBotDiningRowView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for Foundation.URL _$scSg -> onOpenLink;
+    ((Swift.String) -> ())? onSendPrompt;
     ChatGrokBot.GrokBotCardButton actionButton;
     ChatGrokBot.GrokBotDiningHeaderView headerView;
     __C.UILabel noticeLabel;

@@ -5,7 +5,7 @@
 
 #include "APMAlarm.h"
 
-@class NSObject;
+@class GULNetwork, NSObject;
 @protocol APMPrivateSetMembershipClient;
 
 @interface APMPSMContext : NSObject
@@ -16,7 +16,8 @@
 @property (nonatomic) int PSMStartCount;
 @property (nonatomic) int PSMRetryCount;
 @property (retain, nonatomic) APMAlarm *PSMRetryAlarm;
-@property (nonatomic) _Bool isPSMSession;
+@property (nonatomic) double sessionStartTimestamp;
+@property (retain, nonatomic) GULNetwork *network;
 
 /* instance methods */
 

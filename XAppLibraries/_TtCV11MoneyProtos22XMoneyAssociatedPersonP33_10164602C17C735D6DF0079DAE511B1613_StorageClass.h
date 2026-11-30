@@ -20,6 +20,7 @@
     @40@0:8:16@24@32 _xUserID;
     @40@0:8:16@24@32 _zipCode;
     @40@0:8:16@24@32 _title;
+    @40@0:8:16@24@32 _associatedPersonID;
 }
 
 @end

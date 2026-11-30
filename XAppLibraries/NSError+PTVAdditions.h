@@ -16,6 +16,7 @@
 + (void)setTav_treatResourceUnavailableAsNetworkError:(_Bool)error;
 + (_Bool)tav_isRetryableErrorClass:(id)_class;
 + (id)tav_classifyErrorLogAsError:(id)error;
++ (id)tav_errorWithErrorLogEvent:(id)event;
 + (id)_tav_errorClassForFoundationError:(id)error bestGenericClass:(id)_class errorLog:(id)log;
 + (id)ptv_localizedDescriptionOfUploadGuestBroadcastingStatsErrorCode:(long long)code apiEndpoint:(id)endpoint;
 + (id)UploadGuestBroadcastingStatsErrorWithCode:(long long)code apiEndpoint:(id)endpoint;

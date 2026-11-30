@@ -9,6 +9,7 @@
     /* instance variables */
     URTModels.URTEntryIDVisibilityProvider entryIDVisibilityProvider;
     Swift.Bool keepsEntryBelowAd;
+    Swift.Bool skipsFullClear;
 }
 
 @end

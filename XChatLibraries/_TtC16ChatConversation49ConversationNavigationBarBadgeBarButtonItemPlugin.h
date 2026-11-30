@@ -13,6 +13,9 @@
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }
 
+/* instance methods */
+- (void)didTapBack;
+
 @end
 
 #endif /* _TtC16ChatConversation49ConversationNavigationBarBadgeBarButtonItemPlugin_h */

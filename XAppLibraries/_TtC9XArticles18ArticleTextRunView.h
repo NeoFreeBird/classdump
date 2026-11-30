@@ -3,12 +3,13 @@
 #define _TtC9XArticles18ArticleTextRunView_h
 @import Foundation;
 
-@class UIView, XArticles.ArticleTextRunView.TextCacheEntry ?, XArticles.ArticleTextView, XArticles.ArticleTypography.RunStyles ?, _$sSa -> XArticles.ArticleTextRunElement;
+@class UIView, XArticles.ArticleAppearance ?, XArticles.ArticleTextRunView.TextCacheEntry ?, XArticles.ArticleTextView, XArticles.ArticleTypography.RunStyles ?, _$sSa -> XArticles.ArticleTextRunElement;
 
 @interface XArticles.ArticleTextRunView : UIView { // (Swift)
     /* instance variables */
     XArticles.ArticleTextView textView;
     Swift.Array -> XArticles.ArticleTextRunElement elements;
+    XArticles.ArticleAppearance ? appearance;
     XArticles.ArticleTextRunView.TextCacheEntry ? textCacheEntry;
     XArticles.ArticleTypography.RunStyles ? renderedStyles;
 }

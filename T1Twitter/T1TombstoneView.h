@@ -13,8 +13,11 @@
 @interface T1TombstoneView : UIView <TFNLayoutMetricsEnvironment, TFNAttributedTextViewDelegate> { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *paragraphSpacing;
+    NSNumber"16@0:8 *showsTrailingLinkAsIcon;
     NSNumber"16@0:8 *button;
+    NSNumber"16@0:8 *linkButton;
     NSNumber"16@0:8 *textView;
+    NSNumber"16@0:8 *message;
     NSNumber"16@0:8 *buttonRichText;
 }
 
@@ -36,6 +39,7 @@
 - (void)updateWith:(id)with buttonRichText:(id)text;
 - (void)layoutSubviews;
 - (void)buttonTapped;
+- (void)linkButtonTapped;
 - (id)quotedTweetTombstoneAccessibilityCustomAction;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 

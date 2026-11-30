@@ -32,8 +32,6 @@
 - (_Bool)removeContentsOfDirectoryAtPath:(id)path;
 - (_Bool)moveItemAtPath:(id)path toDirectory:(id)directory;
 - (_Bool)didCrashOnPreviousExecution;
-- (_Bool)metricKitDiagnosticFileExists;
-- (void)createEmptyMetricKitFile:(id)file;
 - (void)enumerateFilesInDirectory:(id)directory usingBlock:(id /* block */)block;
 - (id)fileSizeAtPath:(id)path;
 - (id)contentsOfDirectory:(id)directory;

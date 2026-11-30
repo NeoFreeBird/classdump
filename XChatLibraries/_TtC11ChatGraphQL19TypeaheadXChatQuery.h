@@ -19,6 +19,7 @@
     Swift.Bool includeUserPublicKeys;
     Swift.Bool includeUsernameChange;
     Swift.Bool includeJuiceboxTokens;
+    Swift.Bool includeFollowRelationship;
     Swift.Bool includeCanPay;
     Swift.Bool includeDmMuting;
     Swift.Bool includeGrokTranslatedBio;

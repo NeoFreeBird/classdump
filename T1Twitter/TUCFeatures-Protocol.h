@@ -68,6 +68,7 @@
 @property (nonatomic, readonly) _Bool isSwipeBackInWebViewEnabled;
 @property (nonatomic, readonly) NSArray *xLinkDomainsBlacklist;
 @property (nonatomic, readonly) NSArray *xLinkUniversalLinkHandoffDomains;
+@property (nonatomic, readonly) _Bool isXLinksUnifiedURLRoutingEnabled;
 @property (nonatomic, readonly) NSArray *xLinkPreloadDomainsBlacklist;
 @property (nonatomic, readonly) NSArray *xLinksJavascriptToAdjustStickyElementsExcludeSites;
 @property (nonatomic, readonly) _Bool isXLinksFullSheetForStickyElementsExcludeSitesEnabled;

@@ -1,0 +1,16 @@
+//
+#ifndef _TtCCVCCCCC11ChatGraphQL31TypeaheadXChatOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser25FollowRelationshipResults6Result4User24RelationshipPerspectives_h
+#define _TtCCVCCCCC11ChatGraphQL31TypeaheadXChatOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser25FollowRelationshipResults6Result4User24RelationshipPerspectives_h
+@import Foundation;
+
+@class _$sSbSg, _TtCs12_SwiftObject;
+
+@interface ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User.RelationshipPerspectives : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    Swift.Bool? followedBy;
+    Swift.Bool? following;
+}
+
+@end
+
+#endif /* _TtCCVCCCCC11ChatGraphQL31TypeaheadXChatOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser25FollowRelationshipResults6Result4User24RelationshipPerspectives_h */

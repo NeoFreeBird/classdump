@@ -24,7 +24,6 @@
 @property (nonatomic, weak) id <TCRComposerGlassHeaderDelegate> delegate;
 @property (nonatomic, readonly) _Bool showsPromoteInBar;
 @property (nonatomic, readonly) UIView *draftsAnchorView;
-@property (nonatomic, readonly) UIView *promoteAnchorView;
 @property (nonatomic, readonly) UIBarButtonItem *postBarButtonItem;
 
 /* instance methods */

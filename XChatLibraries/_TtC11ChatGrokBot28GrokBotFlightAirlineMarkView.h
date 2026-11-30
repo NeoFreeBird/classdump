@@ -3,13 +3,12 @@
 #define _TtC11ChatGrokBot28GrokBotFlightAirlineMarkView_h
 @import Foundation;
 
-@class ChatUI.ChatRemoteImageView, UIView, _$sSo11UIImageViewC, _$sSo7UILabelC;
+@class ChatUI.ChatRemoteImageView, UIView, _$sSo7UILabelC;
 
 @interface ChatGrokBot.GrokBotFlightAirlineMarkView : UIView { // (Swift)
     /* instance variables */
     __C.UILabel codeLabel;
-    ChatUI.ChatRemoteImageView faviconView;
-    __C.UIImageView logoView;
+    ChatUI.ChatRemoteImageView logoView;
 }
 
 /* instance methods */

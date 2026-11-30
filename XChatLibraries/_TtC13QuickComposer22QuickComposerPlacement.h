@@ -18,6 +18,7 @@
     weak __C.UIView? slot;
     Swift.Bool isBarInSlot;
     Swift.Bool isAttached;
+    nominal type descriptor for CoreGraphics.CGFloat trailingInset;
     Swift.Bool isMovingBar;
     __C.NSLayoutConstraint? heightConstraint;
     __C.NSLayoutConstraint? keyboardPin;

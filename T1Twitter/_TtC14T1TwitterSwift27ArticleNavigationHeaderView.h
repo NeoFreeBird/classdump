@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.ArticleNavigationHeaderCoverSizing, T1TwitterSwift.ArticleNavigationHeaderViewDelegate ?, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSaySo18NSLayoutConstraintCGSg, _$sSo11UIImageViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$sSo8UIButtonC, _$sSo8UIButtonCSg, __C.CGSize;
+@class Swift.Bool, T1TwitterSwift.ArticleNavigationHeaderCoverSizing, T1TwitterSwift.ArticleNavigationHeaderSystemBarBackdrop, T1TwitterSwift.ArticleNavigationHeaderViewDelegate ?, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSaySo18NSLayoutConstraintCGSg, _$sSo11UIImageViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$sSo8UIButtonC, _$sSo8UIButtonCSg, __C.CGSize;
 
 @interface T1TwitterSwift.ArticleNavigationHeaderView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     __C.UILabel titleLabel;
     __C.UIButton backButton;
     T1TwitterSwift.ArticleNavigationHeaderCoverSizing coverSizing;
+    T1TwitterSwift.ArticleNavigationHeaderSystemBarBackdrop systemBarBackdrop;
     __C.UIButton? $__lazy_storage_$_grokSummaryButton;
     Swift.Bool showsGrokSummaryButton;
     Swift.Bool usesSystemNavigationBar;

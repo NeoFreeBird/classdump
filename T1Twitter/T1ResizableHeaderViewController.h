@@ -19,11 +19,14 @@
     _Bool _hasInstalledNavigationBarButtonItems;
     long long _installedLeftBarButtonOptions;
     long long _installedRightBarButtonOptions;
+    id /* block */ _headerHeightAnimationStepBlock;
+    id /* block */ _headerHeightAnimationCompletionBlock;
 }
 
 @property (readonly, nonatomic) id <TFSTwitterLegacyScribeLogMethods> scribe;
 @property (retain, nonatomic) UIView *subheaderContainerView;
 @property (retain, nonatomic) CADisplayLink *subheaderAnimationDisplayLink;
+@property (retain, nonatomic) CADisplayLink *headerHeightAnimationDisplayLink;
 @property (retain, nonatomic) TFSTimer *subheaderLayoutTimer;
 @property (copy, nonatomic) id /* block */ headerViewConstructor;
 @property (retain, nonatomic) TFNLayoutMetrics *cachedLayoutMetrics;
@@ -70,6 +73,9 @@
 - (void)expand:(id)expand animated:(_Bool)animated;
 - (void)expand:(id)expand animated:(_Bool)animated completion:(id /* block */)completion;
 - (void)expand:(id)expand animated:(_Bool)animated animations:(id /* block */)animations completion:(id /* block */)completion;
+- (void)_t1_animateCurrentHeaderHeightToHeight:(double)height alongsideBlock:(id /* block */)block completion:(id /* block */)completion;
+- (void)_t1_headerHeightAnimationDisplayLinkFired:(id)fired;
+- (void)_t1_endHeaderHeightAnimation:(_Bool)animation;
 - (_Bool)currentOrientationPrefersHeaderCollapse;
 - (double)collapsedHeightForTraitCollection:(id)collection;
 - (double)expandedHeightForTraitCollection:(id)collection;

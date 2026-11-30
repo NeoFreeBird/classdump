@@ -11,17 +11,16 @@
     /* instance variables */
     T1TwitterSwift.TombstoneView ? tombstoneView;
     __C.ConversationConnectorView topConnector;
-    __C.ConversationConnectorView bottomConnector;
 }
 
 @property (nonatomic) _Bool showTopConnector;
-@property (nonatomic) _Bool showBottomConnector;
+@property (nonatomic) _Bool isFollowedByThreadRow;
 @property (nonatomic, copy) id /* block */ buttonTapHandler;
 
 /* class methods */
 + (id)reuseIdentifier;
 + (id)cellFor:(id)_for reuseIdentifier:(id)identifier indexPath:(id)path initialization:(id /* block */)initialization interactionHandler:(id)handler;
-+ (id)cellLayoutWith:(id)with buttonRichText:(id)text layoutMetrics:(id)metrics previousLayout:(id)layout;
++ (id)cellLayoutWith:(id)with buttonRichText:(id)text isFollowedByThreadRow:(_Bool)row layoutMetrics:(id)metrics previousLayout:(id)layout;
 
 /* instance methods */
 - (void)layoutSubviews;

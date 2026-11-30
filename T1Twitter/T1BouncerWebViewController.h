@@ -50,6 +50,7 @@
 - (_Bool)shouldHideSecuredIcon;
 - (_Bool)hasCustomNavigationBar;
 - (_Bool)shouldWebviewBeFullSized;
+- (_Bool)shouldWebviewExtendUnderTopSafeArea;
 - (_Bool)shouldStartLoadWithRequest:(id)request navigationType:(long long)type preferences:(id)preferences;
 - (void)didFinishLoadingWithError:(id)error;
 - (_Bool)shouldSwitchToContributorAccount;

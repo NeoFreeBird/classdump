@@ -13,6 +13,9 @@
 @property (readonly, nonatomic) NSString *service;
 @property (readonly, nonatomic) NSCache *inMemoryCache;
 
+/* class methods */
++ (id)unarchivedObjectOfClass:(Class)_class fromData:(id)data error:(id *)error;
+
 /* instance methods */
 - (id)initWithService:(id)service;
 - (id)initWithService:(id)service cache:(id)cache;

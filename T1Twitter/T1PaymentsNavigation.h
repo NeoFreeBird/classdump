@@ -8,6 +8,8 @@
 @interface T1PaymentsNavigation : NSObject { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *account;
+    NSNumber"16@0:8 *choiceLock;
+    NSNumber"16@0:8 *madeChoice;
     NSNumber"16@0:8 *$__lazy_storage_$_userBadger;
 }
 
@@ -15,6 +17,7 @@
 
 /* class methods */
 + (id)navigationForAccount:(id)account;
++ (id)currencyStrokeIconNameForAccountID:(id)id;
 
 /* instance methods */
 - (void)refreshFromPush;

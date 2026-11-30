@@ -15,6 +15,7 @@
 
 /* instance methods */
 - (void)viewDidLoad;
+- (void)viewDidDisappear:(_Bool)disappear;
 
 @end
 

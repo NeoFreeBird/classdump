@@ -47,6 +47,7 @@
 @property (nonatomic, readonly) double bottomBackoffNetworkFailureRetryInterval;
 @property (nonatomic, readonly) _Bool isBottomBackoffReachabilityResetEnabled;
 @property (nonatomic, readonly) _Bool isCompositionInjectionActiveTabOnlyEnabled;
+@property (nonatomic, readonly) _Bool isHomeTimelineUndoEnabled;
 @property (nonatomic, readonly) long long userID;
 @property (nonatomic, readonly) NSString *username;
 @property (nonatomic, readonly) _Bool isTopCursorPrefetchEnabled;

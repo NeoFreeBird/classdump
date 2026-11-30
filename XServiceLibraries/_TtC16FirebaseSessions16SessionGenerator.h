@@ -3,13 +3,11 @@
 #define _TtC16FirebaseSessions16SessionGenerator_h
 @import Foundation;
 
-@class FirebaseSessions.SessionInfo ?, Swift.Bool, _$sSS, _$ss5Int32VMn, _TtCs12_SwiftObject;
+@class FirebaseCoreInternal.UnfairLock FirebaseSessions.SessionGenerator.State, Swift.Bool, _TtCs12_SwiftObject;
 
 @interface FirebaseSessions.SessionGenerator : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    FirebaseSessions.SessionInfo ? thisSession;
-    Swift.String firstSessionId;
-    nominal type descriptor for Swift.Int32 sessionIndex;
+    FirebaseCoreInternal.UnfairLock FirebaseSessions.SessionGenerator.State state;
     Swift.Bool collectEvents;
 }
 

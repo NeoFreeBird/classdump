@@ -18,6 +18,7 @@
 - (id)objectForKey:(id)key;
 - (void)setObject:(id)object forKey:(id)key;
 - (void)removeObjectForKey:(id)key;
+- (id)numericObjectForKey:(id)key;
 - (long long)integerForKey:(id)key;
 - (float)floatForKey:(id)key;
 - (double)doubleForKey:(id)key;

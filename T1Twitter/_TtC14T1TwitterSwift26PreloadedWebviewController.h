@@ -34,6 +34,7 @@
 @property (nonatomic, readonly) _Bool continueOnDisappear;
 @property (nonatomic, readonly) _Bool hasCustomNavigationBar;
 @property (nonatomic, readonly) _Bool webviewFullSized;
+@property (nonatomic, readonly) _Bool webviewExtendsUnderTopSafeArea;
 
 /* instance methods */
 - (void)scrollViewWillBeginDragging:(id)dragging;
@@ -53,6 +54,7 @@
 - (id)updateConfiguration:(id)configuration;
 - (_Bool)shouldContinueOnDisappear;
 - (_Bool)shouldWebviewBeFullSized;
+- (_Bool)shouldWebviewExtendUnderTopSafeArea;
 - (void)webView:(id)view didFinishNavigation:(id)navigation;
 - (_Bool)shouldStartLoadWithRequest:(id)request navigationType:(long long)type preferences:(id)preferences;
 - (void)webView:(id)view decidePolicyForNavigationResponse:(id)response decisionHandler:(id /* block */)handler;

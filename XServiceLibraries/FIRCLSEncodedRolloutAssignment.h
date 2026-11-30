@@ -3,7 +3,7 @@
 #define FIRCLSEncodedRolloutAssignment_h
 @import Foundation;
 
-@class HasMalware, NSObject, NSString;
+@class NSObject, NSString;
 
 @interface FIRCLSEncodedRolloutAssignment : NSObject // (Swift)
 

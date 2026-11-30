@@ -80,7 +80,6 @@
 + (id)creatorVerification;
 + (id)helpCenterReportForms;
 + (id)paymentsHelpCenter;
-+ (id)paymentsECBSV;
 + (id)paymentsLicenses;
 + (id)paymentsFAQ;
 + (id)paymentsStoredValueAccountFees;

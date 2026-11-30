@@ -9,7 +9,7 @@
 #include "TFNDataViewHelperDelegate-Protocol.h"
 #include "TFNReusableViewCache.h"
 
-@class NSArray, NSIndexPath, NSString, UITableView;
+@class NSArray, NSIndexPath, NSMutableArray, NSString, UITableView;
 
 @interface TFNTableView : UITableView <TFNDataViewHelperDelegate, TFNDataView> {
     /* instance variables */
@@ -19,12 +19,14 @@
     _Bool _needsManualHeaderViewsLayout;
     _Bool _shouldManuallyLayoutHeaderViews;
     _Bool _usePlaceholderContentAdjustments;
+    NSMutableArray *_recycledUnusedCells;
 }
 
 @property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } headerViewInsets;
 @property (nonatomic) struct UIOffset { double x0; double x1; } headerViewOffset;
 @property (nonatomic) _Bool disableScrollIfContentFitsEnabled;
 @property (nonatomic) _Bool hasSnappedHeaderViews;
+@property (readonly, nonatomic) _Bool hidesVerticalSafeAreaFromRows;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -44,6 +46,9 @@
 /* instance methods */
 - (id)initWithDataViewController:(id)controller;
 - (void)_updateShouldManuallyLayoutHeaderViews;
+- (void)recycleUnusedCell:(id)cell;
+- (void)removeRecycledUnusedCells;
+- (id)dequeueReusableCellWithIdentifier:(id)identifier;
 - (void)setSeparatorStyle:(long long)style;
 - (void)beginUpdates;
 - (void)endUpdates;

@@ -17,6 +17,7 @@
     @40@0:8:16@24@32 complatPlanNames;
     @40@0:8:16@24@32 contactsSyncing;
     @40@0:8:16@24@32 featureSwitchReader;
+    @40@0:8:16@24@32 grokBotCallStream;
     @40@0:8:16@24@32 grokBotNavigation;
     @40@0:8:16@24@32 grokBotUpgradeOffers;
     @40@0:8:16@24@32 imagePipeline;

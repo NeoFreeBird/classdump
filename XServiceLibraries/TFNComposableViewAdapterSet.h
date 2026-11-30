@@ -3,16 +3,19 @@
 #define TFNComposableViewAdapterSet_h
 @import Foundation;
 
-@class NSDictionary, NSObject;
+@class NSArray, NSDictionary, NSObject;
 
-@interface TFNComposableViewAdapterSet : NSObject
+@interface TFNComposableViewAdapterSet : NSObject {
+    /* instance variables */
+    NSArray *_viewAdapters;
+    NSArray *_indexedAdapters;
+}
 
 @property (readonly, nonatomic) unsigned long long count;
 @property (readonly, nonatomic) NSDictionary *viewAdaptersByIdentifier;
 
 /* instance methods */
 - (id)initWithViewAdapters:(id)adapters;
-- (id)initWithViewAdaptersByIdentifier:(id)identifier;
 - (id)init;
 - (id)objectAtIndexedSubscript:(long long)subscript;
 - (void)enumerateViewAdaptersUsingBlock:(id /* block */)block;

@@ -14,10 +14,11 @@
     NSNumber"16@0:8 *presentingViewController;
     NSNumber"16@0:8 *promotedContent;
     NSNumber"16@0:8 *morphSourceView;
+    NSNumber"16@0:8 *browserFallbackHelper;
 }
 
 /* instance methods */
-- (id)initWithAccount:(id)account sourceStatus:(id)status presentingViewController:(id)controller promotedContent:(id)content morphSourceView:(id)view;
+- (id)initWithAccount:(id)account sourceStatus:(id)status presentingViewController:(id)controller promotedContent:(id)content morphSourceView:(id)view browserFallbackHelper:(id)helper;
 - (id)openHandlerWithUrl:(id)url scribeContext:(id)context;
 - (id)openHandlerWithUrl:(id)url mediaEntity:(id)entity videoComponentView:(id)view aspectRatio:(double)ratio transitionObject:(id)object scribeContext:(id)context;
 - (id)actionItemsWith:(id)with presentingViewController:(id)controller scribeContext:(id)context promotedContent:(id)content sourceView:(id)view;

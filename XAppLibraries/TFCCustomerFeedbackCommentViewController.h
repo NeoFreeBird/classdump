@@ -5,14 +5,23 @@
 
 #include "TFSTwitterCanonicalUser-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
+#include "XNAVConfigurationProviding-Protocol.h"
 #include "_TtP14TFSTwitterCore25TFSTwitterAccountIdentity_-Protocol.h"
 #include "_TtP14TFSTwitterCore29TFSTwitterAccountScribeAccess_-Protocol.h"
 
-@class NSNumber, NSString, TFNTextView, TFNViewController, UIBarButtonItem, UILabel;
+@class NSArray, NSNumber, NSString, TFNTextView, TFNViewController, UIBarButtonItem, UILabel, UIScrollView, XNAVConfiguration;
 @protocol TFCCustomerFeedbackCommentViewControllerDelegate;
 
-@interface TFCCustomerFeedbackCommentViewController : TFNViewController <UITextViewDelegate>
+@interface TFCCustomerFeedbackCommentViewController : TFNViewController <XNAVConfigurationProviding, UITextViewDelegate>
 
+@property (readonly, nonatomic) XNAVConfiguration *xnav_navigationConfiguration;
+@property (readonly, nonatomic) UIScrollView *xnav_contentScrollView;
+@property (readonly, nonatomic) _Bool xnav_isScrollContentExhausted;
+@property (readonly, copy, nonatomic) NSArray *xnav_navigationBarAccessoryViews;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
 @property (retain, nonatomic) id <TFSTwitterCanonicalUser> businessUser;
 @property (retain, nonatomic) id <TFSTwitterCore.TFSTwitterAccountIdentity, TFSTwitterCore.TFSTwitterAccountScribeAccess> account;
 @property (retain, nonatomic) TFNTextView *commentsTextView;

@@ -89,6 +89,7 @@
 @property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } headerViewInsets;
 @property (nonatomic) _Bool insetsIgnoreSafeArea;
 @property (nonatomic) _Bool adjustsContentInset;
+@property (readonly, nonatomic) _Bool hidesVerticalSafeAreaFromRows;
 @property (readonly, nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } visibleCellsRectInWindowSpace;
 @property (readonly, nonatomic) _Bool needsUpdate;
 @property (nonatomic) _Bool shouldReloadDataOnFirstViewWillAppear;

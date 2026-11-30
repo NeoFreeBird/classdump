@@ -23,6 +23,8 @@
     CallMedia.CallHTTPSessionStore sessionStore;
     CallMedia.CallHTTPSessionStore ? spareSessionStore;
     Swift.String? sessionID;
+    Swift.String? rebuiltSessionID;
+    Swift.Task empty-list () nominal type descriptor for Swift.Never ? closeTask;
     Swift.Int nextSeq;
     Swift.String cursor;
     Swift.Dictionary empty-list Swift.IntSwift.CheckedContinuation -> CallSFU.RtcEvent protocol descriptor for Swift.Error _$sG pendingApplies;

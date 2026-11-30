@@ -8,6 +8,8 @@
 @interface GULAppEnvironmentUtil : NSObject
 
 /* class methods */
++ (id)processInfo;
++ (void)setProcessInfoForTest:(id)test;
 + (_Bool)isFromAppStore;
 + (_Bool)isAppStoreReceiptSandbox;
 + (_Bool)isSimulator;

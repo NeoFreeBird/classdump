@@ -31,6 +31,7 @@
     @40@0:8:16@24@32 _perTransactionLimit;
     @40@0:8:16@24@32 _merchantLocked;
     @40@0:8:16@24@32 _spendToday;
+    @40@0:8:16@24@32 _isCardholderUnderReview;
 }
 
 @end

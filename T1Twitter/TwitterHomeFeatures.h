@@ -63,7 +63,6 @@
 @property (nonatomic, readonly) _Bool isRemoveAdsWithChangedAdjacentPostsEnabled;
 @property (nonatomic, readonly) _Bool shouldDisableViewportAwareHoisting;
 @property (nonatomic, readonly) _Bool isViewportAwareHoistingMatchPromotedByEntryIDEnabled;
-@property (nonatomic, readonly) _Bool isClearCacheDeferAutoloadBottomEnabled;
 @property (nonatomic, readonly) double coldStartLoadingDeferralSeconds;
 @property (nonatomic, readonly) double coldStartMinLoadingSeconds;
 @property (nonatomic, readonly) _Bool isColdStartShimmerFirstEnabled;
@@ -81,6 +80,7 @@
 @property (nonatomic, readonly) _Bool isBottomBackoffReachabilityResetEnabled;
 @property (nonatomic, readonly) double homeTimelineForegroundRefreshMinBackgroundSeconds;
 @property (nonatomic, readonly) _Bool isHomeTimelineSkipSignInActivationRefreshEnabled;
+@property (nonatomic, readonly) _Bool isHomeRowsWithoutVerticalSafeAreaEnabled;
 @property (nonatomic, readonly) NSString *homePremiumUpsellButtonVariant;
 @property (nonatomic, readonly) long long homePremiumUpsellIntroOfferAmount;
 

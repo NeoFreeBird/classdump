@@ -35,6 +35,12 @@
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
 
+/* class methods */
++ (_Bool)glyphWarmUpEnabled;
++ (void)setGlyphWarmUpEnabled:(_Bool)enabled;
++ (_Bool)glyphWarmUpAppliesToText:(id)text;
++ (void)warmGlyphsForTexts:(id)texts font:(id)font scale:(double)scale;
+
 /* instance methods */
 - (id)init;
 - (void)dealloc;

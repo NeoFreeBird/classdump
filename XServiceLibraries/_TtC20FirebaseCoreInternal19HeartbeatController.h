@@ -3,12 +3,12 @@
 #define _TtC20FirebaseCoreInternal19HeartbeatController_h
 @import Foundation;
 
-@class FirebaseCoreInternal.HeartbeatStorageProtocol, _TtCs12_SwiftObject;
+@class FirebaseCoreInternal.HeartbeatStorageProtocol, _$s10Foundation4DateVMn _$syYbc, _TtCs12_SwiftObject;
 
 @interface FirebaseCoreInternal.HeartbeatController : Swift._SwiftObject { // (Swift)
     /* instance variables */
     FirebaseCoreInternal.HeartbeatStorageProtocol storage;
-    union accessor function sub_34e62a4 dateProvider;
+    nominal type descriptor for Foundation.Date _$syYbc dateProvider;
 }
 
 @end

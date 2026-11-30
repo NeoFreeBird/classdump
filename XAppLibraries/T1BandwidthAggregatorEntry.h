@@ -8,11 +8,12 @@
 @interface T1BandwidthAggregatorEntry : NSObject
 
 @property (readonly, nonatomic) unsigned int payload;
+@property (readonly, nonatomic) double transmitDuration;
 @property (readonly, nonatomic) unsigned int bandwidth;
 @property (readonly, nonatomic) unsigned long long machTime;
 
 /* class methods */
-+ (id)entryWithPayload:(unsigned int)payload bandwidth:(unsigned int)bandwidth machTime:(unsigned long long)time;
++ (id)entryWithPayload:(unsigned int)payload transmitDuration:(double)duration machTime:(unsigned long long)time;
 
 /* instance methods */
 - (id)init;

@@ -46,7 +46,9 @@
 @property (readonly, nonatomic) _Bool isVideoEngagementOverlayEnabled;
 @property (readonly, nonatomic) _Bool isVideoEngagementOverlayEnabledNoImpression;
 @property (readonly, copy, nonatomic) NSString *immersiveSprintChromeLayout;
-@property (readonly, nonatomic) _Bool isImmersiveSprintHomeCarouselVerticalEngagementBarEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveSprintStandardLayoutGlassBarItemsEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveSprintSharedLinkChatReplyBarEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveVideoScalingButtonEnabled;
 @property (readonly, nonatomic) _Bool isAutoUnmuteEnabled;
 @property (readonly, nonatomic) _Bool isImmersivePrefetchEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveCardPositionOnLoadEnabled;

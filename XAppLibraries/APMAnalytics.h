@@ -25,7 +25,6 @@
 + (id)queue;
 + (void)dispatchAsyncOnSerialQueue:(id /* block */)queue;
 + (void)queueOperationWithBlock:(id /* block */)block;
-+ (void)queueOperationWithBlockThenWait:(id /* block */)wait;
 + (void)unsuspendOperationQueue;
 + (_Bool)isCurrentQueueSerialQueue;
 + (void)setAnalyticsEnabled:(_Bool)enabled;
@@ -34,8 +33,8 @@
 + (void)setSessionTimeoutInterval:(double)interval;
 + (void)sessionIDWithCompletion:(id /* block */)completion;
 + (id)appInstanceID;
-+ (void)setUserData:(id)data;
-+ (void)setUserDataOnSerialQueue:(id)queue;
++ (void)setODMUserData:(id)data;
++ (void)setODMUserDataOnSerialQueue:(id)queue;
 + (void)loadPersistedConsentSettings;
 + (void)persistConsentSettings:(id)settings source:(long long)source;
 + (long long)persistedConsentSource;
@@ -65,7 +64,9 @@
 + (void)setDefaultEventParameters:(id)parameters;
 + (void)createAppDelegateProxy;
 + (void)handleOpenURL:(id)url;
++ (void)handleOpenURL:(id)url metadata:(id)metadata;
 + (void)handleUserActivity:(id)activity;
++ (void)handleUserActivity:(id)activity metadata:(id)metadata;
 + (void)setOpenURLListener:(id /* block */)urllistener;
 + (void)setUserPropertyString:(id)string forName:(id)name;
 + (void)setUserID:(id)id;

@@ -3,6 +3,7 @@
 #define T1StandardStatusView_h
 @import Foundation;
 
+#include "T1StandardStatusViewLayoutState.h"
 #include "T1StatusCarouselScrollObserver.h"
 #include "T1StatusCarouselScrollObserverHost-Protocol.h"
 #include "T1StatusViewAccessibility.h"
@@ -32,10 +33,16 @@
     id <TFNComposableViewLayoutTracer> _viewLayoutTracer;
     id <TFNComposableViewPrepareForReuseTracer> _prepareForReuseTracer;
     T1StatusCarouselScrollObserver *_carouselScrollObserver;
+    _Bool _needsFullLayoutPass;
+    unsigned long long _laidOutGeneration;
+    struct UIEdgeInsets { double top; double left; double bottom; double right; } _knownSafeAreaInsets;
+    struct CGSize { double width; double height; } _laidOutSize;
+    T1StandardStatusViewLayoutState *_laidOutLayoutState;
 }
 
 @property (readonly, nonatomic) UIView *visibleInlineActionsView;
 @property (readonly, nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } bodyTextFrame;
+@property (nonatomic) _Bool resolvesBodyTextColorsInViewHierarchy;
 @property (readonly, nonatomic) struct CGPoint { double x0; double x1; } tapLocation;
 @property (nonatomic) long long displayRank;
 @property (readonly, nonatomic) TFNComposableViewSet *viewSet;
@@ -86,6 +93,7 @@
 + (id)layoutTracingSamplingFractionalPercentageFeatureSwitch;
 + (void)setLayoutTracingSamplingFractionalPercentageBlock:(id /* block */)block;
 + (long long)layoutTracingSamplingFractionalPercentage;
++ (void)setSkipsUnchangedLayoutPasses:(_Bool)passes;
 + (id)layoutStateGenerator;
 + (id)_t1_viewAdapterSet;
 
@@ -94,6 +102,8 @@
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame isInCell:(_Bool)cell isDarkBackground:(_Bool)background;
 - (id)_t1_updateLayoutState;
 - (id)_t1_updateLayoutStateWithLayoutMetrics:(id)metrics;
+- (void)setNeedsLayout;
+- (void)safeAreaInsetsDidChange;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })intrinsicContentSize;
 - (void)invalidateIntrinsicContentSize;
@@ -115,6 +125,7 @@
 - (_Bool)carouselIndicatorSlotIsFreeForFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame excluding:(id)excluding;
 - (id)carouselLayoutMetrics;
 - (void)_t1_wireCarouselScrollObserverForLayoutState:(id)state;
+- (void)_t1_updateQuotedStatusBodyTextColorResolution;
 - (id)visiblePreviewButtonView;
 - (void)animateOverlayWithImage:(id)image;
 - (void)openURL;

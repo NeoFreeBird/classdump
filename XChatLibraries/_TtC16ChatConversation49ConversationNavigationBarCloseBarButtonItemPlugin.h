@@ -11,6 +11,9 @@
     ChatConversationServices.ConversationSource conversationSource;
 }
 
+/* instance methods */
+- (void)didTapClose;
+
 @end
 
 #endif /* _TtC16ChatConversation49ConversationNavigationBarCloseBarButtonItemPlugin_h */

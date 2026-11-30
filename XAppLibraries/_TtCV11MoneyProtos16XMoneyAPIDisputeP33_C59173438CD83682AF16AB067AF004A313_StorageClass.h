@@ -21,6 +21,7 @@
     @40@0:8:16@24@32 _fee;
     @40@0:8:16@24@32 _merchantAccountID;
     @40@0:8:16@24@32 _closedAt;
+    @40@0:8:16@24@32 _informationRequests;
 }
 
 @end

@@ -3,12 +3,13 @@
 #define _TtC9XArticles18ArticleCaptionView_h
 @import Foundation;
 
-@class UIView, XArticles.ArticleTextView, XArticles.ArticleTypography.TextStyle ?, _$sSS;
+@class UIView, XArticles.ArticleAppearance ?, XArticles.ArticleTextView, XArticles.ArticleTypography.TextStyle ?, _$sSS;
 
 @interface XArticles.ArticleCaptionView : UIView { // (Swift)
     /* instance variables */
-    Swift.String caption;
     XArticles.ArticleTextView textView;
+    Swift.String caption;
+    XArticles.ArticleAppearance ? appearance;
     XArticles.ArticleTypography.TextStyle ? renderedStyle;
 }
 

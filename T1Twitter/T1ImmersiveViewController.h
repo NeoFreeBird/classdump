@@ -4,6 +4,7 @@
 @import Foundation;
 
 #include "HUIGraduatedAccessUserPromptDelegate-Protocol.h"
+#include "T1ImmersivePinnedBar-Protocol.h"
 #include "T1ImmersiveViewControllerDelegate-Protocol.h"
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
@@ -15,7 +16,9 @@
     NSNumber"16@0:8 *cardNavigator;
     NSNumber"16@0:8 *timelineCoordinator;
     NSNumber"16@0:8 *cardHost;
+    NSNumber"16@0:8 *surfaceUASTracker;
     NSNumber"16@0:8 *feedRestoration;
+    NSNumber"16@0:8 *playlistChrome;
     NSNumber"16@0:8 *audioSessionManager;
     NSNumber"16@0:8 *autoplayPolicies;
     NSNumber"16@0:8 *initialSeekTime;
@@ -28,6 +31,8 @@
     NSNumber"16@0:8 *_viewSource;
     NSNumber"16@0:8 *morphMode;
     NSNumber"16@0:8 *chromeLayout;
+    NSNumber"16@0:8 *isStandardLayoutGlassBarItemsEnabled;
+    NSNumber"16@0:8 *chosenVideoScaling;
     NSNumber"16@0:8 *sourceProfileUserID;
     NSNumber"16@0:8 *$__lazy_storage_$_panRecognizer;
     NSNumber"16@0:8 *$__lazy_storage_$_tapRecognizer;
@@ -40,15 +45,19 @@
     NSNumber"16@0:8 *isSuppressingCardUnload;
     NSNumber"16@0:8 *isPrecached;
     NSNumber"16@0:8 *lastCardControlState;
+    NSNumber"16@0:8 *usesColumnItems;
     NSNumber"16@0:8 *verticalColumnItems;
     NSNumber"16@0:8 *hingeDivisions;
-    NSNumber"16@0:8 *showsSystemNavigationBarItems;
+    NSNumber"16@0:8 *showsSystemNavigationBarItemsAlone;
     NSNumber"16@0:8 *systemNavigationBarItemMinimumMargin;
-    NSNumber"16@0:8 *clipButtonSession;
-    NSNumber"16@0:8 *systemNavigationBarActions;
+    NSNumber"16@0:8 *clipButtonLabelSession;
     NSNumber"16@0:8 *systemNavigationBarActionItems;
+    NSNumber"16@0:8 *systemNavigationBarPlayPauseItem;
+    NSNumber"16@0:8 *$__lazy_storage_$_systemNavigationBarRepliesControlsSpace;
     NSNumber"16@0:8 *systemNavigationBarIsMuted;
     NSNumber"16@0:8 *systemNavigationBarIsPortrait;
+    NSNumber"16@0:8 *systemNavigationBarIsPaused;
+    NSNumber"16@0:8 *systemNavigationBarVideoScaling;
     NSNumber"16@0:8 *$__lazy_storage_$_systemNavigationBarBackItem;
     NSNumber"16@0:8 *$__lazy_storage_$_systemNavigationBarCloseItem;
     NSNumber"16@0:8 *accessibilityPostNotification;
@@ -67,6 +76,7 @@
 @property (nonatomic) _Bool usesSystemNavigationBar;
 @property (nonatomic) _Bool hidesSystemNavigationBarForReplies;
 @property (nonatomic) _Bool isActivePane;
+@property (nonatomic, retain) id <T1ImmersivePinnedBar> pinnedBar;
 @property (nonatomic, readonly) _Bool allowsUpwardSwipeToDismiss;
 @property (nonatomic, readonly) long long currentMediaIndexForTransition;
 @property (nonatomic, readonly) _Bool isOnFirstCard;
@@ -81,6 +91,7 @@
 - (void)prepareToReappear;
 - (void)systemNavigationBarBackItemTapped;
 - (void)systemNavigationBarActionItemTapped:(id)tapped;
+- (void)systemNavigationBarPlayPauseItemTapped;
 - (void)presentTransitionDidSettle;
 - (id)initWithAccount:(id)account scribeContext:(id)context viewSource:(long long)source playlist:(id)playlist initialStatus:(id)status initialStatusID:(id)id initialBroadcast:(id)broadcast initialBroadcastID:(id)id isMuted:(_Bool)muted startsPaused:(_Bool)paused enteredViaTimestamp:(id)timestamp standaloneMediaItems:(id)items morphMode:(long long)mode initialMediaIndex:(long long)index resumesHeldSession:(_Bool)session;
 - (id)initWithCoder:(id)coder;
@@ -89,10 +100,12 @@
 - (void)viewDidLoad;
 - (void)viewWillLayoutSubviews;
 - (void)viewWillAppear:(_Bool)appear;
+- (void)viewWillFullyAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
 - (id)lingerScribeContextForDock;
 - (void)stopLingerForDock;
 - (void)viewWillDisappear:(_Bool)disappear;
+- (void)viewWillFullyDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;
 - (void)presentViewController:(id)controller animated:(_Bool)animated completion:(id /* block */)completion;
@@ -126,6 +139,7 @@
 - (void)handleAVChatIncomingCall:(id)call;
 - (void)handleAVChatDidActivateAudioSession:(id)session;
 - (void)handleAVChatDidEndCall:(id)call;
+- (void)toastDisplayDidChange:(id)change;
 - (void)userDidTakeScreenshot:(id)screenshot;
 - (void)orientationChanged:(id)changed;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

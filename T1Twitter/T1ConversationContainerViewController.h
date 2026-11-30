@@ -39,6 +39,7 @@
     NSNumber"16@0:8 *backingSourceNavigationMetadata;
     NSNumber"16@0:8 *didLogCardEvents;
     NSNumber"16@0:8 *appStoreOverlayBottomInset;
+    NSNumber"16@0:8 *needsInsetsUpdateOnDisplay;
     NSNumber"16@0:8 *didShowAdDestinationView;
     NSNumber"16@0:8 *didShowAdOverlay;
     NSNumber"16@0:8 *didShowNUXModal;
@@ -54,6 +55,8 @@
     NSNumber"16@0:8 *hasTriggeredPostAnalyticsEvent;
     NSNumber"16@0:8 *postAnalyticsTriggerTimer;
     NSNumber"16@0:8 *lastNativeArticleState;
+    NSNumber"16@0:8 *isHiddenByLinkPage;
+    NSNumber"16@0:8 *surfaceUASTracker;
     NSNumber"16@0:8 *goodTweetClickTimer;
     NSNumber"16@0:8 *replyDwellTracker;
     NSNumber"16@0:8 *$__lazy_storage_$_conversationControlChangeTooltip;
@@ -75,6 +78,8 @@
     NSNumber"16@0:8 *didApplyCachedConversationNavigationBarInset;
     NSNumber"16@0:8 *didReleaseCachedConversationNavigationBarInset;
     NSNumber"16@0:8 *zoomSource;
+    NSNumber"16@0:8 *companionPaneStorage;
+    NSNumber"16@0:8 *declaredCompanionContentColumn;
     NSNumber"16@0:8 *$__lazy_storage_$_timelineTransformer;
     NSNumber"16@0:8 *$__lazy_storage_$_communityTitleView;
     NSNumber"16@0:8 *cashTagInfoSheet;
@@ -155,6 +160,8 @@
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)didTapPostAbout;
 - (void)didTapGrokAnalyze;
+- (void)conversationTimelineDidUpdate;
+- (void)conversationTimelineDidDisplay;
 - (void)updateInsets;
 - (void)didTapCommunityTitleView;
 - (void)tweetDeletedWithNotification:(id)notification;

@@ -13,10 +13,10 @@
     NSNumber"16@0:8 *location;
     NSNumber"16@0:8 *account;
     NSNumber"16@0:8 *profileViewModel;
-    NSNumber"16@0:8 *balanceModel;
+    NSNumber"16@0:8 *givenPaymentsNavigation;
+    NSNumber"16@0:8 *balanceSource;
     NSNumber"16@0:8 *waitingBalanceModel;
     NSNumber"16@0:8 *button;
-    NSNumber"16@0:8 *displayCancellable;
     NSNumber"16@0:8 *revealHaptic;
     NSNumber"16@0:8 *display;
     NSNumber"16@0:8 *reveal;

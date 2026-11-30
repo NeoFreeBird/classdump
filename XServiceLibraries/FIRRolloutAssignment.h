@@ -3,7 +3,7 @@
 #define FIRRolloutAssignment_h
 @import Foundation;
 
-@class HasMalware, NSObject, NSString;
+@class NSObject, NSString;
 
 @interface FIRRolloutAssignment : NSObject // (Swift)
 

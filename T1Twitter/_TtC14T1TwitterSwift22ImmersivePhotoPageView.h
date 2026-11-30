@@ -7,13 +7,15 @@
 #include "T1ImageDisplayViewDownloadDelegate-Protocol.h"
 #include "T1ZoomableImageViewZoomDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo18T1ImageDisplayViewC, _$sySbcSg, _$sySo18T1ImageDisplayViewC_ __C.CGPoint _$stcSg, __C.CGSize;
+@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo18T1ImageDisplayViewC, _$sySbcSg, _$sySo18T1ImageDisplayViewC_ __C.CGPoint _$stcSg, _$syycSg, __C.CGSize;
 
 @interface T1TwitterSwift.ImmersivePhotoPageView : UIView <T1ZoomableImageViewZoomDelegate, T1ImageDisplayViewDelegate, T1ImageDisplayViewDownloadDelegate> { // (Swift)
     /* instance variables */
     ((Swift.Bool) -> ())? onZoomStateChanged;
     ((Swift.Bool) -> ())? onZoomEnded;
      empty-list __C.T1ImageDisplayView first-element-marker  __C.CGPoint _$stcSg onLongPress;
+    (() -> ())? onInitialLoadSettled;
+    Swift.Bool hasSettledInitialLoad;
     Swift.Bool isZooming;
     __C.T1ImageDisplayView imageDisplay;
     __C.CGSize imageDimensions;

@@ -1,0 +1,15 @@
+//
+#ifndef _TtCOCCCVCC14XSportsGraphQL34ProfileTeamRosterOperationResponse11UserResults6Result4User13SportsProfile10TeamRoster6Player25SportsProfileSoccerPlayer_h
+#define _TtCOCCCVCC14XSportsGraphQL34ProfileTeamRosterOperationResponse11UserResults6Result4User13SportsProfile10TeamRoster6Player25SportsProfileSoccerPlayer_h
+@import Foundation;
+
+@class XSportsGraphQL.SoccerRosterPlayerFragment, _TtCs12_SwiftObject;
+
+@interface XSportsGraphQL.ProfileTeamRosterOperationResponse.UserResults.Result.User.SportsProfile.TeamRoster.Player.SportsProfileSoccerPlayer : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    XSportsGraphQL.SoccerRosterPlayerFragment soccerPlayer;
+}
+
+@end
+
+#endif /* _TtCOCCCVCC14XSportsGraphQL34ProfileTeamRosterOperationResponse11UserResults6Result4User13SportsProfile10TeamRoster6Player25SportsProfileSoccerPlayer_h */

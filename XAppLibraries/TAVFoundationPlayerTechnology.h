@@ -20,7 +20,7 @@
 #include "TAVPlayerTechnologyControlState.h"
 #include "TAVPlayerTechnologyObserver-Protocol.h"
 
-@class AVPictureInPictureController, AVPlayer, AVPlayerItemMetadataOutput, NSObject, NSString, NSUUID, UIView;
+@class AVPictureInPictureController, AVPlayer, AVPlayerItem, AVPlayerItemMetadataOutput, NSObject, NSString, NSUUID, UIView;
 @protocol OS_dispatch_queue;
 
 @interface TAVFoundationPlayerTechnology : NSObject <TAVFoundationAVPlayerObserverDelegate, AVPlayerItemMetadataOutputPushDelegate, AVPictureInPictureControllerDelegate, TAVPlayerTechnology> {
@@ -44,12 +44,15 @@
 @property (copy, nonatomic) TAVPlayerTechnologyControlState *appliedControlState;
 @property (readonly, nonatomic) _Bool disableVideoRendering;
 @property (readonly, nonatomic) _Bool isPlaybackPollingReduced;
+@property (readonly, nonatomic) _Bool isCaptionSelectionReadOnce;
+@property (weak, nonatomic) AVPlayerItem *captionSelectionSettledItem;
 @property (readonly, copy, nonatomic) TAVCaptionsConfiguration *captionsConfiguration;
 @property (readonly, nonatomic) TAVFoundationPlayerEndpointsManager *qualityEndpoints;
 @property (retain, nonatomic) AVPictureInPictureController *avPictureInPictureController;
 @property (nonatomic) _Bool isNativePIPRestoring;
 @property (nonatomic) _Bool useSeekableRangeForDurationIfNeeded;
 @property (nonatomic) _Bool retainsPiPController;
+@property unsigned long long maxReportedErrorLogEvents;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -74,6 +77,7 @@
 - (void)pictureInPictureControllerDidStopPictureInPicture:(id)picture;
 - (void)pictureInPictureController:(id)controller restoreUserInterfaceForPictureInPictureStopWithCompletionHandler:(id /* block */)handler;
 - (void)handleDidPlayToEnd;
+- (void)sync_reportNewErrorLogEventsFromItemSnapshot:(id)snapshot;
 - (void)handlePlayerSnapshot:(id)snapshot;
 - (void)metadataOutput:(id)output didOutputTimedMetadataGroups:(id)groups fromPlayerItemTrack:(id)track;
 - (void)applyControlState:(id)state;

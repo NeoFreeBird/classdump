@@ -22,10 +22,13 @@
 - (id)onInviteFriendsShareTapped;
 - (void)onInviteLinkOpenedInviterId:(id)id;
 - (void)onInviteLinkOpenedInviterId:(id)id;
+- (void)onSnoozeSuggestionsTapped;
 - (void)onSuggestionChatOpenedSuggestion:(id)suggestion;
 - (void)onSuggestionChatOpenedSuggestion:(id)suggestion;
 - (void)onSuggestionInviteTappedSuggestion:(id)suggestion;
 - (void)onSuggestionInviteTappedSuggestion:(id)suggestion;
+- (void)onUndoSnoozeSuggestionsTapped;
+- (void)recordSuggestionsShown;
 - (void)scribeAvatarClickedSuggestion:(id)suggestion;
 - (void)scribeAvatarClickedSuggestion:(id)suggestion;
 - (void)scribeDismissClickedSuggestion:(id)suggestion;

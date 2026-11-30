@@ -13,6 +13,8 @@
     __C.TNLHTTPMethod graphQLHTTPMethod;
     Swift.String league;
     Swift.String? seriesKey;
+    Swift.String? postsCursor;
+    Swift.Bool? includeBroadcasts;
     Swift.Bool? includeTweetQuickPromoteEligibility;
     Swift.Bool? includeDmMuting;
     Swift.Bool? includeProfessional;

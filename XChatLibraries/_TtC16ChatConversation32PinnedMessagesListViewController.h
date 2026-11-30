@@ -26,6 +26,7 @@
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
 - (void)viewSafeAreaInsetsDidChange;
+- (void)didTapClose;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

@@ -39,6 +39,7 @@
     NSNumber"16@0:8 *onContentDidLayout;
     NSNumber"16@0:8 *onScrollRequest;
     NSNumber"16@0:8 *reportsContentLayoutImmediately;
+    NSNumber"16@0:8 *isLayingOutSubviews;
     NSNumber"16@0:8 *lastRenderedSize;
     NSNumber"16@0:8 *contentBoundsObservation;
     NSNumber"16@0:8 *lastContentSize;

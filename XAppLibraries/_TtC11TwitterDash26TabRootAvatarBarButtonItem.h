@@ -13,6 +13,7 @@
     TwitterDash.TabRootAvatarContainerView containerView;
     __C.UILongPressGestureRecognizer longPressRecognizer;
     nominal type descriptor for Combine.AnyCancellable ? badgeCancellable;
+    nominal type descriptor for Combine.AnyCancellable ? liveCohostUserCancellable;
 }
 
 @property (nonatomic, copy) NSString *accessibilityValue;

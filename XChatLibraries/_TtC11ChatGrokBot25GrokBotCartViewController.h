@@ -23,6 +23,7 @@
 - (id)initWithCoder:(id)coder;
 - (void)loadView;
 - (void)viewDidLoad;
+- (void)didTapClose;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

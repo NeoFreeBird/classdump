@@ -3,10 +3,11 @@
 #define _TtC11ChatGrokBot24GrokBotPushFilterPointer_h
 @import Foundation;
 
-@class _$sSDySSShySSGG, _TtCs12_SwiftObject;
+@class ChatUtilities.UnfairLock, _$sSDySSShySSGG, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotPushFilterPointer : Swift._SwiftObject { // (Swift)
     /* instance variables */
+    ChatUtilities.UnfairLock lock;
     [Swift.String : Swift.Set<Swift.String>] filteredAgentIDsByAccountID;
 }
 

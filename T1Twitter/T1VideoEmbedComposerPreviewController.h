@@ -29,12 +29,13 @@
 @property (nonatomic, readonly) _Bool isShowingClip;
 @property (nonatomic, readonly) NSString *postedURL;
 @property (nonatomic, readonly) TFSTwitterEntityMedia *embeddedPhotoMediaEntity;
-@property (nonatomic, readonly) _Bool isSinglePhotoPreview;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *embeddedMediaEntity;
 @property (nonatomic, retain) T1VideoEmbedPreviewView *previewView;
 @property (nonatomic, retain) TFNTwitterStatus *previewStatus;
 @property (nonatomic) _Bool showsClipEntry;
 @property (nonatomic, copy) NSString *currentURL;
 @property (nonatomic, retain) TFNTwitterStatus *embedLinkSourceStatus;
+@property (nonatomic, readonly) _Bool embedsCarouselMediaLinks;
 
 /* class methods */
 + (_Bool)isVideoEmbedURL:(id)url;

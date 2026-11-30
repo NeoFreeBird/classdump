@@ -14,6 +14,7 @@
     Swift.Bool isBound;
     QuickComposer.QuickComposerView ? suppliedView;
     QuickComposer.QuickComposerSystem system;
+    Swift.Bool restsInHostedSlot;
     QuickComposer.QuickComposerPageHomeView home;
     QuickComposer.QuickComposerOutsideGestures gestures;
     QuickComposer.QuickComposerPlacement ? placement;

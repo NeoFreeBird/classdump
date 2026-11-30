@@ -17,9 +17,9 @@
     NSNumber"16@0:8 *bodyLoadState;
     NSNumber"16@0:8 *bodyResolutionTask;
     NSNumber"16@0:8 *$__lazy_storage_$_headerView;
-    NSNumber"16@0:8 *$__lazy_storage_$_floatingActionBar;
-    NSNumber"16@0:8 *$__lazy_storage_$_floatingBarCollapseController;
+    NSNumber"16@0:8 *engagementChrome;
     NSNumber"16@0:8 *$__lazy_storage_$_actionHandler;
+    NSNumber"16@0:8 *$__lazy_storage_$_replyBarController;
     NSNumber"16@0:8 *scribeImpressionStartTime;
     NSNumber"16@0:8 *didLogImpression;
     NSNumber"16@0:8 *didShowFloatingBar;
@@ -30,11 +30,13 @@
     NSNumber"16@0:8 *isOnRootArticlePage;
     NSNumber"16@0:8 *usesSystemNavigationBar;
     NSNumber"16@0:8 *$__lazy_storage_$_grokSummaryBarButtonItem;
+    NSNumber"16@0:8 *$__lazy_storage_$_textSettingsBarButtonItem;
     NSNumber"16@0:8 *$__lazy_storage_$_articlePageBackBarButtonItem;
     NSNumber"16@0:8 *playbackObserver;
     NSNumber"16@0:8 *isAudioArticle;
     NSNumber"16@0:8 *isGrokSummarySupported;
     NSNumber"16@0:8 *isReaderCoverSizingDisabled;
+    NSNumber"16@0:8 *isReplyAvailable;
     NSNumber"16@0:8 *activityRecorder;
 }
 
@@ -49,14 +51,17 @@
 - (void)dealloc;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)readerAppearanceDidChange;
 - (void)viewDidLayoutSubviews;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillDisappear:(_Bool)disappear;
+- (void)willTransitionToTraitCollection:(id)collection withTransitionCoordinator:(id)coordinator;
 - (void)viewSafeAreaInsetsDidChange;
 - (void)applicationDidBecomeActive:(id)active;
 - (void)articlePageBackTapped;
 - (void)grokSummaryTapped;
+- (void)textSettingsTapped;
 - (id)scribePage;
 - (id)scribeComponent;
 - (_Bool)isPresentingArticleForStatusID:(id)id;

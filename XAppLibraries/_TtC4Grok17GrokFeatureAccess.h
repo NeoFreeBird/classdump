@@ -25,6 +25,7 @@
     Swift.Bool? $__lazy_storage_$_isGrokUnifyPersistedLeafEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokGrpcWebCallScribeEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokMediaCacheBackgroundPurgeEnabled;
+    Swift.Bool? $__lazy_storage_$_isGrokGatewayWebSocketBackgroundParkEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokXGrpcWebAdoptersEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayThinkingTraceEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayToolUsageCardsEnabled;
@@ -58,12 +59,12 @@
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayImagineImageGenEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayImagineVideoGenEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokImagineRedirectToGrokComEnabled;
-    Swift.Bool? $__lazy_storage_$_isGrokUIMigrationPresetsEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokRedesignChatEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokRedesignAnalyzeEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokRedesignProfileAnalyzeEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayAuthRecoveryEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayLinkedForegroundRecheckEnabled;
+    Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayLastKnownLinkRoutingEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokRedesignInputBarEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokRedesignPresetsEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokRedesignSkillsEnabled;

@@ -1,0 +1,16 @@
+//
+#ifndef _TtCVCVCC16XArticlesGraphQL37ArticleEntitiesSliceOperationResponse18UserResultByRestId6Result4User25ArticlesArticleMixerSlice25ArticlesSliceArticleMixer_h
+#define _TtCVCVCC16XArticlesGraphQL37ArticleEntitiesSliceOperationResponse18UserResultByRestId6Result4User25ArticlesArticleMixerSlice25ArticlesSliceArticleMixer_h
+@import Foundation;
+
+@class _$s13GraphQLModels17SliceInfoFragmentCMn, _$sSa -> _$s13GraphQLModels5UnionOMn XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer.Items, _TtCs12_SwiftObject;
+
+@interface XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    Swift.Array -> nominal type descriptor for GraphQLModels.Union XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer.Items items;
+    nominal type descriptor for GraphQLModels.SliceInfoFragment sliceInfo;
+}
+
+@end
+
+#endif /* _TtCVCVCC16XArticlesGraphQL37ArticleEntitiesSliceOperationResponse18UserResultByRestId6Result4User25ArticlesArticleMixerSlice25ArticlesSliceArticleMixer_h */

@@ -8,6 +8,8 @@
 @interface T1ProfileHeaderUserPresenceViewModel : NSObject { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *delegate;
+    NSNumber"16@0:8 *faceBadgeUser;
+    NSNumber"16@0:8 *faceBadgeUserID;
     NSNumber"16@0:8 *userDataSource;
     NSNumber"16@0:8 *context;
 }

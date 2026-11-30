@@ -9,6 +9,7 @@
     /* instance variables */
     @40@0:8:16@24@32 emojiLabel;
     @40@0:8:16@24@32 countLabel;
+    @40@0:8:16@24@32 borderView;
     @40@0:8:16@24@32 containerView;
     @40@0:8:16@24@32 $__lazy_storage_$_tapRecognizer;
     @40@0:8:16@24@32 $__lazy_storage_$_longPressInteraction;
@@ -23,7 +24,6 @@
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
-- (void)traitCollectionDidChange:(id)change;
 - (void)handleTap;
 - (void)touchesBegan:(id)began withEvent:(id)event;
 - (void)layoutSubviews;

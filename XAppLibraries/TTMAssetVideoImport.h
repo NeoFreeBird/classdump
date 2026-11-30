@@ -38,6 +38,8 @@
 @property (readonly, copy, nonatomic) id /* block */ availableFileTransmuxEnabled;
 @property (readonly, copy, nonatomic) id /* block */ hevcTransmuxEnabled;
 @property (readonly, nonatomic) NSNumber *transmuxMaxFileSize;
+@property (readonly, nonatomic) NSNumber *availableFileMaxFileSize;
+@property (readonly, copy, nonatomic) id /* block */ extendedAvailableFileExportEnabled;
 @property (readonly, nonatomic) TFSAssetTAVTranscoderConfiguration *tavTranscoderConfiguration;
 @property (nonatomic) _Bool shouldPreferDecodableAudioTrack;
 @property (readonly, nonatomic) unsigned long long hashableSource;
@@ -52,7 +54,7 @@
 @property (readonly, nonatomic) struct CGSize { double x0; double x1; } outputDimensions;
 
 /* instance methods */
-- (id)initWithPhotoAsset:(id)asset stripAudioTrack:(_Bool)track videoExportQuality:(long long)quality maximumOutputBitrate:(double)bitrate tavTranscoderEnabled:(_Bool)enabled passthroughOnTransmuxEnabled:(_Bool)enabled availableFileTransmuxEnabled:(id /* block */)enabled hevcTransmuxEnabled:(id /* block */)enabled transmuxMaxFileSize:(id)size transmuxMaxFileSizeEnabledCheck:(id /* block */)check tavTranscoderConfiguration:(id)configuration;
+- (id)initWithPhotoAsset:(id)asset stripAudioTrack:(_Bool)track videoExportQuality:(long long)quality maximumOutputBitrate:(double)bitrate tavTranscoderEnabled:(_Bool)enabled passthroughOnTransmuxEnabled:(_Bool)enabled availableFileTransmuxEnabled:(id /* block */)enabled hevcTransmuxEnabled:(id /* block */)enabled transmuxMaxFileSize:(id)size transmuxMaxFileSizeEnabledCheck:(id /* block */)check availableFileMaxFileSize:(id)size extendedAvailableFileExportEnabled:(id /* block */)enabled tavTranscoderConfiguration:(id)configuration;
 - (id)initWithPhotoAsset:(id)asset;
 - (id)initWithCoder:(id)coder;
 - (void)encodeWithCoder:(id)coder;

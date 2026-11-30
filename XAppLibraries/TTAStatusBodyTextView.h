@@ -42,6 +42,7 @@
 @property (readonly, nonatomic) unsigned long long displayType;
 @property (readonly, nonatomic) _Bool displayTextCachingEnabled;
 @property (nonatomic) _Bool validatesDisplayTextCacheAgainstEffectiveMaxLines;
+@property (nonatomic) _Bool resolvesTextColorsInViewHierarchy;
 @property (readonly, nonatomic) _Bool hasURL;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;

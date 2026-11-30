@@ -16,8 +16,8 @@
     HasMalware sessionGenerator;
     HasMalware appInfo;
     HasMalware settings;
-    HasMalware subscribers;
-    HasMalware subscriberPromises;
+    HasMalware state;
+    HasMalware loggedEventCallbackQueue;
     HasMalware notificationCenter;
 }
 

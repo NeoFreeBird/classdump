@@ -3,11 +3,12 @@
 #define _TtC14T1TwitterSwift35ImmersiveTopRightActionsPluginsView_h
 @import Foundation;
 
+#include "XDSButtonLayoutDelegate-Protocol.h"
 #include "XDSButtonRowLayoutDelegate-Protocol.h"
 
 @class T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s13XDesignSystem4BlurCMn, _$s13XDesignSystem9ButtonRowCMn, _$sSD -> T1TwitterSwift.ImmersiveTopRightActionsPluginsView.Action _$s13XDesignSystem6ButtonCMn;
 
-@interface T1TwitterSwift.ImmersiveTopRightActionsPluginsView : UIView <XDSButtonRowLayoutDelegate> { // (Swift)
+@interface T1TwitterSwift.ImmersiveTopRightActionsPluginsView : UIView <XDSButtonRowLayoutDelegate, XDSButtonLayoutDelegate> { // (Swift)
     /* instance variables */
     T1TwitterSwift.ImmersivePluginViewDelegate ? delegate;
     T1TwitterSwift.ImmersiveCardState ? cardState;
@@ -18,6 +19,7 @@
 
 /* instance methods */
 - (void)buttonRowDidArrangeItems:(id)items contentRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;
+- (void)buttonDidChangeIntrinsicSize:(id)size;
 - (id)init;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
