@@ -31,6 +31,7 @@
 @property (nonatomic, readonly) double engagedForwardBufferingPercent;
 @property (nonatomic, readonly) double engagedForwardBufferingPercentForBroadcasts;
 @property (nonatomic, readonly) double engagedMaxForwardBuffering;
+@property (nonatomic, readonly) double dataSaverEngagedForwardBufferDuration;
 @property (nonatomic, readonly) double backgroundAudioPlaybackMinimumDurationSeconds;
 @property (nonatomic, readonly) double backgroundAudioPlaybackMinimumElapsedSeconds;
 @property (nonatomic, readonly) _Bool isMediaForwardYTCardEnabled;
@@ -66,6 +67,7 @@
 @property (nonatomic, readonly) _Bool retainsPiPController;
 @property (nonatomic, readonly) unsigned long long maxReportedPlaybackErrorLogEvents;
 @property (nonatomic, readonly) _Bool isImmersiveVODRaisedMaximumResolutionEnabled;
+@property (nonatomic, readonly) _Bool isEngagedVideoRaisedQualityEnabled;
 @property (nonatomic, readonly) _Bool pausesVideoAfterInteractivePop;
 @property (nonatomic, readonly) _Bool videoFeaturesUpsellEnabled;
 @property (nonatomic, readonly) double videoFeaturesUpsellDuration;

@@ -35,6 +35,7 @@
 @property double URLSessionInactivityThreshold;
 @property (nonatomic) double requestOperationCallbackTimeout;
 @property _Bool shouldForceCrashOnCloggedCallback;
+@property _Bool shouldEndBackgroundTaskBeforeExpirationHandlers;
 @property (nonatomic) long long idleTimeoutMode;
 @property (nonatomic) double timeoutIntervalBetweenDataTransfer;
 @property (retain) id <TNLLogger> logger;

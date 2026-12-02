@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XPhotoEditor.AdjustmentAspect, XPhotoEditor.AdjustmentAspect _$scSg ->, XPhotoEditor.AdjustmentCropView.CropHandle, XPhotoEditor.AdjustmentOverlayView, XPhotoEditor.AdjustmentParameters ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSi, _$sSo11UIImageViewC, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo24UIPinchGestureRecognizerC, _$sSo27UIRotationGestureRecognizerC, _$sSo7UIImageC, __C.CGPoint, __C.CGRect, __C.UIEdgeInsets;
+@class Swift.Bool, UIView, XPhotoEditor.AdjustmentAspect, XPhotoEditor.AdjustmentAspect _$scSg ->, XPhotoEditor.AdjustmentCropMode, XPhotoEditor.AdjustmentCropView.CropHandle, XPhotoEditor.AdjustmentOverlayView, XPhotoEditor.AdjustmentParameters ?, _$s12CoreGraphics7CGFloatVMn, _$sSi, _$sSo11UIImageViewC, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo24UIPinchGestureRecognizerC, _$sSo27UIRotationGestureRecognizerC, _$sSo7UIImageC, __C.CGPoint, __C.CGRect, __C.UIEdgeInsets;
 
 @interface XPhotoEditor.AdjustmentCropView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -31,7 +31,7 @@
     __C.CGRect cropBoxAtDragStart;
     __C.CGPoint handlePanStart;
     __C.UIEdgeInsets contentInsets;
-    nominal type descriptor for CoreGraphics.CGFloat ? lockedAspectRatio;
+    XPhotoEditor.AdjustmentCropMode mode;
     XPhotoEditor.AdjustmentAspect _$scSg -> onAspectChanged;
 }
 

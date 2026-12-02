@@ -13,7 +13,6 @@
     /* instance variables */
     NSNumber"16@0:8 *allowedClipRange;
     NSNumber"16@0:8 *account;
-    NSNumber"16@0:8 *embedsBroadcastLinks;
     NSNumber"16@0:8 *embedsPhotoLinks;
     NSNumber"16@0:8 *detectionTimer;
     NSNumber"16@0:8 *lastDetectedURLs;
@@ -33,6 +32,7 @@
 @property (nonatomic, retain) T1VideoEmbedPreviewView *previewView;
 @property (nonatomic, retain) TFNTwitterStatus *previewStatus;
 @property (nonatomic) _Bool showsClipEntry;
+@property (nonatomic) _Bool offersClipEntryToAccessibility;
 @property (nonatomic, copy) NSString *currentURL;
 @property (nonatomic, retain) TFNTwitterStatus *embedLinkSourceStatus;
 @property (nonatomic, readonly) _Bool embedsCarouselMediaLinks;

@@ -9,7 +9,6 @@
 
 @interface ChatMessageComposer.(MessageComposerPhotoEditorAccountPerspective in _3AD0D264B9D0DB62E4B8E44C77C9E446) : Swift._SwiftObject <XPhotoEditorAccountPerspective> // (Swift)
 
-@property (nonatomic, readonly) _Bool isAdjustmentToolEnabled;
 @property (nonatomic, readonly) _Bool isBlockGrokModificationsSettingAvailable;
 @property (nonatomic, readonly) _Bool isCollageEnabled;
 @property (nonatomic, readonly) _Bool isGrokImagineEnabled;

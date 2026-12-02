@@ -52,6 +52,7 @@
 @property (nonatomic) _Bool assertsEnabled;
 @property (nonatomic) _Bool serializeCGContextAccess;
 @property (nonatomic) _Bool clearMemoryCachesOnApplicationBackgroundEnabled;
+@property _Bool memoryCacheEntryKeepsNoDecodedImage;
 @property (nonatomic) int defaultInterpolationQuality;
 
 /* class methods */

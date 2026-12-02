@@ -80,6 +80,7 @@
 - (unsigned long long)hash;
 - (_Bool)isEqual:(id)equal;
 - (_Bool)isEqualToLayoutMetrics:(id)metrics;
+- (_Bool)isEqualToLayoutMetricsIgnoringTraitCollection:(id)collection;
 - (_Bool)areTraitsEqualToLayoutMetrics:(id)metrics;
 - (_Bool)isContentLayoutEqualToLayoutMetrics:(id)metrics;
 - (_Bool)isEmptyLayoutMetrics;

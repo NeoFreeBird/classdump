@@ -65,6 +65,7 @@
 @property (readonly, nonatomic) _Bool inlineActionsTipEnabled;
 @property (readonly, nonatomic) _Bool isEngagementBarCompactFitEnabled;
 @property (readonly, nonatomic) _Bool isTweetDetailsNavigationOnPostReplyEnabled;
+@property (readonly, nonatomic) _Bool authorLineLayoutIgnoresHiddenViewCountEnabled;
 @property (readonly, nonatomic) _Bool feedbackTipEnabled;
 @property (readonly, nonatomic) _Bool moduleHeaderFontOct2026RefreshEnabled;
 @property (readonly, nonatomic) _Bool isHideCardsInCarouselsEnabled;
@@ -80,7 +81,6 @@
 @property (readonly, nonatomic) double verticalVideoFillWidthMaxHeightRatio;
 @property (readonly, nonatomic) _Bool quoteTweetMiniMediaForTallAspectEnabled;
 @property (readonly, nonatomic) double quoteTweetMiniMediaTallAspectMinRatio;
-@property (readonly, nonatomic) _Bool broadcastCardUnificationUIEnabled;
 @property (readonly, nonatomic) _Bool nestedQuoteTweetPreviewEnabled;
 @property (readonly, nonatomic) _Bool nestedQuoteTweetPreviewEnabledNoImpression;
 @property (readonly, nonatomic) _Bool nestedQuoteTweetPreviewHiddenForTrailingNewlineEnabled;
@@ -153,6 +153,7 @@
 - (_Bool)isPCFLabelInPostEnabled;
 - (_Bool)isPCFEditProfileEnabled;
 - (_Bool)isCustomPostSwipeGesturesSupported;
+- (_Bool)isAuthorLineLayoutIgnoresHiddenViewCountEnabled;
 - (_Bool)isTimelineCarouselBleedEnabled;
 - (_Bool)isMultiMediaCarouselEnabled;
 - (_Bool)isMultiMediaCarouselAltTextEnabled;
@@ -161,7 +162,6 @@
 - (_Bool)isVerticalVideoFillWidthEnabledNoImpression;
 - (void)logVerticalVideoFillWidthExposure;
 - (_Bool)isQuoteTweetMiniMediaForTallAspectEnabled;
-- (_Bool)isBroadcastCardUnificationUIEnabled;
 - (_Bool)isNestedQuoteTweetPreviewEnabled;
 - (_Bool)isNestedQuoteTweetPreviewEnabledNoImpression;
 - (_Bool)isNestedQuoteTweetPreviewHiddenForTrailingNewlineEnabled;

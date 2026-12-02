@@ -3,13 +3,13 @@
 #define _TtC12XPhotoEditor19CanvasContainerView_h
 @import Foundation;
 
-@class UIView, XPhotoEditor.CanvasView ?, _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> XPhotoEditor.CanvasView, __C.CGRect;
+@class UIView, XPhotoEditor.CanvasView ?, XPhotoEditor.EditorStageView ?, _$sSa -> XPhotoEditor.CanvasView, __C.CGRect;
 
 @interface XPhotoEditor.CanvasContainerView : UIView { // (Swift)
     /* instance variables */
     Swift.Array -> XPhotoEditor.CanvasView canvasViews;
     XPhotoEditor.CanvasView ? activeCanvas;
-    nominal type descriptor for CoreGraphics.CGFloat ? toolControlsInset;
+    XPhotoEditor.EditorStageView ? toolControlsHost;
     __C.CGRect imageContentRect;
 }
 

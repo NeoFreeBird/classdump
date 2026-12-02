@@ -3,7 +3,7 @@
 #define _TtC10JetfuelSDK20ScrollableScrollView_h
 @import Foundation;
 
-@class JetfuelSDK.RenderingDelegate ?, JetfuelSDK.ScrollDirection, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewContext, UIScrollView, _$ss13OpaquePointerVMn ?, __C.CGSize;
+@class JetfuelSDK.DOM.Element ?, JetfuelSDK.RenderingDelegate ?, JetfuelSDK.ScrollDirection, JetfuelSDK.ScrollerProps.CrossAlignment, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewContext, Swift.Bool, UIScrollView, _$sSiSg, _$ss13OpaquePointerVMn ?, __C.CGSize;
 
 @interface JetfuelSDK.ScrollableScrollView : UIScrollView { // (Swift)
     /* instance variables */
@@ -12,7 +12,15 @@
     JetfuelSDK.ViewContext context;
     JetfuelSDK.VDOMRenderer ? vdom;
     JetfuelSDK.ScrollDirection direction;
+    Swift.Int? initialItemX;
+    Swift.Int? initialItemY;
+    JetfuelSDK.ScrollerProps.CrossAlignment initialAlignX;
+    JetfuelSDK.ScrollerProps.CrossAlignment initialAlignY;
+    Swift.Bool didApplyInitialItem;
+    Swift.Bool seedOffsetFromRest;
+    JetfuelSDK.DOM.Element ? configuredElement;
     __C.CGSize lastSize;
+    Swift.Bool isLayingOutFromParent;
 }
 
 /* instance methods */

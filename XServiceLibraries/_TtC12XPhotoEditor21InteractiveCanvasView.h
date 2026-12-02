@@ -29,7 +29,6 @@
 - (void)handleRotation:(id)rotation;
 - (void)handleTap:(id)tap;
 - (_Bool)gestureRecognizer:(id)recognizer shouldRecognizeSimultaneouslyWithGestureRecognizer:(id)recognizer;
-- (_Bool)gestureRecognizer:(id)recognizer shouldReceiveTouch:(id)touch;
 - (void)handleCanvasTap:(id)tap;
 - (void)layoutSubviews;
 

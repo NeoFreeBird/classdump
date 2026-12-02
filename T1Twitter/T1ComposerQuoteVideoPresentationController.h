@@ -30,6 +30,7 @@
 
 @property (nonatomic) _Bool isMorphing;
 @property (nonatomic, readonly) UIView *toggleAccessibilityView;
+@property (nonatomic, readonly) UIView *clipAccessibilityView;
 @property (nonatomic, readonly) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } quotedStatusVideoFrame;
 @property (nonatomic, readonly) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } embedVideoFrame;
 

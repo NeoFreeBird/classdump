@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSArray, UIView, XDesignSystem.TrayHeaderConfiguration, XDesignSystem.TrayHeaderTitleLabel, XDesignSystem.TrayHeroBorderView, XDesignSystem.TrayIconButton, XDesignSystem.TrayInterruptibleTransition, _$s10Foundation3URLVMn _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XDesignSystem.TrayHeaderTitleLinkElement, _$sSaySo6UIViewCG, _$sSo11UIImageViewC, _$sSo18NSAttributedStringCSg, _$sSo6UIViewC, _$sSo6UIViewCSgXw, _$syycSg;
+@class NSArray, UIView, XDesignSystem.TrayHeaderConfiguration, XDesignSystem.TrayHeaderProgressView, XDesignSystem.TrayHeaderTitleLabel, XDesignSystem.TrayHeroBorderView, XDesignSystem.TrayIconButton, XDesignSystem.TrayInterruptibleTransition, _$s10Foundation3URLVMn _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XDesignSystem.TrayHeaderTitleLinkElement, _$sSaySo6UIViewCG, _$sSo11UIImageViewC, _$sSo18NSAttributedStringCSg, _$sSo6UIViewC, _$sSo6UIViewCSgXw, _$syycSg;
 
 @interface XDesignSystem.TrayHeaderView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     XDesignSystem.TrayHeaderTitleLabel titleLabel;
     __C.UIImageView iconView;
     XDesignSystem.TrayHeroBorderView heroBorderView;
+    XDesignSystem.TrayHeaderProgressView progressView;
     weak __C.UIView? heroView;
     weak __C.UIView? accessoryView;
     Swift.Array -> XDesignSystem.TrayHeaderTitleLinkElement titleLinkElements;

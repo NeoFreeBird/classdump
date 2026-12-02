@@ -14,6 +14,7 @@
 #include "THFHomePullToRefreshLandingDelegate-Protocol.h"
 #include "THFHomeShimmerCrossfade.h"
 #include "THFHomeTimelineRefreshFade.h"
+#include "THFHomeTimelineScrollBackOffer.h"
 #include "THFHomeTimelineUndoOffer.h"
 #include "THMHomeTimelineItemsViewControllerProtocol-Protocol.h"
 #include "TUIErrorDataViewAdapterDelegate-Protocol.h"
@@ -52,6 +53,7 @@
     UIImpactFeedbackGenerator *_impactFeedbackGenerator;
     _Bool _userIsPullingToRefresh;
     THFHomeTimelineUndoOffer *_undoOffer;
+    THFHomeTimelineScrollBackOffer *_scrollBackOffer;
     _Bool _rowsWithoutVerticalSafeArea;
 }
 
@@ -133,6 +135,7 @@
 - (void)_t1_processInitialHomeLoadWithLoadSource:(long long)source;
 - (void)_t1_setInitialClearCacheAfterManualJumpToTopState;
 - (void)_t1_clearCacheAfterManualJumpToTopIfAppropriate;
+- (void)_t1_clearCacheIfAppropriateAfterManualJumpToTopMadeInNewSession:(_Bool)session;
 - (void)_t1_attemptClearCacheWithMinEntries:(long long)entries;
 - (void)_t1_clearSeenEntriesFromCacheWithMaxCount:(long long)count completion:(id /* block */)completion;
 - (void)_t1_scribeClearSeenEntriesFromCacheWithResult:(long long)result;
@@ -146,6 +149,7 @@
 - (_Bool)canShowUpdateIndicator:(id)indicator withContentNotification:(id)notification;
 - (_Bool)dataViewController:(id)controller canNavigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
 - (void)navigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
+- (void)updateIndicatorDidHandleTap:(id)tap;
 - (_Bool)urtDisplayActionsManager:(id)manager hasAvailableContentNotifications:(id)notifications;
 - (void)scrollViewWillBeginDragging:(id)dragging;
 - (void)scrollViewDidScroll:(id)scroll;

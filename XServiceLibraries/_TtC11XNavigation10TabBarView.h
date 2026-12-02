@@ -31,6 +31,7 @@
     Swift.Array -> XNavigation.TabBarItemView carriedItemViews;
     XNavigation.DisplayLinkDriver ? portalWindowDriver;
     Swift.Bool hasPendingPortalWindow;
+    Swift.Bool restoresPortalWindowRate;
     Swift.Double portalIdleDeadline;
     XNavigation.TabBarPill.DrawnShape ? drawnPortalShape;
     nominal type descriptor for CoreGraphics.CGFloat drawnPortalOpacity;

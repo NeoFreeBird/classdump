@@ -5,31 +5,21 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSObject, Swift.Bool, Swift.Bool _$s12CoreGraphics7CGFloatVMn _$scSg, XPhotoEditor.CropCorner, XPhotoEditor.CropCorner _$s_ -> __C.CGPoint __C.CGRect _$stcSg, XPhotoEditor.CropCorner _$scSg ->, XPhotoEditor.CropCorner __C.CGPoint _$scSg, _$s12CoreGraphics7CGFloatVMn, _$sSbSo7UITouchCcSg, _$sSo22UIPanGestureRecognizerCSg, _$sSo22UITapGestureRecognizerCSg, _$sSo24UIPinchGestureRecognizerCSg, _$sSo27UIRotationGestureRecognizerCSg, _$sSo6UIViewCSg, _$syycSg, __C.CGPoint, __C.CGPoint _$sAAcSg, __C.CGRect;
+@class NSObject, Swift.Bool, Swift.Bool _$s12CoreGraphics7CGFloatVMn _$scSg, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSbSo7UITouchCcSg, _$sSo22UIPanGestureRecognizerCSg, _$sSo6UIViewCSgXw, _$syycSg, __C.CGPoint, __C.CGPoint _$sAAcSg;
 
 @interface XPhotoEditor.FramingGestureHandler : NSObject <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     __C.UIPanGestureRecognizer? panRecognizer;
-    __C.UIPinchGestureRecognizer? pinchRecognizer;
-    __C.UIRotationGestureRecognizer? rotationRecognizer;
-    __C.UITapGestureRecognizer? doubleTapRecognizer;
     __C.CGPoint panBase;
     nominal type descriptor for CoreGraphics.CGFloat scaleBase;
     nominal type descriptor for CoreGraphics.CGFloat appliedDampenedScale;
     nominal type descriptor for CoreGraphics.CGFloat rotateBase;
     Swift.Bool isRotating;
-    XPhotoEditor.CropCorner dragCorner;
-    __C.CGRect startCropRect;
-    Swift.Bool dragGestureInProgress;
     __C.CGPoint _$sAAcSg onPan;
     Swift.Bool nominal type descriptor for CoreGraphics.CGFloat _$scSg onPinchScale;
-    Swift.Bool nominal type descriptor for CoreGraphics.CGFloat _$scSg onRotate;
+    nominal type descriptor for CoreGraphics.CGFloat _$scSg -> onRotate;
     (() -> ())? onDoubleTap;
-    XPhotoEditor.CropCorner _$scSg -> onCornerDragBegan;
-    XPhotoEditor.CropCorner  first-element-marker  -> __C.CGPoint __C.CGRect _$stcSg onCornerDragChanged;
-    (() -> ())? onGestureEnded;
-    XPhotoEditor.CropCorner __C.CGPoint _$scSg nearestCorner;
-    __C.UIView? panTranslationView;
+    weak __C.UIView? panTranslationView;
     ((__C.UITouch) -> Swift.Bool)? shouldReceiveTouch;
 }
 

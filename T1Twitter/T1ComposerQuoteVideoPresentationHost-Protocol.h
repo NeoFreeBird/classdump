@@ -27,6 +27,7 @@
 - (void)quoteVideoRequestToggleToQuote;
 - (void)quoteVideoRequestToggleToEmbed;
 - (void)quoteVideoApplyEmbedURLString:(id)urlstring;
+- (void)quoteVideoUpdateVisibleAccessibilityViews;
 
 @optional
 

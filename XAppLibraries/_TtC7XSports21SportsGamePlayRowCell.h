@@ -5,18 +5,18 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSArray, UICollectionViewCell, XSports.SportsGamePlayRow ?, XSports.SportsInlineVideoSession ?, XSports.SportsPlayPostActionsView, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class NSArray, UICollectionViewCell, XSports.SportsGamePlayRow ?, XSports.SportsInlineVideoSession ?, XSports.SportsPlayInlineScoreView, XSports.SportsPlayPostActionsView, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsGamePlayRowCell : UICollectionViewCell <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
+    __C.TIPImagePipeline? imagePipeline;
     (() -> ())? onTap;
     (() -> ())? onToggle;
     (() -> ())? onVideoTap;
     nominal type descriptor for CoreGraphics.CGFloat leadingInset;
     __C.UIImageView chevronImageView;
     __C.UILabel textLabel;
-    __C.UILabel awayScoreLabel;
-    __C.UILabel homeScoreLabel;
+    XSports.SportsPlayInlineScoreView scoreView;
     __C.UIView dividerView;
     __C.UIView videoContainer;
     XSports.SportsPlayPostActionsView postActionsView;

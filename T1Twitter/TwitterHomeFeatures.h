@@ -29,7 +29,6 @@
 @property (nonatomic, readonly) _Bool isHomeTimelineSuperFollowsSubscriptionsTabEnabled;
 @property (nonatomic, readonly) _Bool isHomeTimelineTapHomeIconToRefreshEnabled;
 @property (nonatomic, readonly) _Bool isAppTabBadgeActiveTimelineEnabled;
-@property (nonatomic, readonly) _Bool isDeferLoadingInactiveTimelinesEnabled;
 @property (nonatomic, readonly) _Bool isVisibleFirstBootRefreshEnabled;
 @property (nonatomic, readonly) double visibleFirstBootRefreshFallbackSeconds;
 @property (nonatomic, readonly) _Bool isCompositionInjectionActiveTabOnlyEnabled;

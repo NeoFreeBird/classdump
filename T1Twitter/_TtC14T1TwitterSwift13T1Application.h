@@ -5,12 +5,15 @@
 
 #include "TFNApplicationWithEffectiveStatusBarOrientationSupport-Protocol.h"
 
-@class Swift.Bool, UIApplication, _$sSD -> __C.UIBackgroundTaskIdentifier T1TwitterSwift.T1Application.BackgroundTaskRecord, _$sSS, _$sSdSg, _$sShySaySo8NSNumberCGG, _$sSi, _$sSo12TFSStopwatchCSg, _$sSo17TFNTwitterAccountCSg, __C.UIInterfaceOrientation ?;
+@class Swift.Bool, UIApplication, _$sSD -> __C.UIBackgroundTaskIdentifier T1TwitterSwift.T1Application.BackgroundTaskRecord, _$sSS, _$sSaySSG, _$sSdSg, _$sSh -> __C.UIBackgroundTaskIdentifier, _$sShySaySo8NSNumberCGG, _$sSi, _$sSo12TFSStopwatchCSg, _$sSo17TFNTwitterAccountCSg, __C.UIInterfaceOrientation ?;
 
 @interface T1TwitterSwift.T1Application : UIApplication <TFNApplicationWithEffectiveStatusBarOrientationSupport> { // (Swift)
     /* instance variables */
     Swift.String ErrorDomain;
     Swift.Dictionary -> __C.UIBackgroundTaskIdentifier T1TwitterSwift.T1Application.BackgroundTaskRecord taskRecords;
+    [Swift.String] tasksAtLimit;
+    [Swift.String] tasksExpiredInBegin;
+    Swift.Set -> __C.UIBackgroundTaskIdentifier identifiersExpiredInBegin;
     Swift.Bool isInBackground;
     __C.TFSStopwatch? backgroundStopwatch;
     __C.TFNTwitterAccount? account;

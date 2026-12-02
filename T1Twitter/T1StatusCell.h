@@ -20,6 +20,7 @@
     signed char _loadedStates[4];
     long long _loadedSources[4];
     _Bool _swipeActionsEnabled;
+    _Bool _didUnloadPicturesInReusePool;
 }
 
 @property (readonly, nonatomic) UIView<TTACoreLayoutableStatusView> *statusView;
@@ -35,6 +36,8 @@
 
 /* class methods */
 + (Class)statusViewClass;
++ (_Bool)unloadsPicturesInReusePool;
++ (void)setUnloadsPicturesInReusePool:(_Bool)pool;
 + (id)cellLayoutForViewModel:(id)model options:(unsigned long long)options account:(id)account layoutMetrics:(id)metrics withPreviousLayout:(id)layout;
 
 /* instance methods */
@@ -56,6 +59,7 @@
 - (void)_imageFailedToLoad:(unsigned long long)load error:(id)error source:(long long)source index:(unsigned long long)index;
 - (void)_imageDidLoad:(unsigned long long)load source:(long long)source index:(unsigned long long)index;
 - (void)_imageLostVisibilityBeforeLoad:(unsigned long long)load index:(unsigned long long)index;
+- (void)willDisplayInDataViewController:(id)controller atIndexPath:(id)path;
 - (void)didDisplayInDataViewController:(id)controller atIndexPath:(id)path visibleIntersection:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })intersection;
 - (void)didEndDisplayingInDataViewController:(id)controller reason:(unsigned long long)reason;
 - (void)animateHighlightedFlash:(id /* block */)flash;

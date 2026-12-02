@@ -26,6 +26,7 @@
 - (id)initWithAccount:(id)account profileViewModel:(id)model upsellType:(long long)type helper:(id)helper;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)viewDidLayoutSubviews;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (void)tfn_fontSizeChanged;
 - (double)preferredHeight;

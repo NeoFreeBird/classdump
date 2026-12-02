@@ -10,7 +10,7 @@
 #include "TFNTwitterStatusTextRangeSet.h"
 #include "TFNTwitterUser.h"
 
-@class NSArray, NSDate, NSDictionary, NSNumber, NSObject, NSSet, NSString, TFSCallbackDispatcher, TFSJetfuelAttachment, TFSModelContext, TFSTweetConversationDetails, TFSTwitterArticle, TFSTwitterBirdwatchPivot, TFSTwitterCommunityMembership, TFSTwitterCommunityReference, TFSTwitterContentDisclosures, TFSTwitterConversationControl, TFSTwitterEditControl, TFSTwitterEditPerspective, TFSTwitterEntitySet, TFSTwitterEntityURL, TFSTwitterForwardPivot, TFSTwitterGeotag, TFSTwitterGrokAnnotation, TFSTwitterGrokTranslation, TFSTwitterLiveEventPostContext, TFSTwitterMediaInfo, TFSTwitterNoteTweet, TFSTwitterPostCtaViewModel, TFSTwitterPreviousCounts, TFSTwitterReactionContext, TFSTwitterSportsPostContext, TFSTwitterStatusQuickPromoteEligibility, TFSTwitterSuperFollowInfo, TFSTwitterUnifiedCard, TFSTwitterUnmentionInfo, TFSTwitterUserCommunityRelationshipRole, TFSTwitterViewCountInfo, TFSTwitterVoiceInfo;
+@class NSArray, NSDate, NSDictionary, NSNumber, NSObject, NSSet, NSString, TFSCallbackDispatcher, TFSJetfuelAttachment, TFSModelContext, TFSTweetConversationDetails, TFSTwitterArticle, TFSTwitterBirdwatchPivot, TFSTwitterCommunityMembership, TFSTwitterCommunityReference, TFSTwitterContentDisclosures, TFSTwitterConversationControl, TFSTwitterEditControl, TFSTwitterEditPerspective, TFSTwitterEntitySet, TFSTwitterEntityURL, TFSTwitterForwardPivot, TFSTwitterGeotag, TFSTwitterGrokAnnotation, TFSTwitterGrokTranslation, TFSTwitterImageInterstitial, TFSTwitterLiveEventPostContext, TFSTwitterMediaInfo, TFSTwitterNoteTweet, TFSTwitterPostCtaViewModel, TFSTwitterPreviousCounts, TFSTwitterReactionContext, TFSTwitterSportsPostContext, TFSTwitterStatusQuickPromoteEligibility, TFSTwitterSuperFollowInfo, TFSTwitterUnifiedCard, TFSTwitterUnmentionInfo, TFSTwitterUserCommunityRelationshipRole, TFSTwitterViewCountInfo, TFSTwitterVoiceInfo;
 
 @interface TFNTwitterCanonicalStatus : NSObject <NSCoding> {
     /* instance variables */
@@ -77,6 +77,8 @@
 @property (readonly, nonatomic) TFSJetfuelAttachment *jetfuelAttachment;
 @property (readonly, nonatomic) TFSTwitterSportsPostContext *sportsPostContext;
 @property (readonly, nonatomic) TFSTwitterLiveEventPostContext *liveEventPostContext;
+@property (readonly, nonatomic) TFSTwitterImageInterstitial *imageInterstitial;
+@property (readonly, nonatomic) _Bool imageInterstitialKnown;
 @property (readonly, nonatomic) TFSTwitterViewCountInfo *viewCountInfo;
 @property (readonly, nonatomic) TFSTwitterArticle *article;
 @property (readonly, nonatomic) TFSTwitterNoteTweet *noteTweet;
@@ -124,6 +126,9 @@
 + (id)assimilationFiltersNoActualChangeNotificationsFeatureSwitch;
 + (void)setAssimilationFiltersNoActualChangeNotificationsBlock:(id /* block */)block;
 + (_Bool)assimilationFiltersNoActualChangeNotifications;
++ (id)assimilationComparesNotePivotByValueFeatureSwitch;
++ (void)setAssimilationComparesNotePivotByValueBlock:(id /* block */)block;
++ (_Bool)assimilationComparesNotePivotByValue;
 
 /* instance methods */
 - (id)initWithStatusBundle:(id)bundle;
@@ -142,8 +147,8 @@
 - (void)_tfn_observeConversation;
 - (id)assimilatable;
 - (id)assimilatableIncludeConversationMuted:(_Bool)muted;
-- (void)assimilateCS2Status:(id)status pureStatus:(id)status;
-- (void)_tfn_assimilateCS2Status:(id)status pureStatus:(id)status;
+- (void)assimilateCS2Status:(id)status;
+- (void)_tfn_assimilateCS2Status:(id)status;
 - (id)assimilateCanonicalStatus:(id)status;
 - (id)_tfn_assimilateCanonicalStatus:(id)status;
 - (_Bool)_tfn_assimilateCardData:(id)data cardDataURL:(id)url;
@@ -185,6 +190,7 @@
 - (_Bool)_tfn_assimilateJetfuelAttachment:(id)attachment;
 - (_Bool)_tfn_assimilateSportsPostContext:(id)context;
 - (_Bool)_tfn_assimilateLiveEventPostContext:(id)context;
+- (_Bool)_tfn_assimilateImageInterstitial:(id)interstitial known:(_Bool)known;
 - (_Bool)_tfn_assimilateViewCountInfo:(id)info;
 - (_Bool)_tfn_assimilateArticle:(id)article;
 - (_Bool)_tfn_assimilateNoteTweet:(id)tweet;
@@ -209,6 +215,7 @@
 - (_Bool)isEqual:(id)equal;
 - (id)initWithCoder:(id)coder;
 - (void)encodeWithCoder:(id)coder;
+- (_Bool)isImageInterstitialKnown;
 
 @end
 

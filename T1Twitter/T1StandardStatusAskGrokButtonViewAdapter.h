@@ -16,10 +16,9 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* class methods */
-+ (id)askGrokButtonTitleForViewModel:(id)model;
-+ (long long)downloadSurfaceForViewModel:(id)model featureAccess:(id)access;
-+ (_Bool)isPlacedBelowInlineActionsForViewModel:(id)model;
-+ (_Bool)usesBotCTAButtonForViewModel:(id)model;
++ (id)askGrokButtonTitleForViewModel:(id)model isFocal:(_Bool)focal;
++ (long long)downloadSurfaceForViewModel:(id)model featureAccess:(id)access isFocal:(_Bool)focal;
++ (_Bool)usesBotCTAButtonForViewModel:(id)model isFocal:(_Bool)focal;
 + (id)askGrokButtonScribeElementForViewModel:(id)model;
 + (_Bool)isEligibleForAskGrok:(id)grok isFocal:(_Bool)focal;
 

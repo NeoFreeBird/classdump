@@ -3,7 +3,7 @@
 #define _TtC11XNavigation10TabBarFlex_h
 @import Foundation;
 
-@class XNavigation.DisplayLinkDriver ?, XNavigation.TabBarFlex.ReleaseSpring ?, XNavigation.TabBarFrameClock, XNavigation.TabBarSpring, _$sSo6UIViewCSgXw, _TtCs12_SwiftObject, __C.CGSize;
+@class Swift.Bool, XNavigation.DisplayLinkDriver ?, XNavigation.TabBarFlex.ReleaseSpring ?, XNavigation.TabBarFrameClock, XNavigation.TabBarSpring, _$sSo6UIViewCSgXw, _TtCs12_SwiftObject, __C.CGSize;
 
 @interface XNavigation.TabBarFlex : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     XNavigation.TabBarSpring swellSpring;
     XNavigation.TabBarFrameClock clock;
     XNavigation.DisplayLinkDriver ? displayLinkDriver;
+    Swift.Bool restoresFrameRateAtNextTick;
     __C.CGSize dragTranslation;
     XNavigation.TabBarFlex.ReleaseSpring ? releaseSpring;
 }

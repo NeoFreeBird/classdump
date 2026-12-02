@@ -8,7 +8,9 @@
 @interface ChatUtilities.ChatUserSuggestionsProvider : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Combine.CurrentValueSubject ChatUtilities.ChatUserSuggestionsProvider.Input nominal type descriptor for Swift.Never input;
+    Swift.Bool isGrokBotsEnabled;
     Swift.Bool isNumbersEnabled;
+    Swift.Bool isUnifiedTypeaheadEnabled;
     Swift.Bool isXNumberSearchResultsEnabled;
     ChatModelsCore.UserID owner;
     ChatSyncState.ChatTypeaheadSurface surface;

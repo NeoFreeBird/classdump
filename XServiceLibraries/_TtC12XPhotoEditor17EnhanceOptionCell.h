@@ -7,7 +7,6 @@
 
 @interface XPhotoEditor.EnhanceOptionCell : UICollectionViewCell { // (Swift)
     /* instance variables */
-    __C.UIView revealView;
     __C.UIView iconBackground;
     __C.UIImageView iconView;
     __C.UILabel nameLabel;

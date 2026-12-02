@@ -19,6 +19,7 @@
     nominal type descriptor for Combine.AnyCancellable ? safeAreaCancellable;
     Swift.Dictionary empty-list Swift.ObjectIdentifier nominal type descriptor for Combine.AnyCancellable atomCancellables;
     JetfuelSDK.JFEdgeInsets ? previousSafeArea;
+    Swift.Bool atomRelayoutPending;
     nominal type descriptor for Dispatch.DispatchWorkItem ? lowPriorityWorkItem;
 }
 

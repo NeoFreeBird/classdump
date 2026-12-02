@@ -21,7 +21,6 @@
 @property (nonatomic, readonly) _Bool isEndedOrTimedOut;
 @property (nonatomic, readonly) NSDate *endedOrTimedoutDate;
 @property (nonatomic, readonly) _Bool shouldBeRenderedSixteenByNine;
-@property (nonatomic, readonly) _Bool isEndedWithoutReplay;
 @property (nonatomic, readonly) _Bool isLiveOrNotStarted;
 @property (nonatomic, readonly) _Bool isLive;
 @property (nonatomic, readonly) _Bool isWaitingToStartBroadcast;

@@ -17,6 +17,7 @@
 #include "TFSTwitterForwardPivot.h"
 #include "TFSTwitterGrokAnnotation.h"
 #include "TFSTwitterGrokTranslation.h"
+#include "TFSTwitterImageInterstitial.h"
 #include "TFSTwitterLiveEventPostContext.h"
 #include "TFSTwitterNoteTweet.h"
 #include "TFSTwitterPlace.h"
@@ -101,6 +102,8 @@
 @property (nonatomic, readonly) NSString *unifiedCardID;
 @property (nonatomic, readonly) TFSTwitterEditControl *editControl;
 @property (nonatomic, readonly) TFSTwitterReactionContext *reactionContext;
+@property (nonatomic, readonly) TFSTwitterImageInterstitial *imageInterstitial;
+@property (nonatomic, readonly) _Bool isImageInterstitialKnown;
 @property (nonatomic, readonly) TFSTwitterPreviousCounts *previousCounts;
 @property (nonatomic, readonly) TFSTwitterEditPerspective *editPerspective;
 @property (nonatomic, readonly) _Bool isTrending;

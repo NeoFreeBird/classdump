@@ -10,7 +10,7 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostInviteButton ?, T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal ??, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$s12TweetDetails28GrokTranslateButtonViewStateCMn ?, _$sSa -> _$ss5Int64VMn, _$sSaySo28TUIAccessibilityCustomActionCG, _$sSi, _$sSo12UIScrollViewCSg, _$sSo15CAGradientLayerCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIAvatarImageViewCSg, _$sSo19TTAStatusAuthorViewCSg, _$sSo19TUIUserFacepileViewCSg, _$sSo21TTAStatusBodyTextViewCSg, _$sSo24TFNTwitterUserDataSourceCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg;
+@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostInviteButton ?, T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$s12TweetDetails28GrokTranslateButtonViewStateCMn ?, _$sSa -> _$ss5Int64VMn, _$sSaySo28TUIAccessibilityCustomActionCG, _$sSi, _$sSo12UIScrollViewCSg, _$sSo15CAGradientLayerCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIAvatarImageViewCSg, _$sSo19TTAStatusAuthorViewCSg, _$sSo19TUIUserFacepileViewCSg, _$sSo21TTAStatusBodyTextViewCSg, _$sSo24TFNTwitterUserDataSourceCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg;
 
 @interface T1TwitterSwift.ImmersiveStatusPluginView : UIView <UIScrollViewDelegate, TTAStatusAuthorViewDelegate, UIContextMenuInteractionDelegate, TTAStatusBodyTextViewDelegate, TFNLayoutMetricsEnvironment, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -24,7 +24,7 @@
     [__C.TUIAccessibilityCustomAction] customActions;
     __C.TFNTwitterUserDataSource? userDataSource;
     nominal type descriptor for TweetDetails.GrokTranslateButtonViewState ? lastTranslateState;
-    T1TwitterSwift.ImmersivePluginFirstReveal ?? $__lazy_storage_$_firstReveal;
+    T1TwitterSwift.ImmersivePluginFirstReveal firstReveal;
     Swift.Bool isExpanded;
     __C.UIView? $__lazy_storage_$_authorContainerView;
     __C.UILongPressGestureRecognizer? $__lazy_storage_$_authorLongPressRecognizer;

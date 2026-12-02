@@ -20,6 +20,7 @@
 
 @property (weak, nonatomic) TFNTwitterAccount *account;
 @property (readonly, nonatomic) TFSModelContext *modelContext;
+@property _Bool bulkInsertAsksNoBackgroundTask;
 
 /* class methods */
 + (id)databaseFullVersion;

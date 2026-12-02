@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift28GuideContainerViewController_h
 @import Foundation;
 
-@class NSString, Swift.Bool, T1TwitterSwift.ComposeActionButton.SpaceCreationGate, T1TwitterSwift.URTChromeViewController, TFNViewController, UIScrollView, UIView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg, _$sSo17T1ExploreFeaturesC, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC;
+@class NSString, T1TwitterSwift.ComposeActionButton.SpaceCreationGate, T1TwitterSwift.URTChromeViewController, T1TwitterSwift.URTChromeViewController.Tab ?, TFNViewController, UIScrollView, UIView, _$sSay -> T1TwitterSwift.GuideContainerViewController _$s_ T1TwitterSwift.URTChromeViewController.Tab _$sSgtScMYcc, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg, _$sSo17T1ExploreFeaturesC, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC;
 
 @interface T1TwitterSwift.GuideContainerViewController : TFNViewController { // (Swift)
     /* instance variables */
@@ -11,8 +11,9 @@
     __C.TFNTwitterAccount account;
     __C.TFSTwitterScribeContext scribeContext;
     T1TwitterSwift.ComposeActionButton.SpaceCreationGate spaceCreationGate;
-    Swift.Bool placesFABInVerticalColumn;
     T1TwitterSwift.URTChromeViewController urtChromeViewController;
+    Swift.Array empty-list  -> T1TwitterSwift.GuideContainerViewController  first-element-marker  T1TwitterSwift.URTChromeViewController.Tab _$sSgtScMYcc tabChangeHooks;
+    T1TwitterSwift.URTChromeViewController.Tab ? activeTab;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable disposeBag;
     __C.UIBarButtonItem? $__lazy_storage_$_settingsButton;
 }
@@ -28,6 +29,8 @@
 /* instance methods */
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)viewDidAppear:(_Bool)appear;
+- (void)viewWillDisappear:(_Bool)disappear;
 - (void)tfn_addDirectlyOwnedViewControllersToMutableArray:(id)array;
 - (_Bool)becomeFirstResponder;
 - (_Bool)tfn_isContentScrolledToBottom;

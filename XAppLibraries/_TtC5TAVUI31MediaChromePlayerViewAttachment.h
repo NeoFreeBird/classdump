@@ -13,7 +13,6 @@
 @interface TAVUI.MediaChromePlayerViewAttachment : Swift._SwiftObject <TAVCaptionSink, TAVPlaybackObservable, TAVPlaybackObserver> { // (Swift)
     /* instance variables */
     Swift.Bool playbackDesired;
-    Swift.Bool retainsPlayerWhilePlaybackDesired;
     Swift.Bool retainsPlayerWhilePaused;
     __C.TAVPlaybackState? lastPlaybackState;
     Swift.Bool captionsEnabled;

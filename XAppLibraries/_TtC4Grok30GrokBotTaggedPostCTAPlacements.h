@@ -8,9 +8,9 @@
 @interface Grok.GrokBotTaggedPostCTAPlacements : Swift._SwiftObject { // (Swift)
     /* instance variables */
     __C.NSLock lock;
-    Swift.Dictionary -> nominal type descriptor for Swift.Int64 Swift.Bool decisions;
+    Swift.Dictionary -> nominal type descriptor for Swift.Int64 Swift.Bool likeCountDecisions;
+    Swift.Set -> nominal type descriptor for Swift.Int64 botRepliedStatusIDs;
     Swift.Set -> nominal type descriptor for Swift.Int64 exposedStatusIDs;
-    Swift.Dictionary -> nominal type descriptor for Swift.Int64 Swift.Bool botReplySuppressions;
 }
 
 @end

@@ -127,6 +127,8 @@
 - (void)_t1_wireCarouselScrollObserverForLayoutState:(id)state;
 - (void)_t1_updateQuotedStatusBodyTextColorResolution;
 - (id)visiblePreviewButtonView;
+- (void)detachInlineVideoViewForReuse;
+- (void)restoreInlineVideoViewAfterReuse;
 - (void)animateOverlayWithImage:(id)image;
 - (void)openURL;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;

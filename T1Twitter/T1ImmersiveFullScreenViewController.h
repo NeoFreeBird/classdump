@@ -66,7 +66,6 @@
 @property (readonly, nonatomic) double videoAspectRatio;
 @property (readonly, nonatomic) _Bool isPresentingFromBottomDock;
 @property (readonly, nonatomic) _Bool isLiveChatAutoOpenEnabled;
-@property (readonly, nonatomic) _Bool isBroadcastCardUnificationUIEnabled;
 @property (readonly, nonatomic) _Bool allowsUpwardSwipeToDismiss;
 @property (readonly, nonatomic) _Bool isDropToDockEnabled;
 @property (readonly, nonatomic) double dropToDockIntentHoldDuration;

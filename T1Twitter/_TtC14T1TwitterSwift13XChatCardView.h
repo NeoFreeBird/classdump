@@ -6,12 +6,17 @@
 #include "TUCComponentViewEventDelegate-Protocol.h"
 #include "TUICardViewDelegate-Protocol.h"
 
-@class UIView, _$sSo17TFNTwitterAccountC, _$sSo18TUCUnifiedCardView_So6UIViewCXcSg, _$sSo19T1CardContainerViewCSg, _$sSo25TUCUnifiedCardViewFactory_p;
+@class Swift.Bool, T1TwitterSwift.InlineVideoView ?, UIView, _$s6ChatUI38UnifiedCardAttachmentViewConfigurationCMn ?, _$sSSSg, _$sSo16TFNTwitterStatusCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUCUnifiedCardView_So6UIViewCXcSg, _$sSo19T1CardContainerViewCSg, _$sSo25TUCUnifiedCardViewFactory_p;
 
 @interface T1TwitterSwift.XChatCardView : UIView <TUICardViewDelegate, TUCComponentViewEventDelegate> { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
     __C.TUCUnifiedCardViewFactory factory;
+    Swift.Bool rendersBroadcastAsInlineVideo;
+    nominal type descriptor for ChatUI.UnifiedCardAttachmentViewConfiguration ? appliedConfiguration;
+    Swift.String? broadcastID;
+    __C.TFNTwitterStatus? broadcastStatus;
+    T1TwitterSwift.InlineVideoView ? broadcastVideoView;
     (__C.UIView & __C.TUCUnifiedCardView)? $__lazy_storage_$_unifiedCardView;
     __C.T1CardContainerView? $__lazy_storage_$_legacyCardContainerView;
 }

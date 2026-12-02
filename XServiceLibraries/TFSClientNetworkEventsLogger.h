@@ -29,7 +29,7 @@
 - (void)_logNetworkTransactionMetrics:(id)metrics mediaUploadDetails:(id)details hostToContextDic:(id)dic;
 - (void)_logDroppedClientNetworkOperationEvent;
 - (void)_logClientNetworkOperationEvent:(id)event;
-- (void)logNetworkOperationWithType:(long long)type status:(long long)status duration:(double)duration retryCount:(unsigned long long)count attempts:(id)attempts;
+- (void)logNetworkOperationWithType:(long long)type status:(long long)status duration:(double)duration retryCount:(unsigned long long)count retryPolicyId:(id)id attempts:(id)attempts;
 - (void)_logClientNetworkRequestMetricsForTNLResponse:(id)tnlresponse eventType:(id)type eventSource:(id)source;
 - (void)logAPIRequestForTNLResponse:(id)tnlresponse eventSource:(id)source;
 - (void)logAPIAttemptForTNLResponse:(id)tnlresponse eventSource:(id)source;

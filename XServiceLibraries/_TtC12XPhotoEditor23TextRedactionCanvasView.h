@@ -22,7 +22,6 @@
     __C.UIPanGestureRecognizer? handlePanGesture;
     nominal type descriptor for Foundation.UUID _$scSg -> onWordLongPressed;
     XPhotoEditor.SelectionHandle  first-element-marker  -> __C.CGPoint _$stcSg onSelectionHandleDragged;
-    (() -> ())? onSelectionHandleDragEnded;
     nominal type descriptor for Foundation.UUID _$scSg -> onSelectionTapped;
     XPhotoEditor.TextSelection _$scSg -> onSelectionTappedForActivation;
     (() -> ())? onBlankAreaTapped;

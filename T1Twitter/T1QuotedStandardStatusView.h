@@ -117,6 +117,8 @@
 - (id)visibleSensitiveContentView;
 - (id)visibleTombstoneView;
 - (_Bool)_t1_rendersQuotedVideoAsStaticThumbnail;
+- (void)detachInlineVideoViewForReuse;
+- (void)restoreInlineVideoViewAfterReuse;
 - (void)setScribeElementForLastViewTappedForTweetDetailNavigation;
 - (struct CGSize { double x0; double x1; })sizeWithLayoutMetrics:(id)metrics;
 - (id)calculatedLayoutMetrics;

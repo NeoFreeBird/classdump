@@ -201,6 +201,7 @@
 - (id)buildNewCallSuggestionRepo;
 - (id)buildNewDmSuggestionRepoSurface:(id)surface;
 - (id)buildNewDmSuggestionRepoSurface:(id)surface;
+- (id)buildNewDmSuggestionRepoV2;
 - (id)buildShareSheetSuggestionRepoSurface:(id)surface;
 - (id)buildShareSheetSuggestionRepoSurface:(id)surface;
 - (id)buildShortcutSuggestionRepo;

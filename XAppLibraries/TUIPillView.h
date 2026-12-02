@@ -28,6 +28,8 @@
 /* class methods */
 + (id)gifBadgeView;
 + (id)altTextView;
++ (_Bool)textHeightTakenFromLabelEnabled;
++ (void)setTextHeightTakenFromLabelEnabled:(_Bool)enabled;
 
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

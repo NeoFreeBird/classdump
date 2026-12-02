@@ -115,7 +115,6 @@
 - (_Bool)periscopeIsHighLatency;
 - (id)periscopeMediaKey;
 - (id)periscopeImageSpec;
-- (id)periscopeInviteesTwitter;
 - (id)spaceTweetID;
 - (id)spaceID;
 - (id)momentID;

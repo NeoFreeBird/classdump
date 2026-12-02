@@ -30,7 +30,6 @@
 /* instance methods */
 - (id)homeTimelineForVariant:(long long)variant;
 - (id)initWithAccount:(id)account;
-- (_Bool)_isDeferLoadingInactiveTimelines;
 - (void)refreshHomeTimelineWithSource:(long long)source;
 - (void)refreshSecondaryTimelinesWithSource:(long long)source;
 - (void)refreshTimelinesWithSource:(long long)source excludingTimelines:(id)timelines;

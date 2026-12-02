@@ -71,6 +71,7 @@
     NSNumber"16@0:8 *visibleContentCrossfade;
     NSNumber"16@0:8 *visibleContentCrossfadeGeneration;
     NSNumber"16@0:8 *pendingVisibleContentCrossfadeKind;
+    NSNumber"16@0:8 *shimmerAdapter;
     NSNumber"16@0:8 *$__lazy_storage_$_shimmerItems;
     NSNumber"16@0:8 *requestInitialTimeline;
     NSNumber"16@0:8 *initialTimelineLoadingRequestState;

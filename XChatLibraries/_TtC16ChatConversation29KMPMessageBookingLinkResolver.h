@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation29KMPMessageBookingLinkResolver_h
 @import Foundation;
 
-@class ChatConversation.MessageBookingLinkSelectionStream, ChatKotlin.ObjectGraphProvider, ChatTransport.ChatBookingLinkMutationClient, ChatUtilities.UnfairLock, Swift.Bool, _$sSDyS2SG, _$sShySSG, _$sSo014Subsystem_ios_B33Arm64_mainSimpleUserEventReporter_p, _TtCs12_SwiftObject;
+@class ChatConversation.MessageBookingLinkSelectionStream, ChatKotlin.ObjectGraphProvider, ChatTransport.ChatBookingLinkMutationClient, ChatUtilities.UnfairLock, Swift.Bool, _$sShySSG, _$sSo014Subsystem_ios_B33Arm64_mainSimpleUserEventReporter_p, _TtCs12_SwiftObject;
 
 @interface ChatConversation.KMPMessageBookingLinkResolver : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -14,7 +14,6 @@
     ChatUtilities.UnfairLock lock;
     ChatTransport.ChatBookingLinkMutationClient mutationClient;
     ChatKotlin.ObjectGraphProvider objectGraphProvider;
-    [Swift.String : Swift.String] submittedPINsByBookingLinkID;
     __C.Subsystem_ios_iosArm64_mainSimpleUserEventReporter userEventReporter;
 }
 

@@ -61,6 +61,8 @@
 /* optional instance methods */
 - (void)animateOverlayWithImage:(id)image;
 - (void)animateOverlayWithImage:(id)image;
+- (void)detachInlineVideoViewForReuse;
+- (void)restoreInlineVideoViewAfterReuse;
 
 @end
 

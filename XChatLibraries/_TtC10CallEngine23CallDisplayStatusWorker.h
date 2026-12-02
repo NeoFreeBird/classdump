@@ -3,7 +3,7 @@
 #define _TtC10CallEngine23CallDisplayStatusWorker_h
 @import Foundation;
 
-@class CallEngine.CallConnectionQualityStream, CallEngine.CallDisplayStatusStream, CallEngine.CallKindStream, CallEngine.CallReconnectingToneStream, CallModels.CallConnectionStateStream, CallModels.CallOutgoingProgressStream, CallModels.CallPhaseStream, _$s11XFoundation13CombineWorkerCN;
+@class CallEngine.CallDisplayStatusStream, CallEngine.CallKindStream, CallEngine.CallReconnectingToneStream, CallModels.CallConnectionStateStream, CallModels.CallOutgoingProgressStream, CallModels.CallPhaseStream, _$s11XFoundation13CombineWorkerCN;
 
 @interface CallEngine.CallDisplayStatusWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
@@ -11,7 +11,6 @@
     CallModels.CallPhaseStream callPhaseStream;
     CallModels.CallOutgoingProgressStream callOutgoingProgressStream;
     CallEngine.CallReconnectingToneStream callReconnectingToneStream;
-    CallEngine.CallConnectionQualityStream callConnectionQualityStream;
     CallEngine.CallKindStream callKindStream;
     CallEngine.CallDisplayStatusStream callDisplayStatusStream;
 }

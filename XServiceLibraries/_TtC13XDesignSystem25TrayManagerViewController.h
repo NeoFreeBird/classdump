@@ -44,6 +44,7 @@
     Swift.Bool panIsDrivingCard;
     Swift.Bool panStartedInsideScrollRegion;
     Swift.Bool panTouchBeganOnHeaderChrome;
+    Swift.Bool panDidDismissKeyboard;
     weak __C.UIScrollView? panLockedScrollRegion;
     Swift.Bool swipeUpDidCommit;
     __C.CGPoint ? swipeUpCommitGestureVelocity;

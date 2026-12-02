@@ -11,6 +11,7 @@
     nominal type descriptor for Combine.CurrentValueSubject  empty-list __C.RTCVideoTrack? nominal type descriptor for Swift.Never cameraTrackSubject;
     nominal type descriptor for Combine.CurrentValueSubject CallModels.CallCameraPosition nominal type descriptor for Swift.Never appliedCameraPositionSubject;
     nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never isCaptureInterruptedSubject;
+    nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never isCaptureRunningSubject;
 }
 
 @end

@@ -12,6 +12,7 @@
     /* instance variables */
     UIScrollView<TFNDataView> *_dataView;
     NSMutableDictionary *_cellLayoutsByIdentifier;
+    NSMutableDictionary *_cellHeightsByIdentifier;
     NSMutableDictionary *_registeredReuseIdentifiers;
     NSMutableDictionary *_sectionUpdates;
     _Bool _reloadData;
@@ -24,6 +25,7 @@
 @property (readonly, nonatomic) NSMutableIndexSet *reloadCellLayoutSections;
 @property (nonatomic) _Bool updateAnimated;
 @property (weak, nonatomic) id <TFNDataViewHelperDelegate> delegate;
+@property (nonatomic) _Bool remembersCellHeights;
 
 /* instance methods */
 - (id)initWithDataView:(id)view;
@@ -32,6 +34,9 @@
 - (id)cellLayoutForObjectIdentifier:(id)identifier;
 - (void)setCellLayout:(id)layout forObjectIdentifier:(id)identifier;
 - (long long)invalidateCellLayoutsPassingTest:(id /* block */)test;
+- (void)_rememberHeightOfCellLayout:(id)layout forObjectIdentifier:(id)identifier;
+- (id)rememberedCellHeightForObjectIdentifier:(id)identifier;
+- (void)forgetCellHeightsExceptForObjectIdentifiers:(id)identifiers;
 - (id)_cellLayoutsForSection:(long long)section create:(_Bool)create;
 - (void)beginUpdates;
 - (void)endUpdates;

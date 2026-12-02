@@ -36,6 +36,8 @@
 + (id)playerWithPlaylistItem:(id)item;
 + (_Bool)isNonDecreasingPreferredPeakBitrateCapEnabled;
 + (void)setIsNonDecreasingPreferredPeakBitrateCapEnabled:(_Bool)enabled;
++ (_Bool)isNonDecreasingPreferredMaximumResolutionEnabled;
++ (void)setIsNonDecreasingPreferredMaximumResolutionEnabled:(_Bool)enabled;
 + (_Bool)isPipManagedByOutputView;
 + (void)setIsPipManagedByOutputView:(_Bool)view;
 + (_Bool)isPipControllerOwnedExternally;

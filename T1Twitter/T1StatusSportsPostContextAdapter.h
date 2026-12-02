@@ -11,6 +11,8 @@
 }
 
 /* class methods */
++ (id)accessibilitySummaryForSportsPostContext:(id)context;
++ (id)tapPageForSportsPostContext:(id)context;
 + (id)visibleLiveEventPostContextForStatusViewModel:(id)model options:(unsigned long long)options;
 + (void)prewarmGameForStatusViewModel:(id)model options:(unsigned long long)options account:(id)account;
 

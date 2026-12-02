@@ -62,6 +62,8 @@
 - (id)init;
 - (void)setViewModel:(id)model options:(unsigned long long)options account:(id)account attachmentType:(unsigned long long)type displayType:(unsigned long long)type usesMultiMediaCarousel:(_Bool)carousel scribeContext:(id)context;
 - (void)cleanup;
+- (void)detachInlineVideoForwardViewForReuse;
+- (void)restoreInlineVideoForwardViewAfterReuse;
 - (void)setIsAccessibilityElement:(_Bool)element;
 - (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
@@ -89,6 +91,8 @@
 - (id)_t1_getAttachmentViewOfType:(Class)type withInitializer:(id /* block */)initializer;
 - (void)_t1_addAttachmentViewAsSubviewIfNeeded:(id)needed;
 - (void)_t1_removeAttachmentView;
+- (_Bool)_t1_parkInlineVideoForwardView:(id)view;
+- (id)_t1_takeParkedInlineVideoForwardView;
 - (_Bool)_t1_quotedPostAutoTranslatePreferenceVersionChangedForAttachmentType:(unsigned long long)type;
 - (id)_t1_attachmentTypeString;
 - (id)_t1_viewIdentifierForAttachmentViewClass:(Class)_class;

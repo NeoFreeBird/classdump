@@ -72,8 +72,7 @@
 - (_Bool)isChromeHidden;
 - (void)associatePlayer;
 - (void)dissociatePlayer;
-- (void)adoptHandedOffPlayer;
-- (void)relinquishPlayerForHandoff;
+- (void)_t1_relinquishPlayerForHandoff;
 - (void)updateSubviews;
 - (id)_t1_buildDismissButton;
 - (void)_t1_getPlayerAndApplyPlayback;

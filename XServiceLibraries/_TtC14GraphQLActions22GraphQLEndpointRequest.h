@@ -19,6 +19,7 @@
     __C.TNUServiceHTTPConfiguration? retryConfiguration;
     Swift.Bool firesEdgeProbes;
     __C.TNUTransactionMetricsType ? transactionMetricsType;
+    Swift.Bool runsWithoutBackgroundTask;
 }
 
 @property (nonatomic, readonly) TNLRequestConfiguration *requestConfiguration;

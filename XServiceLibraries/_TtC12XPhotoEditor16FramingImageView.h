@@ -3,19 +3,15 @@
 #define _TtC12XPhotoEditor16FramingImageView_h
 @import Foundation;
 
-@class UIView, _$sSo11UIImageViewC, _$sSo6UIViewCSg, _$syycSg, __C.CGAffineTransform, __C.CGRect, __C.CGSize;
+@class UIView, _$sSo11UIImageViewC, _$syycSg, __C.CGAffineTransform, __C.CGRect;
 
 @interface XPhotoEditor.FramingImageView : UIView { // (Swift)
     /* instance variables */
-    __C.UIView? $__lazy_storage_$_rotatedContentView;
     __C.UIImageView imageView;
     __C.CGAffineTransform storedTransform;
-    __C.CGAffineTransform cachedTransform;
-    __C.CGAffineTransform invertedTransformCache;
     __C.CGRect imageViewRect;
     __C.CGRect cropRect;
     (() -> ())? onTransformChanged;
-    __C.CGSize minSize;
 }
 
 /* instance methods */

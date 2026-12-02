@@ -45,6 +45,9 @@
 
 @optional
 
+/* optional instance methods */
+- (void)photoEditorDidLogToolEvent:(id)event action:(id)action metadata:(id)metadata;
+
 @end
 
 #endif /* XPhotoEditorPhotoEditorAnalyticsDelegate_Protocol_h */

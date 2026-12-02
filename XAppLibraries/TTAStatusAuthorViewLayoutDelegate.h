@@ -17,6 +17,8 @@
 
 /* class methods */
 + (id)sharedLayoutDelegate;
++ (_Bool)tracksViewCountOnlyWhenLaidOut;
++ (void)setTracksViewCountOnlyWhenLaidOut:(_Bool)out;
 
 /* instance methods */
 - (id)layoutStateForViewModel:(id)model options:(unsigned long long)options account:(id)account width:(double)width layoutMetrics:(id)metrics withPreviousLayoutState:(id)state cardAttachmentDecider:(id /* block */)decider;
@@ -63,11 +65,13 @@
 - (id)_t1_primaryTextForViewModel:(id)model options:(unsigned long long)options displayType:(long long)type featureSwitches:(id)switches;
 - (id)_t1_secondaryTextForViewModel:(id)model options:(unsigned long long)options displayType:(long long)type;
 - (id)_t1_viewCountTextForViewModel:(id)model;
+- (id)_t1_trackedViewCountTextForViewModel:(id)model options:(unsigned long long)options;
 - (id)_t1_moderatorBadgeConfigurationForAuthorCommunityRelationship:(id)relationship displayType:(long long)type account:(id)account shouldShowMemberBadge:(_Bool)badge;
 - (_Bool)shouldMoveTimestamp:(unsigned long long)timestamp;
 - (_Bool)_t1_shouldShowTimestampForViewModel:(id)model account:(id)account options:(unsigned long long)options displayType:(long long)type;
 - (_Bool)_t1_shouldShowCaretForOptions:(unsigned long long)options;
 - (_Bool)_t1_shouldShowViewCountForOptions:(unsigned long long)options;
+- (_Bool)_t1_laysOutViewCountForOptions:(unsigned long long)options;
 - (_Bool)shouldShowDesignatorBadgeForViewModel:(id)model options:(unsigned long long)options;
 - (_Bool)_t1_shouldShowParodyLabelForViewModel:(id)model options:(unsigned long long)options account:(id)account;
 - (id)parodyLabelForViewModel:(id)model account:(id)account;

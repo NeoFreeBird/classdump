@@ -79,6 +79,7 @@
 - (void)viewSafeAreaInsetsDidChange;
 - (void)viewDidLayoutSubviews;
 - (void)dockedVideoDidChange;
+- (void)inlineVideoViewAvailabilityDidChange;
 - (void)handleScrollToBottomButtonTapped;
 - (void)handleTouchRelease;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

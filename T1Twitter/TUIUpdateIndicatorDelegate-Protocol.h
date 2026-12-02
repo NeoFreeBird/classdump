@@ -24,6 +24,7 @@
 - (void)navigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
 - (_Bool)isEntryIDVisibleInViewport:(id)viewport forUpdateIndicator:(id)indicator;
 - (_Bool)isEntryIDVisibleInViewport:(id)viewport forUpdateIndicator:(id)indicator;
+- (void)updateIndicatorDidHandleTap:(id)tap;
 
 @end
 

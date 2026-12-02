@@ -3,9 +3,12 @@
 #define _TtC14T1TwitterSwift17URTShimmerAdapter_h
 @import Foundation;
 
-@class TFNItemsDataViewAdapter;
+@class TFNItemsDataViewAdapter, _$sSo7UIColorCSg;
 
-@interface T1TwitterSwift.URTShimmerAdapter : TFNItemsDataViewAdapter // (Swift)
+@interface T1TwitterSwift.URTShimmerAdapter : TFNItemsDataViewAdapter { // (Swift)
+    /* instance variables */
+    __C.UIColor? replyPlaceholderColor;
+}
 
 /* instance methods */
 - (double)dataViewController:(id)controller estimatedTableViewHeightForItem:(id)item withOptions:(id)options atIndexPath:(id)path;

@@ -10,7 +10,7 @@
 @required
 
 /* required instance methods */
-- (id)subtaskDataObservable:(id)observable createObservableForKey:(id)key;
+- (id)subtaskDataObservable:(id)observable observeValuesForKey:(id)key update:(id /* block */)update;
 
 @optional
 

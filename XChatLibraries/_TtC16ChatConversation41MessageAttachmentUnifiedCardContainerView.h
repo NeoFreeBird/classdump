@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation41MessageAttachmentUnifiedCardContainerView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentURLView, ChatUI.UnifiedCardAttachmentViewBuildable ?, ChatUI.UnifiedCardAttachmentViewConfiguration ?, ChatUI.UnifiedCardAttachmentViewable _$s_So6UIViewCXcSg, UIView, _$s12CoreGraphics7CGFloatVMn;
+@class ChatConversation.MessageAttachmentURLView, ChatUI.UnifiedCardAttachmentViewBuildable ?, ChatUI.UnifiedCardAttachmentViewConfiguration ?, ChatUI.UnifiedCardAttachmentViewable _$s_So6UIViewCXcSg, Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn;
 
 @interface ChatConversation.MessageAttachmentUnifiedCardContainerView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     ChatUI.UnifiedCardAttachmentViewConfiguration ? configuration;
     ChatUI.UnifiedCardAttachmentViewable _$s_So6UIViewCXcSg builtView;
     nominal type descriptor for CoreGraphics.CGFloat builtWidth;
+    Swift.Bool usesRichView;
 }
 
 /* instance methods */

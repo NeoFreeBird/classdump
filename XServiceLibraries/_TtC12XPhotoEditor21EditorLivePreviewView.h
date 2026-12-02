@@ -5,12 +5,12 @@
 
 #include "MTKViewDelegate-Protocol.h"
 
-@class MTKView, _$sSo15MTLCommandQueue_pSg, _$sSo7CIImageCSg, _$sSo9CIContextCSg, __C.CGColorSpace ?;
+@class MTKView, _$sSo15MTLCommandQueue_pSg, _$sSo7CIImageCSg, _$sSo9CIContextC, __C.CGColorSpace ?;
 
 @interface XPhotoEditor.EditorLivePreviewView : MTKView <MTKViewDelegate> { // (Swift)
     /* instance variables */
     __C.MTLCommandQueue? commandQueue;
-    __C.CIContext? ciContext;
+    __C.CIContext ciContext;
     __C.CGColorSpace ? colorSpace;
     __C.CIImage? image;
 }

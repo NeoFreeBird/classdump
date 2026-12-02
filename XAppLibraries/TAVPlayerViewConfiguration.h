@@ -7,7 +7,7 @@
 #include "TAVScribeContext.h"
 #include "TAVVideoQualityEndpoint.h"
 
-@class NSObject;
+@class NSNumber, NSObject;
 
 @interface TAVPlayerViewConfiguration : NSObject
 
@@ -34,6 +34,8 @@
 @property (nonatomic) long long zoomBehavior;
 @property (nonatomic) _Bool allowsRaisedMaximumResolution;
 @property (nonatomic) _Bool keepsMaximumResolutionWhenShrunk;
+@property (copy, nonatomic) NSNumber *engagedPreferredPeakBitrate;
+@property (nonatomic) _Bool allowsRaisedMaximumResolutionWhenEngaged;
 
 /* instance methods */
 - (id)init;

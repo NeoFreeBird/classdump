@@ -15,6 +15,7 @@
 - (_Bool)bookingLinkCardPinEnabled;
 - (_Bool)bookingLinkShareEnabled;
 - (_Bool)cKeyRecoveryEnabled;
+- (_Bool)chatThemesEnabled;
 - (_Bool)ckceSignatureVersionFloorEnabled;
 - (_Bool)coldInboxFindFriendsEnabled;
 - (_Bool)coldInboxInviteFriendsEnabled;
@@ -125,6 +126,7 @@
 - (_Bool)shareSheetBackendRankingEnabled;
 - (_Bool)shouldSendAdditionalReplyPreviewValidation;
 - (long long)signatureRequiredAfterSeqNum;
+- (_Bool)unifiedTypeaheadEnabled;
 - (_Bool)useServerXChatBadgeCount;
 - (int)userEventLimit;
 - (_Bool)usernameChangeWarningEnabled;

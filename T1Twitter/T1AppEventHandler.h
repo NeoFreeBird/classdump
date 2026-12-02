@@ -196,6 +196,7 @@
 - (void)_t1_saveWindowState;
 - (_Bool)_t1_shouldSkipEmptyAccountWritesWhenBackgrounding;
 - (void)_t1_saveState;
+- (void)_t1_saveStateHoldingBackgroundTask:(_Bool)task;
 - (void)_t1_endBackgroundTask;
 - (void)_t1_deferredSetupOnTwitterStart:(unsigned long long)start;
 - (void)_t1_updateLoggingAlertScribeOutputStreamWithAccount:(id)account;

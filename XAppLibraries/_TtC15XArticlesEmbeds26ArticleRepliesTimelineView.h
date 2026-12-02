@@ -8,6 +8,7 @@
 @interface XArticlesEmbeds.ArticleRepliesTimelineView : UIView { // (Swift)
     /* instance variables */
     (() -> ())? onHeightInvalidated;
+    (() -> ())? onNeedsTimeline;
     XArticlesEmbeds.ArticleRepliesTimelineHosting ? timeline;
     Swift.Array -> nominal type descriptor for Foundation.NSKeyValueObservation timelineObservations;
     Swift.Array -> nominal type descriptor for Foundation.NSKeyValueObservation enclosingScrollObservations;

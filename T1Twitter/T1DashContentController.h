@@ -23,6 +23,7 @@
     NSNumber"16@0:8 *interactionsTimelineBridge;
     NSNumber"16@0:8 *userDataObserver;
     NSNumber"16@0:8 *grokBotSidebarUpsell;
+    NSNumber"16@0:8 *itemsWaitForDeferredDashBuild;
     NSNumber"16@0:8 *cancellables;
     NSNumber"16@0:8 *account;
 }

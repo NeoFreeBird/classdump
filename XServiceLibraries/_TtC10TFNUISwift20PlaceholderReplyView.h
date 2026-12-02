@@ -3,7 +3,7 @@
 #define _TtC10TFNUISwift20PlaceholderReplyView_h
 @import Foundation;
 
-@class UIView, XDesignSystem.ShimmerPlaceholderView, _$sSo6UIViewC;
+@class UIView, XDesignSystem.ShimmerPlaceholderView, _$sSo6UIViewC, _$sSo7UIColorCSg;
 
 @interface TFNUISwift.PlaceholderReplyView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     XDesignSystem.ShimmerPlaceholderView usernameView;
     XDesignSystem.ShimmerPlaceholderView firstLineView;
     XDesignSystem.ShimmerPlaceholderView lastLineView;
+    __C.UIColor? placeholderColor;
 }
 
 /* instance methods */

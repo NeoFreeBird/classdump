@@ -8,6 +8,7 @@
 @interface ChatConversationDetails.ConversationAttachmentPaginationStream : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never hasMoreSubject;
+    nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never hasMoreHistorySubject;
     nominal type descriptor for Combine.PassthroughSubject  empty-list () nominal type descriptor for Swift.Never pageLoadsSubject;
 }
 

@@ -9,7 +9,6 @@
 
 @interface ONBSubtaskDataObservable : NSObject {
     /* instance variables */
-    NSMutableDictionary *_observables;
     NSMutableDictionary *_observers;
     NSMutableDictionary *_values;
     NSMutableDictionary *_subtaskDataObservers;

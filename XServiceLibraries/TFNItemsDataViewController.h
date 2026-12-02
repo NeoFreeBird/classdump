@@ -49,6 +49,8 @@
 /* class methods */
 + (_Bool)isSingleCellLayoutValidationEnabled;
 + (void)setSingleCellLayoutValidationEnabled:(_Bool)enabled;
++ (_Bool)isInvalidatedRowHeightEstimateEnabled;
++ (void)setInvalidatedRowHeightEstimateEnabled:(_Bool)enabled;
 
 /* instance methods */
 - (void)tfn_addDirectlyOwnedViewControllersToMutableArray:(id)array;

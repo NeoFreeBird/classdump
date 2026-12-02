@@ -19,6 +19,7 @@
 }
 
 @property (nonatomic) _Bool assertsEnabled;
+@property (nonatomic) _Bool readOnlyActionsHoldNoBackgroundTask;
 @property (nonatomic, retain) id <TwitterActionService.TASLogger> logger;
 @property (nonatomic, retain) id <TASActionBackgroundTaskHandleProvider> backgroundTaskHandleProvider;
 @property (nonatomic) double beginExecutionTimeout;

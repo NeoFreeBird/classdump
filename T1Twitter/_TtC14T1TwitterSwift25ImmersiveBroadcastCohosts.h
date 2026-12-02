@@ -3,11 +3,12 @@
 #define _TtC14T1TwitterSwift25ImmersiveBroadcastCohosts_h
 @import Foundation;
 
-@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostsSource, _$s12XLiveCohosts16LiveCohostRosterVMn ?, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$sSD -> _$ss5Int64VMn _$sSo14TFNTwitterUserC, _$sSS, _$sSa -> _$ss5Int64VMn, _$sSaySh -> _$ss5Int64VMn _$sG7userIDs_yyc10completiont, _$sSbyc, _$sSd, _$sSh -> _$ss5Int64VMn, _$sSo14TFNTwitterUserCSg, _$sSo17TFNTwitterAccountC, _$sSo7NSTimerCSg, _$syycSg, _TtCs12_SwiftObject;
+@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostsSource, _$s12XLiveCohosts16LiveCohostRosterVMn ?, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$sSD -> _$ss5Int64VMn _$sSo14TFNTwitterUserC, _$sSS, _$sSa -> _$ss5Int64VMn, _$sSaySh -> _$ss5Int64VMn _$sG7userIDs_yyc10completiont, _$sSbyc, _$sSd, _$sSh -> _$ss5Int64VMn, _$sSo14TFNTwitterUserCSg, _$sSo17TFNTwitterAccountC, _$sSo7NSTimerCSg, _$sySa -> _$s14TwitterUISwift11LiveNowTrayO11ParticipantVMn _$sGSgcSg, _$syycSg, _TtCs12_SwiftObject;
 
 @interface T1TwitterSwift.ImmersiveBroadcastCohosts : Swift._SwiftObject { // (Swift)
     /* instance variables */
     (() -> ())? onChange;
+     empty-list Swift.Array -> nominal type descriptor for TwitterUISwift.LiveNowTray.Participant _$sGSgcSg liveNowTrayUpdate;
     __C.TFNTwitterAccount account;
     Swift.String broadcastID;
     Swift.Double refreshInterval;

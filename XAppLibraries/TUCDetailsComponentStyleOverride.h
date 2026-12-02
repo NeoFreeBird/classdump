@@ -16,6 +16,7 @@
 @property (nonatomic, readonly) NSNumber *leadingInset;
 @property (nonatomic, readonly) NSNumber *trailingInset;
 @property (nonatomic, readonly) UIColor *backgroundColor;
+@property (nonatomic, readonly) long long hash;
 
 /* instance methods */
 - (id)initWithTitleFont:(id)font titleTextColor:(id)color titleMaxNumberOfLines:(id)lines subtitleFont:(id)font subtitleTextColor:(id)color subtitleExtraTopPadding:(id)padding leadingInset:(id)inset trailingInset:(id)inset backgroundColor:(id)color;

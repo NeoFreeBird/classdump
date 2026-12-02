@@ -4,6 +4,7 @@
 @import Foundation;
 
 #include "TFSTwitterSportsPostContextCompetitor.h"
+#include "TFSTwitterSportsPostContextPlay.h"
 
 @class NSArray, NSDate, NSObject, NSString;
 
@@ -20,6 +21,9 @@
 @property (nonatomic, readonly) NSDate *scheduledAt;
 @property (nonatomic, readonly) NSString *url;
 @property (nonatomic, readonly) NSArray *competitors;
+@property (nonatomic, readonly) long long kind;
+@property (nonatomic, readonly) NSArray *athletes;
+@property (nonatomic, readonly) TFSTwitterSportsPostContextPlay *play;
 @property (nonatomic, readonly) _Bool isFootball;
 @property (nonatomic, readonly) TFSTwitterSportsPostContextCompetitor *away;
 @property (nonatomic, readonly) TFSTwitterSportsPostContextCompetitor *home;
@@ -27,7 +31,6 @@
 
 /* instance methods */
 - (_Bool)isStaleAt:(id)at;
-- (id)accessibilitySummaryWithFinalLabel:(id)label todayLabel:(id)label highlightsLabel:(id)label isStale:(_Bool)stale;
 - (_Bool)isEqual:(id)equal;
 - (id)init;
 

@@ -3,7 +3,7 @@
 #define _TtC12XPhotoEditor20EnhanceSelectionView_h
 @import Foundation;
 
-@class UIView, XPhotoEditor.EditorScrubSlider, XPhotoEditor.EnhanceAdjustment ?, XPhotoEditor.EnhanceSelectionViewDelegate ?, XPhotoEditor.InlineOptionStrip, _$sSa -> XPhotoEditor.EnhanceAdjustment, _$sSi, _$sSo6UIViewC, _$sSo7UILabelC;
+@class UIView, XPhotoEditor.EditorScrubSlider, XPhotoEditor.EnhanceAdjustment ?, XPhotoEditor.EnhanceSelectionViewDelegate ?, XPhotoEditor.InlineOptionStrip, _$sSa -> XPhotoEditor.EnhanceAdjustment, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface XPhotoEditor.EnhanceSelectionView : UIView { // (Swift)
     /* instance variables */
@@ -14,7 +14,6 @@
     XPhotoEditor.EditorScrubSlider slider;
     __C.UILabel valueLabel;
     XPhotoEditor.EnhanceAdjustment ? selectedAdjustment;
-    Swift.Int revealGeneration;
 }
 
 /* instance methods */

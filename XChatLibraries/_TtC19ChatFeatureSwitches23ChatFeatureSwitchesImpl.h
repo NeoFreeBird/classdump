@@ -28,6 +28,7 @@
 - (int)inboxSearchTypeaheadTimeoutMs;
 - (_Bool)ckceSignatureVersionFloorEnabled;
 - (_Bool)cKeyRecoveryEnabled;
+- (_Bool)chatThemesEnabled;
 - (_Bool)coldInboxFindFriendsEnabled;
 - (_Bool)coldInboxInviteFriendsEnabled;
 - (_Bool)coldInboxInviteMutualsEnabled;
@@ -130,6 +131,7 @@
 - (_Bool)shareSheetBackendRankingEnabled;
 - (long long)signatureRequiredAfterSeqNum;
 - (_Bool)shouldSendAdditionalReplyPreviewValidation;
+- (_Bool)unifiedTypeaheadEnabled;
 - (_Bool)useServerXChatBadgeCount;
 - (int)userEventLimit;
 - (_Bool)usernameChangeWarningEnabled;

@@ -3,7 +3,7 @@
 #define _TtC10JetfuelSDK10RemoteView_h
 @import Foundation;
 
-@class JetfuelSDK.DomController, JetfuelSDK.JFEnvironmentValues ?, JetfuelSDK.RenderingDelegate ?, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewContext, Swift.Bool, UIView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo23UIActivityIndicatorViewC, _$ss13OpaquePointerVMn ?, _$ss5Int64VMn ?;
+@class JetfuelSDK.DomController, JetfuelSDK.JFEnvironmentValues ?, JetfuelSDK.RenderingDelegate ?, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewContext, Swift.Bool, UIView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo23UIActivityIndicatorViewC, _$ss5Int64VMn ?;
 
 @interface JetfuelSDK.RemoteView : UIView { // (Swift)
     /* instance variables */
@@ -13,7 +13,6 @@
     nominal type descriptor for Swift.Int64 ? id;
     Swift.Bool animate;
     JetfuelSDK.JFEnvironmentValues ? env;
-    nominal type descriptor for Swift.OpaquePointer ? node;
     JetfuelSDK.RenderingDelegate ? renderingDelegate;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
     __C.UIActivityIndicatorView activityIndicator;

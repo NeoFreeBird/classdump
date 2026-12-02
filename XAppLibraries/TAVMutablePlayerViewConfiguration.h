@@ -8,6 +8,8 @@
 #include "TAVScribeContext.h"
 #include "TAVVideoQualityEndpoint.h"
 
+@class NSNumber;
+
 @interface TAVMutablePlayerViewConfiguration : TAVPlayerViewConfiguration
 
 @property (nonatomic) _Bool isMuted;
@@ -33,6 +35,8 @@
 @property (nonatomic) long long zoomBehavior;
 @property (nonatomic) _Bool allowsRaisedMaximumResolution;
 @property (nonatomic) _Bool keepsMaximumResolutionWhenShrunk;
+@property (copy, nonatomic) NSNumber *engagedPreferredPeakBitrate;
+@property (nonatomic) _Bool allowsRaisedMaximumResolutionWhenEngaged;
 
 /* instance methods */
 - (id)copyWithZone:(struct _NSZone *)zone;

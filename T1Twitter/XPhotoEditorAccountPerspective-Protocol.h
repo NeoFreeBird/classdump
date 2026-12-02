@@ -7,7 +7,6 @@
 
 @required
 
-@property (nonatomic, readonly) _Bool isAdjustmentToolEnabled;
 @property (nonatomic, readonly) _Bool isTextRedactionEnabled;
 @property (nonatomic, readonly) _Bool isImageOverlayEnabled;
 @property (nonatomic, readonly) _Bool isImageOverlayShapesEnabled;

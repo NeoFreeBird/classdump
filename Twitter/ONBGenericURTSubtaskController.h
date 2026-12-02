@@ -43,7 +43,7 @@
 - (id)private_scribeContext;
 - (void)private_updateNextButton;
 - (void)private_updateDetailText;
-- (id)subtaskDataObservable:(id)observable createObservableForKey:(id)key;
+- (id)subtaskDataObservable:(id)observable observeValuesForKey:(id)key update:(id /* block */)update;
 - (void)urtViewController:(id)controller didLoadViewModels:(id)models;
 
 @end

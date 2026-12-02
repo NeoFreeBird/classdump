@@ -16,7 +16,7 @@
 
 /* instance methods */
 - (_Bool)isTaggedPostCTAVisibleWithStatusID:(long long)id likeCount:(long long)count;
-- (_Bool)isBotReplyCTASuppressedByTaggedPostWithReplyStatusID:(long long)id parentStatusID:(long long)id;
+- (_Bool)isBotReplyCTASuppressedByTaggedPostWithParentStatusID:(long long)id;
 - (void)recordTaggedPostExposureWithStatusID:(long long)id;
 - (long long)targetFor:(long long)_for;
 - (id)resolveWithLegacyTitle:(id)title surface:(long long)surface;

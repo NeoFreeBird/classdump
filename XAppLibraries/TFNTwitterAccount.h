@@ -746,6 +746,7 @@
 - (long long)pushNotificationRateLimitMaxEvents;
 - (_Bool)isPushFavoriteActionOpensPostEnabled;
 - (_Bool)isRepostParentAttributionEnabled;
+- (_Bool)isStatusAssimilationComparesNotePivotByValueEnabled;
 - (_Bool)isConversationControlChangeTooltipEnabled;
 - (_Bool)isConversationControlPersistenceEnabled;
 - (_Bool)isConversationControlMySubscribersEnabled;

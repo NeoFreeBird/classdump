@@ -15,7 +15,6 @@
 - (_Bool)isCreatorSubscriptionsTimelineEnabledForAccount:(id)account;
 - (_Bool)isHomeCountryFilteredTimelineEnabledForAccount:(id)account;
 - (_Bool)isHomeTopicFilteredTimelineEnabledForAccount:(id)account;
-- (_Bool)isDeferLoadingInactiveTimelinesEnabledForAccount:(id)account;
 - (_Bool)shouldRefreshHomeCountryFilteredTimelineForAccount:(id)account;
 - (_Bool)shouldRefreshHomeTopicFilteredTimelineForAccount:(id)account;
 - (id)homeRankedFollowingTimelineForAccount:(id)account;

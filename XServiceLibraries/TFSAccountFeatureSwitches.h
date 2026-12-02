@@ -10,6 +10,7 @@
 @interface TFSAccountFeatureSwitches : NSObject // (Swift)
 
 @property (readonly, nonatomic) _Bool isGermanTransparencyDashItemsEnabled;
+@property (readonly, nonatomic) _Bool isInvalidatedRowKeepsHeightEstimateEnabled;
 @property (nonatomic, readonly) NSString *accountID;
 @property (nonatomic, readonly) id <TFSFeatureSwitchProvider> provider;
 @property (nonatomic, readonly) id <TFSFeatureSwitchProvider> accessOnceProvider;
@@ -27,6 +28,9 @@
 + (long long)displayLinkGlobalPreferredFrameRate;
 + (long long)displayLinkGlobalFrameDropTolerance;
 + (_Bool)isDynamicColorLazyInitEnabled;
++ (_Bool)isLayoutMetricsChangeOnlyForLayoutTraitsEnabled;
++ (_Bool)isLayoutMetricsKeptWhenNoTraitChangedEnabled;
++ (_Bool)isLayoutMetricsDidChangeSentOnlyForChangedMetricsEnabled;
 + (_Bool)isShowsVerticalScrollIndicatorEnabled;
 + (double)avatarHeightLHUnits;
 + (double)standardBarItemInset;

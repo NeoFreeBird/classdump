@@ -200,6 +200,7 @@
 - (double)engagedForwardBufferingPercent;
 - (double)engagedForwardBufferingPercentForBroadcasts;
 - (double)engagedMaxForwardBuffering;
+- (double)dataSaverEngagedForwardBufferDuration;
 - (_Bool)isMediaForwardYTCardEnabled;
 - (_Bool)isOpenInYouTubeButtonInImmersiveEnabled;
 - (_Bool)isYTCardUnembeddableCooldownEnabled;
@@ -233,6 +234,7 @@
 - (_Bool)retainsPiPController;
 - (unsigned long long)maxReportedPlaybackErrorLogEvents;
 - (_Bool)isImmersiveVODRaisedMaximumResolutionEnabled;
+- (_Bool)isEngagedVideoRaisedQualityEnabled;
 - (_Bool)pausesVideoAfterInteractivePop;
 - (_Bool)videoFeaturesUpsellEnabled;
 - (double)videoFeaturesUpsellDuration;

@@ -313,7 +313,6 @@
 - (unsigned long long)_t1_statusOptionsForQuotedStandardStatusViewModel:(id)model;
 - (_Bool)_t1_isQuoteVideoToggleEligibleForViewModel:(id)model;
 - (_Bool)_t1_singleAttributedPhotoForViewModel:(id)model handle:(id *)handle statusID:(long long *)id;
-- (id)_t1_embeddableBroadcastIDForViewModel:(id)model;
 - (id)_t1_broadcastEmbedURLForViewModel:(id)model;
 - (_Bool)_t1_shouldDisableNestedQuotedStatusForViewModel:(id)model;
 - (unsigned long long)_t1_resolvedQuotedStatusViewOptionsForQuotedStatus:(id)status;
@@ -321,6 +320,7 @@
 - (id)_t1_quotableStatusForVideoEmbedPreview;
 - (void)_t1_replaceVideoEmbedPreviewWithQuotedStatus:(id)status;
 - (_Bool)_t1_quoteVideoEmbedPreviewAlongsideAttachments;
+- (void)quoteVideoUpdateVisibleAccessibilityViews;
 - (void)quoteVideoApplyEmbedURLString:(id)urlstring;
 - (void)quoteVideoRequestToggleToQuote;
 - (void)quoteVideoRequestToggleToEmbed;

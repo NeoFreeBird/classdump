@@ -3,12 +3,13 @@
 #define _TtC16ChatConversation38MessageAttachmentPostBroadcastCardView_h
 @import Foundation;
 
-@class ChatModels.BroadcastCardPreview ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, UIView, _$sSo7UILabelC;
+@class ChatConversation.MessageInlineVideoView, ChatModels.BroadcastCardPreview ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, UIView, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentPostBroadcastCardView : UIView { // (Swift)
     /* instance variables */
     ChatUI.ChatRemoteImageView thumbnailImageView;
     ChatUI.PlayIconView playIconView;
+    ChatConversation.MessageInlineVideoView inlineVideoView;
     __C.UILabel titleLabel;
     __C.UILabel broadcasterLabel;
     ChatModels.BroadcastCardPreview ? broadcast;

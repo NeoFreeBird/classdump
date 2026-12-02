@@ -23,7 +23,6 @@
 @property (nonatomic) _Bool fetchUp;
 @property (nonatomic) _Bool scrolling;
 @property (nonatomic) _Bool trackingSuspended;
-@property (readonly, nonatomic) _Bool offOnCellular;
 @property (readonly, nonatomic) _Bool shouldAnimateLiveEngagementUpdates;
 @property (readonly, weak, nonatomic) TFNDataViewController *dataViewController;
 @property (readonly) unsigned long long hash;

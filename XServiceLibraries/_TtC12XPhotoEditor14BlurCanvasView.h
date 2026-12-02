@@ -5,18 +5,16 @@
 
 #include "_TtC12XPhotoEditor10CanvasView.h"
 
-@class DispatchQueue, XPhotoEditor.ActiveBlurStrokeState ?, XPhotoEditor.BlurStroke _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$sSD -> _$s10Foundation4UUIDVMn XPhotoEditor.BlurStroke, _$sSD -> _$s10Foundation4UUIDVMn XPhotoEditor.BlurStrokeEntry, _$sSo7CALayerCSg, _$sSo7UIImageCSg, _$sSo9CIContextC, _$syycSg, __C.CGRect;
+@class DispatchQueue, XPhotoEditor.ActiveBlurStrokeState ?, XPhotoEditor.BlurStroke _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo7CALayerC, _$syycSg, __C.CGMutablePath ?, __C.CGRect;
 
 @interface XPhotoEditor.BlurCanvasView : XPhotoEditor.CanvasView { // (Swift)
     /* instance variables */
-    Swift.Dictionary -> nominal type descriptor for Foundation.UUID XPhotoEditor.BlurStroke blurStrokeData;
-    Swift.Dictionary -> nominal type descriptor for Foundation.UUID XPhotoEditor.BlurStrokeEntry blurStrokeEntries;
-    __C.UIImage? blurredImage;
     nominal type descriptor for CoreGraphics.CGFloat currentBrushWidth;
-    __C.CIContext ciContext;
     DispatchQueue blurBaseQueue;
     XPhotoEditor.ActiveBlurStrokeState ? activeStroke;
-    __C.CALayer? activePreviewLayer;
+    __C.CGMutablePath ? activeStrokePath;
+    __C.CALayer previewImageLayer;
+    __C.CAShapeLayer previewMaskLayer;
     __C.CGRect validContentRect;
     XPhotoEditor.BlurStroke _$scSg -> onStrokeCompleted;
     (() -> ())? onDrawingBegan;
@@ -28,6 +26,7 @@
 - (void)touchesMoved:(id)moved withEvent:(id)event;
 - (void)touchesEnded:(id)ended withEvent:(id)event;
 - (void)touchesCancelled:(id)cancelled withEvent:(id)event;
+- (void)layoutSubviews;
 
 @end
 

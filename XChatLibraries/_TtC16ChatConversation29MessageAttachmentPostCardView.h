@@ -3,11 +3,12 @@
 #define _TtC16ChatConversation29MessageAttachmentPostCardView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentPostArticleCardView ?, ChatConversation.MessageAttachmentPostBroadcastCardView ?, ChatConversation.MessageAttachmentPostGrokShareCardView ?, ChatConversation.MessageAttachmentPostPlayerCardView ?, ChatConversation.MessageAttachmentPostSummaryCardView ?, ChatModels.PostPreviewCard ?, ChatUI.PostArticleCardViewable _$s_So6UIViewCXcSg, Swift.Bool, UIView, _$sSo6UIViewCSgXw;
+@class ChatConversation.MessageAttachmentPostArticleCardView ?, ChatConversation.MessageAttachmentPostBroadcastCardView ?, ChatConversation.MessageAttachmentPostGrokShareCardView ?, ChatConversation.MessageAttachmentPostPlayerCardView ?, ChatConversation.MessageAttachmentPostSummaryCardView ?, ChatModels.PostPreviewCard ?, ChatUI.PostArticleCardViewable _$s_So6UIViewCXcSg, Swift.Bool, UIView, _$sSSSg, _$sSo6UIViewCSgXw;
 
 @interface ChatConversation.MessageAttachmentPostCardView : UIView { // (Swift)
     /* instance variables */
     ChatModels.PostPreviewCard ? card;
+    Swift.String? postID;
     Swift.Bool usesFilledPlayIcon;
     ChatConversation.MessageAttachmentPostArticleCardView ? articleView;
     ChatUI.PostArticleCardViewable _$s_So6UIViewCXcSg hostArticleView;

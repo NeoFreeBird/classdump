@@ -10,6 +10,8 @@
 /* required instance methods */
 - (id)convertAttachment:(id)attachment;
 - (id)convertAttachment:(id)attachment;
+- (id)toForwardedMessageMessage:(id)message;
+- (id)toForwardedMessageMessage:(id)message;
 
 @optional
 

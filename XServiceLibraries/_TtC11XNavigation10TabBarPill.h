@@ -17,6 +17,7 @@
     XNavigation.TabBarDeformationFilter ? filter;
     XNavigation.TabBarFrameClock clock;
     XNavigation.DisplayLinkDriver ? displayLinkDriver;
+    Swift.Bool restoresFrameRateAtNextTick;
     Swift.Double stepTime;
     XNavigation.TabBarPill.FollowRhythm followRhythm;
     nominal type descriptor for CoreGraphics.CGFloat liftTarget;

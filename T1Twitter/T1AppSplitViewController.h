@@ -37,6 +37,7 @@
     id /* block */ _dashSpringCompletion;
     _Bool _horizontalPagingEnabled;
     _Bool _revealTransitionEnabled;
+    _Bool _deferDashHostLoadEnabled;
     UIImpactFeedbackGenerator *_lightFeedbackGenerator;
     UIImpactFeedbackGenerator *_softFeedbackGenerator;
     _Bool _bottomSegmentAnimationInProgress;
@@ -73,9 +74,12 @@
 - (id)initWithDashContentController:(id)controller tabBarViewController:(id)controller tabBottomSegmentViewController:(id)controller contentViewController:(id)controller account:(id)account;
 - (void)dealloc;
 - (id)currentDashViewController;
+- (_Bool)isDashViewController:(id)controller;
 - (double)private_dashContentWidthForSize:(struct CGSize { double x0; double x1; })size;
 - (double)private_dashFullWidthForSize:(struct CGSize { double x0; double x1; })size;
 - (void)private_loadDashHostView;
+- (void)private_scheduleDeferredDashHostLoad;
+- (void)private_layoutDeferredDashHostView;
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;

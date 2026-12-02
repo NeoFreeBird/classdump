@@ -3,14 +3,14 @@
 #define _TtC11ChatGrokBot25GrokBotOrderCardStackView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCardSurfaceView, ChatGrokBot.GrokBotCardSurfaceView ?, ChatGrokBot.GrokBotOrderAutoApproveBlockView, ChatGrokBot.GrokBotOrderAutoApproveNoteView, UIView;
+@class ChatGrokBot.GrokBotCardSurfaceView, ChatGrokBot.GrokBotCardSurfaceView ?, ChatGrokBot.GrokBotOrderAutoApproveNoteView, ChatGrokBot.GrokBotOrderAutoApproveSettingView, UIView;
 
 @interface ChatGrokBot.GrokBotOrderCardStackView : UIView { // (Swift)
     /* instance variables */
     ChatGrokBot.GrokBotCardSurfaceView surfaceView;
-    ChatGrokBot.GrokBotOrderAutoApproveBlockView blockView;
     ChatGrokBot.GrokBotOrderAutoApproveNoteView noteView;
-    ChatGrokBot.GrokBotCardSurfaceView ? $__lazy_storage_$_blockSurfaceView;
+    ChatGrokBot.GrokBotOrderAutoApproveSettingView settingView;
+    ChatGrokBot.GrokBotCardSurfaceView ? $__lazy_storage_$_settingSurfaceView;
 }
 
 /* instance methods */

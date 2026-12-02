@@ -43,7 +43,8 @@
     double _glassBarSettleDeadline;
     double _glassBarMirrorsLandedSince;
     NSArray *_glassBarSlotMatchedNavigationItems;
-    struct { unsigned int popping:1; unsigned int pushing:1; unsigned int settingViewControllers:1; unsigned int transitioning:1; unsigned int updatingNavigationBarFrame:1; unsigned int savedNavigationBarTranslucency:1; unsigned int needsNavigationBarUpdateForContentScroll:1; } _state;
+    double _heldNavigationBarInitialOriginY;
+    struct { unsigned int popping:1; unsigned int pushing:1; unsigned int settingViewControllers:1; unsigned int transitioning:1; unsigned int updatingNavigationBarFrame:1; unsigned int savedNavigationBarTranslucency:1; unsigned int needsNavigationBarUpdateForContentScroll:1; unsigned int holdingNavigationBarInitialOriginY:1; unsigned int hasHeldNavigationBarInitialOriginY:1; } _state;
 }
 
 @property (readonly, nonatomic) TFNNavigationBar *tfnNavigationBar;
@@ -75,6 +76,10 @@
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
 @property (readonly, nonatomic) _Bool visible;
+
+/* class methods */
++ (_Bool)isNavigationBarOriginReadOncePerContentScrollEnabled;
++ (void)setNavigationBarOriginReadOncePerContentScrollEnabled:(_Bool)enabled;
 
 /* instance methods */
 - (void)childViewController:(id)controller didStartEditingAnimated:(_Bool)animated completion:(id /* block */)completion;

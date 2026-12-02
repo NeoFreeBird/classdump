@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift30ImmersiveAttributionPluginView_h
 @import Foundation;
 
-@class T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal ??, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.MediaAttributionPillView, UIView, _$sSo17TFNTwitterAccountC, _$sSo28UILongPressGestureRecognizerC;
+@class T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.MediaAttributionPillView, UIView, _$sSo17TFNTwitterAccountC, _$sSo28UILongPressGestureRecognizerC;
 
 @interface T1TwitterSwift.ImmersiveAttributionPluginView : UIView { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     __C.TFNTwitterAccount account;
     T1TwitterSwift.ImmersiveFeatureFlags featureFlags;
     T1TwitterSwift.MediaAttributionPillView overlayView;
-    T1TwitterSwift.ImmersivePluginFirstReveal ?? $__lazy_storage_$_firstReveal;
+    T1TwitterSwift.ImmersivePluginFirstReveal firstReveal;
     __C.UILongPressGestureRecognizer longPressRecognizer;
 }
 

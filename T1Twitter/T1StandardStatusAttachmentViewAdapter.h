@@ -43,6 +43,8 @@
 + (id)_t1_cardLayoutMetricsForLayoutMetrics:(id)metrics width:(double)width;
 
 /* instance methods */
+- (void)detachInlineVideoViewForReuse;
+- (void)restoreInlineVideoViewAfterReuse;
 - (unsigned long long)_t1_attachmentTypeForViewModel:(id)model;
 - (_Bool)openURL;
 - (_Bool)shouldBeVisibleForViewModel:(id)model;

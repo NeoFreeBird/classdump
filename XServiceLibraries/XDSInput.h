@@ -32,6 +32,7 @@
     B24@0:8@"NSString"16 loadingTrailingView;
     B24@0:8@"NSString"16 loadingSpinner;
     B24@0:8@"NSString"16 leadingIconView;
+    B24@0:8@"NSString"16 leadingTextView;
     B24@0:8@"NSString"16 leavesMirroringToTextField;
 }
 

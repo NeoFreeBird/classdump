@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class NSArray, XSports.SportsAvatarView, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession ?, XSports.SportsPeriodPlayRow ?, XSports.SportsPlayPostActionsView, _$sSSSg, _$sSa -> XSports.AthleteRowView, _$sSa -> XSports.AthleteRowView.Content, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class NSArray, XSports.SportsAvatarView, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession ?, XSports.SportsPeriodPlayRow ?, XSports.SportsPlayInlineScoreView, XSports.SportsPlayPostActionsView, _$sSSSg, _$sSa -> XSports.AthleteRowView, _$sSa -> XSports.AthleteRowView.Content, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsPeriodPlayRowView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -15,10 +15,7 @@
     __C.UIView connectorView;
     __C.UILabel kindLabel;
     __C.UILabel clockLabel;
-    __C.UILabel awayTeamLabel;
-    __C.UILabel homeTeamLabel;
-    __C.UILabel awayScoreLabel;
-    __C.UILabel homeScoreLabel;
+    XSports.SportsPlayInlineScoreView scoreView;
     __C.UILabel textLabel;
     __C.UILabel detailLabel;
     XSports.SportsAvatarView avatarView;

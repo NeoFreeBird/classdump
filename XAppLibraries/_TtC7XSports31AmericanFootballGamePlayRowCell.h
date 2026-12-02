@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSArray, UICollectionViewCell, XSports.AmericanFootballGamePlayRowCell.Content ?, XSports.Athlete _$scSg ->, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession ?, XSports.SportsPlayPostActionsView, _$sSSSg, _$sSa -> XSports.AmericanFootballGamePlayRowCell.PillView, _$sSo10UITextViewCSg, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class NSArray, UICollectionViewCell, XSports.AmericanFootballGamePlayRowCell.Content ?, XSports.Athlete _$scSg ->, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession ?, XSports.SportsPlayInlineScoreView, XSports.SportsPlayPostActionsView, _$sSSSg, _$sSa -> XSports.AmericanFootballGamePlayRowCell.PillView, _$sSo10UITextViewCSg, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.AmericanFootballGamePlayRowCell : UICollectionViewCell <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -17,8 +17,7 @@
     __C.UILabel headlineLabel;
     __C.UIView videoContainer;
     __C.UITextView? $__lazy_storage_$_sentenceView;
-    __C.UILabel penaltyLabel;
-    __C.UILabel scoreLabel;
+    XSports.SportsPlayInlineScoreView scoreView;
     __C.UIView dividerView;
     XSports.SportsPlayPostActionsView postActionsView;
     XSports.SportsImageLoader ? $__lazy_storage_$_teamLogoLoader;

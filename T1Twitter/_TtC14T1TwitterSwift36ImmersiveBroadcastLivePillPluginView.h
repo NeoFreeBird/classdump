@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift36ImmersiveBroadcastLivePillPluginView_h
 @import Foundation;
 
-@class T1TwitterSwift.ImmersiveBroadcastCardViewModel ?, T1TwitterSwift.ImmersivePluginFirstReveal ?, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.PressablePillView, UIView, _$sSo25UIImpactFeedbackGeneratorC;
+@class T1TwitterSwift.ImmersiveBroadcastCardViewModel ?, T1TwitterSwift.ImmersivePluginFirstReveal, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.PressablePillView, UIView, _$sSo25UIImpactFeedbackGeneratorC;
 
 @interface T1TwitterSwift.ImmersiveBroadcastLivePillPluginView : UIView { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     T1TwitterSwift.ImmersivePluginViewDelegate ? delegate;
     T1TwitterSwift.PressablePillView pillView;
     __C.UIImpactFeedbackGenerator lightImpactGenerator;
-    T1TwitterSwift.ImmersivePluginFirstReveal ? firstReveal;
+    T1TwitterSwift.ImmersivePluginFirstReveal firstReveal;
 }
 
 /* instance methods */

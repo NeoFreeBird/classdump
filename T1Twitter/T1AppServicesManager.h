@@ -26,6 +26,7 @@
 @property (retain, nonatomic) T1Canary *canary;
 @property (retain, nonatomic) T1ImagePipelineService *imagePipelineService;
 @property (nonatomic) long long renderedImageCacheCapBytes;
+@property (nonatomic) _Bool imageMemoryCacheEntryKeepsNoDecodedImage;
 @property (retain, nonatomic) T1MediaServicesResetScribe *mediaServicesResetScribe;
 @property (retain, nonatomic) T1PlayerNetworkUsageObserver *playerNetworkUsageObserver;
 @property (retain, nonatomic) T1TwitterAPITweetEngagementsLimitedListener *tweetEngagementsLimitedListener;
@@ -86,6 +87,7 @@
 - (void)_updateBackgroundTaskFixes:(id)fixes;
 - (void)_updateTimerBackgroundPausing:(id)pausing;
 - (void)_updateTerminationScribe:(id)scribe;
+- (void)_scribeBackgroundStart;
 - (void)_updateFirebaseAnalytics:(id)analytics;
 - (_Bool)_purgeArchivesIfNecessary;
 - (void)_purgeLocalArchivesAndSettings;

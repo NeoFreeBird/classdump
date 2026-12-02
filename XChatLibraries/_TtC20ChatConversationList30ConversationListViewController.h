@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatConversationList.ConversationListDataSource ?, ChatConversationList.ConversationListListener ?, ChatConversationList.ConversationListShimmerView ?, ChatConversationList.ConversationListStateStream, ChatConversationList.ConversationListTableDelegate ?, ChatConversationList.ConversationListViewController.Visibility, ChatConversationList.ConversationPreviewBuildable, ChatConversationServices.ConversationConfiguration ?, ChatUI.ChatColorProviding, ChatUI.ChatEmptyStateView ?, ChatUI.ChatImageLoading, Swift.Bool, UITableViewController, _$s11XFoundation11TimerStreamCMn, _$s7Combine12AnyPublisherVMn ChatConversationServices.ConversationConfiguration ? _$ss5NeverOMn ?, _$s7Combine12AnyPublisherVMn _$sySSSg _$ss5NeverOMn ?, _$sSSSg, _$sSa -> ChatConversationList.ConversationListItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatConversationList.ConversationListDataSource ?, ChatConversationList.ConversationListListener ?, ChatConversationList.ConversationListShimmerView ?, ChatConversationList.ConversationListState ?, ChatConversationList.ConversationListStateStream, ChatConversationList.ConversationListTableDelegate ?, ChatConversationList.ConversationListViewController.Visibility, ChatConversationList.ConversationPreviewBuildable, ChatConversationServices.ConversationConfiguration ?, ChatUI.ChatColorProviding, ChatUI.ChatEmptyStateView ?, ChatUI.ChatImageLoading, Swift.Bool, UITableViewController, _$s11XFoundation11TimerStreamCMn, _$s7Combine12AnyPublisherVMn ChatConversationServices.ConversationConfiguration ? _$ss5NeverOMn ?, _$s7Combine12AnyPublisherVMn _$sySSSg _$ss5NeverOMn ?, _$sSSSg, _$sSa -> ChatConversationList.ConversationListItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatConversationList.ConversationListViewController : UITableViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -19,6 +19,7 @@
     nominal type descriptor for Combine.AnyPublisher ChatConversationServices.ConversationConfiguration ? nominal type descriptor for Swift.Never ? selectedConversation;
     nominal type descriptor for XFoundation.TimerStream timerStream;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
+    ChatConversationList.ConversationListState ? state;
     Swift.Array -> ChatConversationList.ConversationListItem ? pendingItems;
     ChatConversationList.ConversationListViewController.Visibility visibility;
     Swift.Bool isApplyingSnapshot;

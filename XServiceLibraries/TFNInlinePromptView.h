@@ -66,6 +66,7 @@
 - (void)setLayoutMetricsCalculator:(id /* block */)calculator;
 - (void)private_dismissAction:(id)action;
 - (id)_tfn_customizeContentEdgeInsetsOfLayoutMetrics:(id)metrics;
+- (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_tfn_columnInsetsForLayoutMetrics:(id)metrics;
 - (void)private_setNeedsUpdate;
 - (void)private_updateIfNeeded;
 - (void)private_updateSubviewItems;

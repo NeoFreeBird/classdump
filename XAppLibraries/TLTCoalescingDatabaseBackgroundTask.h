@@ -3,13 +3,15 @@
 #define TLTCoalescingDatabaseBackgroundTask_h
 @import Foundation;
 
-@class NSMutableDictionary, NSObject, NSRecursiveLock, UIApplication;
+@class NSMutableDictionary, NSMutableSet, NSObject, NSRecursiveLock, UIApplication;
 
 @interface TLTCoalescingDatabaseBackgroundTask : NSObject {
     /* instance variables */
     UIApplication *_application;
     NSRecursiveLock *_lock;
     unsigned long long _taskIdentifier;
+    unsigned long long _expiringTaskIdentifier;
+    NSMutableSet *_expiringTokens;
     unsigned long long _nextRegistrationToken;
     unsigned long long _endGeneration;
     NSMutableDictionary *_expirationHandlersByToken;

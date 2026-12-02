@@ -3,7 +3,7 @@
 #define _TtC7XSports25SportsPostContextChipView_h
 @import Foundation;
 
-@class UIView, XSports.SportsImageLoader ?, _$s14TFSTwitterCore24TwitterSportsPostContextCMn ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo9UIControlC, _$syycSg;
+@class Swift.Bool, UIView, XSports.SportsImageLoader ?, _$s14TFSTwitterCore24TwitterSportsPostContextCMn ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo9UIControlC, _$syycSg;
 
 @interface XSports.SportsPostContextChipView : UIView { // (Swift)
     /* instance variables */
@@ -12,13 +12,20 @@
     __C.UIImageView awayLogo;
     __C.UIImageView homeLogo;
     __C.UILabel awayAbbr;
+    __C.UILabel awayScore;
     __C.UILabel homeAbbr;
-    __C.UILabel statusLabel;
-    __C.UIView teamDivider;
+    __C.UILabel homeScore;
+    __C.UIImageView leadingIcon;
+    __C.UILabel primaryLabel;
+    __C.UILabel secondaryLabel;
+    __C.UIView liveDot;
+    __C.UILabel trailingLabel;
     __C.UIImageView chevron;
     XSports.SportsImageLoader ? awayLoader;
     XSports.SportsImageLoader ? homeLoader;
+    XSports.SportsImageLoader ? leadingIconLoader;
     nominal type descriptor for TFSTwitterCore.TwitterSportsPostContext ? context;
+    Swift.Bool showsLiveDot;
 }
 
 /* instance methods */

@@ -11,6 +11,10 @@
 - (id)observeFetchErrors;
 - (id)observeResults;
 - (id)observeResultsWithSettledQuery;
+- (id)observeResultsWithSettledQueryIncludeGrokBots:(_Bool)bots;
+- (id)observeResultsWithSettledQueryIncludeGrokBots:(_Bool)bots;
+- (void)onGrokBotSuggestionClickedPosition:(int)position queryLength:(int)length surface:(id)surface;
+- (void)onGrokBotSuggestionClickedPosition:(int)position queryLength:(int)length surface:(id)surface;
 - (void)onSuggestionClickedPosition:(int)position queryLength:(int)length surface:(id)surface;
 - (void)onSuggestionClickedPosition:(int)position queryLength:(int)length surface:(id)surface;
 - (void)onTypeaheadSessionStartedSurface:(id)surface;
