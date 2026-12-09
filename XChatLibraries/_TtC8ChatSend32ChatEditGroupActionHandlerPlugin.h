@@ -3,14 +3,14 @@
 #define _TtC8ChatSend32ChatEditGroupActionHandlerPlugin_h
 @import Foundation;
 
-@class ChatKeys.ChatConversationKeyService, ChatModelsCore.UserID, ChatSend.ChatActionSigner, ChatSend.ChatGroupAvatarUploader, ChatSync.ChatProjection, ChatSyncState.ChatActionStream, ChatSyncState.ChatActionTrigger, ChatTransport.ChatGraphQLClient, _TtCs12_SwiftObject;
+@class ChatModelsCore.UserID, ChatSend.ChatActionSigner, ChatSend.ChatGroupAvatarUploader, ChatSend.ChatSendKeyResolver, ChatSync.ChatProjection, ChatSyncState.ChatActionStream, ChatSyncState.ChatActionTrigger, ChatTransport.ChatGraphQLClient, _TtCs12_SwiftObject;
 
 @interface ChatSend.ChatEditGroupActionHandlerPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatSyncState.ChatActionTrigger trigger;
     ChatSend.ChatActionSigner actionSigner;
     ChatSyncState.ChatActionStream actionStream;
-    ChatKeys.ChatConversationKeyService conversationKeyService;
+    ChatSend.ChatSendKeyResolver keyResolver;
     ChatTransport.ChatGraphQLClient graphQLClient;
     ChatSend.ChatGroupAvatarUploader groupAvatarUploader;
     ChatSync.ChatProjection projection;

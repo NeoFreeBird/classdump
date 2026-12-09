@@ -21,7 +21,7 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* instance methods */
-- (id)initWithFavorited:(_Bool)favorited action:(id /* block */)action;
+- (id)initWithFavorited:(_Bool)favorited heartFlipAnimationEnabled:(_Bool)enabled action:(id /* block */)action;
 - (void)updateViewWithAnimationPercent:(double)percent;
 - (void)onAction;
 

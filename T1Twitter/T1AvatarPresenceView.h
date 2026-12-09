@@ -18,6 +18,7 @@
     NSNumber"16@0:8 *accessoryParentView;
     NSNumber"16@0:8 *delegate;
     NSNumber"16@0:8 *faceBadgeUser;
+    NSNumber"16@0:8 *faceBadgeAvatarSide;
     NSNumber"16@0:8 *faceBadgeUserID;
     NSNumber"16@0:8 *faceBadgeView;
     NSNumber"16@0:8 *wantsAccessory;

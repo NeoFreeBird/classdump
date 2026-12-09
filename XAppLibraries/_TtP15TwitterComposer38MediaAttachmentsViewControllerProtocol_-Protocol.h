@@ -16,6 +16,7 @@
 @property (nonatomic) _Bool alwaysUseSameAttachmentsViewHeight;
 @property (nonatomic) _Bool showsRemoveButton;
 @property (nonatomic, retain) TTMAsset *transitionHiddenAttachment;
+@property (nonatomic) _Bool suspendsInlineVideoPlayback;
 
 /* required instance methods */
 - (void)setScribeContext:(id)context;

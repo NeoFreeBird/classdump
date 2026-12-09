@@ -23,7 +23,6 @@
     __C.UIBarButtonItem? $__lazy_storage_$_closeSearchItem;
     __C.UIAction? $__lazy_storage_$_backAction;
     XElections.ElectionsBroadcastPlayer ? broadcastPlayer;
-    Swift.Bool isBroadcastDocked;
     Swift.Bool isHeroCovered;
     Swift.Bool isAppeared;
     Swift.Array -> XElections.ElectionsHubTab tabs;

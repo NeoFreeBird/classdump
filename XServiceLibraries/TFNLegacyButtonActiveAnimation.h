@@ -10,6 +10,7 @@
 @interface TFNLegacyButtonActiveAnimation : NSObject
 
 @property (readonly, nonatomic) TFNLegacyButtonAnimationType *animationType;
+@property (copy, nonatomic) id /* block */ fadeOutBlock;
 
 /* instance methods */
 - (id)initWithAnimationType:(id)type;

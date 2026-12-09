@@ -64,6 +64,7 @@
 @property (nonatomic) _Bool disableBFrames;
 @property (nonatomic) _Bool isHEVCEnabled;
 @property (nonatomic) _Bool locksCaptureOrientationToPortrait;
+@property (nonatomic) _Bool turnsPreviewToInterface;
 @property (nonatomic) _Bool requiresMicrophoneAccess;
 @property (nonatomic) long long cameraMode;
 @property (nonatomic) double captureStopDelay;

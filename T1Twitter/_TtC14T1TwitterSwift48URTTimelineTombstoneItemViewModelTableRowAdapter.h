@@ -11,9 +11,6 @@
     weak __C.T1URTTimelineTombstoneItemViewModelDelegate? delegate;
 }
 
-/* instance methods */
-- (id)initWithAccount:(id)account delegate:(id)delegate;
-
 @end
 
 #endif /* _TtC14T1TwitterSwift48URTTimelineTombstoneItemViewModelTableRowAdapter_h */

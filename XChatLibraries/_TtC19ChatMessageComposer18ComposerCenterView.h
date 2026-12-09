@@ -3,7 +3,7 @@
 #define _TtC19ChatMessageComposer18ComposerCenterView_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerBackgroundView ?, ChatMessageComposer.ComposerContentView ?, ChatMessageComposer.ComposerHeaderView ?, ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerActionsViewModel ?, ChatMessageComposer.MessageComposerVoiceViewModel ?, ChatUI.ChatColorProviding, Swift.Bool, UIView;
+@class ChatMessageComposer.ComposerBackgroundView ?, ChatMessageComposer.ComposerContentView ?, ChatMessageComposer.ComposerHeaderView ?, ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerActionsViewModel ?, ChatMessageComposer.MessageComposerVoiceViewModel ?, ChatUI.ChatColorProviding, Swift.Bool, UIView, _$sSo7UIColorCSg;
 
 @interface ChatMessageComposer.ComposerCenterView : UIView { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     Swift.Bool isEnabled;
     ChatMessageComposer.MessageComposerVoiceViewModel ? voiceViewModel;
     ChatUI.ChatColorProviding colorProvider;
+    __C.UIColor? chatThemeTint;
     ChatMessageComposer.MediaImageService mediaImageService;
     ChatMessageComposer.ComposerBackgroundView ? $__lazy_storage_$_backgroundView;
     ChatMessageComposer.ComposerContentView ? $__lazy_storage_$_contentView;

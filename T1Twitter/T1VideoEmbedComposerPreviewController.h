@@ -35,6 +35,7 @@
 @property (nonatomic) _Bool offersClipEntryToAccessibility;
 @property (nonatomic, copy) NSString *currentURL;
 @property (nonatomic, retain) TFNTwitterStatus *embedLinkSourceStatus;
+@property (nonatomic) long long embedLinkSourceClipCard;
 @property (nonatomic, readonly) _Bool embedsCarouselMediaLinks;
 
 /* class methods */

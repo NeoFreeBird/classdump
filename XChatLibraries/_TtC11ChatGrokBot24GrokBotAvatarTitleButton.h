@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot24GrokBotAvatarTitleButton_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotAvatarTitleButtonSubtitleView, ChatGrokBot.GrokBotBadgeRowView, NSString, UIControl, _$s7SwiftUI19UIHostingControllerCMn _$s7SwiftUI7AnyViewVMn ?, _$sSo11UIStackViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class ChatGrokBot.GrokBotAvatarTitleButtonSubtitleView, ChatGrokBot.GrokBotAvatarUIView, ChatGrokBot.GrokBotBadgeRowView, NSString, UIControl, _$sSo11UIStackViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface ChatGrokBot.GrokBotAvatarTitleButton : UIControl { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     __C.UIStackView titleStackView;
     __C.UILabel titleLabel;
     __C.UIView avatarContainerView;
-    nominal type descriptor for SwiftUI.UIHostingController nominal type descriptor for SwiftUI.AnyView ? avatarHost;
+    ChatGrokBot.GrokBotAvatarUIView avatarView;
     (() -> ())? onTap;
 }
 

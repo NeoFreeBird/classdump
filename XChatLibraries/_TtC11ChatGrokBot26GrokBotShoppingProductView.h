@@ -5,11 +5,12 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class ChatGrokBot.GrokBotShoppingAboutView, ChatGrokBot.GrokBotShoppingGalleryView, ChatGrokBot.GrokBotShoppingIdentityView, ChatGrokBot.GrokBotShoppingOffer _$scSg ->, ChatGrokBot.GrokBotShoppingPayBarView, ChatGrokBot.GrokBotShoppingReviewsView, ChatGrokBot.GrokBotShoppingSimilarView, ChatGrokBot.GrokBotShoppingWhereToBuyView, Swift.Bool, UIView, _$s13XDesignSystem9ListGroupCMn ?, _$s13XDesignSystem9ListItemsCMn, _$sSa -> ChatGrokBot.GrokBotShoppingProductView.OptionSection, _$sSo12UIScrollViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$sySS_SStcSg, _$sySbcSg;
+@class ChatGrokBot.GrokBotShoppingAboutView, ChatGrokBot.GrokBotShoppingGalleryView, ChatGrokBot.GrokBotShoppingIdentityView, ChatGrokBot.GrokBotShoppingOffer ?, ChatGrokBot.GrokBotShoppingOffer _$scSg ->, ChatGrokBot.GrokBotShoppingPayBarView, ChatGrokBot.GrokBotShoppingReviewsView, ChatGrokBot.GrokBotShoppingSimilarView, ChatGrokBot.GrokBotShoppingSpecialDealCardView, ChatGrokBot.GrokBotShoppingWhereToBuyView, Swift.Bool, UIView, _$s13XDesignSystem9ListGroupCMn ?, _$s13XDesignSystem9ListItemsCMn, _$sSa -> ChatGrokBot.GrokBotShoppingProductView.OptionSection, _$sSo12UIScrollViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$sySS_SStcSg, _$sySbcSg;
 
 @interface ChatGrokBot.GrokBotShoppingProductView : UIView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     ((Swift.String, Swift.String) -> ())? onChooseOption;
+    ChatGrokBot.GrokBotShoppingOffer _$scSg -> onOpenDeal;
     ChatGrokBot.GrokBotShoppingOffer _$scSg -> onSelectOffer;
     ((Swift.Bool) -> ())? onTitleRevealChange;
     __C.UIScrollView scrollView;
@@ -23,10 +24,12 @@
     __C.UILabel recommendationLabel;
     ChatGrokBot.GrokBotShoppingReviewsView reviewsView;
     ChatGrokBot.GrokBotShoppingSimilarView similarView;
+    ChatGrokBot.GrokBotShoppingSpecialDealCardView specialDealCardView;
     nominal type descriptor for XDesignSystem.ListItems specsList;
     ChatGrokBot.GrokBotShoppingWhereToBuyView whereToBuyView;
     nominal type descriptor for XDesignSystem.ListGroup ? $__lazy_storage_$_offerGroupView;
     nominal type descriptor for XDesignSystem.ListGroup ? $__lazy_storage_$_specsGroupView;
+    ChatGrokBot.GrokBotShoppingOffer ? dealOffer;
     Swift.Bool isTitleRevealed;
     Swift.Array -> ChatGrokBot.GrokBotShoppingProductView.OptionSection optionSections;
 }

@@ -31,12 +31,6 @@
 + (id)restrictedShutdownMinimumSafeVersion;
 + (id)restrictedShutdownAPIAllowList;
 + (long long)restrictedShutdownUGCDeleteLevel;
-+ (long long)maxQueuedAmbientNotifications;
-+ (double)ambientNotificationCooldownPeriod;
-+ (id)phoneSignupCountriesRestrictedList;
-+ (id)phoneSignupCountriesDenyList;
-+ (id)phoneSignupCountriesNotificationsAllowList;
-+ (_Bool)isLoginJSInstrumentationEnabled;
 + (_Bool)isMaxPasswordLengthCheckEnabled;
 + (_Bool)isSecurityKeyAuthEnabled;
 + (id)bouncerAllowedEntrances;
@@ -44,8 +38,6 @@
 + (_Bool)isExternalURLProtectionEnabled;
 + (_Bool)isBouncerDropAuthHeaderEnabled;
 + (_Bool)isWebKitDropAuthHeaderEnabled;
-+ (_Bool)isBetaBugButtonEmailFlowEnabled;
-+ (_Bool)isDashContentSFSVCEnabled;
 + (double)animationDecodingWarningDuration;
 + (_Bool)animationDecodingLogErrors;
 

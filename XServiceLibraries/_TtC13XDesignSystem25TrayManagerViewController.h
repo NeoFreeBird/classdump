@@ -43,7 +43,7 @@
     nominal type descriptor for CoreGraphics.CGFloat swipeUpLiftBeforeDrag;
     Swift.Bool panIsDrivingCard;
     Swift.Bool panStartedInsideScrollRegion;
-    Swift.Bool panTouchBeganOnHeaderChrome;
+    Swift.Bool panTouchBeganOnCardDragChrome;
     Swift.Bool panDidDismissKeyboard;
     weak __C.UIScrollView? panLockedScrollRegion;
     Swift.Bool swipeUpDidCommit;

@@ -27,6 +27,7 @@
     @40@0:8:16@24@32 _passkeyEnrollmentRequired;
     @40@0:8:16@24@32 _memberLimit;
     @40@0:8:16@24@32 _contactEmail;
+    @40@0:8:16@24@32 _disputesEnabled;
 }
 
 @end

@@ -3,13 +3,11 @@
 #define _TtC16ChatConversation30MessageBookingLinkTimePillView_h
 @import Foundation;
 
-@class Swift.Bool, UIControl, _$sSSSg, _$sSo7UILabelC;
+@class Swift.Bool, UIControl, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageBookingLinkTimePillView : UIControl { // (Swift)
     /* instance variables */
-    __C.UILabel badgeLabel;
     __C.UILabel timeLabel;
-    Swift.String? highlightLabel;
     Swift.Bool isSelectable;
 }
 

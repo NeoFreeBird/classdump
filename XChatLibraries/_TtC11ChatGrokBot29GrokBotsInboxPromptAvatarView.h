@@ -3,16 +3,13 @@
 #define _TtC11ChatGrokBot29GrokBotsInboxPromptAvatarView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotHostingView, GrokBotMark.GrokBotIdentityColor, GrokBotMark.GrokBotMark.Shape, GrokBotMark.GrokBotMark.State, UIBezierPath, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12UIBezierPathCSg;
+@class GrokBotMark.GrokBotMark.State, GrokBotMark.GrokBotMarkUIView, UIBezierPath, UIView, _$sSo12UIBezierPathCSg;
 
 @interface ChatGrokBot.GrokBotsInboxPromptAvatarView : UIView { // (Swift)
     /* instance variables */
     GrokBotMark.GrokBotMark.State state;
     __C.UIBezierPath? boundingPath;
-    GrokBotMark.GrokBotIdentityColor color;
-    ChatGrokBot.GrokBotHostingView hostingView;
-    nominal type descriptor for CoreGraphics.CGFloat markSize;
-    GrokBotMark.GrokBotMark.Shape shape;
+    GrokBotMark.GrokBotMarkUIView markView;
 }
 
 @property (nonatomic, readonly) unsigned long long collisionBoundsType;

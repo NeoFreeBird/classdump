@@ -41,7 +41,6 @@
 @property (retain) TFNTwitterAccount *lastAccountSeen;
 @property (readonly, nonatomic) long long APINetworkQuality;
 @property (readonly, nonatomic) long long contentNetworkQuality;
-@property (readonly, nonatomic) unsigned long long APIMeasuredNetworkBitrate;
 @property (readonly, nonatomic) unsigned long long contentMeasuredNetworkBitrate;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -59,8 +58,6 @@
 - (id)networkDataUsageWithMask:(unsigned long long)mask;
 - (struct { long long x0; long long x1; long long x2; long long x3; long long x4; long long x5; double x6; })dataUsageTotals;
 - (id)_t1_atomic_userOrGuestScribe;
-- (void)registerClientNetworkRequestEventFilter:(id)filter;
-- (void)unregisterClientNetworkRequestEventFilter:(id)filter;
 - (id)_t1_copyFilters;
 - (void)_t1_applicationWillEnterForeground;
 - (void)_t1_applicationDidEnterBackground;

@@ -18,7 +18,7 @@
 @property (retain, nonatomic) UIImageView<TTSUserBadgesImageView> *badgesImageView;
 @property (retain, nonatomic) UIView<TTSAvatarPresenceView> *presenceImageView;
 @property (retain, nonatomic) UIView *avatarContainerView;
-@property (retain, nonatomic) id userPresenceObserver;
+@property (retain, nonatomic) id userPresenceObservation;
 @property (retain, nonatomic) TFSTwitterUserPresenceInfo *presenceInfo;
 @property (retain, nonatomic) TIPImagePipeline *imagePipeline;
 @property (retain, nonatomic) TTSRecentSearchViewModel *viewModel;

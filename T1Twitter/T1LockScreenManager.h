@@ -13,7 +13,6 @@
     /* instance variables */
     NSNumber"16@0:8 *_player;
     NSNumber"16@0:8 *_currentState;
-    NSNumber"16@0:8 *_isDockedInBottomSegment;
     NSNumber"16@0:8 *_isExternalPlaybackActive;
     NSNumber"16@0:8 *stateQueue;
     NSNumber"16@0:8 *isActivated;

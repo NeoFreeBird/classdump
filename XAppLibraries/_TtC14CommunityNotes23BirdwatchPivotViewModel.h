@@ -3,7 +3,7 @@
 #define _TtC14CommunityNotes23BirdwatchPivotViewModel_h
 @import Foundation;
 
-@class CommunityNotes.BirdwatchPivotActionViewModel ?, NSObject, Swift.Bool, TFNAttributedTextModel, TweetDetails.GrokTranslateButtonView.Config ?, TweetDetails.GrokTranslateButtonViewState ?, UIImage, _$s14TFSTwitterCore21TwitterBirdwatchPivotCMn, _$sSo22TFNAttributedTextModelCSg, _$sSo28TFNAttributedActiveTextModelCSg;
+@class CommunityNotes.BirdwatchPivotActionViewModel ?, CommunityNotes.BirdwatchPivotViewModel.BelowEngagementStyle ?, NSObject, Swift.Bool, TFNAttributedTextModel, TweetDetails.GrokTranslateButtonView.Config ?, TweetDetails.GrokTranslateButtonViewState ?, UIImage, _$s14TFSTwitterCore21TwitterBirdwatchPivotCMn, _$sSo22TFNAttributedTextModelCSg, _$sSo28TFNAttributedActiveTextModelCSg;
 
 @interface CommunityNotes.BirdwatchPivotViewModel : NSObject { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     Swift.Bool isTentative;
     Swift.Bool forChat;
     Swift.Bool isOnDarkBackground;
+    CommunityNotes.BirdwatchPivotViewModel.BelowEngagementStyle ? belowEngagementStyle;
     TweetDetails.GrokTranslateButtonViewState ? translationState;
     TweetDetails.GrokTranslateButtonView.Config ? translationConfig;
     Swift.Bool isAutoTranslateEnabled;

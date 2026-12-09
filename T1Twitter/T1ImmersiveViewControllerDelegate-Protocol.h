@@ -16,6 +16,9 @@
 
 @optional
 
+/* optional instance methods */
+- (void)immersiveViewControllerRepliesOpenDidChange:(id)change;
+
 @end
 
 #endif /* T1ImmersiveViewControllerDelegate_Protocol_h */

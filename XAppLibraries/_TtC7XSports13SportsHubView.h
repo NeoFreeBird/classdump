@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.SportsHubBranding ?, XSports.SportsHubView.Header, XSports.SportsHubView.MeasuredSizes ?, XSports.SportsImageLoader, XSports.SportsSegmentBarView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$s13XDesignSystem16SheetSurfaceViewCMn, _$sSo11UIImageViewC, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$sSo6UIViewCSg;
+@class Swift.Bool, XSports.SportsHubBranding ?, XSports.SportsHubView.Header, XSports.SportsHubView.MeasuredSizes ?, XSports.SportsImageLoader, XSports.SportsSegmentBarView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSo11UIImageViewC, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$sSo6UIViewCSg;
 
 @interface XSports.SportsHubView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -13,11 +13,11 @@
     nominal type descriptor for CoreGraphics.CGFloat chromeHeight;
     __C.UIView backdropView;
     __C.CAGradientLayer backdropLayer;
+    __C.CAGradientLayer backdropFadeMask;
     __C.UIImageView headerImageView;
     XSports.SportsImageLoader headerImageLoader;
     Swift.Bool needsHeaderImageLoad;
     XSports.SportsHubBranding ? branding;
-    nominal type descriptor for XDesignSystem.SheetSurfaceView sheetSurfaceView;
     __C.UIView contentContainer;
     __C.UIView statusBandView;
     __C.UIView statusBandSheetView;

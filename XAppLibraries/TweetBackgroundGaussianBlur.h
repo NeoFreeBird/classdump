@@ -3,11 +3,8 @@
 #define TweetBackgroundGaussianBlur_h
 @import Foundation;
 
-#include "MTLDevice-Protocol.h"
-#include "MTLRenderPipelineState-Protocol.h"
-
 @class NSBundle, NSObject;
-@protocol MTLTexture;
+@protocol MTLDevice, MTLRenderPipelineState, MTLTexture;
 
 @interface TweetBackgroundGaussianBlur : NSObject {
     /* instance variables */

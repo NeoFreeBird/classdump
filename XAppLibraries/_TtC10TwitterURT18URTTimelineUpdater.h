@@ -3,7 +3,7 @@
 #define _TtC10TwitterURT18URTTimelineUpdater_h
 @import Foundation;
 
-@class TwitterURT.URTTimelineUpdaterLoadingDelegate ?, TwitterURT.URTTimelineUpdaterRequestActionScriber, TwitterURT.URTUpdateContextLifecycleManager, TwitterURT.URTUpdatePipelineActionFactory, _$s8TFSModel12ModelContextCMn, _$s8TFSModel22AssimilationIdentifierVMn TwitterURT.URTTimelineUpdateContext.Identity, _$syyyyccc, _TtCs12_SwiftObject;
+@class TwitterURT.URTTimelineUpdaterLoadingDelegate ?, TwitterURT.URTTimelineUpdaterRequestActionScriber, TwitterURT.URTUpdateContextLifecycleManager, TwitterURT.URTUpdatePipelineActionFactory, _$s8TFSModel12ModelContextCMn, _$s8TFSModel22AssimilationIdentifierVMn TwitterURT.URTTimelineUpdateContext.Identity, _$syyyycccSg, _TtCs12_SwiftObject;
 
 @interface TwitterURT.URTTimelineUpdater : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -12,7 +12,7 @@
     nominal type descriptor for TFSModel.ModelContext modelContext;
     nominal type descriptor for TFSModel.AssimilationIdentifier TwitterURT.URTTimelineUpdateContext.Identity assimilationIdentifier;
     TwitterURT.URTTimelineUpdaterRequestActionScriber actionScriber;
-    ((() -> ()) -> ()) -> () actionExecutor;
+    (((() -> ()) -> ()) -> ())? actionExecutor;
     TwitterURT.URTTimelineUpdaterLoadingDelegate ? loadingDelegate;
 }
 

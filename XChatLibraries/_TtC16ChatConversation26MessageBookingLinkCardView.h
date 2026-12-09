@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation26MessageBookingLinkCardView_h
 @import Foundation;
 
-@class ChatConversation.MessageBookingLinkAction ?, ChatConversation.MessageBookingLinkAction _$scSg ->, ChatConversation.MessageBookingLinkCardView.BookedCallRefreshContext ?, ChatConversation.MessageBookingLinkOwnerView, ChatConversation.MessageBookingLinkScheduleView, ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotCardTitleBarView, ChatModels.ChatMessageBookingLink.PIN, ChatModels.MessageBookingLinkSelection ?, ChatModels.MessageBookingLinkSelection _$sSgcSg ->, Swift.Bool, UIView, _$s13XDesignSystem5InputCMn, _$sSS, _$sSSSg, _$sSo22UITapGestureRecognizerCSg, _$sSo7NSTimerCSg, _$sSo7UILabelC, _$syycSg;
+@class ChatConversation.MessageBookingLinkAction ?, ChatConversation.MessageBookingLinkAction _$scSg ->, ChatConversation.MessageBookingLinkCardView.BookedCallRefreshContext ?, ChatConversation.MessageBookingLinkOwnerView, ChatConversation.MessageBookingLinkScheduleView, ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotCardTitleBarView, ChatModels.MessageBookingLinkSelection ?, ChatModels.MessageBookingLinkSelection _$sSgcSg ->, Swift.Bool, UIView, _$sSSSg, _$sSo22UITapGestureRecognizerCSg, _$sSo7NSTimerCSg, _$sSo7UILabelC, _$syycSg;
 
 @interface ChatConversation.MessageBookingLinkCardView : UIView { // (Swift)
     /* instance variables */
@@ -15,13 +15,11 @@
     __C.UILabel bookedWhenLabel;
     __C.UILabel bookedWithLabel;
     ChatGrokBot.GrokBotCardButton cancelButton;
-    ChatGrokBot.GrokBotCardButton continueButton;
     ChatGrokBot.GrokBotCardButton joinButton;
     ChatGrokBot.GrokBotCardButton manageButton;
     ChatGrokBot.GrokBotCardButton moreTimesButton;
     __C.UILabel noteLabel;
     ChatConversation.MessageBookingLinkOwnerView ownerView;
-    nominal type descriptor for XDesignSystem.Input pinInput;
     __C.UILabel refusalLabel;
     ChatGrokBot.GrokBotCardButton rescheduleButton;
     ChatGrokBot.GrokBotCardButton retryButton;
@@ -32,9 +30,7 @@
     Swift.String? announcedRefusal;
     Swift.String? bookingLinkID;
     Swift.Bool isAskingForPIN;
-    Swift.Bool isCheckingPIN;
     Swift.Bool isInteractive;
-    Swift.Bool isPINEntryEnabled;
     Swift.Bool isShowingBookedCall;
     Swift.Bool isShowingOwnerCard;
     Swift.Bool isWithinJoinWindow;
@@ -42,8 +38,6 @@
     __C.NSTimer? joinWindowTimer;
     ChatConversation.MessageBookingLinkAction ? moreTimesAction;
     ChatConversation.MessageBookingLinkAction ? ownerCardAction;
-    Swift.String pinDraft;
-    ChatModels.ChatMessageBookingLink.PIN previousPIN;
     ChatModels.MessageBookingLinkSelection ? selection;
 }
 

@@ -27,6 +27,7 @@
 @property (copy, nonatomic) NSNumber *isEarned;
 @property (copy, nonatomic) NSNumber *publisherID;
 @property (copy, nonatomic) NSNumber *playbackSpeed;
+@property (copy, nonatomic) NSNumber *eventValue;
 
 /* class methods */
 + (id)builderWithPlaylistMetadata:(id)metadata event:(id)event;
@@ -40,7 +41,7 @@
 - (void)updateWithAnalyticsSessionState:(id)state;
 - (void)updateWithEvent:(id)event;
 - (void)updateWithTargetBroadcastId:(id)id broadcastState:(long long)state;
-- (id)initWithBaseScribeItem:(id)item publisherID:(id)id promotedID:(id)id isEarned:(id)earned amplifyDetails:(id)details videoDetails:(id)details mediaDetails:(id)details liveVideoEventDetails:(id)details liveBroadcastDetails:(id)details;
+- (id)initWithBaseScribeItem:(id)item publisherID:(id)id promotedID:(id)id isEarned:(id)earned amplifyDetails:(id)details videoDetails:(id)details mediaDetails:(id)details liveVideoEventDetails:(id)details liveBroadcastDetails:(id)details eventValue:(id)value;
 - (id)description;
 - (_Bool)isEqual:(id)equal;
 - (unsigned long long)hash;

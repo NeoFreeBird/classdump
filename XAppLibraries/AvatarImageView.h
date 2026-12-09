@@ -40,6 +40,7 @@
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (_Bool)isPressed;
+- (void)traitCollectionDidChange:(id)change;
 - (void)layoutSubviews;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (id)initWithImage:(id)image;

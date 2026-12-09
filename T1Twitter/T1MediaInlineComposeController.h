@@ -144,6 +144,7 @@
 - (void)composeBarViewController:(id)controller handleInlineActionEventType:(id)type inlineActionsView:(id)view inlineActionType:(unsigned long long)type;
 - (id)composeBarViewControllerPrepareFullComposer:(id)composer;
 - (id)sessionConfiguration:(id)configuration;
+- (void)_t1_fullComposerDidClose;
 - (void)_t1_applyMorphToSessionConfig:(id)config;
 - (void)_t1_bindMorphTransition:(id)transition toSessionConfig:(id)config;
 - (id)composeBarViewControllerScribeParameters:(id)parameters;

@@ -13,6 +13,7 @@
     XSports.SportsTeam _$scSg -> onSelectTeam;
     ((Swift.String) -> ())? onSelectGame;
     ((Swift.Bool) -> ())? onReminderToggle;
+    ((Swift.String) -> ())? onViewPlays;
     XSports.SportsGameStatsViewController XSports.MLBGameStatsContent ? $__lazy_storage_$_viewController;
     __C.TIPImagePipeline? imagePipeline;
     XSports.SportsGameReminderCardBinding ? reminderBinding;

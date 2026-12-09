@@ -7,6 +7,7 @@
 
 /* instance methods */
 - (id)xnav_collapsedNavigationBarRowBottomInView:(id)view;
+- (id)xnav_navigationBarItemRowMidYInView:(id)view;
 
 @end
 

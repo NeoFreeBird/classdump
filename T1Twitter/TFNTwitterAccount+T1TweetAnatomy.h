@@ -20,7 +20,6 @@
 - (id)notificationSettingsManager;
 - (id)addressBookService;
 - (id)authenticateRequestWithSourceRequest:(id)request parameters:(id)parameters;
-- (_Bool)isAutomicVideoDockEnabled;
 - (_Bool)isSubscriptionsVerifiedToPremiumEnabled;
 - (_Bool)isExploreMessageEnabled;
 - (_Bool)isGrokBotsEnabled;
@@ -34,7 +33,6 @@
 - (void)refreshDefaultTabBarItemsIfNeeded;
 - (void)scribeTabBarCensusIfNeeded;
 - (id)identifier;
-- (_Bool)isBetaBugButtonEnabled;
 - (id)cardRegistry;
 - (long long)notificationsPermissionReengagementBannerRespawnInterval;
 - (_Bool)isNotificationsGraphQLChromePageEnabled;
@@ -95,6 +93,7 @@
 - (unsigned long long)videoPrefetchBatchSize;
 - (unsigned long long)videoPrefetchRange;
 - (unsigned long long)videoPrefetchVideosKeptInCache;
+- (_Bool)isVideoPrefetchSkipInitialWaitEnabled;
 - (_Bool)canUseNativePictureInPicture;
 - (id)adaptiveMediaParameters;
 - (id)spacesContext;
@@ -106,6 +105,7 @@
 - (_Bool)_isJumpBackToHomeEnabled;
 - (double)_jumpBackToHomeTimeInterval;
 - (_Bool)isJumpBackHomeWarmInactiveTimestampFixEnabled;
+- (_Bool)isJumpBackHomeUndoEnabled;
 - (id)tileCustomTitleLineCount;
 - (long long)maxUserOwnedOrSubscribedListsUnsafePeek;
 - (id)homeTimeline;
@@ -175,10 +175,7 @@
 - (id)sportsGameOddsStatsLeagues;
 - (id)sportsGameOddsPageLeagues;
 - (_Bool)isSportsGameFeedDefaultLatestEnabled;
-- (_Bool)isSportsGameCarouselEnabled;
 - (_Bool)isSportsDevelopmentProgressEnabled;
-- (_Bool)isNflGameHeroBackdropEnabled;
-- (_Bool)isNflGameHeroMetalRippleEnabled;
 - (_Bool)isNflGameFieldMidfieldLogoEnabled;
 - (double)nflGameSelectedPollIntervalSeconds;
 - (double)nflGameBackgroundPollIntervalSeconds;
@@ -255,16 +252,18 @@
 - (_Bool)isStatusViewLayoutStateGeneratorCachedViewAdapterSetEnabled;
 - (_Bool)isQuotedStatusViewReusesPrecomputedLayoutStateEnabled;
 - (_Bool)isNavigationBarOriginReadOncePerContentScrollEnabled;
+- (_Bool)isRowHeightRefinementReloadAskedOncePerListUpdateEnabled;
+- (_Bool)isListReloadStormCountEnabled;
 - (_Bool)isDeferFleetlineLoadingUntilHomeTimelineIsLoadedEnabled;
 - (_Bool)isDeferNotificationsLoadingUntilViewWillAppearEnabled;
 - (_Bool)isDeferDashHostLoadEnabled;
+- (_Bool)isDashHighFrameRateEnabled;
 - (_Bool)isBackgroundStartScribeEnabled;
 - (_Bool)isRecurringTaskServiceBadgesUpdateTriggerOnRegistrationEnabled;
 - (_Bool)isRecurringTaskServiceHashflagTriggerOnRegistrationEnabled;
 - (_Bool)isUserMuteCacheUpdateOnForegroundEnabled;
 - (_Bool)isTextGlyphWarmUpEnabled;
 - (_Bool)isImmersiveBackdropLowResolutionEnabled;
-- (_Bool)isTerminationScribeLifecycleWithoutWaitingEnabled;
 - (_Bool)isComplatPrewarmSkipForPremiumUsersEnabled;
 - (_Bool)isFrameRateMonitorIdleWhenNotScrollingEnabled;
 - (_Bool)isAddressBookTaskCappedAtLeaveEnabled;
@@ -284,6 +283,7 @@
 - (_Bool)isStatusCellPicturesUnloadedInReusePoolEnabled;
 - (_Bool)isModelCacheDiskMaintenanceOncePerDayEnabled;
 - (_Bool)isHeartbeatTimerBackgroundTaskCutEnabled;
+- (_Bool)isComposerTextAndPollTrimEnabled;
 - (_Bool)isAppWidePreventSleepEnabled;
 - (double)appWidePreventSleepIdleSeconds;
 - (long long)memoryReliefTerminationToastMinimumPressure;

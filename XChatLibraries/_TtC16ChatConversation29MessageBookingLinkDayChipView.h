@@ -3,13 +3,11 @@
 #define _TtC16ChatConversation29MessageBookingLinkDayChipView_h
 @import Foundation;
 
-@class Swift.Bool, UIControl, _$sSo6UIViewC, _$sSo7UILabelC;
+@class UIControl, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageBookingLinkDayChipView : UIControl { // (Swift)
     /* instance variables */
     __C.UILabel dayNumberLabel;
-    Swift.Bool hasHighlightedBooking;
-    __C.UIView highlightDotView;
     __C.UILabel weekdayLabel;
 }
 

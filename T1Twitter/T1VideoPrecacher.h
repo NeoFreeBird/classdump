@@ -26,6 +26,8 @@
 - (void)_t1_applicationDidEnterBackground:(id)background;
 - (void)removeAllPlayers;
 - (void)removeAllNotActivePlayers;
+- (void)releaseAllNotActivePlayers;
+- (id)_t1_keysOfNotActivePlayers;
 - (_Bool)_t1_precachingEnabledForMediaForwardStatus:(id)status withAccount:(id)account;
 - (_Bool)_t1_precachingEnabledForEntity:(id)entity withAccount:(id)account;
 - (void)precacheVideosForStatuses:(id)statuses withAccount:(id)account withDataViewController:(id)controller;

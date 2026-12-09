@@ -6,11 +6,12 @@
 #include "UIScrollViewDelegate-Protocol.h"
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.Athlete _$scSg ->, XSports.SportsGameBoxScoreGroup ?, XSports.SportsGamePlayerStatCardView.PlayerColumnLayout, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.SportsGamePlayerStatCardView.Row, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSaySo6UIViewCG, _$sSaySo7UILabelCG, _$sSiSg, _$sSo12CAShapeLayerC, _$sSo12UIScrollViewC, _$sSo15CAGradientLayerC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC;
+@class Swift.Bool, XSports.Athlete _$scSg ->, XSports.SportsGameBoxScoreGroup ?, XSports.SportsGamePlayerStatCardView.PlayerColumnLayout, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.SportsGamePlayerStatCardView.Row, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSaySo6UIViewCG, _$sSaySo7UILabelCG, _$sSiSg, _$sSo12CAShapeLayerC, _$sSo12UIScrollViewC, _$sSo15CAGradientLayerC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface XSports.SportsGamePlayerStatCardView : XSports.MeasurableView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     XSports.Athlete _$scSg -> onSelectAthlete;
+    Swift.Bool paintsStickyBackgrounds;
     __C.TIPImagePipeline? imagePipeline;
     __C.UIView scrollContainer;
     __C.UIScrollView scrollView;

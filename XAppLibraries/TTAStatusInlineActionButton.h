@@ -113,6 +113,7 @@
 - (void)setSecondaryImageName:(id)name animated:(_Bool)animated;
 - (void)setButtonNeedsVisualUpdate;
 - (id)animationTypeForTransitionToSelectedState;
+- (id)animationTypeForTransitionToUnselectedState;
 - (void)statusDidUpdate:(id)update options:(unsigned long long)options displayTextOptions:(unsigned long long)options animated:(_Bool)animated featureSwitches:(id)switches;
 - (id)buttonHoverColor;
 - (id)titleColorForUIControlState:(unsigned long long)state;

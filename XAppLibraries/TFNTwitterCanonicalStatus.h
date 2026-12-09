@@ -10,7 +10,7 @@
 #include "TFNTwitterStatusTextRangeSet.h"
 #include "TFNTwitterUser.h"
 
-@class NSArray, NSDate, NSDictionary, NSNumber, NSObject, NSSet, NSString, TFSCallbackDispatcher, TFSJetfuelAttachment, TFSModelContext, TFSTweetConversationDetails, TFSTwitterArticle, TFSTwitterBirdwatchPivot, TFSTwitterCommunityMembership, TFSTwitterCommunityReference, TFSTwitterContentDisclosures, TFSTwitterConversationControl, TFSTwitterEditControl, TFSTwitterEditPerspective, TFSTwitterEntitySet, TFSTwitterEntityURL, TFSTwitterForwardPivot, TFSTwitterGeotag, TFSTwitterGrokAnnotation, TFSTwitterGrokTranslation, TFSTwitterImageInterstitial, TFSTwitterLiveEventPostContext, TFSTwitterMediaInfo, TFSTwitterNoteTweet, TFSTwitterPostCtaViewModel, TFSTwitterPreviousCounts, TFSTwitterReactionContext, TFSTwitterSportsPostContext, TFSTwitterStatusQuickPromoteEligibility, TFSTwitterSuperFollowInfo, TFSTwitterUnifiedCard, TFSTwitterUnmentionInfo, TFSTwitterUserCommunityRelationshipRole, TFSTwitterViewCountInfo, TFSTwitterVoiceInfo;
+@class NSArray, NSDate, NSDictionary, NSNumber, NSObject, NSSet, NSString, TFSCallbackDispatcher, TFSJetfuelAttachment, TFSModelContext, TFSTweetConversationDetails, TFSTwitterArticle, TFSTwitterBirdwatchPivot, TFSTwitterCommunityMembership, TFSTwitterCommunityReference, TFSTwitterContentDisclosures, TFSTwitterConversationControl, TFSTwitterEditControl, TFSTwitterEditPerspective, TFSTwitterEntitySet, TFSTwitterEntityURL, TFSTwitterForwardPivot, TFSTwitterGeotag, TFSTwitterGrokAnnotation, TFSTwitterGrokTranslation, TFSTwitterImageInterstitial, TFSTwitterLiveEventPostContext, TFSTwitterMediaInfo, TFSTwitterNoteTweet, TFSTwitterPlaylistRef, TFSTwitterPostCtaViewModel, TFSTwitterPreviousCounts, TFSTwitterReactionContext, TFSTwitterSportsPostContext, TFSTwitterStatusQuickPromoteEligibility, TFSTwitterSuperFollowInfo, TFSTwitterUnifiedCard, TFSTwitterUnmentionInfo, TFSTwitterUserCommunityRelationshipRole, TFSTwitterViewCountInfo, TFSTwitterVoiceInfo;
 
 @interface TFNTwitterCanonicalStatus : NSObject <NSCoding> {
     /* instance variables */
@@ -77,6 +77,7 @@
 @property (readonly, nonatomic) TFSJetfuelAttachment *jetfuelAttachment;
 @property (readonly, nonatomic) TFSTwitterSportsPostContext *sportsPostContext;
 @property (readonly, nonatomic) TFSTwitterLiveEventPostContext *liveEventPostContext;
+@property (readonly, nonatomic) TFSTwitterPlaylistRef *playlist;
 @property (readonly, nonatomic) TFSTwitterImageInterstitial *imageInterstitial;
 @property (readonly, nonatomic) _Bool imageInterstitialKnown;
 @property (readonly, nonatomic) TFSTwitterViewCountInfo *viewCountInfo;
@@ -129,6 +130,10 @@
 + (id)assimilationComparesNotePivotByValueFeatureSwitch;
 + (void)setAssimilationComparesNotePivotByValueBlock:(id /* block */)block;
 + (_Bool)assimilationComparesNotePivotByValue;
++ (id)mediaTypeRefreshOnLateCardFeatureSwitch;
++ (void)setMediaTypeRefreshOnLateCardBlock:(id /* block */)block;
++ (_Bool)mediaTypeRefreshOnLateCard;
++ (_Bool)shouldRefreshMediaTypeForLateCardWithMediaTypeKept:(_Bool)kept cardDataHeld:(_Bool)held cardDataLanding:(_Bool)landing isEnabled:(id /* block */)enabled;
 
 /* instance methods */
 - (id)initWithStatusBundle:(id)bundle;
@@ -152,6 +157,7 @@
 - (id)assimilateCanonicalStatus:(id)status;
 - (id)_tfn_assimilateCanonicalStatus:(id)status;
 - (_Bool)_tfn_assimilateCardData:(id)data cardDataURL:(id)url;
+- (void)_tfn_refreshMediaTypeIfCardDataIsLate:(id)late;
 - (_Bool)_tfn_assimilateOriginalText:(id)text entities:(id)entities;
 - (_Bool)_tfn_assimilateTextRangeSet:(struct _NSRange { unsigned long long x0; unsigned long long x1; })set;
 - (_Bool)_tfn_assimilateEntities:(id)entities;
@@ -190,6 +196,7 @@
 - (_Bool)_tfn_assimilateJetfuelAttachment:(id)attachment;
 - (_Bool)_tfn_assimilateSportsPostContext:(id)context;
 - (_Bool)_tfn_assimilateLiveEventPostContext:(id)context;
+- (_Bool)_tfn_assimilatePlaylist:(id)playlist;
 - (_Bool)_tfn_assimilateImageInterstitial:(id)interstitial known:(_Bool)known;
 - (_Bool)_tfn_assimilateViewCountInfo:(id)info;
 - (_Bool)_tfn_assimilateArticle:(id)article;

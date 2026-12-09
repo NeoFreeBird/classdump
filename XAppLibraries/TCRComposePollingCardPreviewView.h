@@ -31,6 +31,9 @@
 @property (readonly, nonatomic) TCRAccordionButton *durationButton;
 @property (nonatomic) _Bool imagePickerEnabled;
 @property (readonly, nonatomic) _Bool composerRedesignEnabled;
+@property (readonly, nonatomic) _Bool usesLazyDurationPicker;
+@property (readonly, nonatomic) double minInterval;
+@property (readonly, nonatomic) double maxInterval;
 @property (readonly, nonatomic) _Bool canAddAnotherChoice;
 @property (nonatomic) unsigned long long numberOfVisibleChoices;
 @property (nonatomic) _Bool durationPickerVisible;
@@ -38,7 +41,7 @@
 
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
-- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame minInterval:(double)interval maxInterval:(double)interval composerRedesignEnabled:(_Bool)enabled;
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame minInterval:(double)interval maxInterval:(double)interval composerRedesignEnabled:(_Bool)enabled lazyDurationPickerEnabled:(_Bool)enabled;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 - (id)choiceTextFields;
 - (id)_choiceFieldForIndex:(long long)index;

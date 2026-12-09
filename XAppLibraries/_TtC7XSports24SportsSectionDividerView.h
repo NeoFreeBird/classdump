@@ -3,7 +3,7 @@
 #define _TtC7XSports24SportsSectionDividerView_h
 @import Foundation;
 
-@class UICollectionReusableView, XSports.SportsLivePulseDotView, _$s10TFNUISwift11ShimmerViewCMn ?, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class UICollectionReusableView, XSports.SportsLivePulseDotView, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface XSports.SportsSectionDividerView : UICollectionReusableView { // (Swift)
     /* instance variables */
@@ -11,8 +11,6 @@
     __C.UILabel titleLabel;
     __C.UIView pillView;
     __C.CAGradientLayer backgroundGradient;
-    __C.UIView loadingShape;
-    nominal type descriptor for TFNUISwift.ShimmerView ? loadingView;
 }
 
 /* instance methods */

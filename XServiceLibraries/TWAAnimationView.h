@@ -20,6 +20,7 @@
 
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame renderingEngine:(long long)engine;
 - (id)initWithCoder:(id)coder;
 - (void)playWithCompletion:(id /* block */)completion;
 - (void)pause;

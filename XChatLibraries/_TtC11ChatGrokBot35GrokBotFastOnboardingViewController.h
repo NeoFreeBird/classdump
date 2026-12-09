@@ -3,15 +3,15 @@
 #define _TtC11ChatGrokBot35GrokBotFastOnboardingViewController_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotFastOnboardingHeroView, ChatGrokBot.GrokBotFastOnboardingViewController.AccountLinkState, ChatGrokBot.GrokBotHostingView, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotXChatEnableService, ChatGrokBot.GrokBotsInboxPromptListener ?, _$s13XDesignSystem16TrayFootnoteViewCMn, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo25UIImpactFeedbackGeneratorC;
+@class ChatGrokBot.GrokBotFastOnboardingBodyView, ChatGrokBot.GrokBotFastOnboardingExistingAccountView, ChatGrokBot.GrokBotFastOnboardingExistingAccountView ?, ChatGrokBot.GrokBotFastOnboardingHeroView, ChatGrokBot.GrokBotFastOnboardingViewController.AccountLinkState, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotXChatEnableService, ChatGrokBot.GrokBotsInboxPromptListener ?, _$s13XDesignSystem16TrayFootnoteViewCMn, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo25UIImpactFeedbackGeneratorC;
 
 @interface ChatGrokBot.GrokBotFastOnboardingViewController : type metadata for XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
     ChatGrokBot.GrokBotsInboxPromptListener ? listener;
     ChatGrokBot.GrokBotFastOnboardingViewController.AccountLinkState accountLinkState;
-    ChatGrokBot.GrokBotHostingView bodyView;
-    ChatGrokBot.GrokBotHostingView existingAccountPlaceholderView;
-    ChatGrokBot.GrokBotHostingView existingAccountView;
+    ChatGrokBot.GrokBotFastOnboardingBodyView bodyView;
+    ChatGrokBot.GrokBotFastOnboardingExistingAccountView existingAccountPlaceholderView;
+    ChatGrokBot.GrokBotFastOnboardingExistingAccountView ? $__lazy_storage_$_existingAccountView;
     nominal type descriptor for XDesignSystem.TrayFootnoteView footnotePlaceholderView;
     nominal type descriptor for XDesignSystem.TrayFootnoteView footnoteView;
     ChatGrokBot.GrokBotSession grokBotSession;

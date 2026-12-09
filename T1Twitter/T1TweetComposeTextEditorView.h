@@ -10,6 +10,7 @@
 
 @interface T1TweetComposeTextEditorView : UIView { // (Swift)
     /* instance variables */
+    NSNumber"16@0:8 *avoidsAttributedStringRoundTrip;
     NSNumber"16@0:8 *textEditorView;
     NSNumber"16@0:8 *isPasteInProgress;
     NSNumber"16@0:8 *textPasteTrackingObserver;
@@ -46,6 +47,7 @@
 
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame avoidsAttributedStringRoundTrip:(_Bool)trip;
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
 - (void)setScrollEnabled:(_Bool)enabled;

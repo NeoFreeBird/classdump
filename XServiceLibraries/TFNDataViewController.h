@@ -122,6 +122,8 @@
 + (void)setDidPullToLoadTopBlock:(id /* block */)block;
 + (Class)collectionViewClass;
 + (Class)tableViewClass;
++ (_Bool)isWaitingReloadKeepsScrollEnabled;
++ (void)setWaitingReloadKeepsScrollEnabled:(_Bool)enabled;
 + (id)dataViewAccessibilityIdentifierForClass:(Class)_class;
 
 /* instance methods */

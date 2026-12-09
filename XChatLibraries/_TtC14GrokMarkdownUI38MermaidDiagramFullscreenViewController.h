@@ -24,6 +24,7 @@
 - (void)scrollViewDidEndZooming:(id)zooming withView:(id)view atScale:(double)scale;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)traitCollectionDidChange:(id)change;
 - (void)viewDidLayoutSubviews;
 - (void)handleDoubleTap:(id)tap;
 - (void)dismissViewer;

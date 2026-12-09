@@ -7,6 +7,7 @@
 
 @interface GraphQLModels.SportsPostContextFragment.Athletes : Swift._SwiftObject { // (Swift)
     /* instance variables */
+    Swift.String? gameDayLabel;
     Swift.String? headshotUrl;
     Swift.Bool isHome;
     Swift.String name;

@@ -5,7 +5,7 @@
 
 #include "UITabBarControllerDelegate-Protocol.h"
 
-@class NSObject, Swift.Bool, XNavigation.NativeVerticalTabBar.PassthroughView, _$s12CoreGraphics7CGFloatVMn, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabBadge, _$sSa -> XNavigation.TabBarController.TabIdentifier, _$sSo18UITabBarControllerC, _$sSo7UIColorC;
+@class NSObject, XNavigation.NativeVerticalTabBar.PassthroughView, _$s12CoreGraphics7CGFloatVMn, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabBadge, _$sSa -> XNavigation.TabBarController.TabIdentifier, _$sSo18UITabBarControllerC, _$sSo7UIColorC;
 
 @interface XNavigation.NativeVerticalTabBar : NSObject <UITabBarControllerDelegate> { // (Swift)
     /* instance variables */
@@ -13,7 +13,6 @@
     __C.UIColor badgeColor;
     nominal type descriptor for CoreGraphics.CGFloat bottomOffset;
     __C.UITabBarController controller;
-    Swift.Bool drawsCountsAsDots;
     XNavigation.TabBarController.TabIdentifier function type (escaping) onTap;
     Swift.Array -> XNavigation.TabBarController.TabIdentifier identifiers;
     Swift.Dictionary -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarController.TabBadge badges;

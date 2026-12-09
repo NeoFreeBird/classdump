@@ -7,7 +7,7 @@
 #include "UILargeContentViewerInteractionDelegate-Protocol.h"
 #include "UIPointerInteractionDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XDesignSystem.Blur.ContentEffect ?, XDesignSystem.Glass, XNavigation.DisplayLinkDriver ?, XNavigation.TabBarBadgeOverlay, XNavigation.TabBarBadgeOverlay ?, XNavigation.TabBarCarriedRow ?, XNavigation.TabBarCollapse, XNavigation.TabBarFlex, XNavigation.TabBarPill, XNavigation.TabBarPill.DrawnShape ?, XNavigation.TabBarPortalView ?, XNavigation.TabBarView.Interaction ?, XNavigation.TabBarView.TouchOrigin ?, XNavigation.VerticalTabBarGeometry ?, XNavigation.VerticalTabBarPressStage _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$s8Dispatch0A8WorkItemCMn ?, _$sSa -> XNavigation.TabBarController.Tab, _$sSa -> XNavigation.TabBarItemView, _$sSd, _$sSi, _$sSo20UIPointerInteractionCSg, _$sSo31UILargeContentViewerInteractionCSg, _$sSo6UIViewC, _$syyc, __C.CGPoint, __C.CGRect ?;
+@class Swift.Bool, UIView, XDesignSystem.Blur.ContentEffect ?, XDesignSystem.Glass, XNavigation.DisplayLinkDriver ?, XNavigation.TabBarBadgeOverlay, XNavigation.TabBarBadgeOverlay ?, XNavigation.TabBarCarriedRow ?, XNavigation.TabBarCollapse, XNavigation.TabBarFlex, XNavigation.TabBarPill, XNavigation.TabBarPill.DrawnShape ?, XNavigation.TabBarPortalView ?, XNavigation.TabBarSelectionStyle, XNavigation.TabBarView.Interaction ?, XNavigation.TabBarView.TouchOrigin ?, XNavigation.VerticalTabBarGeometry ?, XNavigation.VerticalTabBarPressStage _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$s8Dispatch0A8WorkItemCMn ?, _$sSa -> XNavigation.TabBarController.Tab, _$sSa -> XNavigation.TabBarItemView, _$sSd, _$sSi, _$sSiSg, _$sSo12CAShapeLayerC, _$sSo20UIPointerInteractionCSg, _$sSo31UILargeContentViewerInteractionCSg, _$sSo6UIViewC, _$sSo7CALayerCSg, _$sSo7UIColorCSg, _$syyc, __C.CGPoint, __C.CGRect ?;
 
 @interface XNavigation.TabBarView : UIView <UIPointerInteractionDelegate, UILargeContentViewerInteractionDelegate, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -37,6 +37,10 @@
     nominal type descriptor for CoreGraphics.CGFloat drawnPortalOpacity;
     __C.CGRect ? drawnPlatterClip;
     __C.CGRect ? drawnPortalBounds;
+    XNavigation.TabBarSelectionStyle selectionStyle;
+    __C.CALayer? detachedRowPunch;
+    __C.CAShapeLayer pillFreeRowClip;
+    Swift.Int? pillFreeDrawnIndex;
     Swift.Int selectedIndex;
     XNavigation.TabBarView.Interaction ? interaction;
     __C.CGPoint pillRestCenter;
@@ -46,9 +50,9 @@
     nominal type descriptor for Dispatch.DispatchWorkItem ? pendingLongPress;
     nominal type descriptor for Dispatch.DispatchWorkItem ? pendingVerticalTabBarReveal;
     __C.UILargeContentViewerInteraction? $__lazy_storage_$_largeContentViewerInteraction;
+    __C.UIColor? surface;
     __C.UIPointerInteraction? $__lazy_storage_$_pointerInteraction;
     XNavigation.VerticalTabBarGeometry ? verticalTabBarGeometry;
-    Swift.Bool drawsVerticalTabBarCountsAsDots;
     XNavigation.VerticalTabBarPressStage _$scSg -> onVerticalTabBarPressChange;
     nominal type descriptor for CoreGraphics.CGFloat verticalTabBarGlyphRotation;
 }

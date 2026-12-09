@@ -40,9 +40,11 @@
     B24@0:8@"NSString"16 highlightPreview;
     B24@0:8@"NSString"16 dismissalPreview;
     B24@0:8@"NSString"16 typedAdapter;
+    B24@0:8@"NSString"16 $__lazy_storage_$_canBuildCellAhead;
 }
 
 /* instance methods */
+- (_Bool)dataViewController:(id)controller canBuildCellAheadForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (id)dataViewController:(id)controller objectIdentifierForItem:(id)item withOptions:(id)options;
 - (double)dataViewController:(id)controller tableViewHeightForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (double)dataViewController:(id)controller estimatedTableViewHeightForItem:(id)item withOptions:(id)options atIndexPath:(id)path;

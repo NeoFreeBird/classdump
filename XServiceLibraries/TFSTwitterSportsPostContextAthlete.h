@@ -14,6 +14,7 @@
 @property (nonatomic, readonly) NSString *teamID;
 @property (nonatomic, readonly) NSString *statLine;
 @property (nonatomic, readonly) NSString *opponentAbbreviation;
+@property (nonatomic, readonly) NSString *gameDayLabel;
 @property (nonatomic, readonly) _Bool isHome;
 @property (nonatomic, readonly) long long hash;
 

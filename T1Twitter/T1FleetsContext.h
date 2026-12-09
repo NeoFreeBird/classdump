@@ -12,6 +12,7 @@
     NSNumber"16@0:8 *service;
     NSNumber"16@0:8 *scribe;
     NSNumber"16@0:8 *userDefaults;
+    NSNumber"16@0:8 *sendsPresenceRequestsWhileScrolling;
     NSNumber"16@0:8 *_sessions;
     NSNumber"16@0:8 *pendingPresenceUserIDs;
     NSNumber"16@0:8 *requestedPresenceUserIDs;
@@ -24,7 +25,7 @@
 
 /* instance methods */
 - (id)userPresenceForUserID:(long long)id;
-- (id)userPresenceBridgedObservableForUserID:(long long)id;
+- (id)observeUserPresenceForUserID:(long long)id update:(id /* block */)update;
 - (void)userDataSourceDidUpdate:(id)update;
 - (void)requestUserPresenceIfNeededForUserID:(long long)id;
 - (void)flushPendingPresenceRequests;

@@ -60,6 +60,10 @@
 - (void)handleAccountAnalyticsPanelKeyCommand;
 - (void)handleNewsPanelKeyCommand;
 - (void)handleConnectTabPanelKeyCommand;
+- (void)handleBusinessPanelKeyCommand;
+- (void)handleBoostPanelKeyCommand;
+- (void)handleCallsPanelKeyCommand;
+- (void)handleVideoPanelKeyCommand;
 
 @end
 

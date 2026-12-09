@@ -3,9 +3,8 @@
 #define PTVInteropTexturePool_h
 @import Foundation;
 
-#include "MTLDevice-Protocol.h"
-
 @class NSObject;
+@protocol MTLDevice;
 
 @interface PTVInteropTexturePool : NSObject {
     /* instance variables */

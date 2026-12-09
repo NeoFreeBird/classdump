@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class UIPercentDrivenInteractiveTransition, XNavigation.NavigationConfiguration.PopGestureMode, XNavigation.StackTransitionAnimator ?, _$s12CoreGraphics7CGFloatVMn ?, _$sSo22UINavigationControllerCXo, _$sSo22UIPanGestureRecognizerC, _$sSo32UIScreenEdgePanGestureRecognizerC;
+@class UIPercentDrivenInteractiveTransition, XNavigation.NavigationConfiguration.PopGestureMode, XNavigation.StackTransitionAnimator ?, _$s12CoreGraphics7CGFloatVMn ?, _$sSbyc, _$sSo22UINavigationControllerCXo, _$sSo22UIPanGestureRecognizerC, _$sSo32UIScreenEdgePanGestureRecognizerC;
 
 @interface XNavigation.InteractivePopDriver : UIPercentDrivenInteractiveTransition <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     XNavigation.NavigationConfiguration.PopGestureMode mode;
     nominal type descriptor for CoreGraphics.CGFloat ? driveProgress;
     XNavigation.StackTransitionAnimator ? transitionAnimator;
+    () -> Swift.Bool isPreparingPush;
 }
 
 /* instance methods */

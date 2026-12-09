@@ -3,15 +3,14 @@
 #define _TtC20TwitterCommunitiesUI4Form_h
 @import Foundation;
 
-@class TwitterCommunitiesUI.Form.State, _$s13TFSObservable15ObservableInputVMn TwitterCommunitiesUI.Form.State, _$s13TFSObservable16ObservableEntityCMn TwitterCommunitiesUI.Form.State, _$sSa -> TwitterCommunitiesUI.FormField, _$sSayyXlG, _TtCs12_SwiftObject;
+@class TwitterCommunitiesUI.Form.State, _$s10XUtilities16AsyncBroadcasterCMn TwitterCommunitiesUI.Form.State, _$sSa -> TwitterCommunitiesUI.FormField, _$sSa -> _$s10XUtilities20MainActorObservationCMn, _TtCs12_SwiftObject;
 
 @interface TwitterCommunitiesUI.Form : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> TwitterCommunitiesUI.FormField fields;
-    [Swift.AnyObject] fieldObservers;
+    Swift.Array -> nominal type descriptor for XUtilities.MainActorObservation fieldObservations;
     TwitterCommunitiesUI.Form.State state;
-    nominal type descriptor for TFSObservable.ObservableEntity TwitterCommunitiesUI.Form.State stateObservable;
-    nominal type descriptor for TFSObservable.ObservableInput TwitterCommunitiesUI.Form.State stateInput;
+    nominal type descriptor for XUtilities.AsyncBroadcaster TwitterCommunitiesUI.Form.State stateChanges;
 }
 
 @end

@@ -13,6 +13,7 @@
     ((Swift.String) -> ())? onSelectGame;
     ((Swift.Bool) -> ())? onReminderToggle;
     ((Swift.String) -> ())? onFollowAthlete;
+    ((Swift.String) -> ())? onViewPlays;
     XSports.SportsGameStatsViewController XSports.AmericanFootballGameStatsSectionFactory.Input ? $__lazy_storage_$_viewController;
     __C.TIPImagePipeline? imagePipeline;
     XSports.SportsGameReminderCardBinding ? reminderBinding;

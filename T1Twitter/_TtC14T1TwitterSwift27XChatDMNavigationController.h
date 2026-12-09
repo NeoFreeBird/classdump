@@ -12,6 +12,7 @@
 
 /* instance methods */
 - (id)scribePage;
+- (void)handleTabSelectionIfAlreadySelected;
 - (void)tabWasLongPressed;
 - (id)initWithAccount:(id)account tabView:(id)view;
 

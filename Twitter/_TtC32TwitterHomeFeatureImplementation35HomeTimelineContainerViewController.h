@@ -12,12 +12,13 @@
 #include "_TtP14T1TwitterSwift25QuickPostBarContextSource_-Protocol.h"
 #include "_TtP26TwitterHomePinnedTimelines33PinnedTimelinesRepositoryDelegate_-Protocol.h"
 
-@class Swift.Bool, TFNViewController, THFHomeTimelineFilterStateProvider, TwitterHomeFeatureImplementation.HomeFiltersSheetPresenter ?, TwitterHomeFeatureImplementation.HomeLogoRefreshing ?, TwitterHomeFeatureImplementation.HomeTimelineContainerViewController.ChromePinning, TwitterHomeFeatureImplementation.HomeTimelineProviding, TwitterHomeFeatureImplementation.PushToHomeHighlighter ?, UIView, UIViewController, _$s10Foundation4DateVMn ?, _$s10TFNUISwift29LegacySegmentedViewControllerCMn ?, _$s14T1TwitterSwift19ComposeActionButtonO17SpaceCreationGateCMn, _$s14T1TwitterSwift20QuickPostBarExposureCMn, _$s7Combine14AnyCancellableCMn ?, _$sSDySi _$s10Foundation4DateVMn, _$sSay11TwitterHome0B28NavigationBarTitleViewPlugin_pG, _$sSay11TwitterHome0B29NavigationBarButtonItemPlugin_pG, _$sSbSg, _$sSo11UIStackViewCSg, _$sSo17TFNTwitterAccountC, _$sSo8UIButtonCSg, _$syXlSg;
+@class Swift.Bool, TFNViewController, THFHomeTimelineFilterStateProvider, TwitterHomeFeatureImplementation.HomeFiltersSheetPresenter ?, TwitterHomeFeatureImplementation.HomeJumpBackUndoOffer ?, TwitterHomeFeatureImplementation.HomeLogoRefreshing ?, TwitterHomeFeatureImplementation.HomeTimelineContainerViewController.ChromePinning, TwitterHomeFeatureImplementation.HomeTimelineProviding, TwitterHomeFeatureImplementation.PushToHomeHighlighter ?, UIView, UIViewController, _$s10Foundation4DateVMn ?, _$s10TFNUISwift29LegacySegmentedViewControllerCMn ?, _$s14T1TwitterSwift19ComposeActionButtonO17SpaceCreationGateCMn, _$s14T1TwitterSwift20QuickPostBarExposureCMn, _$s7Combine14AnyCancellableCMn ?, _$sSDySi _$s10Foundation4DateVMn, _$sSay11TwitterHome0B28NavigationBarTitleViewPlugin_pG, _$sSay11TwitterHome0B29NavigationBarButtonItemPlugin_pG, _$sSbSg, _$sSo11UIStackViewCSg, _$sSo17TFNTwitterAccountC, _$sSo8UIButtonCSg, _$syXlSg;
 
 @interface TwitterHomeFeatureImplementation.HomeTimelineContainerViewController : TFNViewController <THFHomeTimelineFilterStateProviderDelegate, TFSProgressCenterObserver, TwitterHomePinnedTimelines.PinnedTimelinesRepositoryDelegate, TFNUISwift.LegacySegmentedViewControllerDelegate, TFNUISwift.LegacySegmentedViewControllerDataSource, T1TwitterSwift.QuickPostBarContextSource, TFNTwitterCompositionSource, THMHomeTimelineContainerViewControllerProtocol> { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
     TwitterHomeFeatureImplementation.HomeTimelineProviding timelineProvider;
+    Swift.Bool isContentScrollViewFastPathEnabled;
     [TwitterHome.HomeNavigationBarTitleViewPlugin] titleViewPlugins;
     [TwitterHome.HomeNavigationBarButtonItemPlugin] barButtonItemPlugins;
     __C.UIButton? addTabButton;
@@ -26,6 +27,7 @@
     Swift.Dictionary empty-list Swift.Int nominal type descriptor for Foundation.Date segmentedNavigationEndTimes;
     TwitterHomeFeatureImplementation.HomeFiltersSheetPresenter ? activeFiltersPresenter;
     TwitterHomeFeatureImplementation.PushToHomeHighlighter ? pushToHomeHighlighter;
+    TwitterHomeFeatureImplementation.HomeJumpBackUndoOffer ? jumpBackUndoOffer;
     nominal type descriptor for Combine.AnyCancellable ? resolvedModeCancellable;
     Swift.Bool shouldSelectNextInsertedPinnedTimeline;
     TwitterHomeFeatureImplementation.HomeTimelineContainerViewController.ChromePinning chromePinning;
@@ -49,6 +51,7 @@
 @property (nonatomic, readonly) UIViewController *primaryContentViewController;
 @property (nonatomic, readonly) UIViewController *activeContentViewController;
 @property (nonatomic, readonly) _Bool activeTimelineHasUnreadItems;
+@property (nonatomic, readonly) _Bool canOfferGoBackAfterJumpBackToHome;
 
 /* instance methods */
 - (void)filterStateProviderDidFetchOptions:(id)options;
@@ -105,6 +108,7 @@
 - (void)selectFilteredTimelineVariant:(long long)variant shouldRefresh:(_Bool)refresh;
 - (void)selectNextInsertedPinnedTimeline;
 - (void)clearLastSelectedTabIdentifier;
+- (void)offerGoBackAfterJumpBackToHome:(id /* block */)home;
 - (void)updateHomeNavigationBarTitlePlugins;
 - (id)sourceScribeSection;
 - (id)sourceViewController;

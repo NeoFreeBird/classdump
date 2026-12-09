@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation11MessageCell_h
 @import Foundation;
 
-@class ChatConversation.MessageCellActionHandler ?, ChatConversation.MessageContentView, ChatModels.ChatMessageItem ?, UICollectionViewCell, XVideo.AutoplayManager ?, _$sSaySo17TAVUIAutoplayable_pG, _$sySScSg;
+@class ChatConversation.MessageCellActionHandler ?, ChatConversation.MessageContentView, ChatConversation.MessageListAutoplayController ?, ChatModels.ChatMessageItem ?, UICollectionViewCell, _$sSaySo17TAVUIAutoplayable_pG, _$sySScSg;
 
 @interface ChatConversation.MessageCell : UICollectionViewCell { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     ChatConversation.MessageContentView messageContentView;
     ChatModels.ChatMessageItem ? message;
     ChatConversation.MessageCellActionHandler ? actionHandler;
-    XVideo.AutoplayManager ? autoplayManager;
+    ChatConversation.MessageListAutoplayController ? autoplayController;
     [__C.TAVUIAutoplayable] registeredAutoplayables;
 }
 

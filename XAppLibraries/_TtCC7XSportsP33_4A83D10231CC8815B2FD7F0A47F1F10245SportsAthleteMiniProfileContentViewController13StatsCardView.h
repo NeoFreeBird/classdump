@@ -9,12 +9,10 @@
     /* instance variables */
     @40@0:8:16@24@32 groups;
     @40@0:8:16@24@32 groupViews;
-    @40@0:8:16@24@32 showsChrome;
 }
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
-- (void)traitCollectionDidChange:(id)change;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 
 @end

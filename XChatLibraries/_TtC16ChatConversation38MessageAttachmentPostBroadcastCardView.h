@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation38MessageAttachmentPostBroadcastCardView_h
 @import Foundation;
 
-@class ChatConversation.MessageInlineVideoView, ChatModels.BroadcastCardPreview ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, UIView, _$sSo7UILabelC;
+@class ChatConversation.MessageInlineVideoView, ChatModels.BroadcastCardPreview ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, Swift.Bool, UIView, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentPostBroadcastCardView : UIView { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     __C.UILabel titleLabel;
     __C.UILabel broadcasterLabel;
     ChatModels.BroadcastCardPreview ? broadcast;
+    Swift.Bool isMediaSensitive;
 }
 
 /* instance methods */

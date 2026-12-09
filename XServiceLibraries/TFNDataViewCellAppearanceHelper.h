@@ -37,6 +37,7 @@
 - (void)didInitializeCell;
 - (void)prepareForReuse;
 - (void)layout;
+- (void)updateColors;
 - (void)updateHighlightSeparatorsVisible:(_Bool)visible animated:(_Bool)animated;
 - (void)_tfn_updateSeparator;
 - (_Bool)_tfn_shouldHideSeparator;

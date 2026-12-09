@@ -9,6 +9,7 @@
     /* instance variables */
     CallModels.CallOrigin origin;
     Swift.Bool isInviteToCallEnabled;
+    Swift.Bool isCancelRingingEnabled;
     CallEngine.CallMediaTopologyStream callMediaTopologyStream;
     CallModels.CallCapabilityStream callCapabilityStream;
 }

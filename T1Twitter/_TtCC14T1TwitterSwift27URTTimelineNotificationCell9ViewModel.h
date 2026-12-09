@@ -3,13 +3,13 @@
 #define _TtCC14T1TwitterSwift27URTTimelineNotificationCell9ViewModel_h
 @import Foundation;
 
-@class NSObject, Swift.Bool, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.DismissType, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.LuckyCharm, _$s14GraphQLScalars29TimelineNotificationMediaSizeOMn ?, _$sSSSg, _$sSa -> _$s10TFNUISwift25BadgesImageGeneratorTokenCMn _$sGSgySo22TFNAttributedTextModelCccSg, _$sSa -> _$s10TwitterURT16HydratedFromUserVMn, _$sSo14TUCUnifiedCardCSg, _$sSo17T1StatusViewModel_pSg, _$sSo17TFNTwitterAccountC, _$sSo22TFNAttributedTextModelC, _$sSo22TFNAttributedTextModelCSg, _$sSo23TFSTwitterScribeContextC, __C.TTACoreStatusOptions;
+@class NSObject, Swift.Bool, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.DismissType, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.LuckyCharm, _$s14GraphQLScalars29TimelineNotificationMediaSizeOMn ?, _$sSSSg, _$sSa -> _$s10TwitterURT16HydratedFromUserVMn, _$sSo14TUCUnifiedCardCSg, _$sSo17T1StatusViewModel_pSg, _$sSo17TFNTwitterAccountC, _$sSo22TFNAttributedTextModelC, _$sSo22TFNAttributedTextModelCSg, _$sSo22TFNAttributedTextModelCyYaScMYccSg, _$sSo23TFSTwitterScribeContextC, __C.TTACoreStatusOptions;
 
 @interface T1TwitterSwift.URTTimelineNotificationCell.ViewModel : NSObject { // (Swift)
     /* instance variables */
     __C.TFNAttributedTextModel? socialTextModel;
     __C.TFNAttributedTextModel titleTextModel;
-    Swift.Array -> nominal type descriptor for TFNUISwift.BadgesImageGeneratorToken _$sGSgySo22TFNAttributedTextModelCccSg titleTextModelWithBadgesGenerator;
+    (@Swift.MainActor () async -> __C.TFNAttributedTextModel)? loadTitleTextModelWithBadges;
     __C.TFNAttributedTextModel? attributedSubTextModel;
     T1TwitterSwift.URTTimelineNotificationCell.ViewModel.LuckyCharm luckyCharm;
     __C.T1StatusViewModel? targetStatusModel;

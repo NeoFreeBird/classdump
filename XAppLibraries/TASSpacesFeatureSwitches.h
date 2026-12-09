@@ -45,6 +45,8 @@
 + (_Bool)isDockRedesignEnabled:(id)enabled;
 + (_Bool)isDockCollapseEndsComposeSessionEnabled:(id)enabled;
 + (_Bool)isLiveChatListenerSyncEnabled:(id)enabled;
++ (_Bool)isIceRestartDebounceEnabled:(id)enabled;
++ (double)rtcStatsReportInterval:(id)interval;
 + (_Bool)isTabGraphQLFeedEnabled:(id)enabled;
 + (_Bool)isLinkLoadErrorAlertEnabled:(id)enabled;
 

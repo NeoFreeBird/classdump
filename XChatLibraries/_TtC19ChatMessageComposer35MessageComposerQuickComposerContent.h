@@ -3,13 +3,15 @@
 #define _TtC19ChatMessageComposer35MessageComposerQuickComposerContent_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerCharacterCountView, ChatMessageComposer.ComposerHeaderView, ChatMessageComposer.ComposerTextView, ChatMessageComposer.MessageComposerQuickComposerVoiceTakeoverView, ChatMessageComposer.MessageComposerViewModel ?, ChatUI.ChatColorProviding, NSObject, QuickComposer.QuickComposerContentID, QuickComposer.QuickComposerContext ?, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSD -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerQuickComposerActionButton, _$sSo17UIDropInteractionC, _$sSo6UIViewC, _$syycSg;
+@class ChatMessageComposer.ComposerCharacterCountView, ChatMessageComposer.ComposerHeaderView, ChatMessageComposer.ComposerTextView, ChatMessageComposer.MessageComposerQuickComposerVoiceTakeoverView, ChatMessageComposer.MessageComposerViewModel ?, ChatUI.ChatColorProviding, NSObject, QuickComposer.QuickComposerContentID, QuickComposer.QuickComposerContext ?, QuickComposer.QuickComposerMetrics, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSD -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerQuickComposerActionButton, _$sSi, _$sSo17UIDropInteractionC, _$sSo6UIViewC, _$sSo7UIColorCSg, _$syycSg;
 
 @interface ChatMessageComposer.MessageComposerQuickComposerContent : NSObject { // (Swift)
     /* instance variables */
     QuickComposer.QuickComposerContentID id;
+    __C.UIColor? chatThemeTint;
     ChatUI.ChatColorProviding colorProvider;
-    ChatMessageComposer.MessageComposerViewModel ? viewModel;
+    Swift.Int heldVoiceModelCount;
+    ChatMessageComposer.MessageComposerViewModel ? presentedViewModel;
     __C.UIDropInteraction dropInteraction;
     ChatMessageComposer.ComposerTextView textView;
     ChatMessageComposer.ComposerHeaderView railView;
@@ -17,6 +19,7 @@
     ChatMessageComposer.MessageComposerQuickComposerVoiceTakeoverView voiceTakeoverView;
     __C.UIView destructiveBackgroundView;
     ChatMessageComposer.ComposerCharacterCountView characterCountView;
+    QuickComposer.QuickComposerMetrics metrics;
     Swift.Dictionary -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerQuickComposerActionButton actionButtons;
     QuickComposer.QuickComposerContext ? context;
     nominal type descriptor for CoreGraphics.CGFloat railHeight;

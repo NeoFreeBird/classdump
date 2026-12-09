@@ -68,6 +68,10 @@
 @property (nonatomic, readonly) unsigned long long maxReportedPlaybackErrorLogEvents;
 @property (nonatomic, readonly) _Bool isImmersiveVODRaisedMaximumResolutionEnabled;
 @property (nonatomic, readonly) _Bool isEngagedVideoRaisedQualityEnabled;
+@property (nonatomic, readonly) _Bool isReleasePrecachedVideosOnTabSwitchEnabled;
+@property (nonatomic, readonly) _Bool isStartBitrateCapImmersiveEnabled;
+@property (nonatomic, readonly) _Bool isStartBitrateCapInlineEnabled;
+@property (nonatomic, readonly) _Bool isAnyStartBitrateCapEnabledNoImpression;
 @property (nonatomic, readonly) _Bool pausesVideoAfterInteractivePop;
 @property (nonatomic, readonly) _Bool videoFeaturesUpsellEnabled;
 @property (nonatomic, readonly) double videoFeaturesUpsellDuration;

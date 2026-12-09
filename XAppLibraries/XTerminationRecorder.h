@@ -13,7 +13,6 @@
     @40@0:8:16@24@32 store;
     @40@0:8:16@24@32 state;
     @40@0:8:16@24@32 scribeProvider;
-    @40@0:8:16@24@32 recordsLifecycleWithoutWaiting;
     @40@0:8:16@24@32 scribesDetails;
     @40@0:8:16@24@32 backgroundStay;
 }
@@ -33,7 +32,7 @@
 - (void)applicationWillTerminate;
 - (void)applicationDidReceiveMemoryWarning;
 - (id)init;
-- (void)startWithCrashlyticsCrash:(_Bool)crash recordsLifecycleWithoutWaiting:(_Bool)waiting scribesDetails:(_Bool)details recordsTasksAtLimit:(_Bool)limit;
+- (void)startWithCrashlyticsCrash:(_Bool)crash scribesDetails:(_Bool)details recordsTasksAtLimit:(_Bool)limit recordsLaunchWithoutWaiting:(_Bool)waiting;
 - (void)startScribingWithProvider:(id /* block */)provider;
 - (id)takeBackgroundStayEventInfo;
 

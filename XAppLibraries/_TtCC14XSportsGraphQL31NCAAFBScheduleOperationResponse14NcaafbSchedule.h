@@ -3,12 +3,13 @@
 #define _TtCC14XSportsGraphQL31NCAAFBScheduleOperationResponse14NcaafbSchedule_h
 @import Foundation;
 
-@class _$s14GraphQLScalars13NumericStringVMn, _$sSa -> XSportsGraphQL.NCAAFBScheduleGameFragment, _TtCs12_SwiftObject;
+@class _$s14GraphQLScalars13NumericStringVMn, _$sSa -> XSportsGraphQL.NCAAFBScheduleGameFragment, _$sSa -> XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule.LiveEventStyles ?, _TtCs12_SwiftObject;
 
 @interface XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLScalars.NumericString endTime;
     Swift.Array -> XSportsGraphQL.NCAAFBScheduleGameFragment games;
+    Swift.Array -> XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule.LiveEventStyles ? liveEventStyles;
     nominal type descriptor for GraphQLScalars.NumericString startTime;
 }
 

@@ -60,6 +60,7 @@
 @property (retain, nonatomic) T1SubscriptionTiersFetcherItem *subscriptionFetcherItem;
 @property (retain, nonatomic) id <NSObject> homeTimelineUpdateListener;
 @property (retain, nonatomic) T1ActivityProgressToastPresenter *activityProgressToastPresenter;
+@property (weak, nonatomic) NSArray *viewControllersKeptForGoBackAfterJumpBackToHome;
 @property (readonly, nonatomic) _Bool canShowCompose;
 @property (readonly, nonatomic) TFNTwitterAccount *account;
 @property (readonly, nonatomic) UIViewController<T1PanelNavigationController> *currentPanelNavigationController;
@@ -81,6 +82,7 @@
 - (void)setCurrentPanel:(long long)panel preserveModals:(_Bool)modals animated:(_Bool)animated completion:(id /* block */)completion;
 - (long long)targetPanelForSearchResults;
 - (_Bool)showPanel:(long long)panel animated:(_Bool)animated completion:(id /* block */)completion;
+- (void)_showCallsFromSource:(long long)source completion:(id /* block */)completion;
 - (void)showComposerWithSessionConfig:(id)config;
 - (void)showGIFSearchWithCommunityReference:(id)reference protocolSource:(long long)source sourceInfo:(id)info;
 - (void)composePresenterDidBeginSession:(id)session;
@@ -209,8 +211,14 @@
 - (void)showPeopleScreenWithSource:(long long)source fromPanel:(long long)panel pivotParameters:(id)parameters completion:(id /* block */)completion;
 - (void)showPeopleScreenWithSource:(long long)source pivotParameters:(id)parameters completion:(id /* block */)completion;
 - (_Bool)handleAutomaticHomeNavigationIfNecessaryWithActiveTimeStamp:(double)stamp inactiveTimeStamp:(double)stamp isWarmLaunch:(_Bool)launch account:(id)account;
+- (_Bool)_t1_canReturnToPanelAfterJumpBackToHome:(long long)home;
+- (id)_t1_viewControllersToPutBackAfterJumpBackToHomeFromPoppedViewControllers:(id)controllers;
+- (void)_t1_offerGoBackAfterJumpBackToHomeFromPanel:(long long)panel poppedViewControllers:(id)controllers homeNavigationController:(id)controller homeContainer:(id)container;
+- (void)_t1_goBackFromJumpBackToHomeToPanel:(long long)panel poppedViewControllers:(id)controllers homeNavigationController:(id)controller completion:(id /* block */)completion;
+- (void)_t1_restoreNavigationFromBeforeJumpBackToHomeWithPanel:(long long)panel poppedViewControllers:(id)controllers homeNavigationController:(id)controller completion:(id /* block */)completion;
 - (void)showContributeToBirdwatchWithStatusViewModel:(id)model source:(long long)source;
 - (void)showContributeToBirdwatchWithTweetId:(long long)id source:(long long)source;
+- (void)showBirdwatchContributionFormWithTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNoteRequest:(id)request source:(long long)source;
 - (void)showBirdwatchNotesForTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNoteForNoteId:(long long)id source:(long long)source;
@@ -307,7 +315,6 @@
 - (void)profileVerificationPolicyViewControllerDidTapClose:(id)close;
 - (void)profileVerificationPolicyViewControllerDidTapGotIt:(id)it;
 - (_Bool)shouldStartLoadWithRequest:(id)request;
-- (_Bool)shouldCheckForPassbookContentForError:(id)error;
 - (void)_loadedSharedDraft:(id)draft;
 - (void)_compositionOutboxDidMoveExpiredUndoablesToDrafts:(id)drafts;
 - (void)_showFailedToSendCompositionAlertForAccount:(id)account;

@@ -9,10 +9,9 @@
     /* instance variables */
     @40@0:8:16@24@32 logoView;
     @40@0:8:16@24@32 scoreLabel;
-    @40@0:8:16@24@32 tileView;
     @40@0:8:16@24@32 nameLabel;
     @40@0:8:16@24@32 detailLabel;
-    @40@0:8:16@24@32 possessionBar;
+    @40@0:8:16@24@32 pointerView;
     @40@0:8:16@24@32 favoriteStar;
     @40@0:8:16@24@32 logoAlpha;
 }

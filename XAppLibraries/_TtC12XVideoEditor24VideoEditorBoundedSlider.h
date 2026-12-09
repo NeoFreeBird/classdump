@@ -15,6 +15,7 @@
     Swift.Bool fadesInBackdropImages;
     Swift.Bool asksForBackdropSlotsOnScreenFirst;
     Swift.Bool showsBackdropSlotPlaceholders;
+    Swift.Bool showsBackdropSlotPlaceholdersWhenNotScrolling;
     Swift.Bool stopsThumbsAtMaximumBoundsRange;
     (() -> ())? onThumbDragBeyondMaximumBoundsRange;
     (() -> ())? onDecelerationDidEnd;

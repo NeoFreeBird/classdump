@@ -3,7 +3,7 @@
 #define _TtC7XSports28SportsScheduleViewController_h
 @import Foundation;
 
-@class UIViewController, XDiffableCollection.DiffableView, XSports.SportsChipCarouselView XSports.SportsScheduleWeekChipView, XSports.SportsHubAdBannerView, XSports.SportsScheduleRouting, XSports.SportsScheduleStoreType, XSports.SportsScheduleViewController.GamesFilter, _$s13XDesignSystem5InputCMn ?, _$s13XDesignSystem6ButtonCMn ?, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineCSg, _$sSo7UILabelC;
+@class UIViewController, XDiffableCollection.DiffableView, XSports.SportsHubAdBannerView, XSports.SportsScheduleRouting, XSports.SportsScheduleStoreType, XSports.SportsScheduleViewController.GamesFilter, XSports.SportsScheduleWeekPillsView, _$s13XDesignSystem5InputCMn ?, _$s13XDesignSystem6ButtonCMn ?, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineCSg, _$sSo7UILabelC;
 
 @interface XSports.SportsScheduleViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     nominal type descriptor for XDesignSystem.Input ? search;
     nominal type descriptor for XDesignSystem.Button ? conferenceButton;
     XSports.SportsScheduleViewController.GamesFilter filter;
-    XSports.SportsChipCarouselView XSports.SportsScheduleWeekChipView weekCarouselView;
+    XSports.SportsScheduleWeekPillsView weekPillsView;
     XSports.SportsHubAdBannerView adBannerView;
     XDiffableCollection.DiffableView diffableView;
     __C.UILabel errorLabel;

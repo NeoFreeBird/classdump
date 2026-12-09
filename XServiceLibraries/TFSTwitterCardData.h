@@ -21,7 +21,7 @@
 @property (nonatomic, readonly) NSDate *updatedTimestamp;
 
 /* class methods */
-+ (id)observableForCardDataURL:(id)url modelContext:(id)context;
++ (id)observeCardDataWithURL:(id)url modelContext:(id)context update:(id /* block */)update;
 
 /* instance methods */
 - (id)init;

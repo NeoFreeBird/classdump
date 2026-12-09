@@ -17,7 +17,7 @@
 @property (nonatomic) _Bool prefersLooping;
 @property (copy, nonatomic) NSUUID *playlistItemKey;
 @property (copy, nonatomic) TAVAnalyticsPlaylistItemMetadata *analyticsMetadata;
-@property (nonatomic) struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; } bufferingConfiguration;
+@property (nonatomic) struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; _Bool x7; } bufferingConfiguration;
 @property (nonatomic) unsigned long long maximumRetries;
 @property (nonatomic) struct { long long x0; int x1; unsigned int x2; long long x3; } initialPlaybackTime;
 @property (copy, nonatomic) NSString *errorHint;

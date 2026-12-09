@@ -26,6 +26,7 @@
 @property (nonatomic) _Bool updateAnimated;
 @property (weak, nonatomic) id <TFNDataViewHelperDelegate> delegate;
 @property (nonatomic) _Bool remembersCellHeights;
+@property (nonatomic) _Bool keepsCellHeightsWhenReloadingCellLayouts;
 
 /* instance methods */
 - (id)initWithDataView:(id)view;
@@ -36,7 +37,8 @@
 - (long long)invalidateCellLayoutsPassingTest:(id /* block */)test;
 - (void)_rememberHeightOfCellLayout:(id)layout forObjectIdentifier:(id)identifier;
 - (id)rememberedCellHeightForObjectIdentifier:(id)identifier;
-- (void)forgetCellHeightsExceptForObjectIdentifiers:(id)identifiers;
+- (void)pruneCellHeightsKeepingObjectIdentifiers:(id)identifiers;
+- (void)forgetCellHeights;
 - (id)_cellLayoutsForSection:(long long)section create:(_Bool)create;
 - (void)beginUpdates;
 - (void)endUpdates;

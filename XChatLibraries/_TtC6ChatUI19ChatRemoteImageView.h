@@ -10,6 +10,8 @@
     ChatUI.ChatImageLoading ? imageLoader;
     ((__C.UIImage) -> ())? onImageLoaded;
     Swift.Bool rendersStaticImage;
+    Swift.Bool isSensitiveMedia;
+    Swift.Bool showsSensitiveMediaIcon;
     nominal type descriptor for Foundation.URL ? url;
     ChatUI.ChatRemoteImageView.LoadRequest ? failedRequest;
     ChatUI.ChatRemoteImageView.LoadRequest ? loadedRequest;

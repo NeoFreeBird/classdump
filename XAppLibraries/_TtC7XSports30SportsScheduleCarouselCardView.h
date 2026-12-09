@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.SportsDashedSeparator, XSports.SportsScheduleCarouselCardView.FooterAction, XSports.SportsScheduleCarouselCardView.PillPlan, XSports.SportsScheduleCarouselCardView.TeamRow, XSports.SportsScorecard ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem6ButtonCMn, _$sSa -> XSports.SportsScheduleCarouselCardView.SkeletonRow, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class XSports.SportsScheduleCarouselCardView.FooterAction, XSports.SportsScheduleCarouselCardView.PillPlan, XSports.SportsScheduleCarouselCardView.TeamRow, XSports.SportsScorecard ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem6ButtonCMn, _$sSa -> XSports.SportsScheduleCarouselCardView.SkeletonRow, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsScheduleCarouselCardView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -16,10 +16,9 @@
     __C.UILabel statusLeadingLabel;
     __C.UILabel statusTrailingLabel;
     __C.UIView liveDot;
-    XSports.SportsDashedSeparator divider;
+    __C.UIView divider;
     XSports.SportsScheduleCarouselCardView.TeamRow awayRow;
     XSports.SportsScheduleCarouselCardView.TeamRow homeRow;
-    XSports.SportsDashedSeparator footerDivider;
     nominal type descriptor for XDesignSystem.Button footerButton;
     __C.UILabel pillDashLabel;
     __C.UILabel pillWeekdayLabel;

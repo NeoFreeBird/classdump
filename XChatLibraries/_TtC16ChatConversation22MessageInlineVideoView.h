@@ -10,6 +10,7 @@
     ChatConversation.MessageInlineVideoMuteButton muteButton;
     XVideo.InlineVideoAudioPreference ? audioPreference;
     ChatUtilities.AudioSessionArbitrating ? audioSessionArbiter;
+    Swift.Bool isAlwaysMuted;
     Swift.Bool isPlaying;
     XVideo.PostVideoProviding ? postVideoProvider;
     XVideo.PostVideo ? postVideo;

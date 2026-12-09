@@ -88,6 +88,7 @@
 @property (retain, nonatomic) TCRTaggingImageDetection *taggingImageDetector;
 @property (nonatomic) _Bool currentMediaAttachmentsContainsFace;
 @property (nonatomic) _Bool isNoteTweetCreationEnabled;
+@property (readonly, nonatomic) _Bool composerTextAndPollTrimEnabled;
 @property (retain, nonatomic) TCRTweetComposeGrokImagineState *grokImagineState;
 @property (nonatomic) _Bool currentChangeIsPaste;
 @property (readonly, nonatomic) Grok.GrokFeatureAccess *grokFeatureAccess;
@@ -301,6 +302,7 @@
 - (void)_t1_scribeAddedAttachment:(id)attachment;
 - (void)_t1_scribeRemovedAttachment:(id)attachment;
 - (_Bool)_t1_areAttachmentsAllowed;
+- (id)_t1_ensurePollingCardPreviewController;
 - (void)_t1_updatePollComposeWithComposition:(id)composition;
 - (void)setPollCard:(id)card;
 - (void)focusPollCard;

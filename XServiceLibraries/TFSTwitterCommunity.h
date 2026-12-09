@@ -22,7 +22,7 @@
 @property (nonatomic, readonly) NSString *displayName;
 
 /* class methods */
-+ (id)observableForCommunityID:(id)id modelContext:(id)context;
++ (id)observeCommunityWithID:(id)id modelContext:(id)context update:(id /* block */)update;
 
 /* instance methods */
 - (id)init;

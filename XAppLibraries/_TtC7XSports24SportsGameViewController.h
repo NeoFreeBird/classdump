@@ -5,7 +5,7 @@
 
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 
-@class Swift.Bool, UIViewController, XSports.SportsColumnsView, XSports.SportsComposeAction ?, XSports.SportsGameChromeView, XSports.SportsGameIntegrating, XSports.SportsGameSegmentTabBarBehavior, XSports.SportsGameSheetPresentation ?, XSports.SportsGameSideColumnView view_ XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID _$sG5pagertSg ->, XSports.SportsGameView, XSports.SportsSegmentBarView, XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID ?, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIViewC, _$syycSg;
+@class Swift.Bool, UIViewController, XSports.SportsColumnsView, XSports.SportsComposeAction ?, XSports.SportsGameChromeView, XSports.SportsGameIntegrating, XSports.SportsGameSegmentTabBarBehavior, XSports.SportsGameSideColumnView view_ XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID _$sG5pagertSg ->, XSports.SportsGameView, XSports.SportsSegmentBarView, XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID ?, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIViewC, _$syycSg;
 
 @interface XSports.SportsGameViewController : UIViewController <TFNJumpBackToHomeTimelineBehavior> { // (Swift)
     /* instance variables */
@@ -19,7 +19,6 @@
     XSports.SportsGameChromeView navigationChromeView;
     __C.UIView titleViewPlaceholder;
     XSports.SportsGameSideColumnView view_ XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID _$sG5pagertSg -> sideColumn;
-    XSports.SportsGameSheetPresentation ? appliedSheet;
     nominal type descriptor for CoreGraphics.CGFloat appliedNavigationBandInset;
     XSports.SportsComposeAction ? activeSegmentCompose;
     XSports.SportsComposeAction ? sideSegmentCompose;
@@ -46,8 +45,6 @@
 - (void)viewIsAppearing:(_Bool)appearing;
 - (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;
 - (void)viewDidLayoutSubviews;
-- (void)keyboardWillShow;
-- (void)keyboardWillHide;
 - (void)applicationDidEnterBackground;
 - (void)applicationWillEnterForeground;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

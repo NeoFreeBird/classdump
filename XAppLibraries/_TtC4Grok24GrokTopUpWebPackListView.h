@@ -3,12 +3,12 @@
 #define _TtC4Grok24GrokTopUpWebPackListView_h
 @import Foundation;
 
-@class Grok.GrokTopUpWebPack _$scSg ->, UIView, _$sSa -> _$s13XDesignSystem6ButtonCMn;
+@class Grok.GrokTopUpWebPack _$scSg ->, UIView, _$sSa -> Grok.GrokTopUpPackRowView;
 
 @interface Grok.GrokTopUpWebPackListView : UIView { // (Swift)
     /* instance variables */
     Grok.GrokTopUpWebPack _$scSg -> onSelect;
-    Swift.Array -> nominal type descriptor for XDesignSystem.Button buttons;
+    Swift.Array -> Grok.GrokTopUpPackRowView rows;
 }
 
 /* instance methods */

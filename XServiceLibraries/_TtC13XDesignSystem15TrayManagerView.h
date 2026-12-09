@@ -3,12 +3,14 @@
 #define _TtC13XDesignSystem15TrayManagerView_h
 @import Foundation;
 
-@class UIView, XDesignSystem.TrayScreenshotBezelView, _$sSo6UIViewC;
+@class UIView, XDesignSystem.TrayCornerRadii ?, XDesignSystem.TrayScreenshotBezelView, _$sSo6UIViewC, _$syycSg;
 
 @interface XDesignSystem.TrayManagerView : UIView { // (Swift)
     /* instance variables */
     __C.UIView dimmingView;
     XDesignSystem.TrayScreenshotBezelView screenshotBezelView;
+    (() -> ())? onWindowCornerRadiiChange;
+    XDesignSystem.TrayCornerRadii ? laidOutWindowCornerRadii;
 }
 
 /* instance methods */

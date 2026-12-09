@@ -20,6 +20,7 @@
     @40@0:8:16@24@32 publisherHandlerId;
     @40@0:8:16@24@32 subscriberHandlerId;
     @40@0:8:16@24@32 keepAliveTimer;
+    @40@0:8:16@24@32 rtcStatsReporter;
     @40@0:8:16@24@32 pollingToken;
     @40@0:8:16@24@32 didJoinAsSubscriber;
     @40@0:8:16@24@32 peerConnectionFactory;
@@ -27,6 +28,10 @@
     @40@0:8:16@24@32 subscriberPeerConnection;
     @40@0:8:16@24@32 publisherRestartPending;
     @40@0:8:16@24@32 subscriberRestartPending;
+    @40@0:8:16@24@32 publisherRestartStartedAt;
+    @40@0:8:16@24@32 subscriberRestartStartedAt;
+    @40@0:8:16@24@32 didNotifyCurrentOutage;
+    @40@0:8:16@24@32 restartLock;
     @40@0:8:16@24@32 localVideoSource;
     @40@0:8:16@24@32 localVideoTrack;
     @40@0:8:16@24@32 localAudioTrack;
@@ -43,6 +48,8 @@
 @property (nonatomic) _Bool isWebRTCActive;
 @property (nonatomic) long long state;
 @property (nonatomic) _Bool disconnectedWithError;
+@property (nonatomic) _Bool iceRestartDebounceEnabled;
+@property (nonatomic) double rtcStatsReportInterval;
 @property (nonatomic, weak) id <PTVWebRTCClientDelegate> delegate;
 @property (nonatomic) unsigned long long janusSessionId;
 @property (nonatomic, readonly) NSNumber *loggedInUserJanusHandlerId;

@@ -3,13 +3,14 @@
 #define _TtC19ChatMessageComposer19MessageComposerView_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerActionButton ?, ChatMessageComposer.ComposerCenterView ?, ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerViewModel ?, ChatUI.ChatColorProviding, UIView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s13XDesignSystem14GlassContainerCMn;
+@class ChatMessageComposer.ComposerActionButton ?, ChatMessageComposer.ComposerCenterView ?, ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerViewModel ?, ChatUI.ChatColorProviding, UIView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s13XDesignSystem14GlassContainerCMn, _$sSo7UIColorCSg;
 
 @interface ChatMessageComposer.MessageComposerView : UIView { // (Swift)
     /* instance variables */
     ChatMessageComposer.MessageComposerViewModel ? viewModel;
     nominal type descriptor for CoreGraphics.CGFloat preferredMaxLayoutWidth;
     ChatUI.ChatColorProviding colorProvider;
+    __C.UIColor? chatThemeTint;
     nominal type descriptor for XDesignSystem.GlassContainer glassContainerView;
     ChatMessageComposer.MediaImageService mediaImageService;
     ChatMessageComposer.ComposerActionButton ? $__lazy_storage_$_leadingActionButton;

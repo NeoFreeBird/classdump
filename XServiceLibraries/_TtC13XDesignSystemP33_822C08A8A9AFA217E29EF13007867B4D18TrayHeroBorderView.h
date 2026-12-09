@@ -7,7 +7,7 @@
 
 @interface XDesignSystem.(TrayHeroBorderView in _822C08A8A9AFA217E29EF13007867B4D) : UIView { // (Swift)
     /* instance variables */
-    B24@0:8@"NSString"16 topCornerRadius;
+    B24@0:8@"NSString"16 cardCornerRadii;
     B24@0:8@"NSString"16 gradientLayer;
     B24@0:8@"NSString"16 ringMaskLayer;
 }

@@ -17,6 +17,7 @@
 
 /* class methods */
 + (id)shared;
++ (id)didChangeNotification;
 
 /* instance methods */
 - (void)accountDidLeave;

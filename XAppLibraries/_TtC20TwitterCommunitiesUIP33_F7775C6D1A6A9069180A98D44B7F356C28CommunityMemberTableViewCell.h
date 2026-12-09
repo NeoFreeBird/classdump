@@ -10,7 +10,7 @@
 @interface TwitterCommunitiesUI.(CommunityMemberTableViewCell in _F7775C6D1A6A9069180A98D44B7F356C) : TFNTableViewCell <TFNLayoutMetricsEnvironment> { // (Swift)
     /* instance variables */
     @40@0:8:16@24@32 delegate;
-    @40@0:8:16@24@32 viewModelObservable;
+    @40@0:8:16@24@32 viewModelObservation;
     @40@0:8:16@24@32 viewModel;
     @40@0:8:16@24@32 contentStackView;
     @40@0:8:16@24@32 $__lazy_storage_$_userView;

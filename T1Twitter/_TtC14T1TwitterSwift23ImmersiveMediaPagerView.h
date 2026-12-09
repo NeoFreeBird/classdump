@@ -6,7 +6,7 @@
 #include "T1ImmersiveCardPlayerViewProtocol-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.EdgeAwarePagingScrollView, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveMediaPagerDelegate ?, T1TwitterSwift.ImmersiveMediaPagerView.PageScrubState, T1TwitterSwift.ImmersivePageIndicatorView ?, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.ImmersiveSensitiveOverlayController, T1TwitterSwift.ImmersiveVideoScaling ?, T1TwitterSwift.VideoSettingsCoordinator, TAVPlayerViewConfiguration, UILayoutGuide, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSa -> T1TwitterSwift.ImmersiveMediaPagerView.Slide, _$sSa -> T1TwitterSwift.StandaloneMediaItem, _$sSa -> T1TwitterSwift.StandaloneMediaItem item_ _$s10Foundation4UUIDVMn tokent, _$sSaySOGSg, _$sSbSg, _$sSi, _$sSo17TFNTwitterAccountC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo23TFSTwitterScribeContextCSg, _$sSo28UISelectionFeedbackGeneratorC, _$sSo7UIImageCSg, __C.CGPoint ?, __C.UIEdgeInsets;
+@class Swift.Bool, T1TwitterSwift.EdgeAwarePagingScrollView, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveMediaPagerDelegate ?, T1TwitterSwift.ImmersiveMediaPagerView.PageScrubState, T1TwitterSwift.ImmersivePageIndicatorView ?, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.ImmersiveSensitiveOverlayController, T1TwitterSwift.ImmersiveVideoScaling ?, T1TwitterSwift.VideoSettingsCoordinator, TAVPlayerViewConfiguration, UILayoutGuide, UIView, _$s10XUtilities14VerticalColumnC4SideOMn ?, _$s12CoreGraphics7CGFloatVMn, _$sSa -> T1TwitterSwift.ImmersiveMediaPagerView.Slide, _$sSa -> T1TwitterSwift.StandaloneMediaItem, _$sSa -> T1TwitterSwift.StandaloneMediaItem item_ _$s10Foundation4UUIDVMn tokent, _$sSaySOGSg, _$sSbSg, _$sSi, _$sSo17TFNTwitterAccountC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo23TFSTwitterScribeContextCSg, _$sSo28UISelectionFeedbackGeneratorC, _$sSo7UIImageCSg, __C.CGPoint ?, __C.UIEdgeInsets;
 
 @interface T1TwitterSwift.ImmersiveMediaPagerView : UIView <T1ImmersiveCardPlayerViewProtocol, UIScrollViewDelegate> { // (Swift)
     /* instance variables */
@@ -32,6 +32,7 @@
     T1TwitterSwift.ImmersiveSensitiveOverlayController sensitiveOverlayController;
     nominal type descriptor for CoreGraphics.CGFloat videoBottomBarInset;
     T1TwitterSwift.ImmersiveVideoScaling ? videoScaling;
+    nominal type descriptor for XUtilities.VerticalColumn.Side ? verticalColumnSide;
     __C.UIEdgeInsets photoCenteringInset;
     T1TwitterSwift.ImmersivePluginViewDelegate ? pluginDelegate;
     Swift.Array -> T1TwitterSwift.StandaloneMediaItem item_ nominal type descriptor for Foundation.UUID tokent standaloneItemObservations;

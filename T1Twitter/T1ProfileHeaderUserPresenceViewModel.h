@@ -12,6 +12,7 @@
     NSNumber"16@0:8 *faceBadgeUserID;
     NSNumber"16@0:8 *userDataSource;
     NSNumber"16@0:8 *context;
+    NSNumber"16@0:8 *presenceObservation;
 }
 
 @property (nonatomic, readonly) long long displayType;

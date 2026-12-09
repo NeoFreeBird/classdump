@@ -16,6 +16,7 @@
     NSNumber"16@0:8 *bodyFactory;
     NSNumber"16@0:8 *bodyLoadState;
     NSNumber"16@0:8 *bodyResolutionTask;
+    NSNumber"16@0:8 *bodyContentSizeObservation;
     NSNumber"16@0:8 *$__lazy_storage_$_headerView;
     NSNumber"16@0:8 *engagementChrome;
     NSNumber"16@0:8 *$__lazy_storage_$_actionHandler;
@@ -38,6 +39,7 @@
     NSNumber"16@0:8 *isReaderCoverSizingDisabled;
     NSNumber"16@0:8 *isReplyAvailable;
     NSNumber"16@0:8 *activityRecorder;
+    NSNumber"16@0:8 *conversationTimelineRetention;
 }
 
 @property (nonatomic, readonly) _Bool tfn_prefersNavigationBarHidden;

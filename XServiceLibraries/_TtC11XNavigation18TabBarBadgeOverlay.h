@@ -3,7 +3,7 @@
 #define _TtC11XNavigation18TabBarBadgeOverlay_h
 @import Foundation;
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XNavigation.TabBarBadgeView ?, _$sSa -> XNavigation.TabBarController.TabBadge ?, _$sSa -> __C.CGRect, _$sSi, _$sSo7UIColorC;
+@class Swift.Bool, UIView, XNavigation.TabBarSelectionLook, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XNavigation.TabBarBadgeView ?, _$sSa -> XNavigation.TabBarController.TabBadge ?, _$sSa -> __C.CGRect, _$sSi, _$sSo7UIColorC;
 
 @interface XNavigation.TabBarBadgeOverlay : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     nominal type descriptor for CoreGraphics.CGFloat glyphRotation;
     nominal type descriptor for CoreGraphics.CGFloat iconLift;
     Swift.Bool drawsCountsAsDots;
+    XNavigation.TabBarSelectionLook selectionLook;
     Swift.Array -> XNavigation.TabBarController.TabBadge ? badges;
     Swift.Array -> XNavigation.TabBarBadgeView ? badgeViews;
     Swift.Array -> __C.CGRect itemFrames;

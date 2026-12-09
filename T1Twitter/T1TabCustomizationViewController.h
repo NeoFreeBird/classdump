@@ -9,6 +9,7 @@
     /* instance variables */
     NSNumber"16@0:8 *account;
     NSNumber"16@0:8 *viewModel;
+    NSNumber"16@0:8 *tabBarSelectionStyle;
     NSNumber"16@0:8 *usesTabBarEditor;
     NSNumber"16@0:8 *tabBarEditor;
     NSNumber"16@0:8 *$__lazy_storage_$_gridViewController;

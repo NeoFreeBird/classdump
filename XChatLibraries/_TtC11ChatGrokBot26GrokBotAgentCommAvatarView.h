@@ -3,15 +3,15 @@
 #define _TtC11ChatGrokBot26GrokBotAgentCommAvatarView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCloudAgentMarkView, ChatGrokBot.GrokBotMentionTarget ?, GrokBotRelay.SandAgentSummary ?, UIView, _$s12CoreGraphics7CGFloatVMn, _$s7SwiftUI19UIHostingControllerCMn _$s7SwiftUI7AnyViewVMn, _$s7SwiftUI5ColorVMn, __C.UIUserInterfaceStyle;
+@class ChatGrokBot.GrokBotAvatarUIView, ChatGrokBot.GrokBotCloudAgentMarkView, ChatGrokBot.GrokBotMentionTarget ?, GrokBotMark.GrokBotMarkUIView, GrokBotRelay.SandAgentSummary ?, UIView, _$s12CoreGraphics7CGFloatVMn, __C.UIUserInterfaceStyle;
 
 @interface ChatGrokBot.GrokBotAgentCommAvatarView : UIView { // (Swift)
     /* instance variables */
     __C.UIUserInterfaceStyle avatarUserInterfaceStyle;
     nominal type descriptor for CoreGraphics.CGFloat avatarSize;
+    ChatGrokBot.GrokBotAvatarUIView avatarView;
     ChatGrokBot.GrokBotCloudAgentMarkView cloudAgentMarkView;
-    nominal type descriptor for SwiftUI.Color eyeColor;
-    nominal type descriptor for SwiftUI.UIHostingController nominal type descriptor for SwiftUI.AnyView hostingController;
+    GrokBotMark.GrokBotMarkUIView markView;
     ChatGrokBot.GrokBotMentionTarget ? peer;
     GrokBotRelay.SandAgentSummary ? summary;
 }

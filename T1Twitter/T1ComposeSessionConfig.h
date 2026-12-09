@@ -16,9 +16,11 @@
 @property (retain, nonatomic) NSDictionary *sourceScribeParameters;
 @property (copy, nonatomic) id /* block */ dismissCompletionBlock;
 @property (copy, nonatomic) id /* block */ presentCompletionBlock;
+@property (copy, nonatomic) id /* block */ sessionDidEndBlock;
 @property (nonatomic) _Bool activatesSynchronously;
 @property (copy, nonatomic) id /* block */ composerDidPresentBlock;
 @property (copy, nonatomic) id /* block */ willDismissBlock;
+@property (nonatomic) _Bool willDismissBlockMayDismissComposer;
 @property (weak, nonatomic) UIViewController *preparedComposerViewController;
 @property (nonatomic) _Bool morphStaged;
 @property (copy, nonatomic) id /* block */ willCompleteComposingBlock;
@@ -31,7 +33,6 @@
 @property (nonatomic) _Bool wantFoundMediaTooltip;
 @property (nonatomic) _Bool wantStartFromPeriscopeBroadcast;
 @property (nonatomic) _Bool wantStartFromLocationPicker;
-@property (nonatomic) _Bool wantStartFromMediaEditor;
 @property (nonatomic) _Bool wantStartFromGraduatedAccessPrompt;
 @property (nonatomic) _Bool videoReactionStartsWithPostMediaOnly;
 @property (readonly, nonatomic) _Bool shouldAddPoll;

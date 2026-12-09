@@ -64,6 +64,7 @@
 @property (copy, nonatomic) NSString *text;
 @property (copy, nonatomic) NSString *jetfuelURL;
 @property (retain, nonatomic) id <TAPTwitterCompositionTweetPerspective> embedLinkSourceStatus;
+@property (nonatomic) long long embedLinkSourceClipCard;
 @property (copy, nonatomic) NSString *serverDraftID;
 @property (nonatomic) _Bool needsRemoteDraftSync;
 @property (retain, nonatomic) NSDate *scheduledAt;

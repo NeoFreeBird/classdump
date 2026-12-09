@@ -237,6 +237,7 @@
 - (void)videoEditor:(id)editor didFinishWithAsset:(id)asset;
 - (void)videoEditorDidCancel:(id)cancel;
 - (void)videoEditorDidFail:(id)fail;
+- (void)videoEditorDidAppear:(id)appear;
 - (_Bool)canEditPhotoMediaAsset:(id)asset;
 - (void)presentPhotoEditorWithMediaAsset:(id)asset;
 - (_Bool)presentVideoTrimmerWithMediaAsset:(id)asset startingEditorTab:(long long)tab showsVideoQualitySelection:(_Bool)selection;

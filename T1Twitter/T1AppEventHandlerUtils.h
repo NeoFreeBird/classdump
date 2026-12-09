@@ -15,6 +15,8 @@
 
 /* class methods */
 + (id)crashlyticsLoggingEnabledSwitch;
++ (id)launchFinishBlockFirstEnabledSwitch;
++ (_Bool)isLaunchFinishBlockFirstEnabled;
 + (id)currentAccountID;
 + (id)clientAppIdentificationProvider;
 

@@ -44,7 +44,7 @@
 @property (retain, nonatomic) PTVGuestCallerController *guestCallerController;
 @property (retain, nonatomic) NSString *primaryUserId;
 @property (retain, nonatomic) NSTimer *frameTimer;
-@property (readonly, nonatomic) struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; } features;
+@property (readonly, nonatomic) struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; double x16; } features;
 @property (readonly, nonatomic) _Bool isPublishing;
 @property (readonly, nonatomic) _Bool isDisconnectedWithError;
 @property (nonatomic) _Bool isAudioScopeEnabled;
@@ -89,13 +89,15 @@
 - (void)didDestroyVideoRoom;
 - (void)didReceiveVideoRoomIsFull;
 - (void)didTriggerICERestartAndShouldNotify:(_Bool)notify;
+- (void)didRestartIceForPublisher:(_Bool)publisher reason:(id)reason shouldNotify:(_Bool)notify;
+- (void)didCollectRTCStats:(id)rtcstats reason:(id)reason;
 - (void)didUpdateActiveSpeaker:(id)speaker;
 - (void)didStoreAndOutputLogEntry:(id)entry;
 - (void)guestBroadcastingStatsCollector:(id)collector didCollectPeriodicPublishingStats:(id)stats;
 - (void)guestBroadcastingStatsCollector:(id)collector didCollectPeriodicPlaybackStats:(id)stats;
 - (void)guestBroadcastingStatsCollector:(id)collector didCollectEndOfStreamStats:(id)stats;
 - (void)onStatsCollection:(id)collection fromJanusClient:(id)client;
-- (id)initWithBroadcastWithPublisherRole:(unsigned long long)role guestCallerController:(id)controller loggedInUser:(id)user locallyMuted:(_Bool)muted features:(struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; })features;
+- (id)initWithBroadcastWithPublisherRole:(unsigned long long)role guestCallerController:(id)controller loggedInUser:(id)user locallyMuted:(_Bool)muted features:(struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; double x16; })features;
 - (id)sourcePipeline;
 - (id)userIDForMediaStream:(id)stream;
 - (id)usernameForUserID:(id)id;

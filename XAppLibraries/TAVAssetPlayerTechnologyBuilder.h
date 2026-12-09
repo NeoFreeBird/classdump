@@ -18,6 +18,8 @@
     NSHashTable *_items;
 }
 
+@property (nonatomic) _Bool useSeekableRangeForDurationIfNeeded;
+
 /* instance methods */
 - (id)initWithAsset:(id)asset videoComposition:(id)composition audioMix:(id)mix outputViewFactory:(id)factory;
 - (id)initWithAsset:(id)asset videoComposition:(id)composition outputViewFactory:(id)factory;

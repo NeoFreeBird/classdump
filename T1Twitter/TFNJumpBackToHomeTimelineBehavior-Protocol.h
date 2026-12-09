@@ -13,6 +13,7 @@
 
 /* optional instance methods */
 - (_Bool)allowsJumpBackToHomeTimeline;
+- (_Bool)allowsRestoreAfterJumpBackToHomeTimeline;
 
 @end
 

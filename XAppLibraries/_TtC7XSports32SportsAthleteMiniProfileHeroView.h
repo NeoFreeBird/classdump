@@ -5,29 +5,28 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.SportsAthleteMiniProfileHeroView.Content, XSports.SportsAthleteMiniProfileHeroView.HighlightsView, XSports.SportsImageLoader, _$s13XDesignSystem24VerifiedBadgeStickerViewCMn, _$sSo11UIImageViewC, _$sSo12CAShapeLayerC, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$sSo6UIViewC4view_ _$s12CoreGraphics7CGFloatVMn heighttSg, _$sSo7UILabelC;
+@class XSports.SportsAthleteMiniProfileHeroView.Content, XSports.SportsAthleteMiniProfileHeroView.HighlightsView, XSports.SportsImageLoader, _$s12CoreGraphics7CGFloatVMn, _$sSo11UIImageViewC, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _$sSo6UIViewC4view_ _$s12CoreGraphics7CGFloatVMn heighttSg, _$sSo7UIColorC, _$sSo7UILabelC;
 
 @interface XSports.SportsAthleteMiniProfileHeroView : XSports.MeasurableView { // (Swift)
     /* instance variables */
+    __C.UIColor surfaceColor;
+    __C.UIColor lowerSurfaceColor;
     XSports.SportsAthleteMiniProfileHeroView.Content content;
-    __C.UIView bannerView;
-    __C.UIView stageView;
-    __C.UIView panelView;
-    __C.CAShapeLayer panelMask;
-    __C.CAGradientLayer scrimLayer;
-    __C.UIImageView teamLogoView;
+    nominal type descriptor for CoreGraphics.CGFloat topInset;
+    __C.UIView overscrollFill;
+    __C.CAGradientLayer fadeLayer;
+    __C.CAGradientLayer glowLayer;
     __C.UIImageView headshotView;
+    __C.CAGradientLayer headshotMask;
     __C.UIImageView avatarView;
     __C.UIImageView profileImageView;
     __C.UILabel firstNameLabel;
     __C.UILabel lastNameLabel;
-    nominal type descriptor for XDesignSystem.VerifiedBadgeStickerView verifiedBadgeView;
-    __C.UILabel handleLabel;
     __C.UILabel detailsLabel;
-    __C.UILabel measurementsLabel;
+    __C.UIImageView teamLogoView;
+    __C.UILabel teamLabel;
     XSports.SportsAthleteMiniProfileHeroView.HighlightsView highlightsView;
     __C.UIViewview first-element-marker  nominal type descriptor for CoreGraphics.CGFloat heighttSg accessory;
-    Swift.Bool reservesLeadingButton;
     XSports.SportsImageLoader teamLogoLoader;
     XSports.SportsImageLoader headshotLoader;
     XSports.SportsImageLoader avatarLoader;

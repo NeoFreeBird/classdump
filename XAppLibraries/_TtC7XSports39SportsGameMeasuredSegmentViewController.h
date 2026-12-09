@@ -12,6 +12,7 @@
     XSports.SportsGameSegmentContentType content;
     Swift.Bool prefersBottomRest;
     XSports.SportsGameAdBannerHeader ? adBanner;
+    Swift.Bool managesBottomInset;
     __C.UIScrollView scrollView;
 }
 

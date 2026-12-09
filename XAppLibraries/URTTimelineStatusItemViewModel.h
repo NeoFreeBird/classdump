@@ -24,6 +24,7 @@
     @40@0:8:16@24@32 dynamicCard;
     @40@0:8:16@24@32 isGrokBotReplyCTASuppressed;
     @40@0:8:16@24@32 status;
+    @40@0:8:16@24@32 revealedInnerTombstones;
     @40@0:8:16@24@32 backingDisplayTextModel;
     @40@0:8:16@24@32 $__lazy_storage_$_displayText;
 }

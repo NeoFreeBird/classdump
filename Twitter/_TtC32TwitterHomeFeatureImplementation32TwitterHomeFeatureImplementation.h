@@ -17,6 +17,7 @@
 - (id)homeTimelineContainerViewControllerWithAccount:(id)account homeTimeline:(id)timeline countryFilteredTimeline:(id)timeline latestTimeline:(id)timeline rankedFollowingTimeline:(id)timeline titleViewPlugins:(id)plugins barButtonItemPlugins:(id)plugins;
 - (id)homeTimelineItemsViewControllerWithAccount:(id)account timeline:(id)timeline;
 - (id)urtHomeTimelineStreamFactoryWithApplicationLink:(id)link homeConfiguration:(id)configuration;
+- (void)registerForYouBackgroundFetchTask;
 - (id)pinnedTimelinesRepositoryWithAccount:(id)account;
 - (id)pinnedTimelineViewControllerWithAccount:(id)account pinnedTimeline:(id)timeline;
 - (id)editPinnedTimelinesViewControllerWithAccount:(id)account;

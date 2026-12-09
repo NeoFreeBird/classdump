@@ -3,11 +3,11 @@
 #define _TtC11ChatGrokBot29GrokBotFastOnboardingHeroView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotHostingView, UIView;
+@class UIView, _$sSo6UIViewC;
 
 @interface ChatGrokBot.GrokBotFastOnboardingHeroView : UIView { // (Swift)
     /* instance variables */
-    ChatGrokBot.GrokBotHostingView hostingView;
+    __C.UIView contentView;
 }
 
 /* instance methods */

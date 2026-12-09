@@ -3,15 +3,16 @@
 #define _TtC11ChatGrokBot27GrokBotShoppingIdentityView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotShoppingDealChipView, ChatGrokBot.GrokBotShoppingSellerView, UIView, _$sSo7UILabelC;
+@class ChatGrokBot.GrokBotShoppingSellerView, UIView, _$sSaySo6UIViewCG, _$sSo7UILabelC, _$syycSg;
 
 @interface ChatGrokBot.GrokBotShoppingIdentityView : UIView { // (Swift)
     /* instance variables */
-    ChatGrokBot.GrokBotShoppingDealChipView dealChipView;
+    (() -> ())? onOpenDeal;
     __C.UILabel priceLabel;
     __C.UILabel ratingLabel;
     ChatGrokBot.GrokBotShoppingSellerView sellerView;
     __C.UILabel titleLabel;
+    [__C.UIView] pillViews;
 }
 
 /* instance methods */

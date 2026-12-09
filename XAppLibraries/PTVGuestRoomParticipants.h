@@ -18,7 +18,7 @@
 
 @property (retain, nonatomic) id <PTVLoggedInUserProtocol> loggedInUser;
 @property (readonly, nonatomic) id <PTVGuestRoomParticipantsProvider> provider;
-@property (readonly, nonatomic) struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; } features;
+@property (readonly, nonatomic) struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; double x16; } features;
 @property (weak, nonatomic) id <PTVGuestRoomParticipantsDelegate> delegate;
 @property (retain, nonatomic) PTVBroadcastController *broadcastController;
 @property (retain, nonatomic) NSString *broadcasterRemoteID;
@@ -42,7 +42,7 @@
 @property (readonly, nonatomic) NSArray *currentGuestCallers;
 
 /* instance methods */
-- (id)initWithLoggedInUser:(id)user provider:(id)provider features:(struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; })features delegate:(id)delegate;
+- (id)initWithLoggedInUser:(id)user provider:(id)provider features:(struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; double x16; })features delegate:(id)delegate;
 - (id)guestRoomUserFromMessage:(id)message;
 - (id)guestRoomUserByTwitterID:(id)id;
 - (void)addSpeakerWithGuestView:(id)view;

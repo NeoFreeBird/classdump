@@ -21,6 +21,8 @@
     @40@0:8:16@24@32 _accountNickname;
     @40@0:8:16@24@32 _sweepSummary;
     @40@0:8:16@24@32 _businessDetails;
+    @40@0:8:16@24@32 _iban;
+    @40@0:8:16@24@32 _interestRates;
 }
 
 @end

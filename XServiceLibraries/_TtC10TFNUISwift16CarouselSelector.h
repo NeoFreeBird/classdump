@@ -5,7 +5,7 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class TFNUISwift.CarouselSelectorConfiguration, TFNUISwift.CarouselSelectorDelegate ?, TFNUISwift.CarouselSelectorIndicator, UIControl, _$sSa -> TFNUISwift.CarouselSelectorItemView, _$sSaySo6UIViewCG, _$sSi, _$sSo11UIStackViewC, _$sSo12UIScrollViewC, _$sSo28UISelectionFeedbackGeneratorC, _$syycSg;
+@class TFNUISwift.CarouselSelectorConfiguration, TFNUISwift.CarouselSelectorDelegate ?, TFNUISwift.CarouselSelectorIndicator, UIControl, _$s12CoreGraphics7CGFloatVMn, _$sSa -> TFNUISwift.CarouselSelectorItemView, _$sSaySo6UIViewCG, _$sSi, _$sSo11UIStackViewC, _$sSo12UIScrollViewC, _$sSo28UISelectionFeedbackGeneratorC, _$syycSg;
 
 @interface TFNUISwift.CarouselSelector : UIControl <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
@@ -20,6 +20,7 @@
     [__C.UIView] itemWrappers;
     __C.UISelectionFeedbackGenerator feedbackGenerator;
     Swift.Int liveSnappedIndex;
+    nominal type descriptor for CoreGraphics.CGFloat centeredWidth;
 }
 
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } intrinsicContentSize;

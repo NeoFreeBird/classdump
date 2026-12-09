@@ -9,6 +9,7 @@
     /* instance variables */
     __C.UILabel descriptionLabel;
     ChatGrokBot.GrokBotCardButton finishButton;
+    __C.UILabel signInNoteLabel;
     ChatGrokBot.GrokBotCardButton skipButton;
     ChatGrokBot.GrokBotComputerSnapshotView snapshotView;
     ChatGrokBot.GrokBotCardButton takeOverButton;
@@ -24,6 +25,7 @@
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
+- (void)didTapSnapshot;
 
 @end
 

@@ -45,6 +45,7 @@
 - (void)_presentCamera;
 - (_Bool)_shouldPresentRedesignedVideoRecorder;
 - (_Bool)_shouldPresentComposerHostingMediaCapture;
+- (_Bool)_isOpenedPhoneWithCamera:(id)camera;
 - (_Bool)_shouldDeferCameraAuthorizationToRecorder;
 - (void)_presentComposerHostingMediaCapture;
 - (void)_presentNewsCamera;

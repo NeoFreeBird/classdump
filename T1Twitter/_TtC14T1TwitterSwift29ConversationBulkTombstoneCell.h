@@ -22,6 +22,7 @@
 /* instance methods */
 - (id)initWithStyle:(long long)style reuseIdentifier:(id)identifier;
 - (id)initWithCoder:(id)coder;
+- (void)traitCollectionDidChange:(id)change;
 - (void)layoutSubviews;
 - (void)prepareForReuse;
 - (void)buttonTapped:(id)tapped;

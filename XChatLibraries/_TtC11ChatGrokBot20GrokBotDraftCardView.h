@@ -13,14 +13,18 @@
     __C.UILabel failureLabel;
     ChatGrokBot.GrokBotDraftFieldListView fieldListView;
     ChatGrokBot.GrokBotConnectHeaderView headerView;
+    __C.UILabel hintLabel;
     ChatGrokBot.GrokBotCardReceiptLineView receiptLineView;
+    ChatGrokBot.GrokBotCardButton removeSignatureButton;
     ChatGrokBot.GrokBotCardButton sendButton;
+    __C.UILabel settledNoteLabel;
     ChatGrokBot.GrokBotDraftSignatureView signatureView;
     nominal type descriptor for Dispatch.DispatchWorkItem ? copiedResetWorkItem;
     Swift.Bool isSendInFlight;
     (() -> ())? onCopy;
     ((Swift.Bool) -> ())? onFocus;
     (() -> ())? onOpen;
+    (() -> ())? onRemoveSignature;
 }
 
 /* instance methods */

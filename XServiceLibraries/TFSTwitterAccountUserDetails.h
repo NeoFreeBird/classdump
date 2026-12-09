@@ -32,7 +32,7 @@
 @property (nonatomic, readonly) NSNumber *canAccessXPayments;
 
 /* class methods */
-+ (id)observableForUserID:(long long)id modelContext:(id)context;
++ (id)observeAccountUserDetailsForUserID:(long long)id modelContext:(id)context update:(id /* block */)update;
 
 /* instance methods */
 - (id)initWithUserID:(long long)id userType:(long long)type advertiserAccountID:(id)id advertiserAccountType:(long long)type advertiserAccountServiceLevels:(id)levels subscriptionClaims:(id)claims subscriptionProductFeatures:(id)features superFollowersCount:(id)count isActiveCreator:(id)creator hasGraduatedAccess:(id)access suspended:(id)suspended isBlueVerified:(id)verified isSuperFollowSubscriber:(id)subscriber isQuickPromoteEligible:(id)eligible hasParodyProfileLabel:(id)label parodyCommentaryFanLabel:(id)label isXPaymentsEnrolled:(id)enrolled canAccessXPayments:(id)xpayments;

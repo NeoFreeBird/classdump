@@ -29,7 +29,6 @@
 - (void)webView:(id)view didFailProvisionalNavigation:(id)navigation withError:(id)error;
 - (void)didFinishLoadingWithError:(id)error;
 - (_Bool)accessibilityPerformEscape;
-- (_Bool)shouldCheckForPassbookContentForError:(id)error;
 - (id)initWithRootURL:(id)url account:(id)account sourceStatus:(id)status scribeComponent:(id)component scribeParameters:(id)parameters;
 - (id)initWithRootURL:(id)url account:(id)account shouldAuthenticate:(_Bool)authenticate shouldPresentAsNativePage:(_Bool)page sourceStatus:(id)status scribeComponent:(id)component scribeParameters:(id)parameters;
 

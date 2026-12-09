@@ -18,9 +18,7 @@
 - (id)tnl_objectsForCaseInsensitiveKey:(id)key;
 - (id)tnl_objectForCaseInsensitiveKey:(id)key;
 - (id)tnl_copyWithLowercaseKeys;
-- (id)tnl_copyWithUppercaseKeys;
 - (id)tnl_mutableCopyWithLowercaseKeys;
-- (id)tnl_mutableCopyWithUppercaseKeys;
 - (id)tnl_copyToMutable:(_Bool)_mutable uppercase:(_Bool)uppercase;
 - (id)tfs_objectForKey:(id)key;
 - (id)tfs_objectForKey:(id)key defaultValue:(id)value;

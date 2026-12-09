@@ -93,6 +93,7 @@
 - (void)showHomeTimelineFiltersSheetWithAccount:(id)account completion:(id /* block */)completion;
 - (void)showContributeToBirdwatchWithStatusViewModel:(id)model source:(long long)source;
 - (void)showContributeToBirdwatchWithTweetId:(long long)id source:(long long)source;
+- (void)showBirdwatchContributionFormWithTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNotesForTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNoteForNoteId:(long long)id source:(long long)source;
 - (void)shouldBirdwatchSuggestionForSuggestionId:(long long)id source:(long long)source;
@@ -122,7 +123,6 @@
 - (void)muteActionForConversation:(id)conversation isMuting:(_Bool)muting showAmbientNotification:(_Bool)notification scribePage:(id)page scribeSection:(id)section scribeComponent:(id)component scribeParameters:(id)parameters completion:(id /* block */)completion;
 - (void)muteActionForUser:(id)user isMuting:(_Bool)muting showConfirmationIfNeeded:(_Bool)needed impressionID:(id)id isPromoted:(_Bool)promoted isEarned:(_Bool)earned scribePage:(id)page scribeSection:(id)section scribeComponent:(id)component scribeParameters:(id)parameters completion:(id /* block */)completion;
 - (_Bool)shouldStartLoadWithRequest:(id)request;
-- (_Bool)shouldCheckForPassbookContentForError:(id)error;
 - (void)showBlockOrReportWithContext:(id)context source:(long long)source;
 - (void)showCommunitiesFromSource:(long long)source completion:(id /* block */)completion;
 - (void)showCreateCommunitiesFromSource:(long long)source completion:(id /* block */)completion;

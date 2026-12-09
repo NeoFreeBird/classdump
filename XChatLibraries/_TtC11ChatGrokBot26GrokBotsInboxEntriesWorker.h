@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot26GrokBotsInboxEntriesWorker_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotAvailabilityStream, ChatGrokBot.GrokBotDraftStorage, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotsInboxEntriesInputs, ChatGrokBot.GrokBotsInboxEntriesStream, ChatGrokBot.GrokBotsInboxPromptShownStore, _$s11XFoundation13CombineWorkerCN, _$s7Combine12AnyPublisherVMn _$sySb _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySDySS ChatMessageComposer.MessageComposerDraft _$sG _$ss5NeverOMn;
+@class ChatGrokBot.GrokBotAvailabilityStream, ChatGrokBot.GrokBotDraftStorage, ChatGrokBot.GrokBotGroupChatsPhase, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotsInboxEntriesInputs, ChatGrokBot.GrokBotsInboxEntriesStream, ChatGrokBot.GrokBotsInboxPromptShownStore, _$s11XFoundation13CombineWorkerCN, _$s7Combine12AnyPublisherVMn _$sySb _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySDySS ChatMessageComposer.MessageComposerDraft _$sG _$ss5NeverOMn;
 
 @interface ChatGrokBot.GrokBotsInboxEntriesWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     ChatGrokBot.GrokBotsInboxEntriesInputs grokBotsInboxEntriesInputs;
     ChatGrokBot.GrokBotsInboxEntriesStream grokBotsInboxEntriesStream;
     ChatGrokBot.GrokBotsInboxPromptShownStore grokBotsInboxPromptShownStore;
+    ChatGrokBot.GrokBotGroupChatsPhase groupChatsPhase;
     nominal type descriptor for Combine.AnyPublisher  empty-list Swift.Bool nominal type descriptor for Swift.Never isEntryPointHidden;
 }
 

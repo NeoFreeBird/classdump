@@ -10,6 +10,7 @@
     XNavigation.TabBarPill.Configuration configuration;
     (() -> ())? onDrawnShapeChange;
     XNavigation.TabBarPill.PositionMotion _$scSg -> onPositionMotion;
+    Swift.Bool isShown;
     XDesignSystem.LiquidLens lens;
     XDesignSystem.Blur face;
     XNavigation.TabBarSpring followSpringX;

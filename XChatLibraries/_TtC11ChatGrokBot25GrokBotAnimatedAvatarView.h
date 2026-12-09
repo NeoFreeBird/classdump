@@ -3,12 +3,12 @@
 #define _TtC11ChatGrokBot25GrokBotAnimatedAvatarView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotAnimatedAvatarView.Rendering ?, ChatGrokBot.GrokBotHostingView, GrokBotRelay.SandAgentSummary ?, Swift.Bool, UIView, _$s7Combine14AnyCancellableCMn ?, _$s8Dispatch0A8WorkItemCMn ?;
+@class ChatGrokBot.GrokBotAnimatedAvatarView.Rendering ?, ChatGrokBot.GrokBotAvatarUIView, GrokBotRelay.SandAgentSummary ?, Swift.Bool, UIView, _$s7Combine14AnyCancellableCMn ?, _$s8Dispatch0A8WorkItemCMn ?;
 
 @interface ChatGrokBot.GrokBotAnimatedAvatarView : UIView { // (Swift)
     /* instance variables */
     Swift.Bool isSpeaking;
-    ChatGrokBot.GrokBotHostingView hostingView;
+    ChatGrokBot.GrokBotAvatarUIView avatarView;
     GrokBotRelay.SandAgentSummary ? summary;
     ChatGrokBot.GrokBotAnimatedAvatarView.Rendering ? rendering;
     nominal type descriptor for Combine.AnyCancellable ? summarySubscription;

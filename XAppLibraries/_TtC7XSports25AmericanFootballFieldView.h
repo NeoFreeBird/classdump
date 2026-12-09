@@ -5,14 +5,13 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.AmericanFootballFieldPlayTraceLayers, XSports.AmericanFootballFieldView.EndZoneTeam ?, XSports.AmericanFootballFieldView.OrnamentsKey ?, XSports.AmericanFootballGameEngine, XSports.AmericanFootballPlay _$s_ -> _$s10Foundation4UUIDVMn _$sSgtcSg, XSports.SportsImageLoader ?, _$s12CoreGraphics7CGFloatVMn, _$sSS6playID_Sb11holdsChainstSg, _$sSSSg, _$sSdSg, _$sSdSg8ballYard_AA09firstDownB0SiSg4downAA9directiontSg, _$sSdSg_AASiSgAAtSg, _$sSi, _$sSiSg, _$sSo12CAShapeLayerC, _$sSo16TIPImagePipelineCSg, _$sSo7CALayerC, _$sySdSg_AASiSgAAtcSg, __C.CGPoint ?;
+@class Swift.Bool, XSports.AmericanFootballFieldPlayTraceLayers, XSports.AmericanFootballFieldView.EndZoneTeam ?, XSports.AmericanFootballFieldView.OrnamentsKey ?, XSports.AmericanFootballGameEngine, XSports.AmericanFootballPlay _$s_ -> _$s10Foundation4UUIDVMn _$sSgtcSg, XSports.SportsImageLoader ?, _$s12CoreGraphics7CGFloatVMn, _$sSS6playID_Sb11holdsChainstSg, _$sSSSg, _$sSdSg, _$sSdSg8ballYard_AA09firstDownB0SiSg4downAA9directiontSg, _$sSi, _$sSiSg, _$sSo12CAShapeLayerC, _$sSo16TIPImagePipelineCSg, _$sSo7CALayerC, __C.CGPoint ?;
 
 @interface XSports.AmericanFootballFieldView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     __C.TIPImagePipeline? imagePipeline;
     XSports.AmericanFootballPlay  first-element-marker  -> nominal type descriptor for Foundation.UUID _$sSgtcSg onPlayTraceCompleted;
     XSports.AmericanFootballPlay  first-element-marker  -> nominal type descriptor for Foundation.UUID _$sSgtcSg onPlayTraceReachedTransfer;
-    ((Swift.Double?, Swift.Double?, Swift.Int?, Swift.Double?) -> ())? onDisplayedSituationChanged;
     Swift.Bool showsMidfieldLogo;
     Swift.Bool hidesTeamLogos;
     Swift.Bool isImpactCelebrationActive;
@@ -49,7 +48,6 @@
     Swift.Bool needsEndZoneRender;
     Swift.Bool needsSituationRender;
     Swift.Int playFadeGeneration;
-    (Swift.Double?, Swift.Double?, Swift.Int?, Swift.Double?)? publishedDisplayedSituation;
 }
 
 /* instance methods */

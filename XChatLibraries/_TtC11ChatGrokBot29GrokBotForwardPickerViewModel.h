@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot29GrokBotForwardPickerViewModel_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotForwardPickerListener ?, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, Swift.Bool, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sySa -> ChatGrokBot.GrokBotRowViewModel, _$sSS, _$sSa -> GrokBotRelay.SandAgentSummary, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
+@class ChatGrokBot.GrokBotForwardPickerListener ?, ChatGrokBot.GrokBotGroupChatsPhase, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, Swift.Bool, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sySa -> ChatGrokBot.GrokBotRowViewModel, _$sSS, _$sSa -> GrokBotRelay.SandAgentSummary, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotForwardPickerViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     nominal type descriptor for Combine.Published Swift.String _searchText;
     ChatGrokBot.GrokBotForwardPickerListener ? listener;
     Swift.String excludedAgentID;
+    ChatGrokBot.GrokBotGroupChatsPhase groupChatsPhase;
     ChatGrokBot.GrokBotHostSettingsStore hostSettingsStore;
     ChatGrokBot.GrokBotScribing scriber;
     ChatGrokBot.GrokBotSession session;

@@ -33,6 +33,7 @@
 - (void)dataViewController:(id)controller didDeselectItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (_Bool)dataViewController:(id)controller canEditItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (void)dataViewController:(id)controller prefetchItem:(id)item withOptions:(id)options atIndexPath:(id)path;
+- (_Bool)dataViewController:(id)controller canBuildCellAheadForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (long long)dataViewController:(id)controller editingStyleForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (void)dataViewController:(id)controller willBeginEditingItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (void)dataViewController:(id)controller didScrollScrollView:(id)view;

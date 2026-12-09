@@ -3,6 +3,7 @@
 #define TFNItemsDataViewKeptCell_h
 @import Foundation;
 
+#include "NSCopying-Protocol.h"
 #include "TFNDataViewCellLayout.h"
 
 @class NSIndexPath, NSObject, UITableViewCell;
@@ -16,6 +17,8 @@
 @property (retain, nonatomic) TFNDataViewCellLayout *cellLayout;
 @property (nonatomic) long long sectionCount;
 @property (nonatomic) long long rowCount;
+@property (retain, nonatomic) id heldWork;
+@property (retain, nonatomic) id <NSCopying> heldWorkKey;
 
 /* instance methods */
 

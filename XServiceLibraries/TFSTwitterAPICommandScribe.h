@@ -32,7 +32,6 @@
 - (void)logTFSTwitterAPIGuestAuthError:(id)error request:(id)request willRetry:(_Bool)retry retryCount:(unsigned long long)count;
 - (void)logTransactionMetrics:(id)metrics forResponse:(id)response;
 - (void)logClientNetworkOperationWithType:(long long)type status:(long long)status duration:(double)duration retryCount:(unsigned long long)count retryPolicyId:(id)id attempts:(id)attempts;
-- (void)logTFSTwitterAPIDisallowedEndpointURL:(id)url;
 - (id)internal_accountScribe;
 - (id)internal_guestScribe;
 - (id)legacyScribeForResponse:(id)response;

@@ -3,13 +3,12 @@
 #define _TtC11ChatGrokBot21GrokBotAvatarHostView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotHostingView, GrokBotMark.GrokBotMark.Motion, GrokBotRelay.SandAgentSummary ?, UIView, _$s12CoreGraphics7CGFloatVMn;
+@class ChatGrokBot.GrokBotAvatarUIView, GrokBotRelay.SandAgentSummary ?, UIView, _$s12CoreGraphics7CGFloatVMn;
 
 @interface ChatGrokBot.GrokBotAvatarHostView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for CoreGraphics.CGFloat avatarSize;
-    ChatGrokBot.GrokBotHostingView hostingView;
-    GrokBotMark.GrokBotMark.Motion motion;
+    ChatGrokBot.GrokBotAvatarUIView avatarView;
     GrokBotRelay.SandAgentSummary ? summary;
 }
 

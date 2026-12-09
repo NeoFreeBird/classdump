@@ -7,14 +7,14 @@
 #include "T1AppNavigationTabEntryContentControllerFactory-Protocol.h"
 #include "T1TabView.h"
 
-@class NSObject, Swift.Bool, T1TwitterSwift.T1CommunitiesAppNavigationEntryVisibilityManager, _$s20TwitterCommunitiesUI0B10NavigationMp, _$sSo17TFNTwitterAccountC, _$sSo9T1TabViewC, _$sypSg, __C.T1PanelID;
+@class NSObject, Swift.Bool, T1TwitterSwift.T1CommunitiesAppNavigationEntryVisibilityManager, _$s10XUtilities20MainActorObservationCMn ?, _$s20TwitterCommunitiesUI0B10NavigationMp, _$sSo17TFNTwitterAccountC, _$sSo9T1TabViewC, _$sypSg, __C.T1PanelID;
 
 @interface T1TwitterSwift.T1CommunitiesAppNavigationTabEntry : NSObject <T1AppNavigationTabEntryContentControllerFactory, T1AppNavigationTabEntry> { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
     protocol descriptor for TwitterCommunitiesUI.CommunitiesNavigation navigation;
     T1TwitterSwift.T1CommunitiesAppNavigationEntryVisibilityManager appNavigationVisibilityEntryManager;
-    Any? visibilityObservationHandle;
+    nominal type descriptor for XUtilities.MainActorObservation ? visibilityObservation;
     Any? timelineObserver;
 }
 

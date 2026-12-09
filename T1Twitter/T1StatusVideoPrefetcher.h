@@ -22,7 +22,7 @@
 + (id)mediaPrefetcherForVideosWithViewController:(id)controller account:(id)account videoPrecacher:(id)precacher;
 
 /* instance methods */
-- (id)initWithVideoPrecacher:(id)precacher;
+- (id)initWithVideoPrecacher:(id)precacher skipsInitialWait:(_Bool)wait;
 - (void)fetchMediasForStatuses:(id)statuses;
 
 @end

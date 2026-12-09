@@ -3,12 +3,11 @@
 #define _TtC14T1TwitterSwift36NotificationUserTweetsViewController_h
 @import Foundation;
 
-@class T1TwitterSwift.NotificationUserTweetsViewController.LoadingState, TFNItemsDataViewController, TFNTwitterAccount, _$s13TFSObservable16ObservableEntityCMn T1TwitterSwift.NotificationUserTweetsViewController.LoadingState, _$s13TFSObservable8ObserverCMn T1TwitterSwift.NotificationUserTweetsViewController.LoadingState ?, _$sSo17TFNTwitterAccountC, _$sSo18T1DeviceFollowListC;
+@class T1TwitterSwift.NotificationUserTweetsViewController.LoadingState, TFNItemsDataViewController, TFNTwitterAccount, _$s10XUtilities20MainActorObservationCMn ?, _$sSo17TFNTwitterAccountC, _$sSo18T1DeviceFollowListC;
 
 @interface T1TwitterSwift.NotificationUserTweetsViewController : TFNItemsDataViewController { // (Swift)
     /* instance variables */
-    nominal type descriptor for TFSObservable.ObservableEntity T1TwitterSwift.NotificationUserTweetsViewController.LoadingState loadingStateObservable;
-    nominal type descriptor for TFSObservable.Observer T1TwitterSwift.NotificationUserTweetsViewController.LoadingState ? loadingStateObserver;
+    nominal type descriptor for XUtilities.MainActorObservation ? loadingStateObserver;
     T1TwitterSwift.NotificationUserTweetsViewController.LoadingState loadingState;
     __C.T1DeviceFollowList deviceFollowingList;
 }

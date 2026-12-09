@@ -91,6 +91,7 @@
 - (void)setAccessoryView:(id)view;
 - (id)editingAccessoryView;
 - (void)setEditingAccessoryView:(id)view;
+- (void)traitCollectionDidChange:(id)change;
 - (void)prepareForReuse;
 - (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })safeAreaInsets;
 - (void)layoutSubviews;

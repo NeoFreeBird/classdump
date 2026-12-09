@@ -22,7 +22,7 @@
 @property (nonatomic) _Bool prefersLooping;
 @property (copy, nonatomic) NSUUID *playlistItemKey;
 @property (copy, nonatomic) TAVAnalyticsPlaylistItemMetadata *analyticsMetadata;
-@property (nonatomic) struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; } bufferingConfiguration;
+@property (nonatomic) struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; _Bool x7; } bufferingConfiguration;
 @property (retain, nonatomic) TAVCaptionsConfiguration *captionsConfiguration;
 @property (nonatomic) unsigned long long maximumRetries;
 @property (nonatomic) struct { long long x0; int x1; unsigned int x2; long long x3; } initialPlaybackTime;
@@ -35,7 +35,7 @@
 
 /* instance methods */
 - (id)tfn_context;
-- (id)initWithTechBuilder:(id)builder context:(id)context prefersLooping:(_Bool)looping initialPlaybackTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time analyticsMetadata:(id)metadata bufferingConfiguration:(struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; })configuration captionsConfiguration:(id)configuration maximumRetries:(unsigned long long)retries errorHint:(id)hint durationHint:(struct { long long x0; int x1; unsigned int x2; long long x3; })hint;
+- (id)initWithTechBuilder:(id)builder context:(id)context prefersLooping:(_Bool)looping initialPlaybackTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time analyticsMetadata:(id)metadata bufferingConfiguration:(struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; _Bool x7; })configuration captionsConfiguration:(id)configuration maximumRetries:(unsigned long long)retries errorHint:(id)hint durationHint:(struct { long long x0; int x1; unsigned int x2; long long x3; })hint;
 - (id)copyWithZone:(struct _NSZone *)zone;
 - (id)mutableCopyWithZone:(struct _NSZone *)zone;
 - (id)description;

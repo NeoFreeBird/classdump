@@ -115,6 +115,7 @@
 - (void)_t1_presentPhoneVerificationFlow:(id)flow;
 - (id)_topPresentedViewController:(id)controller;
 - (void)_t1_showSuspendedAlertForAccount:(id)account withTitle:(id)title;
+- (void)_t1_pushFollowConfirmationToastWithMessage:(id)message userReference:(id)reference;
 - (id)t1_followActionItemForUser:(id)user userContext:(id)context account:(id)account associatedStatus:(id)status showConfirmation:(_Bool)confirmation includeUsername:(_Bool)username;
 - (void)t1_followUserReference:(id)reference promotedContent:(id)content account:(id)account scribeContext:(id)context showConfirmation:(_Bool)confirmation;
 - (void)t1_unfollowUserReference:(id)reference promotedContent:(id)content account:(id)account scribeContext:(id)context associatedStatus:(id)status showConfirmation:(_Bool)confirmation;

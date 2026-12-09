@@ -5,7 +5,7 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class Swift.Bool, UIScrollView, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC, _$sySbcSg, __C.CGSize ?, __C.UIEdgeInsets;
+@class Swift.Bool, UIScrollView, _$s12CoreGraphics7CGFloatVMn, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC, _$sySbcSg, __C.CGSize ?, __C.UIEdgeInsets;
 
 @interface ChatAttachmentViewer.ZoomableMediaScrollView : UIScrollView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     __C.CGSize ? mediaContentSize;
     __C.UIEdgeInsets mediaContentInsets;
     Swift.Bool masksMediaToCircle;
+    nominal type descriptor for CoreGraphics.CGFloat maximumMediaCornerRadius;
     ((Swift.Bool) -> ())? onZoomActiveChanged;
     __C.UITapGestureRecognizer? $__lazy_storage_$_doubleTapRecognizer;
 }

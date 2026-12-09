@@ -3,15 +3,15 @@
 #define _TtC19ChatMessageComposer45MessageComposerQuickComposerVoiceTakeoverView_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerVoiceView, ChatMessageComposer.MessageComposerQuickComposerActionButton, ChatUI.ChatColorProviding, QuickComposer.QuickComposerMetrics, UIView;
+@class ChatMessageComposer.ComposerVoiceView, ChatMessageComposer.MessageComposerAction ?, ChatMessageComposer.MessageComposerQuickComposerActionButton, ChatUI.ChatColorProviding, QuickComposer.QuickComposerMetrics, UIView;
 
 @interface ChatMessageComposer.MessageComposerQuickComposerVoiceTakeoverView : UIView { // (Swift)
     /* instance variables */
     ChatUI.ChatColorProviding colorProvider;
-    ChatMessageComposer.MessageComposerQuickComposerActionButton leadingButton;
     ChatMessageComposer.MessageComposerQuickComposerActionButton trailingButton;
     ChatMessageComposer.ComposerVoiceView voiceView;
     QuickComposer.QuickComposerMetrics metrics;
+    ChatMessageComposer.MessageComposerAction ? trailingAction;
 }
 
 /* instance methods */

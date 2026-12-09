@@ -3,7 +3,7 @@
 #define _TtC11ChatSession15NoOpChatSession_h
 @import Foundation;
 
-@class ChatSync.ChatFetchedPostsStream, ChatSyncState.ChatAccountProviding, ChatSyncState.ChatActionStream, ChatSyncState.ChatComposerProviding, ChatSyncState.ChatContentProviding, ChatSyncState.ChatInboxProviding, ChatSyncState.ChatMediaDownloading, ChatSyncState.ChatPostStoring, _TtCs12_SwiftObject;
+@class ChatNotificationDecryption.ChatPushDecrypting ?, ChatSync.ChatFetchedPostsStream, ChatSyncState.ChatAccountProviding, ChatSyncState.ChatActionStream, ChatSyncState.ChatComposerProviding, ChatSyncState.ChatContentProviding, ChatSyncState.ChatInboxProviding, ChatSyncState.ChatMediaDownloading, ChatSyncState.ChatPostStoring, _TtCs12_SwiftObject;
 
 @interface ChatSession.NoOpChatSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     ChatSyncState.ChatMediaDownloading mediaDownloader;
     ChatSync.ChatFetchedPostsStream fetchedPostsStream;
     ChatSyncState.ChatPostStoring postStore;
+    ChatNotificationDecryption.ChatPushDecrypting ? pushDecrypter;
 }
 
 @end

@@ -31,7 +31,7 @@
 @property (readonly, copy, nonatomic) TAVAnalyticsPlaylistMetadata *playlistMetadata;
 @property (retain, nonatomic) NSError *error;
 @property (retain, nonatomic) TAVConcurrentOperationCoordinator *operationCoordinator;
-@property (readonly, nonatomic) struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; } bufferingConfiguration;
+@property (readonly, nonatomic) struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; _Bool x7; } bufferingConfiguration;
 @property (readonly, nonatomic) id /* block */ playerTechBuilderFactory;
 @property (readonly, nonatomic) unsigned long long contentRetryLimit;
 @property (readonly, nonatomic) _Bool prefersLooping;
@@ -46,7 +46,7 @@
 + (id)private_VASTTrackingMetricFromTrackingElementEventAttribute:(id)attribute;
 
 /* instance methods */
-- (id)initWithVMAPURL:(id)vmapurl downloader:(id)downloader scribe:(id)scribe playerTechBuilderFactory:(id /* block */)factory dynamicAdInfoProvider:(id)provider analyticsConfiguration:(id)configuration observers:(id)observers playlistMetadata:(id)metadata bufferingConfiguration:(struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; })configuration contentRetryLimit:(unsigned long long)limit prefersLooping:(_Bool)looping scribeElement:(id)element durationHint:(struct { long long x0; int x1; unsigned int x2; long long x3; })hint;
+- (id)initWithVMAPURL:(id)vmapurl downloader:(id)downloader scribe:(id)scribe playerTechBuilderFactory:(id /* block */)factory dynamicAdInfoProvider:(id)provider analyticsConfiguration:(id)configuration observers:(id)observers playlistMetadata:(id)metadata bufferingConfiguration:(struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; _Bool x7; })configuration contentRetryLimit:(unsigned long long)limit prefersLooping:(_Bool)looping scribeElement:(id)element durationHint:(struct { long long x0; int x1; unsigned int x2; long long x3; })hint;
 - (void)prepareWithPlayerPreparationStartWallTime:(id)time completion:(id /* block */)completion;
 - (void)end;
 - (void)private_handleFetchesCompleteWithPlayerPreparationStartWallTime:(id)time completion:(id /* block */)completion;

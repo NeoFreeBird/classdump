@@ -14,6 +14,7 @@
 
 /* instance methods */
 - (id)initWithStyle:(long long)style reuseIdentifier:(id)identifier;
+- (void)traitCollectionDidChange:(id)change;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 
 @end

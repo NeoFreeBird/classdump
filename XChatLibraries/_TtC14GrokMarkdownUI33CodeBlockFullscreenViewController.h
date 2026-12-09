@@ -29,6 +29,7 @@
 /* instance methods */
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)traitCollectionDidChange:(id)change;
 - (void)viewDidLayoutSubviews;
 - (void)dismissViewer;
 - (void)toggleWrap;

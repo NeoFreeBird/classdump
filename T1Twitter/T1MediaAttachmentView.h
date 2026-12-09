@@ -46,6 +46,7 @@
 @property (readonly, nonatomic) _Bool playing;
 @property (nonatomic) _Bool muted;
 @property (nonatomic) _Bool allowsLocalVideoInlinePlayback;
+@property (nonatomic) _Bool suspendsLocalVideoInlinePlayback;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;

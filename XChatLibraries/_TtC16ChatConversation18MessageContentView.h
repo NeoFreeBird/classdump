@@ -27,6 +27,7 @@
     ChatModels.ChatMessageItem  first-element-marker  -> ChatModelsCore.AttachmentID _$sSgtcSg onReplySwipe;
     ChatModels.ChatMessageItem _$scSg -> onInfoSwipe;
     ChatModels.ChatMessageItem _$scSg -> onLikeSwipe;
+    ChatModels.ChatMessageItem _$scSg -> onForwardSwipe;
     Swift.Bool areInteractionsDisabled;
     ChatModels.ChatMessageItem ? message;
     ChatConversation.MessageCellActionHandler ? actionHandler;

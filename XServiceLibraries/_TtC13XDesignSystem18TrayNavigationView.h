@@ -3,7 +3,7 @@
 #define _TtC13XDesignSystem18TrayNavigationView_h
 @import Foundation;
 
-@class NSArray, Swift.Bool, UIView, XDesignSystem.TrayFooterView, XDesignSystem.TrayHeaderBackdropView, XDesignSystem.TrayHeaderView, XDesignSystem.TrayInterruptibleTransition, XDesignSystem.TrayNavigationView.HeaderPresence, _$sSo6UIViewC, _$sSo6UIViewCSg, __C.CGSize ?, __C.UIEdgeInsets;
+@class NSArray, Swift.Bool, UIView, XDesignSystem.TrayFloatingAccessorySlot, XDesignSystem.TrayFooterView, XDesignSystem.TrayHeaderBackdropView, XDesignSystem.TrayHeaderView, XDesignSystem.TrayInterruptibleTransition, XDesignSystem.TrayNavigationView.HeaderPresence, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIViewC, _$sSo6UIViewCSg, __C.CGSize ?, __C.UIEdgeInsets;
 
 @interface XDesignSystem.TrayNavigationView : UIView { // (Swift)
     /* instance variables */
@@ -11,7 +11,9 @@
     XDesignSystem.TrayHeaderBackdropView headerBackdropView;
     XDesignSystem.TrayFooterView footerView;
     __C.UIView contentContainer;
+    XDesignSystem.TrayFloatingAccessorySlot floatingAccessorySlot;
     Swift.Bool leavesFramingToNavigationController;
+    nominal type descriptor for CoreGraphics.CGFloat floatingAccessoryBottomOffset;
     __C.UIEdgeInsets chromeSafeAreaInsets;
     XDesignSystem.TrayNavigationView.HeaderPresence headerPresence;
     XDesignSystem.TrayInterruptibleTransition headerPresenceTransition;

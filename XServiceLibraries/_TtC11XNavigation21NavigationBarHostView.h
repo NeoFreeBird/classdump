@@ -3,7 +3,7 @@
 #define _TtC11XNavigation21NavigationBarHostView_h
 @import Foundation;
 
-@class Swift.Bool __C.CGPoint _$scSg, UIView, XNavigation.NavigationBarColumnView, XNavigation.NavigationBarView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$syc, _$sSo6UIViewCSgycSg;
+@class Swift.Bool __C.CGPoint _$scSg, UIView, XNavigation.NavigationBarColumnView, XNavigation.NavigationBarView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$syc, _$sSbyc, _$sSo6UIViewCSgycSg;
 
 @interface XNavigation.NavigationBarHostView : UIView { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     nominal type descriptor for CoreGraphics.CGFloat _$syc backgroundTouchLimit;
     Swift.Bool __C.CGPoint _$scSg contentTitleClaimsTouch;
     (() -> __C.UIView?)? contentTitleAccessibilityElement;
+    () -> Swift.Bool claimsEveryTouch;
 }
 
 /* instance methods */

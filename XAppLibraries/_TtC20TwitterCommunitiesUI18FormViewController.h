@@ -5,12 +5,12 @@
 
 #include "TFNFormFieldDataItemAdapterDelegate-Protocol.h"
 
-@class TFNItemsDataViewController, TwitterCommunitiesUI.Form, _$sSo15UIBarButtonItemCSg, _$sSo27TFNFormFieldDataItemAdapterC, _$syXlSg;
+@class TFNItemsDataViewController, TwitterCommunitiesUI.Form, _$sScTyyt _$ss5NeverOMn ?, _$sSo15UIBarButtonItemCSg, _$sSo27TFNFormFieldDataItemAdapterC;
 
 @interface TwitterCommunitiesUI.FormViewController : TFNItemsDataViewController <TFNFormFieldDataItemAdapterDelegate> { // (Swift)
     /* instance variables */
     TwitterCommunitiesUI.Form form;
-    Swift.AnyObject? formObserver;
+    Swift.Task empty-list () nominal type descriptor for Swift.Never ? formObservation;
     __C.TFNFormFieldDataItemAdapter formFieldAdapter;
     __C.UIBarButtonItem? cancelBarButtonItem;
     __C.UIBarButtonItem? submitBarButtonItem;
@@ -18,6 +18,7 @@
 
 /* instance methods */
 - (void)formFieldAdapter:(id)adapter didSelectNextForItem:(id)item;
+- (void)dealloc;
 - (void)viewDidLoad;
 - (void)update:(_Bool)update;
 - (void)didSelectCancel;

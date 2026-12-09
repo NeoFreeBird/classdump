@@ -62,6 +62,7 @@
 @property (nonatomic) double preferredAttachmentsViewHeight;
 @property (nonatomic) _Bool showsRemoveButton;
 @property (retain, nonatomic) TTMAsset *transitionHiddenAttachment;
+@property (nonatomic) _Bool suspendsInlineVideoPlayback;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;

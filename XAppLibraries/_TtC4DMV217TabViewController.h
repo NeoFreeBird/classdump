@@ -5,11 +5,13 @@
 
 #include "_TtC4DMUI23ContainerViewController.h"
 
-@class DMInbox.InboxNavigationActionTriggerStream, DMInbox.VerticalColumnStream, DMModels.TabStateStream, DMUI.RootNavigation, DMV2.TabContentPlugin ?, DMV2.TabContentPluginPoint, DMV2.TabView ?, DMV2.TabWorkerPluginPoint, UIScrollView, UIView, _$s9ChatInbox0B12FilterStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UINavigationItemCSg;
+@class DMInbox.InboxCallsActionTriggerStream, DMInbox.InboxModeStream, DMInbox.InboxNavigationActionTriggerStream, DMInbox.VerticalColumnStream, DMModels.TabStateStream, DMUI.RootNavigation, DMV2.TabContentPlugin ?, DMV2.TabContentPluginPoint, DMV2.TabView ?, DMV2.TabWorkerPluginPoint, UIScrollView, UIView, _$s9ChatInbox0B12FilterStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UINavigationItemCSg;
 
 @interface DMV2.TabViewController : DMUI.ContainerViewController { // (Swift)
     /* instance variables */
+    DMInbox.InboxCallsActionTriggerStream inboxCallsActionTriggerStream;
     nominal type descriptor for ChatInbox.InboxFilterStream inboxFilterStream;
+    DMInbox.InboxModeStream inboxModeStream;
     DMInbox.InboxNavigationActionTriggerStream inboxNavigationActionTriggerStream;
     __C.UINavigationItem? parentNavigationItem;
     DMUI.RootNavigation rootNavigation;

@@ -3,13 +3,15 @@
 #define _TtC8XJetfuel23XInputPasskeyComponent2_h
 @import Foundation;
 
-@class JetfuelSDK.JetfuelFormController, JetfuelSDK.ViewContext, NSObject, XJetfuel.XInputPasskeyComponent2.PasskeyState, XJetfuel.XInputPasskeyComponent2.Props ?;
+@class JetfuelSDK.JetfuelFormController, JetfuelSDK.ViewContext, NSObject, Swift.Bool, XJetfuel.XInputPasskeyComponent2.PasskeyState, XJetfuel.XInputPasskeyComponent2.Props ?, _$sSSSg;
 
 @interface XJetfuel.XInputPasskeyComponent2 : NSObject { // (Swift)
     /* instance variables */
     JetfuelSDK.ViewContext context;
     XJetfuel.XInputPasskeyComponent2.PasskeyState state;
     XJetfuel.XInputPasskeyComponent2.Props ? props;
+    Swift.Bool hasAppeared;
+    Swift.String? autoTriggeredChallenge;
     JetfuelSDK.JetfuelFormController formController;
 }
 

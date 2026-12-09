@@ -5,17 +5,14 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.SportsHubAdBannerView, XSports.SportsHubAdSlotLoader, _$sSo16TIPImagePipelineCSg, _$syycSg;
+@class Swift.Bool, XSports.SportsGameAdBanner, XSports.SportsHubAdBannerView, _$syycSg;
 
 @interface XSports.SportsGameAdBannerHeader : XSports.MeasurableView { // (Swift)
     /* instance variables */
     (() -> ())? onHeightChange;
     Swift.Bool isOnScreen;
     XSports.SportsHubAdBannerView bannerView;
-    XSports.SportsHubAdSlotLoader adSlots;
-    __C.TIPImagePipeline? imagePipeline;
-    XSports.SportsHubAdSlot function type (escaping) onDisplay;
-    XSports.SportsHubAdSlot function type (escaping) onSelect;
+    XSports.SportsGameAdBanner banner;
 }
 
 /* instance methods */

@@ -3,7 +3,7 @@
 #define _TtC18TwitterCommunities17UserToInviteModel_h
 @import Foundation;
 
-@class NSObject, TwitterCommunities.CommunitiesContext ?, TwitterCommunities.UserToInviteModel.State, TwitterCommunities.UserToInviteModelDelegate ?, _$s13TFSObservable15ObservableInputVMn TwitterCommunities.UserToInviteModel.State, _$s13TFSObservable16ObservableEntityCMn TwitterCommunities.UserToInviteModel.State, _$sSS, _$sSo7NSTimerCSg;
+@class NSObject, TwitterCommunities.CommunitiesContext ?, TwitterCommunities.UserToInviteModel.State, TwitterCommunities.UserToInviteModelDelegate ?, _$s10XUtilities16AsyncBroadcasterCMn TwitterCommunities.UserToInviteModel.State, _$sSS, _$sSo7NSTimerCSg;
 
 @interface TwitterCommunities.UserToInviteModel : NSObject { // (Swift)
     /* instance variables */
@@ -11,8 +11,7 @@
     Swift.String communityID;
     TwitterCommunities.UserToInviteModelDelegate ? delegate;
     TwitterCommunities.UserToInviteModel.State state;
-    nominal type descriptor for TFSObservable.ObservableEntity TwitterCommunities.UserToInviteModel.State observableState;
-    nominal type descriptor for TFSObservable.ObservableInput TwitterCommunities.UserToInviteModel.State observableInput;
+    nominal type descriptor for XUtilities.AsyncBroadcaster TwitterCommunities.UserToInviteModel.State stateChanges;
     __C.NSTimer? transitioningTimer;
 }
 

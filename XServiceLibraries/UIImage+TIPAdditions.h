@@ -6,7 +6,6 @@
 @interface UIImage (TIPAdditions)
 
 /* class methods */
-+ (id)tae_imageNamed:(id)named;
 + (id)tfn_vectorImageSearchDirectoryURLs;
 + (void)tfn_vectorImageSetSearchDirectoryURLs:(id)urls;
 + (void)tfn_vectorImageSetFallbackBundle:(id)bundle;
@@ -26,6 +25,8 @@
 + (id)_tfn_vectorImageDocumentNamed:(id)named;
 + (id)_tfn_vectorImageNamed:(id)named highContrastVariantNamed:(id)named fitsSize:(struct CGSize { double x0; double x1; })size fillColor:(id)color addDynamicColorInfo:(_Bool)info;
 + (id)_tfn_vectorImageNamed:(id)named highContrastVariantNamed:(id)named fitsSize:(struct CGSize { double x0; double x1; })size fillColor:(id)color useHighContrast:(_Bool)contrast addDynamicColorInfo:(_Bool)info;
++ (id)_tfn_vectorImageNamed:(id)named fitsSize:(struct CGSize { double x0; double x1; })size fillColor:(id)color;
++ (id)_tfn_vectorImageNamed:(id)named fitsSize:(struct CGSize { double x0; double x1; })size userInterfaceStyleAdaptiveFillColor:(id)color;
 + (id)tfn_vectorImageNamed:(id)named insetIntoPointSize:(struct CGSize { double x0; double x1; })size sizingCoefficient:(double)coefficient fillColor:(id)color;
 + (id)_tfn_vectorImageFallbackCache;
 + (id)_tfn_vectorImageFallbackCacheKeyNamed:(id)named fitsSize:(struct CGSize { double x0; double x1; })size fillColor:(id)color;

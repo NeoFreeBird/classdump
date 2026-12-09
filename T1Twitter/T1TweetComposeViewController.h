@@ -578,7 +578,6 @@
 - (_Bool)_t1_shouldAutoOpenEditorForAttachment:(id)attachment;
 - (_Bool)_t1_shouldAutoOpenVideoEditorForAttachment:(id)attachment;
 - (_Bool)_t1_shouldAutoOpenPhotoEditorForAttachment:(id)attachment;
-- (void)_t1_openEditorForInitialAttachment;
 - (void)_t1_autoOpenEditorForAttachment:(id)attachment fromViewController:(id)controller;
 - (void)_t1_setAttachments:(id)attachments scribeWithSource:(id)source;
 - (void)addOrReplaceAttachment:(id)attachment scribeWithSource:(id)source;
@@ -614,6 +613,7 @@
 - (void)videoEditorDidCancel:(id)cancel;
 - (void)videoEditorDidFail:(id)fail;
 - (void)videoEditor:(id)editor didRequestAppendingPostText:(id)text;
+- (void)videoEditorDidAppear:(id)appear;
 - (void)_t1_dismissVideoEditor:(id)editor;
 - (_Bool)_t1_isComposingDraftOfCompositions:(id)compositions;
 - (void)tweetDraftListViewController:(id)controller didSelectCompositions:(id)compositions;

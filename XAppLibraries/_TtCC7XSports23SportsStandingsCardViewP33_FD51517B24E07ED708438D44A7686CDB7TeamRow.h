@@ -10,7 +10,6 @@
     @40@0:8:16@24@32 control;
     @40@0:8:16@24@32 logoView;
     @40@0:8:16@24@32 abbreviationLabel;
-    @40@0:8:16@24@32 divider;
     @40@0:8:16@24@32 logoLoader;
 }
 

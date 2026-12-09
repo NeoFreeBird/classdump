@@ -3,7 +3,7 @@
 #define _TtC10XGifPicker18GifPickerViewModel_h
 @import Foundation;
 
-@class XGifPicker.Gif _$sSgcSg ->, XGifPicker.GifPickerNetworkService, XGifPicker.GifPickerSuggestions ?, XGifPicker.GifVideoLoader, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn XGifPicker.GifPickerChip, _$s7Combine9PublishedVMn XGifPicker.GifPickerError ?, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sySa -> XGifPicker.GifPickerChip ?, _$s7Combine9PublishedVMn _$sySa -> XGifPicker.GifPickerItem, _$sSD -> XGifPicker.GifPickerChip _$sSa -> XGifPicker.GifPickerItem, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo014Subsystem_ios_B33Arm64_mainSimpleUserEventReporter_p, _TtCs12_SwiftObject;
+@class XGifPicker.Gif _$sSgcSg ->, XGifPicker.GifPickerNetworkService, XGifPicker.GifPickerScribing, XGifPicker.GifPickerSuggestions ?, XGifPicker.GifVideoLoader, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn XGifPicker.GifPickerChip, _$s7Combine9PublishedVMn XGifPicker.GifPickerError ?, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sySa -> XGifPicker.GifPickerChip ?, _$s7Combine9PublishedVMn _$sySa -> XGifPicker.GifPickerItem, _$sSD -> XGifPicker.GifPickerChip _$sSa -> XGifPicker.GifPickerItem, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
 
 @interface XGifPicker.GifPickerViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -19,10 +19,10 @@
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? contentTask;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? searchTask;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? inferenceTask;
+    XGifPicker.GifPickerScribing scriber;
     XGifPicker.GifPickerNetworkService service;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
     XGifPicker.GifPickerSuggestions ? suggestions;
-    __C.Subsystem_ios_iosArm64_mainSimpleUserEventReporter userEventReporter;
     XGifPicker.GifVideoLoader videoLoader;
 }
 

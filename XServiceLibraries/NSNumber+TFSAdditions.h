@@ -11,7 +11,6 @@
 - (id)defaultFormattedString;
 - (id)tfs_twitterAbbreviated;
 - (id)tfs_twitterAbbreviatedLocalized;
-- (id)tnl_quickStringValue;
 - (_Bool)tnl_isBoolean;
 - (id)tnl_booleanObject;
 - (_Bool)tfs_isJSONCompliant;

@@ -20,6 +20,7 @@
 @property (nonatomic, retain) TFNTwitterUserDataSource *userDataSource;
 @property (nonatomic, retain) T1ProfileHeaderUserPresenceViewModel *viewModel;
 @property (nonatomic, weak) UIView *accessoryParentView;
+@property (nonatomic) double uncollapsedRingSide;
 
 /* instance methods */
 - (void)updateAccessoryAlphaIfNeededWithCollapsePercent:(double)percent;

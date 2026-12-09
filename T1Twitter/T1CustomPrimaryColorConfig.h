@@ -8,7 +8,7 @@
 @interface T1CustomPrimaryColorConfig : NSObject { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *migrationHelper;
-    NSNumber"16@0:8 *updateObserver;
+    NSNumber"16@0:8 *updateObservation;
 }
 
 /* instance methods */

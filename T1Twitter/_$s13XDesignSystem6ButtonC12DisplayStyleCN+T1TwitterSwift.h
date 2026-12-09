@@ -11,7 +11,7 @@
 + (id)immersiveGlassControl;
 + (id)immersiveLiveFilled;
 + (id)immersiveRepliesBlur;
-+ (id)immersiveTransportRowControl;
++ (id)immersiveRepliesControlWithUsesVerticalEngagementBarChrome:(_Bool)chrome;
 
 @end
 

@@ -22,7 +22,6 @@
 - (_Bool)tui_showsActionButton;
 - (id)tui_actionButtonItemCategories;
 - (id)tui_buttonItemForCategory:(unsigned long long)category;
-- (void)didTapJumpToDate;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

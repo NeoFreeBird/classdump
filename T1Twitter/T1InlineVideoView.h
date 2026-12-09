@@ -37,10 +37,9 @@
     NSNumber"16@0:8 *clipPlaybackController;
     NSNumber"16@0:8 *isHoldingInlineAudioFocus;
     NSNumber"16@0:8 *isAutoUnmuteEnabled;
-    NSNumber"16@0:8 *isDockedBroadcastReopenEnabled;
     NSNumber"16@0:8 *isLazyChromeEnabled;
+    NSNumber"16@0:8 *isLiveClippingEnabled;
     NSNumber"16@0:8 *statusIDsWithScribedAutoplayExclusion;
-    NSNumber"16@0:8 *overlayShownForPictureInPicture;
 }
 
 @property (nonatomic, readonly) id <TVPPlayerSessionSource> playerSessionSource;

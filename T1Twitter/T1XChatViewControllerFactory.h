@@ -12,7 +12,7 @@
 + (id)createOneOnOneConversationWithAccount:(id)account userID:(long long)id;
 + (id)createGrokBotsWithAccount:(id)account agentID:(id)id;
 + (id)grokBotsAgentIDWithAccount:(id)account agentID:(id)id prompt:(id)prompt promptTemplate:(id)_template source:(id)source fid:(id)fid;
-+ (_Bool)presentGrokBotsInboxPromptIfNeededWithAccount:(id)account agentID:(id)id presenter:(id)presenter onTryGrokBot:(id /* block */)bot;
++ (void)presentGrokBotsInboxPromptIfNeededWithAccount:(id)account agentID:(id)id presenter:(id)presenter onTryGrokBot:(id /* block */)bot completion:(id /* block */)completion;
 + (_Bool)opensInboxBeforeGrokBotsWithAccount:(id)account agentID:(id)id;
 + (void)presentGrokBotsInboxPromptOnceEnrollmentIsKnownWithAccount:(id)account presenter:(id)presenter openGrokBot:(id /* block */)bot;
 + (id)createConversationFromCardWithAccount:(id)account recipientUserID:(long long)id prefilledText:(id)text quotedStatus:(id)status;

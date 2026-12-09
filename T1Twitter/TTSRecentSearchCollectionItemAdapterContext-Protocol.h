@@ -10,7 +10,7 @@
 @required
 
 /* required instance methods */
-- (id)presenceObservableForUserID:(long long)id;
+- (id)observePresenceForUserID:(long long)id update:(id /* block */)update;
 
 @optional
 

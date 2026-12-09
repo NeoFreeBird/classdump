@@ -21,6 +21,7 @@
 #include "TFSTwitterLiveEventPostContext.h"
 #include "TFSTwitterNoteTweet.h"
 #include "TFSTwitterPlace.h"
+#include "TFSTwitterPlaylistRef.h"
 #include "TFSTwitterPostCtaViewModel.h"
 #include "TFSTwitterPreviousCounts.h"
 #include "TFSTwitterReactionContext.h"
@@ -90,6 +91,7 @@
 @property (nonatomic, readonly) TFSJetfuelAttachment *jetfuelAttachment;
 @property (nonatomic, readonly) TFSTwitterSportsPostContext *sportsPostContext;
 @property (nonatomic, readonly) TFSTwitterLiveEventPostContext *liveEventPostContext;
+@property (nonatomic, readonly) TFSTwitterPlaylistRef *playlist;
 @property (nonatomic, readonly) TFSTwitterViewCountInfo *viewCountInfo;
 @property (nonatomic, readonly) TFSTwitterArticle *article;
 @property (nonatomic, readonly) TFSTwitterNoteTweet *noteTweet;
@@ -116,7 +118,7 @@
 @property (nonatomic, readonly) NSString *description;
 
 /* class methods */
-+ (id)observableForStatusID:(long long)id modelContext:(id)context;
++ (id)observeStatusWithID:(long long)id modelContext:(id)context update:(id /* block */)update;
 
 /* instance methods */
 - (id)init;

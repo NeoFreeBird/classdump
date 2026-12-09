@@ -3,7 +3,7 @@
 #define _TtC11ChatSession18ChatSessionRuntime_h
 @import Foundation;
 
-@class ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatKeysWorkerPluginPoint, ChatSend.ChatOutboxQueueStream, ChatSend.ChatOutgoingMessageBuilder, ChatSend.ChatSendWorkerPluginPoint, ChatSession.ChatSessionWorkerPluginPoint, ChatSync.ChatFetchedPostsStream, ChatSync.ChatHistoryFetcher, ChatSync.ChatInboxPull, ChatSync.ChatSyncWorkerPluginPoint, ChatSync.ChatWatermark, ChatSyncState.ChatAccountProviding, ChatSyncState.ChatActionStream, ChatSyncState.ChatComposerProviding, ChatSyncState.ChatContentProviding, ChatSyncState.ChatConversationProviderBuilding, ChatSyncState.ChatInboxProviding, ChatSyncState.ChatMediaDownloading, ChatSyncState.ChatPostStoring, ChatTransport.ChatSocketDesiredStateStream, Swift.Bool, _$s11XFoundation7WorkingMp, _$sSo6NSLockC, _TtCs12_SwiftObject;
+@class ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatKeysWorkerPluginPoint, ChatNotificationDecryption.ChatPushDecrypting ?, ChatSend.ChatOutboxQueueStream, ChatSend.ChatOutgoingMessageBuilder, ChatSend.ChatSendWorkerPluginPoint, ChatSession.ChatSessionWorkerPluginPoint, ChatSync.ChatFetchedPostsStream, ChatSync.ChatHistoryFetcher, ChatSync.ChatInboxPull, ChatSync.ChatSyncWorkerPluginPoint, ChatSync.ChatWatermark, ChatSyncState.ChatAccountProviding, ChatSyncState.ChatActionStream, ChatSyncState.ChatComposerProviding, ChatSyncState.ChatContentProviding, ChatSyncState.ChatConversationProviderBuilding, ChatSyncState.ChatInboxProviding, ChatSyncState.ChatMediaDownloading, ChatSyncState.ChatPostStoring, ChatTransport.ChatSocketDesiredStateStream, Swift.Bool, _$s11XFoundation7WorkingMp, _$sSo6NSLockC, _TtCs12_SwiftObject;
 
 @interface ChatSession.ChatSessionRuntime : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     ChatSyncState.ChatMediaDownloading mediaDownloader;
     ChatSync.ChatFetchedPostsStream fetchedPostsStream;
     ChatSyncState.ChatPostStoring postStore;
+    ChatNotificationDecryption.ChatPushDecrypting ? pushDecrypter;
     ChatSyncState.ChatConversationProviderBuilding conversationProviderBuilder;
     ChatSession.ChatSessionWorkerPluginPoint workerPluginPoint;
     ChatKeys.ChatKeysWorkerPluginPoint keysWorkerPluginPoint;

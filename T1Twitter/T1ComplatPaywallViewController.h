@@ -34,7 +34,7 @@
     NSNumber"16@0:8 *sessionProbeTask;
     NSNumber"16@0:8 *isAwaitingSessionProbe;
     NSNumber"16@0:8 *hasDeferredContentReady;
-    NSNumber"16@0:8 *hasDeferredDismiss;
+    NSNumber"16@0:8 *deferredDismissSource;
     NSNumber"16@0:8 *isPageListening;
     NSNumber"16@0:8 *listeningCount;
     NSNumber"16@0:8 *hasSentPresent;
@@ -58,6 +58,7 @@
     NSNumber"16@0:8 *startedPurchaseRequestID;
     NSNumber"16@0:8 *didLogPurchaseResult;
     NSNumber"16@0:8 *didReportDroppedMessage;
+    NSNumber"16@0:8 *didReportAppTransactionReadFailure;
     NSNumber"16@0:8 *sawPurchase;
     NSNumber"16@0:8 *loadStartedAt;
     NSNumber"16@0:8 *openedAt;

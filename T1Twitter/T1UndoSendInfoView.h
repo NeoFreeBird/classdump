@@ -30,6 +30,7 @@
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
 - (void)layoutSubviews;
 - (void)updateWithTweetQueuedDate:(id)date tweetSendDate:(id)date;
 - (void)updateViewContextForSending;

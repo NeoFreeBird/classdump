@@ -19,6 +19,7 @@
     __C.TFNTwitterAccount account;
     T1TwitterSwift.URTWhoToFollowReactiveBlender ? whoToFollowBlender;
     protocol descriptor for TwitterURT.URTReactor reactor;
+    nominal type descriptor for TwitterURT.URTTimelineStatusItemViewModel function type (escaping) revealInterstitialedTweet;
     __C.TFSTwitterScribeContext scribeContext;
     __C.TIPImagePipeline imagePipeline;
     TFSTwitterCore18URTImpressionCache_pSg scribeImpressionCache;

@@ -25,6 +25,7 @@
     Swift.Int connectTransportRetryCount;
     Swift.Bool recoversInPlace;
     Swift.Bool isGrokBotContactsEnabled;
+    Swift.Bool sendsLeaveSessionID;
     CallModels.MediaSessionID ? mediaSessionID;
 }
 

@@ -13,7 +13,6 @@
 }
 
 /* instance methods */
-- (_Bool)archiveChatsEnabled;
 - (_Bool)askGrokEnabled;
 - (_Bool)attachmentViewerEnabled;
 - (_Bool)autoEnrollManagedEnabled;

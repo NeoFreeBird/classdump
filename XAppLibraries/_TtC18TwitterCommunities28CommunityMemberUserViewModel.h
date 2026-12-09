@@ -3,14 +3,13 @@
 #define _TtC18TwitterCommunities28CommunityMemberUserViewModel_h
 @import Foundation;
 
-@class NSObject, TwitterCommunities.CommunityMemberUserViewModel.State, TwitterCommunities.CommunityModel, _$s13TFSObservable15ObservableInputVMn TwitterCommunities.CommunityMemberUserViewModel.State, _$s13TFSObservable16ObservableEntityCMn TwitterCommunities.CommunityMemberUserViewModel.State;
+@class NSObject, TwitterCommunities.CommunityMemberUserViewModel.State, TwitterCommunities.CommunityModel, _$s10XUtilities16AsyncBroadcasterCMn TwitterCommunities.CommunityMemberUserViewModel.State;
 
 @interface TwitterCommunities.CommunityMemberUserViewModel : NSObject { // (Swift)
     /* instance variables */
     TwitterCommunities.CommunityModel communityModel;
     TwitterCommunities.CommunityMemberUserViewModel.State state;
-    nominal type descriptor for TFSObservable.ObservableEntity TwitterCommunities.CommunityMemberUserViewModel.State observableState;
-    nominal type descriptor for TFSObservable.ObservableInput TwitterCommunities.CommunityMemberUserViewModel.State observableInput;
+    nominal type descriptor for XUtilities.AsyncBroadcaster TwitterCommunities.CommunityMemberUserViewModel.State stateChanges;
 }
 
 /* instance methods */

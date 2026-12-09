@@ -12,7 +12,6 @@
 @required
 
 @property (nonatomic, readonly) TFNViewController<T1TwitterSwift.TabBottomSegmentDockable> *activeController;
-@property (nonatomic, readonly) _Bool canAutoDock;
 @property (nonatomic, readonly) NSArray *dockedControllers;
 
 /* required instance methods */

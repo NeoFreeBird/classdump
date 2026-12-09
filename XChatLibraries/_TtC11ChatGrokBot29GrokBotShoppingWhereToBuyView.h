@@ -7,6 +7,7 @@
 
 @interface ChatGrokBot.GrokBotShoppingWhereToBuyView : UIView { // (Swift)
     /* instance variables */
+    ChatGrokBot.GrokBotShoppingOffer _$scSg -> onOpenDeal;
     ChatGrokBot.GrokBotShoppingOffer _$scSg -> onSelect;
     ChatGrokBot.GrokBotShoppingOffer _$scSg -> onView;
     __C.UIView groupView;

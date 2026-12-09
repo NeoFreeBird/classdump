@@ -9,7 +9,7 @@
 #include "T1DashPresenter-Protocol.h"
 #include "_TtP14T1TwitterSwift23BottomSegmentController_-Protocol.h"
 
-@class NSArray, Swift.Bool, T1TwitterSwift.ActivityProgressToastPresenter, T1TwitterSwift.CompositionOutboxFeedbackPresenter, T1TwitterSwift.DashContentController, T1TwitterSwift.GlassBottomSegmentController, T1TwitterSwift.GrokAppNavigationTabEntry ?, T1TwitterSwift.HomeTimelineAppNavigationTabEntry, T1TwitterSwift.TabRootAvatarCoordinator, T1TwitterSwift.TabRootVerticalColumnCoordinator, T1TwitterSwift.URTNotificationsInteractionsTimelineBridge, T1TwitterSwift.XTabbedAppNavigation, UIViewController, _$s10TFNUISwift35TopDockedBarContainerViewControllerCMn, _$s11TwitterDash0B17BadgingDataSourceCMn, _$s11XNavigation16TabBarControllerCMn, _$s7Combine14AnyCancellableCMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo14TFNToastWindowCSg, _$sSo24T1AppSplitViewControllerC;
+@class NSArray, Swift.Bool, T1TwitterSwift.ActivityProgressToastPresenter, T1TwitterSwift.CompositionOutboxFeedbackPresenter, T1TwitterSwift.DashContentController, T1TwitterSwift.GlassBottomSegmentController, T1TwitterSwift.GrokAppNavigationTabEntry ?, T1TwitterSwift.HomeTimelineAppNavigationTabEntry, T1TwitterSwift.ImmersiveVideoTabRootProvider ?, T1TwitterSwift.TabRootAvatarCoordinator, T1TwitterSwift.TabRootVerticalColumnCoordinator, T1TwitterSwift.URTNotificationsInteractionsTimelineBridge, T1TwitterSwift.XTabbedAppNavigation, UIViewController, _$s10TFNUISwift35TopDockedBarContainerViewControllerCMn, _$s11TwitterDash0B17BadgingDataSourceCMn, _$s11XNavigation16TabBarControllerCMn, _$s7Combine14AnyCancellableCMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo14TFNToastWindowCSg, _$sSo24T1AppSplitViewControllerC;
 
 @interface T1TwitterSwift.XTabbedAppNavigationViewController : UIViewController <T1AppSplitViewControllerDelegate, T1DashPresenter, T1AppNavigationProvider> { // (Swift)
     /* instance variables */
@@ -37,6 +37,7 @@
     Swift.Bool isDashAnnouncedOpen;
     nominal type descriptor for Combine.AnyCancellable ? tabListCancellable;
     Swift.Bool allowsColumnItems;
+    T1TwitterSwift.ImmersiveVideoTabRootProvider ? videoTabRootProvider;
     T1TwitterSwift.TabRootAvatarCoordinator tabRootAvatarCoordinator;
     T1TwitterSwift.TabRootVerticalColumnCoordinator verticalColumnCoordinator;
 }
@@ -50,6 +51,7 @@
 
 /* instance methods */
 - (_Bool)accessibilityPerformMagicTap;
+- (id)targetForAction:(SEL)action withSender:(id)sender;
 - (_Bool)canPerformAction:(SEL)action withSender:(id)sender;
 - (void)handleHomePanelKeyCommand;
 - (void)handleMomentsPanelKeyCommand;
@@ -69,8 +71,11 @@
 - (void)handleBirdwatchPanelKeyCommand;
 - (void)handleJobsPanelKeyCommand;
 - (void)handlePaymentsPanelKeyCommand;
+- (void)handleCallsPanelKeyCommand;
+- (void)handleVideoPanelKeyCommand;
 - (void)handleSearchKeyCommand;
 - (void)handleComposeTweetKeyCommand;
+- (void)handleComposeMessageKeyCommand;
 - (void)handleBackKeyCommand;
 - (void)handleBackArrowKeyCommand;
 - (id)panelPresentingViewControllerForAppSplitViewController:(id)controller;
@@ -85,6 +90,7 @@
 - (_Bool)isDashOpen;
 - (id)scribe;
 - (void)releaseInactiveTabStacks;
+- (void)prefetchVideoTabFeed;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewDidLoad;

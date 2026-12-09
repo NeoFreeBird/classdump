@@ -5,12 +5,12 @@
 
 #include "_TtP14TFSTwitterCore28TFSLegacyModelSupportResults_-Protocol.h"
 
-@class NSObject, TFSObservable.ObservableEntity TFSTwitterCore.TwitterStatusesFetch ?, TFSTwitterCore.TwitterStatusesFetch;
+@class NSObject, TFSTwitterCore.TwitterStatusesFetch, XUtilities.MainActorObservation ?;
 
 @interface TFSTwitterCore.LegacyModelSupport.ObjCLegacyModelSupportModelHydrationImplementation : NSObject <TFSTwitterCore.TFSLegacyModelSupportResults> { // (Swift)
     /* instance variables */
     TFSTwitterCore.TwitterStatusesFetch fetch;
-    TFSObservable.ObservableEntity TFSTwitterCore.TwitterStatusesFetch ? observable;
+    XUtilities.MainActorObservation ? observation;
 }
 
 /* instance methods */

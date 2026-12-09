@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XPhotoEditor.AdjustmentAspect, XPhotoEditor.AdjustmentAspect _$scSg ->, XPhotoEditor.AdjustmentCropMode, XPhotoEditor.AdjustmentCropView.CropHandle, XPhotoEditor.AdjustmentOverlayView, XPhotoEditor.AdjustmentParameters ?, _$s12CoreGraphics7CGFloatVMn, _$sSi, _$sSo11UIImageViewC, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo24UIPinchGestureRecognizerC, _$sSo27UIRotationGestureRecognizerC, _$sSo7UIImageC, __C.CGPoint, __C.CGRect, __C.UIEdgeInsets;
+@class Swift.Bool, UIView, XPhotoEditor.AdjustmentAspect, XPhotoEditor.AdjustmentAspect _$scSg ->, XPhotoEditor.AdjustmentCropMode, XPhotoEditor.AdjustmentCropView.CropHandle, XPhotoEditor.AdjustmentOverlayView, XPhotoEditor.AdjustmentParameters ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSi, _$sSo11UIImageViewC, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo24UIPinchGestureRecognizerC, _$sSo7UIImageC, _$sySbcSg, __C.CGPoint, __C.CGRect, __C.UIEdgeInsets;
 
 @interface XPhotoEditor.AdjustmentCropView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     Swift.Int angle;
     nominal type descriptor for CoreGraphics.CGFloat straightenRadians;
     XPhotoEditor.AdjustmentAspect aspect;
+    Swift.Bool flippedHorizontal;
     nominal type descriptor for CoreGraphics.CGFloat imageScale;
     __C.CGPoint imageCenter;
     __C.CGRect lastLaidOutBounds;
@@ -24,7 +25,6 @@
     Swift.Bool isRotating;
     __C.UIPanGestureRecognizer panGesture;
     __C.UIPinchGestureRecognizer pinchGesture;
-    __C.UIRotationGestureRecognizer rotationGesture;
     __C.UIPanGestureRecognizer gridPanGesture;
     __C.UITapGestureRecognizer doubleTapGesture;
     XPhotoEditor.AdjustmentCropView.CropHandle activeHandle;
@@ -33,16 +33,17 @@
     __C.UIEdgeInsets contentInsets;
     XPhotoEditor.AdjustmentCropMode mode;
     XPhotoEditor.AdjustmentAspect _$scSg -> onAspectChanged;
+    ((Swift.Bool) -> ())? onFlippedChanged;
+    nominal type descriptor for CoreGraphics.CGFloat _$scSg -> onRotationChanged;
+    Swift.Bool isRotateModeEnabled;
 }
 
 /* instance methods */
 - (void)handleGridPan:(id)pan;
 - (_Bool)gestureRecognizerShouldBegin:(id)begin;
-- (_Bool)gestureRecognizer:(id)recognizer shouldRecognizeSimultaneouslyWithGestureRecognizer:(id)recognizer;
 - (void)handleDoubleTap;
 - (void)handlePan:(id)pan;
 - (void)handlePinch:(id)pinch;
-- (void)handleRotation:(id)rotation;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

@@ -18,6 +18,7 @@
 /* class methods */
 + (_Bool)performAnimationType:(id)type onButton:(id)button;
 + (void)abortInFlightAnimationOnButton:(id)button;
++ (_Bool)_tfnui_fadeOutInFlightAnimationOnButton:(id)button duration:(double)duration;
 
 /* instance methods */
 - (id)init;

@@ -51,7 +51,6 @@
 
 /* instance methods */
 - (id)initWithHydratedPayload:(id)payload routeContext:(id)context route:(id)route;
-- (void)_t1_dockImmersiveVideoIfNeeded;
 
 @end
 

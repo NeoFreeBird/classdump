@@ -57,7 +57,6 @@
 - (void)_tnl_applicationDidReceiveMemoryWarning:(id)warning;
 - (void)addNetworkObserver:(id)observer;
 - (void)removeNetworkObserver:(id)observer;
-- (id)allNetworkObservers;
 - (void)addHeaderProvider:(id)provider;
 - (void)removeHeaderProvider:(id)provider;
 - (id)allHeaderProviders;

@@ -18,7 +18,6 @@
 
 @interface T1ImmersiveFullScreenViewController : TFNViewController <XNAVConfigurationProviding, T1ImmersiveViewControllerDelegate, T1ImmersiveAnimatorDelegate, UIGestureRecognizerDelegate> {
     /* instance variables */
-    _Bool _isPresentingPlaylist;
     _Bool _keepsDockWhileDocking;
 }
 
@@ -50,7 +49,7 @@
 @property (retain, nonatomic) id <T1ImmersivePinnedBar> pinnedBar;
 @property (nonatomic) _Bool defersPresentTransitionSettle;
 @property (readonly, nonatomic) UIView *currentCardPlayerView;
-@property (readonly, nonatomic) _Bool isDockingToBottomSegment;
+@property (readonly, nonatomic) _Bool isDockingToPictureInPicture;
 @property (readonly, nonatomic) _Bool isDismissGestureActive;
 @property (readonly, nonatomic) UIView *containerView;
 @property (readonly, nonatomic) UIViewController<T1ImmersiveViewControllerProtocol> *immersive;
@@ -64,21 +63,15 @@
 @property (readonly, nonatomic) _Bool isSupportedViewSourceForAnimation;
 @property (readonly, nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } exclusionFrameInWindow;
 @property (readonly, nonatomic) double videoAspectRatio;
-@property (readonly, nonatomic) _Bool isPresentingFromBottomDock;
 @property (readonly, nonatomic) _Bool isLiveChatAutoOpenEnabled;
 @property (readonly, nonatomic) _Bool allowsUpwardSwipeToDismiss;
 @property (readonly, nonatomic) _Bool isDropToDockEnabled;
-@property (readonly, nonatomic) double dropToDockIntentHoldDuration;
 @property (readonly, nonatomic) _Bool usesFirstCardEasyDismissCriteria;
 @property (readonly, nonatomic) _Bool isCurrentCardDockEligible;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
-
-/* class methods */
-+ (void)dockPresentedVideoToBottomSegment;
-+ (id)_topPresentedImmersiveViewController;
 
 /* instance methods */
 - (id)init;
@@ -117,12 +110,6 @@
 - (id)tavPlayerViewConfiguration;
 - (_Bool)sourceSupportsWithOrientationMask:(unsigned long long)mask;
 - (void)dismissAnimationCompleteWithTransferPlayer:(_Bool)player;
-- (_Bool)_usesNativePictureInPictureDock;
-- (_Bool)_canDockCurrentVideoToBottomSegment;
-- (_Bool)_shouldAutoDockOnDismiss;
-- (void)_dockCurrentVideoToBottomSegment;
-- (void)_dockCurrentVideoToBottomSegmentAnimated:(_Bool)animated;
-- (_Bool)_morphDockCurrentVideoToBottomSegment;
 - (void)didFinishPresenting;
 - (id)_extractInitialPreviewImage;
 - (_Bool)_shouldSetInitialPreviewImage;
@@ -163,17 +150,13 @@
 - (_Bool)_startsMuted;
 - (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })mediaTransitionPreviewFrameInWindow:(id)window forObject:(id)object;
 - (void)immersiveViewControllerDockVideo:(id)video;
-- (void)_dockVideoToNativePictureInPictureAndDismiss;
 - (void)_fadeOutDockDismissAlongsidePictureInPictureStart;
 - (void)_abortNativePictureInPictureDock;
 - (id)_presentedHierarchyTopView;
 - (void)_disablePresentedHierarchyInteraction;
-- (void)_beginDockDismiss;
-- (void)_dockVideoToBottomSegmentAndDismiss;
 - (void)settleDeferredPresentTransition;
 - (void)prepareForUnderlyingDockDismiss;
 - (void)closeAction;
-- (void)_quickFadeOutDockDismiss;
 - (void)_finalizeDockDismiss;
 - (_Bool)prefersHomeIndicatorAutoHidden;
 - (_Bool)gestureRecognizerShouldBegin:(id)begin;

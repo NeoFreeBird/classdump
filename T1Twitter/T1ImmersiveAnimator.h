@@ -17,7 +17,7 @@
     NSNumber"16@0:8 *isAnimating;
     NSNumber"16@0:8 *hiddenBorder;
     NSNumber"16@0:8 *hiddenSourceViewAlphas;
-    NSNumber"16@0:8 *dropZoneController;
+    NSNumber"16@0:8 *$__lazy_storage_$_dropZoneController;
     NSNumber"16@0:8 *presentAnimator;
     NSNumber"16@0:8 *transitionOverlayViews;
     NSNumber"16@0:8 *presentCapturedBorder;
@@ -63,6 +63,7 @@
 - (void)dismissWith:(struct CGPoint { double x0; double x1; })with velocity:(struct CGPoint { double x0; double x1; })velocity;
 - (void)viewWillTransitionTo:(struct CGSize { double x0; double x1; })to with:(id)with;
 - (void)willDock;
+- (void)didAbortDock;
 - (void)stepScrollFollow;
 - (void)stepMorphMask;
 - (id)init;

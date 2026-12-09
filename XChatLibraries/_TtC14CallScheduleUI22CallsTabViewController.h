@@ -3,11 +3,10 @@
 #define _TtC14CallScheduleUI22CallsTabViewController_h
 @import Foundation;
 
-@class CallModels.CreateCallBuilding, CallSchedule.ScheduleScreenVisibilityStream, CallScheduleUI.CallHistoryViewController, CallScheduleUI.CallScheduleFloatingActionButtonProviding ?, CallScheduleUI.CallScheduleViewController, CallScheduleUI.CallsTabSegmentStream, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg, _$sSo6UIViewC;
+@class CallModels.CreateCallBuilding, CallSchedule.ScheduleScreenVisibilityStream, CallScheduleUI.CallHistoryViewController, CallScheduleUI.CallScheduleFloatingActionButtonProviding ?, CallScheduleUI.CallScheduleViewController, CallScheduleUI.CallsTabSegmentStream, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo6UIViewC;
 
 @interface CallScheduleUI.CallsTabViewController : UIViewController { // (Swift)
     /* instance variables */
-    __C.UIBarButtonItem? $__lazy_storage_$_jumpToDateItem;
     CallScheduleUI.CallScheduleFloatingActionButtonProviding ? floatingActionButtonProvider;
     __C.UIView segmentedControlView;
     CallScheduleUI.CallScheduleViewController scheduleViewController;
@@ -24,7 +23,6 @@
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)showNewCall;
-- (void)showJumpToDatePicker;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

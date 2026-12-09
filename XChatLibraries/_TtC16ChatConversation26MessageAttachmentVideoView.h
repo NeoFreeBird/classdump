@@ -5,7 +5,7 @@
 
 #include "TAVUIAutoplayable-Protocol.h"
 
-@class ChatAttachmentViewer.AttachmentVideoPlayerProviding ?, ChatConversation.MediaAttachmentNeedsResolvingView, ChatConversation.MessageInlineVideoView, ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.AttachmentLoadingIndicatorView, ChatUI.AttachmentMediaService ?, ChatUI.MessageAttachmentErrorView, ChatUI.PlayIconView, ChatUtilities.AttachmentMediaLoadCoordinator, Swift.Bool, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC;
+@class ChatAttachmentViewer.AttachmentVideoPlayerProviding ?, ChatConversation.MediaAttachmentNeedsResolvingView, ChatConversation.MessageInlineVideoView, ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.AttachmentLoadingIndicatorView, ChatUI.AttachmentMediaService ?, ChatUI.MessageAttachmentErrorView, ChatUI.PlayIconView, ChatUtilities.AttachmentMediaLoadCoordinator, Swift.Bool, UIView, XVideo.AutoplayManager ?, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC;
 
 @interface ChatConversation.MessageAttachmentVideoView : UIView <TAVUIAutoplayable> { // (Swift)
     /* instance variables */
@@ -23,6 +23,8 @@
     nominal type descriptor for Combine.AnyCancellable ? thumbnailRequest;
     ChatUtilities.AttachmentMediaLoadCoordinator mediaLoadCoordinator;
     ChatModelsCore.AttachmentID ? playableAttachmentID;
+    Swift.Bool isGif;
+    XVideo.AutoplayManager ? activeAutoplayManager;
 }
 
 @property (nonatomic, readonly) UIView *autoplayableView;

@@ -3,11 +3,12 @@
 #define _TtC19ChatMessageComposer22ComposerBackgroundView_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerBackgroundStyle, UIView, _$s13XDesignSystem5GlassCMn;
+@class ChatMessageComposer.ComposerBackgroundStyle, UIView, _$s13XDesignSystem5GlassCMn, _$sSo7UIColorCSg;
 
 @interface ChatMessageComposer.ComposerBackgroundView : UIView { // (Swift)
     /* instance variables */
     ChatMessageComposer.ComposerBackgroundStyle style;
+    __C.UIColor? tint;
     nominal type descriptor for XDesignSystem.Glass glassView;
 }
 

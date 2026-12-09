@@ -24,6 +24,7 @@
     Swift.Bool isVideoDocked;
     __C.Name ? observedDockedVideoNotification;
     Swift.String? attributionSourcePostID;
+    Swift.Bool hasAttribution;
     Swift.Int immersiveMediaIndex;
     __C.UIRectCorner roundedCorners;
     nominal type descriptor for CoreGraphics.CGFloat ? mediaAspectRatio;

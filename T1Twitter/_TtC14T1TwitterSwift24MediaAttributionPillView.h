@@ -6,7 +6,7 @@
 #include "TFNPreviewSuppressing-Protocol.h"
 #include "TUIImageViewFetchHelperDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.MediaAttributionPillView.Layout ?, UIControl, _$s10TFNUISwift15BadgesImageViewCMn, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSa -> _$s14TwitterUISwift9UserBadgeOMn, _$sSo11UIImageViewC, _$sSo18TUIAvatarImageViewC, _$sSo34TUIAvatarImageViewStaticDataSourceCSg, _$sSo7UILabelC, _$sSo8NSStringCSg, _$ss5Int64VMn ?, _$syycSg, __C.UIEdgeInsets;
+@class Swift.Bool, T1TwitterSwift.MediaAttributionPillView.Layout ?, UIControl, _$s10TFNUISwift15BadgesImageViewCMn, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSa -> _$s14TwitterUISwift9UserBadgeOMn, _$sSo11UIImageViewC, _$sSo18TUIAvatarImageViewC, _$sSo34TUIAvatarImageViewStaticDataSourceCSg, _$sSo7UILabelC, _$sSo7UILabelCSg, _$sSo8NSStringCSg, _$ss5Int64VMn ?, _$syycSg, __C.UIEdgeInsets;
 
 @interface T1TwitterSwift.MediaAttributionPillView : UIControl <TFNPreviewSuppressing, TUIImageViewFetchHelperDelegate> { // (Swift)
     /* instance variables */
@@ -28,6 +28,7 @@
     __C.UILabel nameLabel;
     nominal type descriptor for TFNUISwift.BadgesImageView badgeImageView;
     __C.UIImageView trailingIconView;
+    __C.UILabel? liveMarkLabel;
     nominal type descriptor for CoreGraphics.CGFloat preferredMaxLayoutWidth;
 }
 

@@ -8,7 +8,6 @@
 /* instance methods */
 - (id)tnl_dictionaryValue;
 - (id)tnl_dictionaryDescription;
-- (id)tnl_medadata;
 - (id)tnl_resourceFetchTypeDebugString;
 - (id)tnl_timingDescription;
 - (id)tnl_earliestDate;

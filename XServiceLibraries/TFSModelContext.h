@@ -32,8 +32,7 @@
 @property (nonatomic, readonly) NSNumber *diskCacheSizeBytes;
 
 /* instance methods */
-- (void)flushWithCompletion:(id /* block */)completion;
-- (void)replaceWithFreshCacheWithCompletion:(id /* block */)completion;
+- (void)flushWithCompletionHandler:(id /* block */)handler;
 - (id)init;
 
 @end

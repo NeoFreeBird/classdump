@@ -3,13 +3,14 @@
 #define _TtC11ChatGrokBot24GrokBotInboxFacepileView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotHostingView, UIView, _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> ChatGrokBot.GrokBotsInboxFace;
+@class UIView, _$sSa -> ChatGrokBot.GrokBotsInboxFace, _$sSaySo6UIViewCG, _$sSbSg, __C.CGRect ?;
 
 @interface ChatGrokBot.GrokBotInboxFacepileView : UIView { // (Swift)
     /* instance variables */
     Swift.Array -> ChatGrokBot.GrokBotsInboxFace faces;
-    ChatGrokBot.GrokBotHostingView hostingView;
-    nominal type descriptor for CoreGraphics.CGFloat ? renderedSize;
+    __C.CGRect ? renderedFrame;
+    Swift.Bool? renderedIsRightToLeft;
+    [__C.UIView] seatViews;
 }
 
 /* instance methods */

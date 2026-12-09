@@ -15,12 +15,11 @@
     /* instance variables */
     @40@0:8:16@24@32 imageHighlightView;
     @40@0:8:16@24@32 overlayView;
+    @40@0:8:16@24@32 overlayFetchHelper;
     @40@0:8:16@24@32 titleLabel;
     @40@0:8:16@24@32 hideTitleForSalesWebCard;
-    @40@0:8:16@24@32 overlayImageLoaded;
     @40@0:8:16@24@32 disableInteractionForSalesWebCard;
     @40@0:8:16@24@32 trimVanityZeroWidthCharacters;
-    @40@0:8:16@24@32 overlayOperation;
     @40@0:8:16@24@32 mediaExpandEnabledForSalesWebCard;
 }
 

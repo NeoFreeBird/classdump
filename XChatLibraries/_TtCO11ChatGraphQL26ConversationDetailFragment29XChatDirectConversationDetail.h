@@ -3,10 +3,11 @@
 #define _TtCO11ChatGraphQL26ConversationDetailFragment29XChatDirectConversationDetail_h
 @import Foundation;
 
-@class _$s14GraphQLScalars13NumericStringVMn ?, _$sSSSg, _$sSa -> ChatGraphQL.XChatUserResultsFragment ?, _$sSbSg, _TtCs12_SwiftObject;
+@class ChatGraphQL.ChatThemeChangeFragment ?, _$s14GraphQLScalars13NumericStringVMn ?, _$sSSSg, _$sSa -> ChatGraphQL.XChatUserResultsFragment ?, _$sSbSg, _TtCs12_SwiftObject;
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatDirectConversationDetail : Swift._SwiftObject { // (Swift)
     /* instance variables */
+    ChatGraphQL.ChatThemeChangeFragment ? chatTheme;
     Swift.String? conversationId;
     Swift.Bool? isArchived;
     Swift.Bool? isGrokEnabled;

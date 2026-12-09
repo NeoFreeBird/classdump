@@ -65,6 +65,7 @@
 - (void)setAccessories:(id)accessories;
 - (void)didUpdateAccessories;
 - (void)layoutSubviews;
+- (void)traitCollectionDidChange:(id)change;
 - (void)prepareForReuse;
 - (struct CGSize { double x0; double x1; })systemLayoutSizeFittingSize:(struct CGSize { double x0; double x1; })size withHorizontalFittingPriority:(float)priority verticalFittingPriority:(float)priority;
 - (void)setContentConfiguration:(id)configuration;

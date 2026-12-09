@@ -22,6 +22,7 @@
 - (void)outputViewHostStartNativePictureInPicture:(id)picture;
 - (void)outputViewHostStopNativePictureInPicture:(id)picture;
 - (_Bool)outputViewHostIsNativePictureInPictureActive:(id)active;
+- (_Bool)outputViewHostSkipsLiveCatchUp:(id)up;
 
 @end
 

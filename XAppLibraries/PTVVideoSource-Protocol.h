@@ -55,6 +55,7 @@
 @property (readonly) _Bool receivingSilentAudio;
 @property long long audioOutputMode;
 @property (readonly) long long captureOrientation;
+@property (readonly) long long interfaceCaptureOrientation;
 @property (readonly) _Bool isEncoding;
 
 /* optional instance methods */

@@ -13,6 +13,7 @@
 }
 
 /* instance methods */
+- (void)traitCollectionDidChange:(id)change;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
 - (void)drawRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;

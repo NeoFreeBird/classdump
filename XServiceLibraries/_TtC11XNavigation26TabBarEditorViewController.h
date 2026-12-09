@@ -3,7 +3,7 @@
 #define _TtC11XNavigation26TabBarEditorViewController_h
 @import Foundation;
 
-@class Swift.Bool, UIViewController, XDesignSystem.Button ?, XNavigation.TabBarEditor.Limits, XNavigation.TabBarEditorBarView, XNavigation.TabBarEditorBarView ?, XNavigation.TabBarEditorPickerView ?, XNavigation.TabBarEditorViewController.PickerTarget ?, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarEditor.Option, _$sSSSg, _$sSa -> XNavigation.TabBarController.TabIdentifier, _$sSa -> XNavigation.TabBarEditor.Option, _$sSi, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UIActionCSg, _$sySa -> XNavigation.TabBarController.TabIdentifier _$sGcSg, _$sySbcSg;
+@class Swift.Bool, UIViewController, XDesignSystem.Button ?, XNavigation.TabBarEditor.Limits, XNavigation.TabBarEditorBarView, XNavigation.TabBarEditorBarView ?, XNavigation.TabBarEditorPickerView ?, XNavigation.TabBarEditorViewController.PickerTarget ?, XNavigation.TabBarSelectionStyle, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarEditor.Option, _$sSSSg, _$sSa -> XNavigation.TabBarController.TabIdentifier, _$sSa -> XNavigation.TabBarEditor.Option, _$sSi, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UIActionCSg, _$sySa -> XNavigation.TabBarController.TabIdentifier _$sGcSg, _$sySbcSg;
 
 @interface XNavigation.TabBarEditorViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     XNavigation.TabBarEditor.Limits limits;
     Swift.String? message;
     __C.UIAction? resetAction;
+    XNavigation.TabBarSelectionStyle selectionStyle;
     Swift.Int selectedIndex;
     XNavigation.TabBarEditorBarView barView;
     __C.UIView dismissCatcher;

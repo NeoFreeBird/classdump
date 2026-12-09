@@ -7,15 +7,17 @@
 #include "TFNToasterContextDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class DMConversation.ConversationBuilder, DMInbox.InboxContainerView ?, DMInbox.InboxNavigationActionTriggerStream, DMInbox.InboxNavigationBarBuilder, DMInbox.InboxNavigationBarWorkerPluginPoint ?, DMInbox.InboxSearchBarButton ?, DMInbox.InboxWorkerPluginPointing, DMInbox.TableViewDelegateForwarder ?, DMInbox.VerticalColumnStream, DMUI.DMEventScriber, DMUI.InboxSearchBarAccessoryView ?, Swift.Bool, TFNViewController, UIScrollView, UIView, _$s11ChatGrokBot0B25BotsInboxPromptShownStoreCMn, _$s11ChatGrokBot0bC13CreateActionsCMn, _$s17ChatInboxServices0B21SelectedGrokBotStreamCMn, _$s20ChatConversationList0bC7BuilderCMn, _$s7Combine19CurrentValueSubjectCMn _$s24ChatConversationServices0B13ConfigurationVMn ? _$ss5NeverOMn, _$s9ChatInbox0B10NavigationMp, _$s9ChatInbox0B16VisibilityStreamCMn, _$s9ChatInbox0B19PromptTriggerStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UINavigationItemCSg, _$sSo16UIViewControllerCSg, _$sSo22TFNExpandingButtonItemCSg;
+@class DMConversation.ConversationBuilder, DMInbox.InboxContainerView ?, DMInbox.InboxNavigationActionTriggerStream, DMInbox.InboxNavigationBarBuilder, DMInbox.InboxNavigationBarWorkerPluginPoint ?, DMInbox.InboxSearchBarButton ?, DMInbox.InboxWorkerPluginPointing, DMInbox.TableViewDelegateForwarder ?, DMInbox.VerticalColumnStream, DMUI.DMEventScriber, DMUI.InboxSearchBarAccessoryView ?, Swift.Bool, TFNViewController, UIScrollView, UIView, _$s11ChatGrokBot0B25BotsInboxPromptShownStoreCMn, _$s11ChatGrokBot0bC13CreateActionsCMn, _$s17ChatInboxServices0B21SelectedGrokBotStreamCMn, _$s20ChatConversationList0bC7BuilderCMn, _$s7Combine19CurrentValueSubjectCMn _$s24ChatConversationServices0B13ConfigurationVMn ? _$ss5NeverOMn, _$s9ChatEmail0B12InboxBuilderCMn, _$s9ChatEmail0B19InboxViewControllerCMn ?, _$s9ChatInbox0B10NavigationMp, _$s9ChatInbox0B12FilterStreamCMn, _$s9ChatInbox0B16VisibilityStreamCMn, _$s9ChatInbox0B19PromptTriggerStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UINavigationItemCSg, _$sSo16UIViewControllerCSg, _$sSo22TFNExpandingButtonItemCSg;
 
 @interface DMInbox.InboxViewController : TFNViewController <TFNJumpBackToHomeTimelineBehavior, TFNToasterContextDelegate, UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     DMConversation.ConversationBuilder conversationBuilder;
     nominal type descriptor for ChatConversationList.ConversationListBuilder conversationListBuilder;
+    nominal type descriptor for ChatEmail.EmailInboxBuilder emailInboxBuilder;
     DMUI.DMEventScriber eventScriber;
     nominal type descriptor for ChatGrokBot.GrokBotCreateActions grokBotCreateActions;
     nominal type descriptor for ChatGrokBot.GrokBotsInboxPromptShownStore grokBotsInboxPromptShownStore;
+    nominal type descriptor for ChatInbox.InboxFilterStream inboxFilterStream;
     protocol descriptor for ChatInbox.InboxNavigation inboxNavigation;
     DMInbox.InboxNavigationActionTriggerStream inboxNavigationActionTriggerStream;
     DMInbox.InboxNavigationBarBuilder inboxNavigationBarBuilder;
@@ -23,10 +25,12 @@
     nominal type descriptor for ChatInboxServices.InboxSelectedGrokBotStream inboxSelectedGrokBotStream;
     nominal type descriptor for ChatInbox.InboxVisibilityStream inboxVisibilityStream;
     DMInbox.InboxWorkerPluginPointing inboxWorkerPluginPoint;
+    Swift.Bool isEmailInboxEnabled;
     __C.UINavigationItem? parentNavigationItem;
     DMInbox.VerticalColumnStream verticalColumnStream;
     nominal type descriptor for Combine.CurrentValueSubject nominal type descriptor for ChatConversationServices.ConversationConfiguration ? nominal type descriptor for Swift.Never selectedConversationSubject;
     DMInbox.InboxContainerView ? $__lazy_storage_$_inboxView;
+    nominal type descriptor for ChatEmail.EmailInboxViewController ? emailInboxViewController;
     DMInbox.InboxNavigationBarWorkerPluginPoint ? inboxNavigationBarBuilderWorkerPluginPoint;
     Swift.Bool isGrokBotCreateAvailable;
     __C.UIViewController? listViewController;

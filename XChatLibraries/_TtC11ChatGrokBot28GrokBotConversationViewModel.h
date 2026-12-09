@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot28GrokBotConversationViewModel_h
 @import Foundation;
 
-@class ChatFeatureSwitches.ChatFeatures, ChatGrokBot.GrokBotAppSecretsStore ?, ChatGrokBot.GrokBotAttachmentImageLoader, ChatGrokBot.GrokBotAttachmentResolver, ChatGrokBot.GrokBotAutoReviewBatchMemory, ChatGrokBot.GrokBotAutoReviewStore, ChatGrokBot.GrokBotCarRentalsMessageCache, ChatGrokBot.GrokBotCloudAgentStore ?, ChatGrokBot.GrokBotComputerStatusStore ?, ChatGrokBot.GrokBotConnectorStores ?, ChatGrokBot.GrokBotConnectorSupport, ChatGrokBot.GrokBotCredentialStore ?, ChatGrokBot.GrokBotFirstReplyScriber, ChatGrokBot.GrokBotFlightAirlineLogos, ChatGrokBot.GrokBotFlightsMessageCache, ChatGrokBot.GrokBotHotelsMessageCache, ChatGrokBot.GrokBotMentionChoiceStream, ChatGrokBot.GrokBotMessageListSpec, ChatGrokBot.GrokBotNotificationsAccess ?, ChatGrokBot.GrokBotNotificationsEnabling, ChatGrokBot.GrokBotOnePasswordStore ?, ChatGrokBot.GrokBotPendingSendPersistence ?, ChatGrokBot.GrokBotPhoneCallControlStates, ChatGrokBot.GrokBotPostLinkLoader, ChatGrokBot.GrokBotPublishStore ?, ChatGrokBot.GrokBotPurchaseAutoApproveState, ChatGrokBot.GrokBotPurchaseWalletStore ?, ChatGrokBot.GrokBotReceiptFolds, ChatGrokBot.GrokBotResourcesStore ?, ChatGrokBot.GrokBotRoutineListStore ?, ChatGrokBot.GrokBotRuleChangeStore ?, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotSteppedWidgetStates, ChatGrokBot.GrokBotTemplateShareStore ?, ChatGrokBot.GrokBotUnreadBoundary ?, ChatGrokBot.GrokBotUsageLimitRefusal ?, ChatGrokBot.GrokBotUsageRefusalHold, ChatGrokBot.GrokBotVoiceCallRecordStore ?, ChatGrokBot.GrokBotWeatherMessageCache, ChatGrokUpsell.PremiumUpsellNavigation, ChatModels.ChatToastActionTriggerStream, ChatUtilities.ChatDateFormatter, GrokBotRelay.GrokBotTranscriptStore ?, GrokBotRelay.SandAgentSummary, GrokBotRelay.SandAgentSummary ?, Swift.Bool, _$s10Foundation4DateVMn ?, _$s7Combine18PassthroughSubjectCMn _$sySS _$ss5NeverOMn, _$s7Combine18PassthroughSubjectCMn _$syyt _$ss5NeverOMn, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConnectorConnectStore.BrowserRequest ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConnectorConnectStore.DataCenterRequest ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotListenerConnectStore.BrowserRequest ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotTurnBlockBanner ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotWorkingLine ?, _$s7Combine9PublishedVMn GrokBotRelay.GrokBotTurnFailure ?, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sShySSG, _$s7Combine9PublishedVMn _$sySDySS ChatGrokBot.GrokBotCall, _$s7Combine9PublishedVMn _$sySa -> ChatGrokBot.GrokBotMentionTarget, _$s7Combine9PublishedVMn _$sySa -> ChatGrokBot.GrokBotMessageListRow, _$s7Combine9PublishedVMn _$sySa -> GrokBotRelay.SandAgentSummary, _$sSDyS2S9requestID_ GrokBotRelay.ArgsResolveConnectorGrantResolution resolutiont, _$sSDyS2SG, _$sSDySS ChatGrokBot.GrokBotAppearance, _$sSDySS ChatGrokBot.GrokBotCarRentalRequests.ShownName, _$sSDySS ChatGrokBot.GrokBotCard.Resolution, _$sSDySS ChatGrokBot.GrokBotDraft.Stamp, _$sSDySS ChatGrokBot.GrokBotFlightResultsState, _$sSDySS ChatGrokBot.GrokBotOrder.ShipTo, _$sSDySS ChatGrokBot.GrokBotOrderPayWithOptions, _$sSDySS ChatGrokBot.GrokBotOrderPaymentPick, _$sSDySS ChatGrokBot.GrokBotOrderShipToOptions, _$sSDySS ChatGrokBot.GrokBotTeamSetupRoutinesAnswer, _$sSDySS ChatGrokBot.GrokBotWeather.Selection, _$sSDySS ChatGrokBot.GrokBotXDraftAnswer, _$sSDySS ChatSyncState.ChatPostState, _$sSDySS GrokBotRelay.ArgsResolveLocalToolPermissionResolution, _$sSDySS GrokBotRelay.SandConnectorGrantAsk, _$sSDySS _$s10Foundation3URLVMn, _$sSDySSSD -> ChatGrokBot.GrokBotDraft.EditField String, _$sSDySSSDyS2SGG, _$sSDySSSbG, _$sSDySSShySSGG, _$sSDySSSiG, _$sSS, _$sSS5askID_Sb10hasStartedtSg, _$sSSSg, _$sSa -> ChatGrokBot.GrokBotConversationViewModel.PendingSend, _$sSa -> ChatGrokBot.GrokBotXDraftSettlement.Mark, _$sSa -> GrokBotMark.GrokBotMark.Shape, _$sSa -> GrokBotRelay.GrokBotRoomPerson ?, _$sSa -> GrokBotRelay.GrokBotTurnFailure, _$sSa -> GrokBotRelay.SandTranscriptEntry, _$sSa -> GrokBotRelay.VaultItem ?, _$sScTyyt _$ss5NeverOMn ?, _$sSd, _$sSdSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sShySSG, _$sShySSGSg, _$sSi, _TtCs12_SwiftObject;
+@class ChatFeatureSwitches.ChatFeatures, ChatGrokBot.GrokBotAppSecretsStore ?, ChatGrokBot.GrokBotAttachmentFileStore, ChatGrokBot.GrokBotAttachmentImageLoader, ChatGrokBot.GrokBotAttachmentResolver, ChatGrokBot.GrokBotAutoReviewBatchMemory, ChatGrokBot.GrokBotAutoReviewStore, ChatGrokBot.GrokBotCarRentalsMessageCache, ChatGrokBot.GrokBotCloudAgentStore ?, ChatGrokBot.GrokBotComputerStatusStore ?, ChatGrokBot.GrokBotConnectorStores ?, ChatGrokBot.GrokBotConnectorSupport, ChatGrokBot.GrokBotCredentialStore ?, ChatGrokBot.GrokBotFinanceMessageCache, ChatGrokBot.GrokBotFirstReplyScriber, ChatGrokBot.GrokBotFlightAirlineLogos, ChatGrokBot.GrokBotFlightsMessageCache, ChatGrokBot.GrokBotHotelsMessageCache, ChatGrokBot.GrokBotMentionChoiceStream, ChatGrokBot.GrokBotMessageListSpec, ChatGrokBot.GrokBotModelPreviewStore ?, ChatGrokBot.GrokBotNotificationsAccess ?, ChatGrokBot.GrokBotNotificationsEnabling, ChatGrokBot.GrokBotOnePasswordStore ?, ChatGrokBot.GrokBotPendingSendPersistence ?, ChatGrokBot.GrokBotPhoneCallControlStates, ChatGrokBot.GrokBotPostLinkLoader, ChatGrokBot.GrokBotPublishStore ?, ChatGrokBot.GrokBotPurchaseAutoApproveState, ChatGrokBot.GrokBotPurchaseWalletStore ?, ChatGrokBot.GrokBotReceiptFolds, ChatGrokBot.GrokBotResourcesStore ?, ChatGrokBot.GrokBotRoutineListStore ?, ChatGrokBot.GrokBotRuleChangeStore ?, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotSteppedWidgetStates, ChatGrokBot.GrokBotTemplateShareStore ?, ChatGrokBot.GrokBotUnreadBoundary ?, ChatGrokBot.GrokBotUsageLimitRefusal ?, ChatGrokBot.GrokBotUsageRefusalHold, ChatGrokBot.GrokBotVoiceCallRecordStore ?, ChatGrokBot.GrokBotWeatherMessageCache, ChatGrokUpsell.PremiumUpsellNavigation, ChatModels.ChatToastActionTriggerStream, ChatUtilities.ChatDateFormatter, GrokBotRelay.GrokBotTranscriptStore ?, GrokBotRelay.SandAgentSummary, GrokBotRelay.SandAgentSummary ?, Swift.Bool, _$s10Foundation4DateVMn ?, _$s7Combine18PassthroughSubjectCMn _$sySS _$ss5NeverOMn, _$s7Combine18PassthroughSubjectCMn _$syyt _$ss5NeverOMn, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConnectorConnectStore.BrowserRequest ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConnectorConnectStore.DataCenterRequest ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotListenerConnectStore.BrowserRequest ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotTurnBlockBanner ?, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotWorkingLine ?, _$s7Combine9PublishedVMn GrokBotRelay.GrokBotTurnFailure ?, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sShySSG, _$s7Combine9PublishedVMn _$sySDySS ChatGrokBot.GrokBotCall, _$s7Combine9PublishedVMn _$sySa -> ChatGrokBot.GrokBotMentionTarget, _$s7Combine9PublishedVMn _$sySa -> ChatGrokBot.GrokBotMessageListRow, _$s7Combine9PublishedVMn _$sySa -> GrokBotRelay.SandAgentSummary, _$sSDyS2S9requestID_ GrokBotRelay.ArgsResolveConnectorGrantResolution resolutiont, _$sSDyS2SG, _$sSDySS ChatGrokBot.GrokBotAppearance, _$sSDySS ChatGrokBot.GrokBotCarRentalRequests.ShownName, _$sSDySS ChatGrokBot.GrokBotCard.Resolution, _$sSDySS ChatGrokBot.GrokBotDraft.Stamp, _$sSDySS ChatGrokBot.GrokBotFlightResultsState, _$sSDySS ChatGrokBot.GrokBotOrder.ShipTo, _$sSDySS ChatGrokBot.GrokBotOrderPayWithOptions, _$sSDySS ChatGrokBot.GrokBotOrderPaymentPick, _$sSDySS ChatGrokBot.GrokBotOrderShipToOptions, _$sSDySS ChatGrokBot.GrokBotTeamSetupRoutinesAnswer, _$sSDySS ChatGrokBot.GrokBotWeather.Selection, _$sSDySS ChatGrokBot.GrokBotXDraftAnswer, _$sSDySS ChatSyncState.ChatPostState, _$sSDySS GrokBotRelay.ArgsResolveLocalToolPermissionResolution, _$sSDySS GrokBotRelay.SandConnectorGrantAsk, _$sSDySS _$s10Foundation3URLVMn, _$sSDySSSD -> ChatGrokBot.GrokBotDraft.EditField String, _$sSDySSSDyS2SGG, _$sSDySSSbG, _$sSDySSShySSGG, _$sSDySSSiG, _$sSS, _$sSS5askID_Sb10hasStartedtSg, _$sSSSg, _$sSa -> ChatGrokBot.GrokBotConversationViewModel.PendingSend, _$sSa -> ChatGrokBot.GrokBotXDraftSettlement.Mark, _$sSa -> GrokBotMark.GrokBotMark.Shape, _$sSa -> GrokBotRelay.GrokBotRoomPerson ?, _$sSa -> GrokBotRelay.GrokBotTurnFailure, _$sSa -> GrokBotRelay.SandTranscriptEntry, _$sSa -> GrokBotRelay.VaultItem ?, _$sScTyyt _$ss5NeverOMn ?, _$sSd, _$sSdSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sShySSG, _$sShySSGSg, _$sSi, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotConversationViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -48,6 +48,7 @@
     ChatGrokBot.GrokBotMessageListSpec spec;
     ChatGrokBot.GrokBotConnectorStores ? connectorStores;
     GrokBotRelay.GrokBotTranscriptStore ? store;
+    ChatGrokBot.GrokBotAttachmentFileStore attachmentFileStore;
     ChatGrokBot.GrokBotAttachmentImageLoader attachmentLoader;
     ChatGrokBot.GrokBotAttachmentResolver attachmentResolver;
     ChatGrokBot.GrokBotAutoReviewStore autoReviewStore;
@@ -57,11 +58,11 @@
     ChatGrokBot.GrokBotFirstReplyScriber firstReplyScriber;
     ChatGrokBot.GrokBotFlightAirlineLogos flightAirlineLogos;
     Swift.Bool isBotResourcesCardEnabled;
-    Swift.Bool isEmailSignatureDisabled;
     Swift.Bool isMcpAppsEnabled;
     Swift.Bool isPhoneVerificationCardEnabled;
     Swift.Bool isPostLinkCardAvailable;
     Swift.Bool isPurchasePayOptionsEnabled;
+    Swift.Bool isReadOnlyGroupChat;
     Swift.Bool isSharedMarkdownRendererEnabled;
     Swift.Bool isTemplateSharingEnabled;
     Swift.Bool isTurnBlockRecoveryEnabled;
@@ -84,6 +85,7 @@
     nominal type descriptor for Combine.PassthroughSubject  empty-list () nominal type descriptor for Swift.Never userMessageSubject;
     nominal type descriptor for Combine.PassthroughSubject  empty-list Swift.String nominal type descriptor for Swift.Never xMoneyChallengeOpenSubject;
     ChatGrokBot.GrokBotCarRentalsMessageCache carRentalsMessageCache;
+    ChatGrokBot.GrokBotFinanceMessageCache financeMessageCache;
     ChatGrokBot.GrokBotFlightsMessageCache flightsMessageCache;
     ChatGrokBot.GrokBotHotelsMessageCache hotelsMessageCache;
     ChatGrokBot.GrokBotWeatherMessageCache weatherMessageCache;
@@ -98,6 +100,7 @@
     ChatGrokBot.GrokBotComputerStatusStore ? computerStatusStore;
     ChatGrokBot.GrokBotCredentialStore ? credentialStore;
     Swift.Dictionary empty-list Swift.StringSwift.Dictionary -> ChatGrokBot.GrokBotDraft.EditField String draftEdits;
+    [Swift.String : Swift.String] draftRemovedSignatureHtmls;
     Swift.Dictionary empty-list Swift.String ChatGrokBot.GrokBotDraft.Stamp draftStampsAtAnswer;
     Swift.Dictionary empty-list Swift.String nominal type descriptor for Foundation.URL echoedLocalURLs;
     Swift.Set<Swift.String> expandedAppearanceCardIDs;
@@ -151,13 +154,16 @@
     Swift.Bool canAnswerTeamSetupSteps;
     Swift.Bool isAgentWorking;
     Swift.Bool isAwaitingPublish;
+    Swift.Bool isMessagesRebuildScheduled;
     Swift.Bool isObservingConnectorStores;
     Swift.Bool isObservingPurchaseAutoApprove;
     Swift.Bool isObservingVault;
     Swift.Bool isOnScreen;
+    Swift.Bool isShowingHeldTranscript;
     Swift.Bool isUnreadBoundaryPending;
     Swift.Bool isViewing;
     Swift.String? lastResentText;
+    ChatGrokBot.GrokBotModelPreviewStore ? $__lazy_storage_$_modelPreviews;
     Swift.Double? nextBeforeSeq;
     ChatGrokBot.GrokBotNotificationsAccess ? notificationsAccess;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? notificationsAccessTask;

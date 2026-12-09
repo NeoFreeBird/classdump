@@ -31,7 +31,6 @@
 - (void)logMediaUploadRequestResponse:(id)response context:(id)context mediaUploadScribeParameters:(id)parameters scribeComponent:(id)component scribeElement:(id)element APIError:(id)apierror;
 - (void)logTweetRequestResponse:(id)response withStatusID:(id)id hasMedia:(_Bool)media willRetry:(_Bool)retry APIError:(id)apierror;
 - (void)logFollowRequestResponse:(id)response willRetry:(_Bool)retry APIError:(id)apierror;
-- (void)logRetweetRequestResponse:(id)response willRetry:(_Bool)retry APIError:(id)apierror;
 - (void)logTimelineRequestResponse:(id)response willRetry:(_Bool)retry APIError:(id)apierror;
 - (id)initWithIntegration:(id)integration accountID:(id)id;
 - (id)_scribeGroup;

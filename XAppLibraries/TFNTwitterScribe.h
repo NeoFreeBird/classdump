@@ -11,10 +11,13 @@
 #include "TFSCacheRegistrant-Protocol.h"
 #include "TFSTwitterLegacyScribeLogMethods-Protocol.h"
 
-@class NSObject, NSString, TFSScribe;
+@class NSMutableArray, NSObject, NSString, TFSScribe;
 @protocol TFNTwitterScribeGlobalParameterProvider;
 
-@interface TFNTwitterScribe : NSObject <TFSCacheRegistrant, TFSTwitterLegacyScribeLogMethods>
+@interface TFNTwitterScribe : NSObject <TFSCacheRegistrant, TFSTwitterLegacyScribeLogMethods> {
+    /* instance variables */
+    NSMutableArray *_heldActions;
+}
 
 @property (readonly, copy, nonatomic) NSString *accountID;
 @property (readonly, nonatomic) TFSScribe *scribeService;
@@ -45,6 +48,8 @@
 - (void)logAction:(id)action page:(id)page section:(id)section component:(id)component;
 - (void)logAction:(id)action page:(id)page section:(id)section component:(id)component element:(id)element;
 - (void)logAction:(id)action page:(id)page section:(id)section component:(id)component parameters:(id)parameters;
+- (id)heldActionsLoggedOnMainThreadDuring:(id /* block */)during followedByThoseNotLoggedAgainOf:(id)of;
+- (void)logHeldActions:(id)actions;
 - (void)logAction:(id)action page:(id)page section:(id)section component:(id)component element:(id)element parameters:(id)parameters;
 - (_Bool)_tfn_isPromotedLatencySensitiveEvent:(id)event parameters:(id)parameters;
 - (void)logEvent:(id)event parameters:(id)parameters;

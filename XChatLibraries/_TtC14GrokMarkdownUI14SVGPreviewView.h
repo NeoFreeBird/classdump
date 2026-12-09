@@ -8,6 +8,7 @@
 @interface GrokMarkdownUI.SVGPreviewView : UIView { // (Swift)
     /* instance variables */
     GrokMarkdownUI.UntrustedContentWebView webView;
+    Swift.String measurementNonce;
     Swift.String currentSVGContent;
     __C.CGSize _$scSg -> onSizeMeasured;
 }

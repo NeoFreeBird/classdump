@@ -3,11 +3,11 @@
 #define _TtC13XDesignSystem23TrayScreenshotBezelView_h
 @import Foundation;
 
-@class UIView, _$s12CoreGraphics7CGFloatVMn ?, _$sSo12CAShapeLayerC;
+@class UIView, XDesignSystem.TrayCornerRadii ?, _$sSo12CAShapeLayerC;
 
 @interface XDesignSystem.TrayScreenshotBezelView : UIView { // (Swift)
     /* instance variables */
-    nominal type descriptor for CoreGraphics.CGFloat ? displayCornerRadius;
+    XDesignSystem.TrayCornerRadii ? displayCornerRadii;
     __C.CAShapeLayer edgeHighlightLayer;
 }
 

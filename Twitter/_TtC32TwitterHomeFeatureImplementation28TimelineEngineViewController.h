@@ -85,7 +85,6 @@
 - (_Bool)dataViewController:(id)controller canNavigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
 - (_Bool)dataViewControllerShouldScrollToTop:(id)top forUpdateIndicator:(id)indicator;
 - (void)navigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
-- (void)updateIndicatorDidHandleTap:(id)tap;
 - (id)createScrollPerformanceMetricsWithDelegate:(id)delegate;
 - (void)markAsViewedHelper:(id)helper didViewCells:(id)cells;
 - (void)viewDidLoad;

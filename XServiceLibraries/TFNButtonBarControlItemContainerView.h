@@ -6,13 +6,12 @@
 #include "TFNButton.h"
 #include "TFNButtonBarControlItem.h"
 
-@class UILongPressGestureRecognizer, UIView;
+@class UIView;
 
 @interface TFNButtonBarControlItemContainerView : UIView
 
 @property (readonly, nonatomic) TFNButtonBarControlItem *item;
 @property (readonly, nonatomic) TFNButton *button;
-@property (retain, nonatomic) UILongPressGestureRecognizer *longPressRecognizer;
 
 /* class methods */
 + (struct CGSize { double x0; double x1; })sizeForItem:(id)item sizeClass:(long long)_class;

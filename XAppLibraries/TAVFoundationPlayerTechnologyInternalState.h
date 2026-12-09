@@ -5,6 +5,7 @@
 
 #include "NSObject-Protocol.h"
 #include "TAVFoundationAVPlayerSnapshot.h"
+#include "TAVPerformanceState.h"
 #include "TAVPlayerTechnologyControlState.h"
 #include "TAVPlayerTechnologyState.h"
 #include "TAVVideoQualityState.h"
@@ -29,6 +30,7 @@
 @property (nonatomic) double cachedAccessLogReadTime;
 @property (retain, nonatomic) id <NSObject> accessLogEntryObserver;
 @property (nonatomic) unsigned long long reportedErrorLogEventCount;
+@property (copy, nonatomic) TAVPerformanceState *performanceStateAtLastRequestCountChange;
 
 /* instance methods */
 - (id)init;

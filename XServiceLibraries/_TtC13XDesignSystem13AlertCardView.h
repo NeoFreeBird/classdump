@@ -3,7 +3,7 @@
 #define _TtC13XDesignSystem13AlertCardView_h
 @import Foundation;
 
-@class UIView, XDesignSystem.AlertContentView, XDesignSystem.Glass ?, XDesignSystem.TrayFrostPlate ?, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerCSg, _$sSo13CADisplayLinkCSg, _$sSo6UIViewC;
+@class UIView, XDesignSystem.AlertContentView, XDesignSystem.Glass ?, XDesignSystem.TrayCornerRadii, XDesignSystem.TrayFrostPlate ?, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerCSg, _$sSo13CADisplayLinkCSg, _$sSo6UIViewC;
 
 @interface XDesignSystem.AlertCardView : UIView { // (Swift)
     /* instance variables */
@@ -14,8 +14,7 @@
     XDesignSystem.Glass ? morphGlass;
     XDesignSystem.TrayFrostPlate ? morphFrostPlate;
     __C.CADisplayLink? morphSyncLink;
-    nominal type descriptor for CoreGraphics.CGFloat morphStartTopRadius;
-    nominal type descriptor for CoreGraphics.CGFloat morphStartBottomRadius;
+    XDesignSystem.TrayCornerRadii morphStartRadii;
     nominal type descriptor for CoreGraphics.CGFloat morphStartHeight;
 }
 

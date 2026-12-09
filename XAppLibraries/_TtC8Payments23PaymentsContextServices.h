@@ -3,7 +3,7 @@
 #define _TtC8Payments23PaymentsContextServices_h
 @import Foundation;
 
-@class Payments.HomeNavigationState, Payments.PaymentsAccessControl, Payments.PaymentsAuthSession, Payments.PaymentsCheckoutSession, Payments.PaymentsConfiguration, Payments.PaymentsContextActionService, Payments.PaymentsContextDocumentStorageService, Payments.PaymentsContextModelContext, Payments.PaymentsDataSource, Payments.PaymentsFingerprint, Payments.PaymentsIdentityVerificationCoordinator, Payments.PaymentsLogging, Payments.PaymentsPlaidFundingCardService, Payments.PaymentsPreferencesService, Payments.PaymentsRegionService, Payments.PaymentsSardineMonitoringSession, Payments.PaymentsStripeIssuedCardService, _TtCs12_SwiftObject;
+@class Payments.HomeNavigationState, Payments.PaymentsAccessControl, Payments.PaymentsAuthSession, Payments.PaymentsCheckoutSession, Payments.PaymentsConfiguration, Payments.PaymentsContextActionService, Payments.PaymentsContextDocumentStorageService, Payments.PaymentsContextModelContext, Payments.PaymentsDataSource, Payments.PaymentsIdentityVerificationCoordinator, Payments.PaymentsLogging, Payments.PaymentsPlaidFundingCardService, Payments.PaymentsPreferencesService, Payments.PaymentsRegionService, Payments.PaymentsSardineMonitoringSession, Payments.PaymentsStripeIssuedCardService, _TtCs12_SwiftObject;
 
 @interface Payments.PaymentsContextServices : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,7 +15,6 @@
     Payments.PaymentsContextModelContext modelContext;
     Payments.PaymentsSardineMonitoringSession monitoringSession;
     Payments.PaymentsAuthSession authSession;
-    Payments.PaymentsFingerprint fingerprint;
     Payments.PaymentsPreferencesService preferencesService;
     Payments.PaymentsIdentityVerificationCoordinator identityVerificationCoordinator;
     Payments.PaymentsPlaidFundingCardService fundingCardService;

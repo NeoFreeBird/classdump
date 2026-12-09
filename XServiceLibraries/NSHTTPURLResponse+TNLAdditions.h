@@ -11,7 +11,6 @@
 + (double)tnl_delayFromRetryAfterValue:(id)value;
 
 /* instance methods */
-- (id)tnl_parsedRetryAfterValue;
 - (_Bool)tnl_isEqualToResponse:(id)response;
 - (id)tnl_contentEncoding;
 - (long long)tnl_expectedResponseBodySize;

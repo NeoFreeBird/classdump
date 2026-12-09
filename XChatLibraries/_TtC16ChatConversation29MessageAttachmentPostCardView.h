@@ -10,6 +10,7 @@
     ChatModels.PostPreviewCard ? card;
     Swift.String? postID;
     Swift.Bool usesFilledPlayIcon;
+    Swift.Bool isMediaSensitive;
     ChatConversation.MessageAttachmentPostArticleCardView ? articleView;
     ChatUI.PostArticleCardViewable _$s_So6UIViewCXcSg hostArticleView;
     ChatConversation.MessageAttachmentPostBroadcastCardView ? broadcastView;

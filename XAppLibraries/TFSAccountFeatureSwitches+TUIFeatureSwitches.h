@@ -89,6 +89,7 @@
 - (long long)lonelyBirdsFirstLikeAnimationUpperBound;
 - (id)lonelyBirdsFirstLikeAnimationUrl;
 - (_Bool)isLonelyBirdsFirstLikeAnimationEnabled;
+- (_Bool)isLikeAnimationHeartFlipEnabled;
 - (_Bool)isPrivateAccountRetweetEducationEnabled;
 - (_Bool)isShareLongPressEnabled;
 - (_Bool)isBookmarksSearchEnabled;
@@ -117,6 +118,7 @@
 - (_Bool)communityNotesPreloadedWebviewFailFastEnabled;
 - (_Bool)birdwatchXChatPivotRenderingIsEnabled;
 - (_Bool)birdwatchProposedNotesJetfuelIsEnabledNoImpression;
+- (_Bool)birdwatchPivotJetfuelTrayIsEnabledNoImpression;
 - (_Bool)_isSubscriptionsGatingBypassEnabled;
 - (_Bool)isSubscriptionsEnabledWithProvider:(id)provider;
 - (_Bool)isSubscriptionsProductFeatureListAPIEnabled;
@@ -235,6 +237,10 @@
 - (unsigned long long)maxReportedPlaybackErrorLogEvents;
 - (_Bool)isImmersiveVODRaisedMaximumResolutionEnabled;
 - (_Bool)isEngagedVideoRaisedQualityEnabled;
+- (_Bool)isReleasePrecachedVideosOnTabSwitchEnabled;
+- (_Bool)isStartBitrateCapImmersiveEnabled;
+- (_Bool)isStartBitrateCapInlineEnabled;
+- (_Bool)isAnyStartBitrateCapEnabledNoImpression;
 - (_Bool)pausesVideoAfterInteractivePop;
 - (_Bool)videoFeaturesUpsellEnabled;
 - (double)videoFeaturesUpsellDuration;

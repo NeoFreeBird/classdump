@@ -4,17 +4,15 @@
 @import Foundation;
 
 #include "CustomWKWebView.h"
-#include "PKAddPassesViewControllerDelegate-Protocol.h"
 #include "T1WebViewRequestsDelegate-Protocol.h"
 #include "TFNLayoutMetricsEnvironment-Protocol.h"
-#include "TNLRequestDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 #include "WKNavigationDelegate-Protocol.h"
 #include "WKUIDelegate-Protocol.h"
 
-@class NSString, NSURL, NSURLRequest, TFNTwitterAccount, TFNViewController, TFSKVODispatcher, TFSOpenExternalURLSessionManager, TNLRequestOperation, UIBarButtonItem, UIProgressView, UIWindow;
+@class NSString, NSURL, NSURLRequest, TFNTwitterAccount, TFNViewController, TFSKVODispatcher, TFSOpenExternalURLSessionManager, UIBarButtonItem, UIProgressView, UIWindow;
 
-@interface T1BaseWebViewController : TFNViewController <PKAddPassesViewControllerDelegate, WKNavigationDelegate, WKUIDelegate, UIScrollViewDelegate, TFNLayoutMetricsEnvironment, TNLRequestDelegate> {
+@interface T1BaseWebViewController : TFNViewController <WKNavigationDelegate, WKUIDelegate, UIScrollViewDelegate, TFNLayoutMetricsEnvironment> {
     /* instance variables */
     UIWindow *_originalWindow;
     TFNTwitterAccount *_account;
@@ -31,7 +29,6 @@
 }
 
 @property (retain, nonatomic) CustomWKWebView *webView;
-@property (retain, nonatomic) TNLRequestOperation *passbookCheckOperation;
 @property (nonatomic) _Bool forceReloadCurrentURLOnBecomeActive;
 @property (retain, nonatomic) TFSOpenExternalURLSessionManager *openExternalURLSessionManager;
 @property (copy, nonatomic) NSURLRequest *currentURLRequest;
@@ -124,11 +121,6 @@
 - (void)didUpdateCanGoBack;
 - (void)didUpdateCurrentURL;
 - (id)updateConfiguration:(id)configuration;
-- (void)addPassesViewControllerDidFinish:(id)finish;
-- (void)_checkURLForPassbookContent:(id)content sourceError:(id)error;
-- (_Bool)_loadPassbookPassWithResponse:(id)response data:(id)data;
-- (_Bool)_installPassbookPassFromData:(id)data;
-- (void)tnl_requestOperation:(id)operation didCompleteWithResponse:(id)response;
 - (void)webView:(id)view decidePolicyForNavigationAction:(id)action preferences:(id)preferences decisionHandler:(id /* block */)handler;
 - (void)webView:(id)view decidePolicyForNavigationResponse:(id)response decisionHandler:(id /* block */)handler;
 - (void)webView:(id)view didStartProvisionalNavigation:(id)navigation;

@@ -3,14 +3,14 @@
 #define _TtC32TwitterHomeFeatureImplementation33URTStandardStreamObjectTranslator_h
 @import Foundation;
 
-@class NSObject, _$s11TwitterHome0B26ViewModelImpressionMonitorMp, _$s11TwitterHome21URTBottomCursorLoaderMp, _$s11TwitterHome34URTStreamObjectTranslationRegistryCMn, _$s11TwitterHome41URTTimelineStreamObjectTranslatorDelegateMp ?, _$s13TFSObservable8ObserverCMn _$s10TwitterURT34URTTimelineHydrationObservableTypeVMn ?, _$s14T1TwitterSwift20URTTimelineHydrationCMn, _$s14TFSTwitterCore11URTTimelineCMn ?, _$sSDySS _$s10TwitterURT31TimelineItemPathAssociatedModelMp, _$sSh -> _$s10Foundation4UUIDVMn, _$sSh -> _$s14TFSTwitterCore11URTTimelineC10NavigationOMn, _$sSo17TFNTwitterAccountC;
+@class NSObject, _$s10XUtilities20MainActorObservationCMn ?, _$s11TwitterHome0B26ViewModelImpressionMonitorMp, _$s11TwitterHome21URTBottomCursorLoaderMp, _$s11TwitterHome34URTStreamObjectTranslationRegistryCMn, _$s11TwitterHome41URTTimelineStreamObjectTranslatorDelegateMp ?, _$s14T1TwitterSwift20URTTimelineHydrationCMn, _$s14TFSTwitterCore11URTTimelineCMn ?, _$sSDySS _$s10TwitterURT31TimelineItemPathAssociatedModelMp, _$sSh -> _$s10Foundation4UUIDVMn, _$sSh -> _$s14TFSTwitterCore11URTTimelineC10NavigationOMn, _$sSo17TFNTwitterAccountC;
 
 @interface TwitterHomeFeatureImplementation.URTStandardStreamObjectTranslator : NSObject { // (Swift)
     /* instance variables */
     protocol descriptor for TwitterHome.URTTimelineStreamObjectTranslatorDelegate ? delegate;
     protocol descriptor for TwitterHome.HomeViewModelImpressionMonitor viewModelImpressionMonitor;
     nominal type descriptor for T1TwitterSwift.URTTimelineHydration urtTimelineHydration;
-    nominal type descriptor for TFSObservable.Observer nominal type descriptor for TwitterURT.URTTimelineHydrationObservableType ? urtTimelineHydrationObserver;
+    nominal type descriptor for XUtilities.MainActorObservation ? urtTimelineHydrationObserver;
     nominal type descriptor for TFSTwitterCore.URTTimeline ? urtTimeline;
     protocol descriptor for TwitterHome.URTBottomCursorLoader bottomCursorLoader;
     Swift.Set -> nominal type descriptor for Foundation.UUID translatedUpdateDisplayActionUIDs;

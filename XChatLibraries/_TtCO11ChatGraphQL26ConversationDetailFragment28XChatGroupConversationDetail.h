@@ -3,10 +3,11 @@
 #define _TtCO11ChatGraphQL26ConversationDetailFragment28XChatGroupConversationDetail_h
 @import Foundation;
 
-@class ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata ?, ChatGraphQL.XChatUserResultsFragment ?, _$sSSSg, _$sSa -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupAdminsResults ?, _$sSa -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults ?, _$sSa -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupRemovedUsersResults ?, _$sSa -> ChatGraphQL.XChatUserResultsFragment ?, _$sSbSg, _TtCs12_SwiftObject;
+@class ChatGraphQL.ChatThemeChangeFragment ?, ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata ?, ChatGraphQL.XChatUserResultsFragment ?, _$sSSSg, _$sSa -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupAdminsResults ?, _$sSa -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults ?, _$sSa -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupRemovedUsersResults ?, _$sSa -> ChatGraphQL.XChatUserResultsFragment ?, _$sSbSg, _TtCs12_SwiftObject;
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail : Swift._SwiftObject { // (Swift)
     /* instance variables */
+    ChatGraphQL.ChatThemeChangeFragment ? chatTheme;
     Swift.String? conversationId;
     Swift.Array -> ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupAdminsResults ? groupAdminsResults;
     ChatGraphQL.XChatUserResultsFragment ? groupCreatedByUserResults;

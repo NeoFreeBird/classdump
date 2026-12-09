@@ -3,11 +3,12 @@
 #define _TtC16ChatConversation16MessageQuoteView_h
 @import Foundation;
 
-@class ChatConversation.MessageQuoteBodyView, ChatConversation.MessageQuoteHeaderView, ChatConversation.MessageQuotePostPreviewView, ChatConversation.MessageQuoteView.Configuration ?, ChatConversation.MessageQuoteViewDelegate ?, ChatConversation.MessageTextView, ChatUI.ChatColorProviding ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, ChatUtilities.VideoImageLoader, Swift.Bool, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo12UIScrollViewCSgXw;
+@class ChatConversation.MessageQuoteBodyView, ChatConversation.MessageQuoteBookingLinkPreviewView, ChatConversation.MessageQuoteHeaderView, ChatConversation.MessageQuotePostPreviewView, ChatConversation.MessageQuoteView.Configuration ?, ChatConversation.MessageQuoteViewDelegate ?, ChatConversation.MessageTextView, ChatUI.ChatColorProviding ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, ChatUtilities.VideoImageLoader, Swift.Bool, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo12UIScrollViewCSgXw;
 
 @interface ChatConversation.MessageQuoteView : UIView { // (Swift)
     /* instance variables */
     ChatConversation.MessageQuoteBodyView bodyContainerView;
+    ChatConversation.MessageQuoteBookingLinkPreviewView bookingLinkPreviewView;
     ChatConversation.MessageQuoteHeaderView headerView;
     ChatUI.PlayIconView mediaPlayIconView;
     ChatUI.ChatRemoteImageView mediaThumbnailView;

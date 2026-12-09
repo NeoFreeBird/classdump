@@ -25,11 +25,9 @@
 @property (nonatomic, readonly) _Bool isSupportedViewSourceForAnimation;
 @property (nonatomic, readonly) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } exclusionFrameInWindow;
 @property (nonatomic, readonly) double videoAspectRatio;
-@property (nonatomic, readonly) _Bool isPresentingFromBottomDock;
 @property (nonatomic, readonly) _Bool isLiveChatAutoOpenEnabled;
 @property (nonatomic, readonly) _Bool allowsUpwardSwipeToDismiss;
 @property (nonatomic, readonly) _Bool isDropToDockEnabled;
-@property (nonatomic, readonly) double dropToDockIntentHoldDuration;
 @property (nonatomic, readonly) _Bool usesFirstCardEasyDismissCriteria;
 @property (nonatomic, readonly) _Bool isCurrentCardDockEligible;
 

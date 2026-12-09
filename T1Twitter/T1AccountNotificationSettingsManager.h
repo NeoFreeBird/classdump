@@ -20,8 +20,7 @@
     NSNumber"16@0:8 *_checkedInState;
     NSNumber"16@0:8 *removingPushQueue;
     NSNumber"16@0:8 *_removingPush;
-    NSNumber"16@0:8 *pushTemplateLoadingAndAuthStateObservable;
-    NSNumber"16@0:8 *pushTemplateLoadingAndAuthStateInput;
+    NSNumber"16@0:8 *pushTemplateLoadingAndAuthState;
     NSNumber"16@0:8 *$__lazy_storage_$_allKeysForQueryableSettings;
     NSNumber"16@0:8 *$__lazy_storage_$_legacySettingsValuesProperties;
     NSNumber"16@0:8 *$__lazy_storage_$_pushSettingsValuesProperty;

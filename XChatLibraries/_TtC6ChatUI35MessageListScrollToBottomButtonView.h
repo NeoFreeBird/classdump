@@ -3,15 +3,17 @@
 #define _TtC6ChatUI35MessageListScrollToBottomButtonView_h
 @import Foundation;
 
-@class Swift.Bool, UIControl, _$sSo11UIImageViewC, _$sSo13UILayoutGuideCSg, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC;
+@class Swift.Bool, UIControl, _$sSo11UIImageViewC, _$sSo13UILayoutGuideCSg, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo7UIColorCSg;
 
 @interface ChatUI.MessageListScrollToBottomButtonView : UIControl { // (Swift)
     /* instance variables */
     Swift.Bool isVisible;
+    __C.UIColor? chatThemeTint;
     __C.UIView contentView;
     __C.UIImageView imageView;
     __C.UILayoutGuide? bottomChromeLayoutGuide;
     __C.NSLayoutConstraint? bottomConstraint;
+    __C.NSLayoutConstraint? trailingConstraint;
 }
 
 @property (nonatomic) _Bool highlighted;

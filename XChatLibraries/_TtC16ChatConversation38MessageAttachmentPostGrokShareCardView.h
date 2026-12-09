@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation38MessageAttachmentPostGrokShareCardView_h
 @import Foundation;
 
-@class ChatModels.GrokSharePreview ?, ChatUI.ChatImageLoading ?, ChatUI.ChatRemoteImageView, UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatModels.GrokSharePreview ?, ChatUI.ChatImageLoading ?, ChatUI.ChatRemoteImageView, Swift.Bool, UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentPostGrokShareCardView : UIView { // (Swift)
     /* instance variables */
@@ -21,6 +21,7 @@
     __C.UILabel responseTextLabel;
     ChatUI.ChatRemoteImageView responseImageView;
     ChatModels.GrokSharePreview ? preview;
+    Swift.Bool isMediaSensitive;
     ChatUI.ChatImageLoading ? imageLoader;
 }
 

@@ -70,6 +70,7 @@
 - (void)fleetLineView:(id)view presentMenuSheet:(id)sheet fromGestureRecognizer:(id)recognizer;
 - (id)fleetLineViewScribeContext:(id)context;
 - (void)fleetLineView:(id)view showProfileForUser:(id)user;
+- (void)fleetLineView:(id)view unfollowUser:(id)user;
 - (void)fleetLineView:(id)view pushViewController:(id)controller;
 - (void)fleetLineView:(id)view didUpdateContentItemCount:(long long)count;
 - (_Bool)isOnHomeTab;

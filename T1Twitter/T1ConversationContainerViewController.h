@@ -71,7 +71,6 @@
     NSNumber"16@0:8 *immersiveRepliesSheet;
     NSNumber"16@0:8 *isPreparingCachedConversationPresentation;
     NSNumber"16@0:8 *needsCachedConversationFocalAlignment;
-    NSNumber"16@0:8 *isFocalStatusRevealPending;
     NSNumber"16@0:8 *conversationTimelineReadyCompletions;
     NSNumber"16@0:8 *cachedConversationPresentationCompletion;
     NSNumber"16@0:8 *cachedConversationNavigationBarInset;
@@ -105,6 +104,7 @@
 - (void)updateForState:(long long)state;
 - (void)updateFocalPinningInsets;
 - (_Bool)allowsJumpBackToHomeTimeline;
+- (_Bool)allowsRestoreAfterJumpBackToHomeTimeline;
 - (double)preferredHeightForModalSheetViewController:(id)controller modalContentViewVisibleEdgeInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
 - (void)presentAppStoreOverlayForFocalStatusIfNeeded;
 - (void)presentConfettiWithNotification:(id)notification;

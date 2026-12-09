@@ -3,7 +3,7 @@
 #define _TtC17XArticlesComposer16ArticleCoverView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XArticlesComposer.ArticleCoverView.Content, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC, _$sSo11UIStackViewC, _$sSo14UIProgressViewC, _$sSo6UIMenuCSgycSg, _$sSo6UIViewC, _$sSo7UIImageCSg _$s14TFSTwitterCore18TwitterEntityMediaCMn _$sYacSg, _$sSo7UILabelC, _$sSo8UIButtonC;
+@class Swift.Bool, UIView, XArticlesComposer.ArticleCoverMenuControl, XArticlesComposer.ArticleCoverView.Content, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC, _$sSo11UIStackViewC, _$sSo14UIProgressViewC, _$sSo6UIMenuCSgycSg, _$sSo6UIViewC, _$sSo7UIImageCSg _$s14TFSTwitterCore18TwitterEntityMediaCMn _$sYacSg, _$sSo7UILabelC;
 
 @interface XArticlesComposer.ArticleCoverView : UIView { // (Swift)
     /* instance variables */
@@ -18,7 +18,7 @@
     __C.UIView dimmingView;
     __C.UIProgressView progressView;
     __C.UILabel failureLabel;
-    __C.UIButton menuButton;
+    XArticlesComposer.ArticleCoverMenuControl menuControl;
     XArticlesComposer.ArticleCoverView.Content content;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? remoteImageTask;
 }

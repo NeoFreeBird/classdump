@@ -14,14 +14,18 @@
     XDesignSystem.TrayInterruptibleTransition bottomEdgeReveal;
     Swift.Bool isBottomEdgeSuspended;
     Swift.Bool usesMaskFades;
+    Swift.Bool hangsTopFadeFromRegion;
     weak __C.UIScrollView? region;
     Swift.Array -> nominal type descriptor for Foundation.NSKeyValueObservation observations;
     nominal type descriptor for CoreGraphics.CGFloat restTopInset;
     nominal type descriptor for CoreGraphics.CGFloat restBottomInset;
+    nominal type descriptor for CoreGraphics.CGFloat bottomFadeRampInset;
     Swift.Bool isTopFadeEnabled;
     Swift.Bool isBottomFadeEnabled;
     __C.CAGradientLayer fadeMask;
     nominal type descriptor for CoreGraphics.CGFloat top_AA6bottomtSg maskBandAnchors;
+    nominal type descriptor for CoreGraphics.CGFloat chromeTopAnchorY;
+    nominal type descriptor for CoreGraphics.CGFloat overlayWidth;
 }
 
 @end

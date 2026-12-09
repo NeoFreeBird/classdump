@@ -5,11 +5,13 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatMessageComposer.ComposerVoicePlayPauseButton, ChatMessageComposer.MessageComposerVoiceState ?, ChatMessageComposer.MessageComposerVoiceViewModel ?, ChatUI.AudioWaveformView, UIView, _$sSo7UILabelC;
+@class ChatMessageComposer.ComposerVoicePlayPauseButton, ChatMessageComposer.MessageComposerVoiceState ?, ChatMessageComposer.MessageComposerVoiceViewModel ?, ChatUI.AudioWaveformView, Swift.Bool, UIView, _$sSo6UIViewCSg, _$sSo7UILabelC;
 
 @interface ChatMessageComposer.ComposerVoiceView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
-    ChatMessageComposer.MessageComposerVoiceViewModel ? viewModel;
+    Swift.Bool stretchesWaveformWhileAnimating;
+    ChatMessageComposer.MessageComposerVoiceViewModel ? currentViewModel;
+    __C.UIView? lookBeforeStateChange;
     ChatMessageComposer.MessageComposerVoiceState ? state;
     ChatUI.AudioWaveformView audioWaveView;
     __C.UILabel durationLabel;

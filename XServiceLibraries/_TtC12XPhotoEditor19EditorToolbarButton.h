@@ -5,11 +5,11 @@
 
 #include "XDSButton.h"
 
-@class Swift.Bool, XDesignSystem.Button.SizeClass, XIcons.XIcon, XPhotoEditor.EditorToolbarButton _$scSg ->, XPhotoEditor.EditorToolbarButton.CornerStyle, XPhotoEditor.EditorToolbarStyle, _$sSSSg;
+@class Swift.Bool, XDesignSystem.Button.SizeClass, XPhotoEditor.EditorToolbarButton _$scSg ->, XPhotoEditor.EditorToolbarButton.CornerStyle, XPhotoEditor.EditorToolbarButton.IconSource, XPhotoEditor.EditorToolbarStyle, _$sSSSg;
 
 @interface XPhotoEditor.EditorToolbarButton : XDSButton { // (Swift)
     /* instance variables */
-    XIcons.XIcon icon;
+    XPhotoEditor.EditorToolbarButton.IconSource iconSource;
     XPhotoEditor.EditorToolbarButton.CornerStyle cornerStyle;
     XPhotoEditor.EditorToolbarStyle style;
     XDesignSystem.Button.SizeClass size;
@@ -18,6 +18,7 @@
 
 @property (nonatomic, copy) id /* block */ tapActionBlock;
 @property (nonatomic) _Bool hasBadge;
+@property (nonatomic) _Bool drawsSelectedLook;
 @property (nonatomic) _Bool selected;
 
 /* instance methods */

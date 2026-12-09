@@ -3,11 +3,12 @@
 #define _TtC16ChatConversation35MessageListBookingLinkRefreshWorker_h
 @import Foundation;
 
-@class ChatConversation.ConversationMessageListItemStream, ChatConversation.MessageBookingLinkResolving, ChatConversation.MessageListSequenceNumberStream, ChatConversation.MessageListVisibilityStream, _$s11XFoundation13CombineWorkerCN, _$sSo014Subsystem_ios_B39Arm64_mainMediaAttachmentResolveDeciderC;
+@class ChatConversation.ConversationMessageListItemStream, ChatConversation.MessageBookingLinkResolving, ChatConversation.MessageListSequenceNumberStream, ChatConversation.MessageListVisibilityStream, ChatModels.ConversationMetadataStream, _$s11XFoundation13CombineWorkerCN, _$sSo014Subsystem_ios_B39Arm64_mainMediaAttachmentResolveDeciderC;
 
 @interface ChatConversation.MessageListBookingLinkRefreshWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
     ChatConversation.MessageBookingLinkResolving bookingLinkResolver;
+    ChatModels.ConversationMetadataStream conversationMetadataStream;
     __C.Subsystem_ios_iosArm64_mainMediaAttachmentResolveDecider linkResolveDecider;
     ChatConversation.ConversationMessageListItemStream messageListItemStream;
     ChatConversation.MessageListSequenceNumberStream messageListSequenceNumberStream;

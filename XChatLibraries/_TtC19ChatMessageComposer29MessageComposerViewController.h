@@ -3,7 +3,7 @@
 #define _TtC19ChatMessageComposer29MessageComposerViewController_h
 @import Foundation;
 
-@class ChatMessageComposer.InitialMessageComposerViewModelBuilder, ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerActionTriggerStream, ChatMessageComposer.MessageComposerContainerView ?, ChatMessageComposer.MessageComposerListener ?, ChatMessageComposer.MessageComposerMediaDropInteractionDelegate, ChatMessageComposer.MessageComposerSurface ?, ChatMessageComposer.MessageComposerViewModelStream, ChatMessageComposer.MessageComposerWorkerPluginPoint, ChatUI.ChatColorProviding, Swift.Bool, UIViewController, _$s13XAutocomplete23AutocompleteStateStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo17UIDropInteractionCSg;
+@class ChatConversationServices.ConversationChatThemeSentBubbleColorStream, ChatConversationServices.ConversationChatThemeTintStream, ChatMessageComposer.InitialMessageComposerViewModelBuilder, ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerActionTriggerStream, ChatMessageComposer.MessageComposerContainerView ?, ChatMessageComposer.MessageComposerListener ?, ChatMessageComposer.MessageComposerMediaDropInteractionDelegate, ChatMessageComposer.MessageComposerSurface ?, ChatMessageComposer.MessageComposerViewModelStream, ChatMessageComposer.MessageComposerWorkerPluginPoint, ChatUI.ChatColorProviding, Swift.Bool, UIViewController, _$s13XAutocomplete23AutocompleteStateStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo17UIDropInteractionCSg;
 
 @interface ChatMessageComposer.MessageComposerViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -12,6 +12,8 @@
     ChatMessageComposer.MessageComposerContainerView ? $__lazy_storage_$_internalView;
     ChatMessageComposer.MessageComposerSurface ? quickComposerSurface;
     nominal type descriptor for XAutocomplete.AutocompleteStateStream autocompleteStateStream;
+    ChatConversationServices.ConversationChatThemeSentBubbleColorStream conversationChatThemeSentBubbleColorStream;
+    ChatConversationServices.ConversationChatThemeTintStream conversationChatThemeTintStream;
     ChatMessageComposer.InitialMessageComposerViewModelBuilder initialMessageComposerViewModelBuilder;
     ChatMessageComposer.MessageComposerMediaDropInteractionDelegate mediaDropInteractionDelegate;
     ChatMessageComposer.MediaImageService mediaImageService;

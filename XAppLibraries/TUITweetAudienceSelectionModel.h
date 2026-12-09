@@ -21,7 +21,7 @@
     @40@0:8:16@24@32 communityCollectionModel;
     @40@0:8:16@24@32 collectionModelObserver;
     @40@0:8:16@24@32 communityMembershipsSliceViewModel;
-    @40@0:8:16@24@32 hasCommunityMembershipsObserver;
+    @40@0:8:16@24@32 hasCommunityMembershipsObservation;
     @40@0:8:16@24@32 selectedCommunityModelObserver;
 }
 
@@ -37,6 +37,7 @@
 
 /* instance methods */
 - (id)initWithCommunitiesContext:(id)context accountID:(id)id protectedAccount:(_Bool)account everyoneAudienceCopyExperimentEnabled:(_Bool)enabled publicAudienceEnabled:(_Bool)enabled superFollowersEnabled:(_Bool)enabled;
+- (void)dealloc;
 - (id)addObserver:(id)observer;
 - (void)removeObserver:(id)observer;
 - (void)reloadAudienceIfNeeded;

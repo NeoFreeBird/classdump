@@ -3,7 +3,7 @@
 #define _TtC10CallEngine27CallConnectionQualityWorker_h
 @import Foundation;
 
-@class CallEngine.CallConnectionQualityStream, CallEngine.CallPeerReconnectingStream, CallMedia.CallMediaStatisticsStream, CallMedia.CallRemoteParticipantsStream, CallModels.CallConnectionStateStream, CallModels.CallParticipantIdentity, _$s11XFoundation11AsyncWorkerCN;
+@class CallEngine.CallConnectionQualityStream, CallEngine.CallPeerReconnectingStream, CallEngine.CallScribeEmitter, CallMedia.CallMediaStatisticsStream, CallMedia.CallRemoteParticipantsStream, CallModels.CallConnectionStateStream, CallModels.CallParticipantIdentity, _$s11XFoundation11AsyncWorkerCN;
 
 @interface CallEngine.CallConnectionQualityWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     CallMedia.CallRemoteParticipantsStream callRemoteParticipantsStream;
     CallMedia.CallMediaStatisticsStream callMediaStatisticsStream;
     CallEngine.CallConnectionQualityStream callConnectionQualityStream;
+    CallEngine.CallScribeEmitter emitter;
 }
 
 @end

@@ -14,7 +14,7 @@
     NSNumber"16@0:8 *visiblePanelIDs;
     NSNumber"16@0:8 *badgeCountsForUserID;
     NSNumber"16@0:8 *communitiesAppNavigationEntryVisibilityManager;
-    NSNumber"16@0:8 *communitiesEntryVisibilityObservationHandle;
+    NSNumber"16@0:8 *communitiesEntryVisibilityObservation;
     NSNumber"16@0:8 *listFeatureSwitches;
     NSNumber"16@0:8 *profileViewModel;
     NSNumber"16@0:8 *cachedFollowerRequestsItem;

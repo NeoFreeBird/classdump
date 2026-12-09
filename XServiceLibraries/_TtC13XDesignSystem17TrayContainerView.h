@@ -3,7 +3,7 @@
 #define _TtC13XDesignSystem17TrayContainerView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XDesignSystem.Glass ?, XDesignSystem.TrayContainerView.PathKey ?, XDesignSystem.TrayFrostPlate ?, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo13CADisplayLinkCSg, _$sSo6UIViewC, _$sSo6UIViewCSg;
+@class Swift.Bool, UIView, XDesignSystem.Glass ?, XDesignSystem.TrayContainerView.PathKey ?, XDesignSystem.TrayCornerRadii, XDesignSystem.TrayFrostPlate ?, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo13CADisplayLinkCSg, _$sSo6UIViewC, _$sSo6UIViewCSg;
 
 @interface XDesignSystem.TrayContainerView : UIView { // (Swift)
     /* instance variables */
@@ -12,15 +12,13 @@
     XDesignSystem.Glass ? glass;
     XDesignSystem.TrayFrostPlate ? frostPlate;
     __C.UIView? contentView;
-    nominal type descriptor for CoreGraphics.CGFloat topCornerRadius;
-    nominal type descriptor for CoreGraphics.CGFloat bottomCornerRadius;
+    XDesignSystem.TrayCornerRadii cornerRadii;
     Swift.Bool isFullScreenSurface;
     Swift.Bool isDissolved;
     XDesignSystem.TrayContainerView.PathKey ? lastAppliedPathKey;
     __C.CAShapeLayer maskLayer;
     __C.CADisplayLink? morphSyncLink;
-    nominal type descriptor for CoreGraphics.CGFloat morphStartTopRadius;
-    nominal type descriptor for CoreGraphics.CGFloat morphStartBottomRadius;
+    XDesignSystem.TrayCornerRadii morphStartRadii;
     nominal type descriptor for CoreGraphics.CGFloat morphStartHeight;
 }
 

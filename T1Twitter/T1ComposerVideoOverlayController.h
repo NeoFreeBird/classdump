@@ -27,7 +27,6 @@
 
 /* instance methods */
 - (id)initWithAccount:(id)account;
-- (id)showVideoForStatus:(id)status mediaEntity:(id)entity inHostView:(id)view;
 - (void)updateClipRangeFromURLString:(id)urlstring;
 - (void)updateAttributionWithIsEmbedPresentation:(_Bool)presentation;
 - (void)startAutoplayIfNeeded;

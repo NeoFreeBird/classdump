@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot23GrokBotShipmentCardView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotCardTitleBarView, ChatGrokBot.GrokBotConnectHeaderView, ChatGrokBot.GrokBotShipmentProgressView, Swift.Bool, UIView, _$sSo22UITapGestureRecognizerCSg, _$sSo7UILabelC, _$syycSg;
+@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotCardTitleBarView, ChatGrokBot.GrokBotConnectHeaderView, ChatGrokBot.GrokBotShipmentProgressView, Swift.Bool, UIView, _$sSa -> ChatGrokBot.GrokBotOrderThumbnailView, _$sSo22UITapGestureRecognizerCSg, _$sSo7UILabelC, _$syycSg;
 
 @interface ChatGrokBot.GrokBotShipmentCardView : UIView { // (Swift)
     /* instance variables */
@@ -14,6 +14,8 @@
     ChatGrokBot.GrokBotShipmentProgressView progressView;
     ChatGrokBot.GrokBotCardTitleBarView titleBarView;
     ChatGrokBot.GrokBotCardButton trackButton;
+    __C.UILabel thumbnailCountLabel;
+    Swift.Array -> ChatGrokBot.GrokBotOrderThumbnailView thumbnailViews;
     __C.UITapGestureRecognizer? $__lazy_storage_$_titleBarTapRecognizer;
     (() -> ())? foldToggleAction;
     Swift.Bool isFolded;

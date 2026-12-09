@@ -8,6 +8,7 @@
 @interface XPhotoEditor.MediaStyleTrayColorsPaneView : UIView { // (Swift)
     /* instance variables */
     (() -> ())? onToggleCustomColors;
+    (() -> ())? onOpenCustomColorSpectrum;
     XPhotoEditor.MediaStyleTrayColors _colors;
     XPhotoEditor.MediaStyleTrayCustomColorEntry _customColorEntry;
     XPhotoEditor.MediaStyleTrayPaneScrollView _scrollView;

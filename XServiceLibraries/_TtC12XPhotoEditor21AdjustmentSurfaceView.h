@@ -3,17 +3,22 @@
 #define _TtC12XPhotoEditor21AdjustmentSurfaceView_h
 @import Foundation;
 
-@class UIView, XPhotoEditor.AdjustmentCropView, XPhotoEditor.EditorToolbarButton ?, _$sSa -> XPhotoEditor.AdjustmentAspect aspect_ XPhotoEditor.EditorToolbarButton buttont, _$sSaySo6UIViewCG, _$sSo11UIStackViewCSg, _$syycSg, __C.UIEdgeInsets;
+@class Swift.Bool, UIView, XPhotoEditor.AdjustmentCropView, XPhotoEditor.CropRotationDialView, XPhotoEditor.MediaEditorToolbarItemView ?, XPhotoEditor.MediaEditorToolbarView, _$sSa -> XPhotoEditor.AdjustmentAspect aspect_ XPhotoEditor.MediaEditorToolbarItemView itemt, _$sSa -> XPhotoEditor.MediaEditorToolbarItemView, _$sSa -> XPhotoEditor.MediaEditorToolbarItemView ?, _$syycSg, __C.UIEdgeInsets;
 
 @interface XPhotoEditor.AdjustmentSurfaceView : UIView { // (Swift)
     /* instance variables */
     XPhotoEditor.AdjustmentCropView cropView;
     __C.UIEdgeInsets contentInsets;
-    __C.UIStackView? $__lazy_storage_$_footerStackView;
-    XPhotoEditor.EditorToolbarButton ? activePresetButton;
-    Swift.Array -> XPhotoEditor.AdjustmentAspect aspect_ XPhotoEditor.EditorToolbarButton buttont presetButtons;
-    [__C.UIView] footerItems;
+    XPhotoEditor.MediaEditorToolbarView toolbarView;
+    XPhotoEditor.CropRotationDialView rotationDial;
+    Swift.Array -> XPhotoEditor.MediaEditorToolbarItemView footerItems;
+    Swift.Array -> XPhotoEditor.MediaEditorToolbarItemView ? $__lazy_storage_$_rotateModeItems;
+    XPhotoEditor.MediaEditorToolbarItemView ? activePresetItem;
+    XPhotoEditor.MediaEditorToolbarItemView ? flipItem;
+    Swift.Array -> XPhotoEditor.AdjustmentAspect aspect_ XPhotoEditor.MediaEditorToolbarItemView itemt presetItems;
+    Swift.Bool hasFooterContent;
     (() -> ())? onRotate;
+    (() -> ())? onFlip;
 }
 
 /* instance methods */

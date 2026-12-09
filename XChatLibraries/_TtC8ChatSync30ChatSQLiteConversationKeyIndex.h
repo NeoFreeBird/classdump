@@ -3,11 +3,12 @@
 #define _TtC8ChatSync30ChatSQLiteConversationKeyIndex_h
 @import Foundation;
 
-@class ChatDatabase.ChatSQLiteDatabase, _TtCs12_SwiftObject;
+@class ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatPendingKeyUploadClearedStream, _TtCs12_SwiftObject;
 
 @interface ChatSync.ChatSQLiteConversationKeyIndex : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatDatabase.ChatSQLiteDatabase database;
+    ChatKeys.ChatPendingKeyUploadClearedStream pendingKeyUploadClearedStream;
 }
 
 @end

@@ -3,13 +3,13 @@
 #define _TtC10TwitterURT33URTTimelinePromptImpressionLedger_h
 @import Foundation;
 
-@class _$sSaySo8NSObject_pG, _$sSh -> TwitterURT.URTTimelinePromptImpressionLedger.Key, _$sSo20NSNotificationCenterC, _TtCs12_SwiftObject;
+@class _$s10XUtilities6AtomicCMn _$sySh -> TwitterURT.URTTimelinePromptImpressionLedger.Key, _$sSaySo8NSObject_pG, _$sSo20NSNotificationCenterC, _TtCs12_SwiftObject;
 
 @interface TwitterURT.URTTimelinePromptImpressionLedger : Swift._SwiftObject { // (Swift)
     /* instance variables */
     __C.NSNotificationCenter notificationCenter;
     [__C.NSObject] observers;
-    Swift.Set -> TwitterURT.URTTimelinePromptImpressionLedger.Key loggedKeys;
+    nominal type descriptor for XUtilities.Atomic  empty-list Swift.Set -> TwitterURT.URTTimelinePromptImpressionLedger.Key loggedKeys;
 }
 
 @end

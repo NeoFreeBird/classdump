@@ -3,13 +3,13 @@
 #define _TtC14T1TwitterSwift48T1CommunitiesAppNavigationEntryVisibilityManager_h
 @import Foundation;
 
-@class _$s13TFSObservable16ObservableEntityCMn Swift.Bool, _$sSo17TFNTwitterAccountC, _$sypSg, _TtCs12_SwiftObject;
+@class _$s10XUtilities16AsyncBroadcasterCMn Swift.Bool, _$sScTyyt _$ss5NeverOMn ?, _$sSo17TFNTwitterAccountC, _TtCs12_SwiftObject;
 
 @interface T1TwitterSwift.T1CommunitiesAppNavigationEntryVisibilityManager : Swift._SwiftObject { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
-    Any? communityCollectionModelHasMembershipsObservationHandle;
-    nominal type descriptor for TFSObservable.ObservableEntity Swift.Bool shouldNavigationEntryBeVisibleObservable;
+    Swift.Task empty-list () nominal type descriptor for Swift.Never ? hasCommunityMembershipsObservation;
+    nominal type descriptor for XUtilities.AsyncBroadcaster Swift.Bool visibilityUpdates;
 }
 
 @end

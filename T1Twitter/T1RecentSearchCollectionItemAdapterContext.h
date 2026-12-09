@@ -18,7 +18,7 @@
 
 /* instance methods */
 - (id)initWithFleetsContext:(id)context;
-- (id)presenceObservableForUserID:(long long)id;
+- (id)observePresenceForUserID:(long long)id update:(id /* block */)update;
 
 @end
 

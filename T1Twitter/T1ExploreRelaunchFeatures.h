@@ -39,7 +39,6 @@
 @property (readonly, nonatomic) _Bool isScheduledBroadcastFixesEnabled;
 @property (readonly, nonatomic) NSURL *scheduledBroadcastPlaceholderImageURL;
 @property (readonly, nonatomic) _Bool isBroadcastDoubleTapSkipEnabled;
-@property (readonly, nonatomic) _Bool isDockedBroadcastReopenEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatAutoOpenEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatEngagementOverlayEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatEngagementOverlayEnabledNoImpression;
@@ -48,6 +47,9 @@
 @property (readonly, copy, nonatomic) NSString *immersiveSprintChromeLayout;
 @property (readonly, nonatomic) _Bool isImmersiveSprintStandardLayoutGlassBarItemsEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveSprintSharedLinkChatReplyBarEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveSprintVideoTabEnabled;
+@property (readonly, nonatomic) double immersiveSprintVideoTabFeedRefreshIntervalSeconds;
+@property (readonly, nonatomic) double immersiveSprintVideoTabFeedRefreshAfterLeavingSeconds;
 @property (readonly, nonatomic) _Bool isImmersiveVideoScalingButtonEnabled;
 @property (readonly, nonatomic) _Bool isAutoUnmuteEnabled;
 @property (readonly, nonatomic) _Bool isImmersivePrefetchEnabled;
@@ -58,16 +60,13 @@
 @property (readonly, nonatomic) double immersivePrefetchRequiredLastUseInterval;
 @property (readonly, nonatomic) _Bool isImmersivePrefetchingOptimizationEnabled;
 @property (readonly, nonatomic) _Bool isNonInterruptiveBookmarksFlowEnabled;
-@property (readonly, nonatomic) long long immersiveAutoDockMinDurationSeconds;
 @property (readonly, nonatomic) _Bool isImmersiveDragToDockEnabled;
 @property (readonly, nonatomic) double immersiveDragToDockIntentHoldSeconds;
 @property (readonly, nonatomic) _Bool isImmersiveFirstCardEasyDismissEnabled;
-@property (readonly, nonatomic) _Bool isImmersiveBroadcastAutoDockOnDismissEnabled;
-@property (readonly, nonatomic) _Bool isImmersiveAirplayAutoDockOnDismissEnabled;
-@property (readonly, nonatomic) _Bool isImmersiveNativePiPDockEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveDockReadinessFixEnabled;
 @property (readonly, nonatomic) double immersiveNativePiPEndedDismissalSeconds;
 @property (readonly, nonatomic) _Bool isImmersiveDockedPlayerMuteFixEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveLiveBroadcastResetsToLiveEnabled;
 @property (readonly, nonatomic) _Bool isBroadcastNotificationPromptEnabled;
 @property (readonly, nonatomic) double broadcastNotificationPromptMinWatchSeconds;
 @property (readonly, nonatomic) _Bool isBroadcastNotificationBellEnabled;

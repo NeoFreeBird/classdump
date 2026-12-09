@@ -28,6 +28,7 @@
 - (void)scrollViewDidScroll:(id)scroll;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
+- (void)traitCollectionDidChange:(id)change;
 - (void)viewDidLayoutSubviews;
 - (void)dismissViewer;
 - (void)copyTable;

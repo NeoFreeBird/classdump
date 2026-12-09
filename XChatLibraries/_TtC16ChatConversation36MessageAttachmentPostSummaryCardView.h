@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation36MessageAttachmentPostSummaryCardView_h
 @import Foundation;
 
-@class ChatModels.SummaryCardPreview ?, ChatUI.ChatRemoteImageView, UIView, _$sSo7UILabelC;
+@class ChatModels.SummaryCardPreview ?, ChatUI.ChatRemoteImageView, Swift.Bool, UIView, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentPostSummaryCardView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     __C.UILabel descriptionLabel;
     __C.UILabel vanityLabel;
     ChatModels.SummaryCardPreview ? summary;
+    Swift.Bool isMediaSensitive;
 }
 
 /* instance methods */

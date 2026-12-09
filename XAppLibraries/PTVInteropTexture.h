@@ -3,10 +3,8 @@
 #define PTVInteropTexture_h
 @import Foundation;
 
-#include "MTLDevice-Protocol.h"
-
 @class NSObject;
-@protocol MTLTexture;
+@protocol MTLDevice, MTLTexture;
 
 @interface PTVInteropTexture : NSObject {
     /* instance variables */

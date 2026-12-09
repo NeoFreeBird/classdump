@@ -8,7 +8,7 @@
 #include "UITextDragDelegate-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
 
-@class NSArray, Swift.Bool, UITextView, XArticles.ArticleEditorBlockDragController, XArticles.ArticleEditorBlockViewProviding ?, XArticles.ArticleEditorLayoutManager, XArticles.ArticleEditorStyler, XArticles.ArticleEditorTextView.PendingTypingStyles ?, XArticles.ArticleEditorTextViewDelegate ?, _$s12CoreGraphics7CGFloatVMn, _$sSDySO XArticles.ArticleEditorTextView.BlockHost, _$sSiSg, _$sSo7UILabelC, __C._NSRange ?;
+@class NSArray, Swift.Bool, UITextView, XArticles.ArticleEditorBlockViewProviding ?, XArticles.ArticleEditorLayoutManager, XArticles.ArticleEditorStyler, XArticles.ArticleEditorTextView.PendingTypingStyles ?, XArticles.ArticleEditorTextViewDelegate ?, _$s12CoreGraphics7CGFloatVMn, _$sSDySO XArticles.ArticleEditorTextView.BlockHost, _$sSiSg, _$sSo7UILabelC, __C._NSRange ?;
 
 @interface XArticles.ArticleEditorTextView : UITextView <UIDropInteractionDelegate, UITextDragDelegate, NSTextStorageDelegate, UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -17,7 +17,6 @@
     Swift.Int? characterLimit;
     XArticles.ArticleEditorLayoutManager editorLayoutManager;
     __C.UILabel placeholderLabel;
-    XArticles.ArticleEditorBlockDragController blockDragController;
     XArticles.ArticleEditorStyler styler;
     __C._NSRange ? pendingEditedRange;
     XArticles.ArticleEditorTextView.PendingTypingStyles ? pendingTypingStyles;
@@ -43,8 +42,8 @@
 - (void)textViewDidEndEditing:(id)editing;
 - (id)init;
 - (id)initWithCoder:(id)coder;
-- (void)handleBlockDrag:(id)drag;
 - (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })caretRectForPosition:(id)position;
+- (id)selectionRectsForRange:(id)range;
 - (void)handleKeyCommand:(id)command;
 - (void)copy:(id)copy;
 - (void)cut:(id)cut;

@@ -149,7 +149,6 @@
 - (_Bool)canShowUpdateIndicator:(id)indicator withContentNotification:(id)notification;
 - (_Bool)dataViewController:(id)controller canNavigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
 - (void)navigateToEntryID:(id)id forUpdateIndicator:(id)indicator;
-- (void)updateIndicatorDidHandleTap:(id)tap;
 - (_Bool)urtDisplayActionsManager:(id)manager hasAvailableContentNotifications:(id)notifications;
 - (void)scrollViewWillBeginDragging:(id)dragging;
 - (void)scrollViewDidScroll:(id)scroll;

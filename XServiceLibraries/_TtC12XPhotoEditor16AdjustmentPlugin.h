@@ -3,7 +3,7 @@
 #define _TtC12XPhotoEditor16AdjustmentPlugin_h
 @import Foundation;
 
-@class XPhotoEditor.AdjustmentSurfaceView ?, XPhotoEditor.EditorPluginDelegate ?, XPhotoEditor.EditorToolOption, XPhotoEditor.EditorToolbarButton ?, XPhotoEditor.EditorToolbarItem, XPhotoEditor.StageMediaMorph, _$sSo7UIImageCSg, _TtCs12_SwiftObject;
+@class XPhotoEditor.AdjustmentParameters ?, XPhotoEditor.AdjustmentSurfaceView ?, XPhotoEditor.EditorPluginDelegate ?, XPhotoEditor.EditorToolOption, XPhotoEditor.EditorToolbarButton ?, XPhotoEditor.EditorToolbarItem, XPhotoEditor.StageMediaMorph, _$sSo7UIImageCSg, _TtCs12_SwiftObject;
 
 @interface XPhotoEditor.AdjustmentPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     XPhotoEditor.StageMediaMorph morph;
     XPhotoEditor.AdjustmentSurfaceView ? surfaceView;
     __C.UIImage? displayImage;
+    XPhotoEditor.AdjustmentParameters ? initialParameters;
 }
 
 @end

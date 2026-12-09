@@ -9,6 +9,7 @@
 
 @interface ChatGrokBot.GrokBotShoppingOfferRowView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
+    (() -> ())? onOpenDeal;
     (() -> ())? onSelect;
     (() -> ())? onView;
     ChatGrokBot.GrokBotShoppingDealChipView dealChipView;

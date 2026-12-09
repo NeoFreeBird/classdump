@@ -3,13 +3,11 @@
 #define _TtC11ChatGrokBot22GrokBotInboxAvatarView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotHostingView, ChatGrokBot.GrokBotInboxEntry, UIView, _$s12CoreGraphics7CGFloatVMn ?;
+@class ChatGrokBot.GrokBotAvatarUIView, UIView;
 
 @interface ChatGrokBot.GrokBotInboxAvatarView : UIView { // (Swift)
     /* instance variables */
-    ChatGrokBot.GrokBotInboxEntry entry;
-    ChatGrokBot.GrokBotHostingView hostingView;
-    nominal type descriptor for CoreGraphics.CGFloat ? renderedSize;
+    ChatGrokBot.GrokBotAvatarUIView avatarView;
 }
 
 /* instance methods */

@@ -64,6 +64,7 @@
 - (void)dealloc;
 - (id)dataViewController:(id)controller objectIdentifierForItem:(id)item withOptions:(id)options;
 - (void)dataViewController:(id)controller prefetchItem:(id)item withOptions:(id)options atIndexPath:(id)path;
+- (_Bool)dataViewController:(id)controller canBuildCellAheadForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (void)dataViewController:(id)controller willDisplayCell:(id)cell forItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (double)dataViewController:(id)controller estimatedTableViewHeightForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (id)dataViewController:(id)controller cellLayoutForItem:(id)item withOptions:(id)options previousLayout:(id)layout atIndexPath:(id)path;

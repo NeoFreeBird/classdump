@@ -50,7 +50,7 @@
 @property (retain, nonatomic) TAVSharedAudioSessionConfigurationToken *sharedAudioSessionToken;
 @property (nonatomic) _Bool audioInterruptsOtherApps;
 @property (nonatomic) _Bool preventSleep;
-@property (nonatomic) double lastPreferredPeakBitrate;
+@property (nonatomic) double lastPreferredPeakBitrateBeforeStartCap;
 @property (nonatomic) long long nativePictureInPictureBehavior;
 @property (nonatomic) _Bool allowsBackgroundAudioPlayback;
 @property (nonatomic) _Bool isNativePictureInPictureActive;

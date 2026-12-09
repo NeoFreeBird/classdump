@@ -3,7 +3,7 @@
 #define _TtC13QuickComposer18SystemGlassPlatter_h
 @import Foundation;
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem5GlassCMn, _$sSo6UIViewC;
+@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem5GlassCMn, _$sSo6UIViewC, _$sSo7UIColorCSg;
 
 @interface QuickComposer.SystemGlassPlatter : UIView { // (Swift)
     /* instance variables */
@@ -19,6 +19,7 @@
     Swift.Bool isEmphasized;
     Swift.Bool isDormant;
     Swift.Bool isEditing;
+    __C.UIColor? surfaceTint;
 }
 
 /* instance methods */

@@ -89,6 +89,7 @@
 /* class methods */
 + (id)layoutStateGenerator;
 + (_Bool)hasNestedQuotedStatusForViewModel:(id)model;
++ (_Bool)usesMediaFirstLayoutForViewModel:(id)model;
 + (unsigned long long)defaultStatusOptionsForViewModel:(id)model quotingViewModel:(id)model account:(id)account options:(unsigned long long)options displayType:(unsigned long long)type;
 + (unsigned long long)defaultStatusOptionsForViewModel:(id)model quotingViewModel:(id)model account:(id)account options:(unsigned long long)options displayType:(unsigned long long)type width:(double)width layoutMetrics:(id)metrics;
 + (unsigned long long)_t1_displayTextOptionsForViewModel:(id)model options:(unsigned long long)options account:(id)account attachmentType:(unsigned long long)type;

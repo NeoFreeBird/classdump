@@ -3,15 +3,15 @@
 #define _TtC11ChatGrokBot20GrokBotCreateActions_h
 @import Foundation;
 
-@class ChatFeatureSwitches.ChatFeatures, ChatGrokBot.GrokBotCreateActionsListener ?, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotRowActionSurface, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotsInboxPreviewStream, ChatGrokBot.GrokBotsInboxPromptGate, ChatUI.ChatNavigationStackFactory, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _TtCs12_SwiftObject;
+@class ChatFeatureSwitches.ChatFeatures, ChatGrokBot.GrokBotCreateActionsListener ?, ChatGrokBot.GrokBotRowActionSurface, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotsInboxPreviewStream, ChatGrokBot.GrokBotsInboxPromptGate, ChatUI.ChatNavigationStackFactory, _$sSbSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotCreateActions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatGrokBot.GrokBotCreateActionsListener ? listener;
+    Swift.Bool? $__lazy_storage_$_allowsNewGroupChats;
     ChatFeatureSwitches.ChatFeatures chatFeatures;
     ChatGrokBot.GrokBotsInboxPreviewStream grokBotsInboxPreviewStream;
     ChatGrokBot.GrokBotsInboxPromptGate grokBotsInboxPromptGate;
-    ChatGrokBot.GrokBotHostSettingsStore hostSettingsStore;
     ChatUI.ChatNavigationStackFactory navigationStackFactory;
     ChatGrokBot.GrokBotScribing scriber;
     ChatGrokBot.GrokBotSession session;

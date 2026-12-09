@@ -172,6 +172,8 @@
 - (void)showContributeToBirdwatchWithStatusViewModel:(id)model source:(long long)source;
 - (void)showContributeToBirdwatchWithTweetId:(long long)id source:(long long)source;
 - (void)showContributeToBirdwatchWithTweetId:(long long)id source:(long long)source;
+- (void)showBirdwatchContributionFormWithTweetId:(long long)id source:(long long)source;
+- (void)showBirdwatchContributionFormWithTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNotesForTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNotesForTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchNoteForNoteId:(long long)id source:(long long)source;

@@ -6,7 +6,7 @@
 #include "UICollectionViewDelegate-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class CallMedia.CallVideoTrackStream, CallModels.CallAvatarViewProviding, CallModels.CallImageLoading, CallModels.CallParticipants, CallModels.RemoteCallParticipant _$scSg ->, CallModels.RemoteCallParticipantID ?, CallUI.CallLocalCameraView, CallUI.CallParticipantGridLayout ?, CallUI.CallParticipantRanking, CallUI.CallParticipantTileView ?, CallUI.CallPictureInPictureCorner, CallUI.CallPictureInPictureCorner _$scSg ->, CallUI.CallScreenShareOrientation, Swift.Bool, UIView, _$s11XFoundation11TimerStreamCMn, _$s5UIKit34UICollectionViewDiffableDataSourceCMn CallUI.CallParticipantGridView.Section CallUI.CallParticipantGridView.TileID ?, _$sSD -> CallUI.CallParticipantGridView.TileID CallUI.CallParticipantGridView.Tile, _$sSS, _$sSa -> CallModels.CallRaisedHand, _$sSa -> CallModels.RemoteCallParticipantID, _$sSa -> CallUI.CallParticipantGridView.TileID, _$sSa -> CallUI.CallParticipantTileView, _$sSa -> CallUI.CallParticipantTileView.Content, _$sSdSg, _$sSh -> CallModels.FeedID, _$sSo16UICollectionViewCSg, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo28UILongPressGestureRecognizerC, _$syycSg, __C.CGVector, __C.UIEdgeInsets;
+@class CallMedia.CallVideoTileStream, CallMedia.CallVideoTrackStream, CallModels.CallAvatarViewProviding, CallModels.CallImageLoading, CallModels.CallInvitee _$scSg ->, CallModels.CallParticipants, CallModels.RemoteCallParticipant _$scSg ->, CallModels.RemoteCallParticipantID ?, CallUI.CallLocalCameraView, CallUI.CallParticipantGridLayout ?, CallUI.CallParticipantRanking, CallUI.CallParticipantTileView ?, CallUI.CallPictureInPictureCorner, CallUI.CallPictureInPictureCorner _$scSg ->, CallUI.CallScreenShareOrientation, Swift.Bool, UIView, _$s11XFoundation11TimerStreamCMn, _$s5UIKit34UICollectionViewDiffableDataSourceCMn CallUI.CallParticipantGridView.Section CallUI.CallParticipantGridView.TileID ?, _$sSD -> CallUI.CallParticipantGridView.TileID CallUI.CallParticipantGridView.Tile, _$sSS, _$sSa -> CallModels.CallRaisedHand, _$sSa -> CallModels.RemoteCallParticipantID, _$sSa -> CallUI.CallParticipantGridView.TileID, _$sSa -> CallUI.CallParticipantTileView, _$sSa -> CallUI.CallParticipantTileView.Content, _$sSdSg, _$sSh -> CallModels.CallInviteeSource, _$sSh -> CallModels.FeedID, _$sSo16UICollectionViewCSg, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo28UILongPressGestureRecognizerC, _$syycSg, __C.CGVector, __C.UIEdgeInsets;
 
 @interface CallUI.CallParticipantGridView : UIView <UICollectionViewDelegate, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -18,7 +18,10 @@
     CallUI.CallPictureInPictureCorner _$scSg -> pictureInPictureCornerDidChange;
     (() -> ())? didTapFlipCamera;
     CallModels.RemoteCallParticipant _$scSg -> didLongPressRemoteParticipant;
+    CallModels.CallInvitee _$scSg -> didLongPressInvitee;
+    Swift.Set -> CallModels.CallInviteeSource pressableInviteeSources;
     CallMedia.CallVideoTrackStream videoTracks;
+    CallMedia.CallVideoTileStream videoTiles;
     nominal type descriptor for XFoundation.TimerStream timer;
     CallModels.CallImageLoading imageLoader;
     CallModels.CallAvatarViewProviding avatarViewProvider;
@@ -26,7 +29,7 @@
     CallUI.CallLocalCameraView localCameraView;
     __C.UIPanGestureRecognizer pictureInPicturePanRecognizer;
     __C.UITapGestureRecognizer flipCameraTapRecognizer;
-    __C.UILongPressGestureRecognizer remoteParticipantPressRecognizer;
+    __C.UILongPressGestureRecognizer participantPressRecognizer;
     Swift.Dictionary -> CallUI.CallParticipantGridView.TileID CallUI.CallParticipantGridView.Tile tiles;
     CallModels.CallParticipants participants;
     CallModels.RemoteCallParticipantID ? mainParticipantID;
@@ -54,7 +57,7 @@
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
 - (void)handleFlipCameraTap;
-- (void)handleRemoteParticipantPress:(id)press;
+- (void)handleParticipantPress:(id)press;
 - (void)handleFocalTilePress:(id)press;
 - (void)handlePictureInPicturePan:(id)pan;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

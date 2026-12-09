@@ -3,7 +3,7 @@
 #define XPhotoEditorSessionSummary_h
 @import Foundation;
 
-@class NSObject, NSString;
+@class NSArray, NSObject, NSString;
 
 @interface XPhotoEditorSessionSummary : NSObject // (Swift)
 
@@ -21,9 +21,10 @@
 @property (nonatomic, readonly) _Bool grokImagineApplied;
 @property (nonatomic, readonly) _Bool altTextSet;
 @property (nonatomic, readonly) _Bool contentSettingsChanged;
+@property (nonatomic, readonly) NSArray *toolsUsed;
 
 /* instance methods */
-- (id)initWithFilterId:(id)id filterIntensityCustomized:(_Bool)customized uniqueFiltersSeenCount:(long long)count enhanced:(_Bool)enhanced cropped:(_Bool)cropped cropAspectRatio:(id)ratio rotated:(_Bool)rotated flippedHorizontal:(_Bool)horizontal textOverlayCount:(long long)count drawingStrokeCount:(long long)count blurStrokeCount:(long long)count grokImagineApplied:(_Bool)applied altTextSet:(_Bool)set contentSettingsChanged:(_Bool)changed;
+- (id)initWithFilterId:(id)id filterIntensityCustomized:(_Bool)customized uniqueFiltersSeenCount:(long long)count enhanced:(_Bool)enhanced cropped:(_Bool)cropped cropAspectRatio:(id)ratio rotated:(_Bool)rotated flippedHorizontal:(_Bool)horizontal textOverlayCount:(long long)count drawingStrokeCount:(long long)count blurStrokeCount:(long long)count grokImagineApplied:(_Bool)applied altTextSet:(_Bool)set contentSettingsChanged:(_Bool)changed toolsUsed:(id)used;
 - (id)init;
 
 @end

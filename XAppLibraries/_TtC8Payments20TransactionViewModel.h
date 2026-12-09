@@ -3,7 +3,7 @@
 #define _TtC8Payments20TransactionViewModel_h
 @import Foundation;
 
-@class Payments.PaymentsNavigationSource, Payments.TransactionViewModel.Surface, _$s13TFSObservable8ObserverCMn PaymentsOrchestrator.XMoneyTransactionModel ?, _$s7Combine14AnyCancellableCMn ?, _$s7Combine9PublishedVMn MoneyProtos.XMoneyTransactionPresentation ?, _$s7Combine9PublishedVMn Payments.FormattedTransactionPresentation ?, _$s7Combine9PublishedVMn Payments.OnboardingVariant ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Amount ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Avatar ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.AvatarBadge ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.LoadingState, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Pill ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Title ?, _$s7Combine9PublishedVMn _$s10Foundation4DateVMn ?, _$s7Combine9PublishedVMn _$s6XIcons5XIconOMn ?, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sSSSg, _$s7Combine9PublishedVMn _$sySa -> MoneyProtos.XMoneyTransactionPresentationAttribute, _$s7Combine9PublishedVMn _$sySa -> Payments.PaymentsTimelineView.Step, _$s7Combine9PublishedVMn _$sySa -> Payments.TransactionViewModel.Action, _$sSSSg, _TtCs12_SwiftObject;
+@class Payments.PaymentsNavigationSource, Payments.TransactionViewModel.Surface, _$s10XUtilities20MainActorObservationCMn ?, _$s7Combine14AnyCancellableCMn ?, _$s7Combine9PublishedVMn MoneyProtos.XMoneyTransactionPresentation ?, _$s7Combine9PublishedVMn Payments.FormattedTransactionPresentation ?, _$s7Combine9PublishedVMn Payments.OnboardingVariant ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Amount ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Avatar ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.AvatarBadge ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.LoadingState, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Pill ?, _$s7Combine9PublishedVMn Payments.TransactionViewModel.Title ?, _$s7Combine9PublishedVMn _$s10Foundation4DateVMn ?, _$s7Combine9PublishedVMn _$s6XIcons5XIconOMn ?, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$sSSSg, _$s7Combine9PublishedVMn _$sySa -> MoneyProtos.XMoneyTransactionPresentationAttribute, _$s7Combine9PublishedVMn _$sySa -> Payments.PaymentsTimelineView.Step, _$s7Combine9PublishedVMn _$sySa -> Payments.TransactionViewModel.Action, _$sSSSg, _TtCs12_SwiftObject;
 
 @interface Payments.TransactionViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -31,7 +31,7 @@
     nominal type descriptor for Combine.Published Payments.OnboardingVariant ? _onboardingVariant;
     nominal type descriptor for Combine.Published MoneyProtos.XMoneyTransactionPresentation ? _presentation;
     nominal type descriptor for Combine.AnyCancellable ? transactionIDObserver;
-    nominal type descriptor for TFSObservable.Observer PaymentsOrchestrator.XMoneyTransactionModel ? transactionModelObserver;
+    nominal type descriptor for XUtilities.MainActorObservation ? transactionModelObserver;
 }
 
 @end

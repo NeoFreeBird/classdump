@@ -3,7 +3,7 @@
 #define _TtC8ChatSend43ChatConversationSettingsActionHandlerPlugin_h
 @import Foundation;
 
-@class ChatModelsCore.UserID, ChatSend.ChatActionSigner, ChatSync.ChatProjection, ChatSyncState.ChatActionTrigger, ChatTransport.ChatGraphQLClient, _TtCs12_SwiftObject;
+@class ChatModelsCore.UserID, ChatSend.ChatActionSigner, ChatSync.ChatProjection, ChatSyncState.ChatActionTrigger, ChatSyncState.ChatSessionScribing, ChatTransport.ChatGraphQLClient, _TtCs12_SwiftObject;
 
 @interface ChatSend.ChatConversationSettingsActionHandlerPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     ChatTransport.ChatGraphQLClient graphQLClient;
     ChatSync.ChatProjection projection;
     ChatModelsCore.UserID owner;
+    ChatSyncState.ChatSessionScribing scriber;
 }
 
 @end

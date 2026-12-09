@@ -81,6 +81,7 @@
 - (_Bool)canBecomeFirstResponder;
 - (_Bool)becomeFirstResponder;
 - (id)keyCommands;
+- (id)targetForAction:(SEL)action withSender:(id)sender;
 - (_Bool)canPerformAction:(SEL)action withSender:(id)sender;
 - (void)handleHomePanelKeyCommand;
 - (void)handleMomentsPanelKeyCommand;
@@ -102,6 +103,10 @@
 - (void)handleAccountAnalyticsPanelKeyCommand;
 - (void)handleNewsPanelKeyCommand;
 - (void)handleConnectTabPanelKeyCommand;
+- (void)handleBusinessPanelKeyCommand;
+- (void)handleBoostPanelKeyCommand;
+- (void)handleCallsPanelKeyCommand;
+- (void)handleComposeMessageKeyCommand;
 - (void)_t1_handlePanelKeyCommand:(long long)command;
 - (_Bool)_t1_canHandleSearchKeyCommand;
 - (void)handleSearchKeyCommand;
@@ -148,6 +153,7 @@
 - (long long)numberOfViewControllersInTabbedViewController:(id)controller;
 - (id)tabbedViewController:(id)controller viewControllerAtIndex:(long long)index;
 - (void)_t1_updateDashBarButtonItemForTabNavigationController:(id)controller;
+- (void)tabbedViewController:(id)controller willSelectViewControllerAtIndex:(long long)index;
 - (void)tabbedViewController:(id)controller didSelectViewControllerAtIndex:(long long)index;
 - (id)tfn_tabBarIntegration;
 - (_Bool)tabBarViewController:(id)controller selectTabRequiresLongPressFailureForTabAtIndex:(long long)index withView:(id)view;

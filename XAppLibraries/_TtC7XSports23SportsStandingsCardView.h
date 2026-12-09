@@ -12,7 +12,6 @@
     /* instance variables */
     ((Swift.String) -> ())? onSelectTeam;
     __C.TIPImagePipeline? imagePipeline;
-    __C.UILabel titleLabel;
     __C.UIView cardSurface;
     __C.UIView scrollContainer;
     __C.UIScrollView scrollView;

@@ -1,0 +1,16 @@
+//
+#ifndef _TtCC19XVideoEditorGraphQL26AudioFeedOperationResponse12GetAudioFeed_h
+#define _TtCC19XVideoEditorGraphQL26AudioFeedOperationResponse12GetAudioFeed_h
+@import Foundation;
+
+@class _$sSSSg, _$sSa -> XVideoEditorGraphQL.AudioFragment, _TtCs12_SwiftObject;
+
+@interface XVideoEditorGraphQL.AudioFeedOperationResponse.GetAudioFeed : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    Swift.Array -> XVideoEditorGraphQL.AudioFragment audios;
+    Swift.String? nextCursor;
+}
+
+@end
+
+#endif /* _TtCC19XVideoEditorGraphQL26AudioFeedOperationResponse12GetAudioFeed_h */

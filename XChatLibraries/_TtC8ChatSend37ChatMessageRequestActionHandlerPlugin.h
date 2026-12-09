@@ -3,7 +3,7 @@
 #define _TtC8ChatSend37ChatMessageRequestActionHandlerPlugin_h
 @import Foundation;
 
-@class ChatKeys.ChatConversationKeyService, ChatKeys.ChatEventSigner, ChatKeys.ChatIdentityKeyService, ChatKeys.ChatPublicKeyDirectory, ChatModelsCore.UserID, ChatSend.ChatMessageEnvelopeSender, ChatSync.ChatBatchProcessor, ChatSync.ChatMessageRequestsService, ChatSync.ChatProjection, ChatSyncState.ChatActionStream, ChatSyncState.ChatActionTrigger, ChatTransport.ChatGraphQLClient, ChatTransport.ChatThriftCodec, _TtCs12_SwiftObject;
+@class ChatKeys.ChatConversationKeyService, ChatKeys.ChatEventSigner, ChatKeys.ChatIdentityKeyService, ChatKeys.ChatPublicKeyDirectory, ChatModelsCore.UserID, ChatSend.ChatMessageEnvelopeSender, ChatSend.ChatSendKeyResolver, ChatSync.ChatBatchProcessor, ChatSync.ChatMessageRequestsService, ChatSync.ChatProjection, ChatSyncState.ChatActionStream, ChatSyncState.ChatActionTrigger, ChatTransport.ChatGraphQLClient, ChatTransport.ChatThriftCodec, _TtCs12_SwiftObject;
 
 @interface ChatSend.ChatMessageRequestActionHandlerPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     ChatKeys.ChatConversationKeyService conversationKeyService;
     ChatTransport.ChatGraphQLClient graphQLClient;
     ChatKeys.ChatIdentityKeyService identityKeyService;
+    ChatSend.ChatSendKeyResolver keyResolver;
     ChatSync.ChatMessageRequestsService messageRequestsService;
     ChatSync.ChatProjection projection;
     ChatKeys.ChatPublicKeyDirectory publicKeyDirectory;

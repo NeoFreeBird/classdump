@@ -3,14 +3,14 @@
 #define _TtC11ChatGrokBot28GrokBotTemplateShareCardView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotHostingView, UIView, _$s8Dispatch0A8WorkItemCMn ?, _$sSo7UILabelC;
+@class ChatGrokBot.GrokBotCardButton, GrokBotMark.GrokBotMarkUIView, UIView, _$s8Dispatch0A8WorkItemCMn ?, _$sSo7UILabelC;
 
 @interface ChatGrokBot.GrokBotTemplateShareCardView : UIView { // (Swift)
     /* instance variables */
     ChatGrokBot.GrokBotCardButton overflowButton;
     ChatGrokBot.GrokBotCardButton primaryButton;
     __C.UILabel descriptionLabel;
-    ChatGrokBot.GrokBotHostingView markHostView;
+    GrokBotMark.GrokBotMarkUIView markView;
     __C.UILabel nameLabel;
     __C.UILabel noticeLabel;
     __C.UILabel statusLabel;

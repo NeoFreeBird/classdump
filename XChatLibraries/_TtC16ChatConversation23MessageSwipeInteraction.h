@@ -6,20 +6,18 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UIInteraction-Protocol.h"
 
-@class ChatConversation.MessageSwipeInteraction.SwipeDirection ?, ChatUtilities.SwipeLeftAction, NSObject, Swift.Bool, UIView, _$sSDySO __C.CGPoint, _$sSaySo6UIViewCG, _$sSo11UIImageViewCSg, _$sSo22UIPanGestureRecognizerCSg, _$sSo25UIImpactFeedbackGeneratorC, _$sSo6UIViewCSgXw, _$sSo7UIColorC, _$syyc, __C.CGPoint ?, __C.CGRect ?, __C.CGRect _$sycSg;
+@class ChatConversation.MessageSwipeAction ?, ChatConversation.MessageSwipeInteraction.SwipeDirection ?, NSObject, Swift.Bool, UIView, _$sSDySO __C.CGPoint, _$sSaySo6UIViewCG, _$sSo11UIImageViewCSg, _$sSo22UIPanGestureRecognizerCSg, _$sSo25UIImpactFeedbackGeneratorC, _$sSo6UIViewCSgXw, _$sSo7UIColorC, __C.CGPoint ?, __C.CGRect ?, __C.CGRect _$sycSg;
 
 @interface ChatConversation.MessageSwipeInteraction : NSObject <UIInteraction, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     weak __C.UIView? swipeTargetView;
     Swift.Bool isSwipeEnabled;
-    Swift.Bool isReplySwipeEnabled;
-    ChatUtilities.SwipeLeftAction swipeLeftAction;
+    ChatConversation.MessageSwipeAction ? leftSwipeAction;
+    ChatConversation.MessageSwipeAction ? rightSwipeAction;
     Swift.Bool isLikedByMe;
     __C.UIImpactFeedbackGenerator generator;
     Swift.Bool didTriggerHaptic;
-    () -> () replyHandler;
-    () -> () infoHandler;
-    () -> () likeHandler;
+    ChatConversation.MessageSwipeAction function type (escaping) actionHandler;
     ChatConversation.MessageSwipeInteraction.SwipeDirection ? activeDirection;
     __C.CGPoint ? initialCenter;
     Swift.Dictionary empty-list Swift.ObjectIdentifier __C.CGPoint additionalViewCenters;
@@ -30,9 +28,8 @@
     [__C.UIView] additionalViews;
     __C.CGRect _$sycSg activationFrameProvider;
     __C.UIPanGestureRecognizer? $__lazy_storage_$_panGestureRecognizer;
-    __C.UIImageView? $__lazy_storage_$_replyIconView;
-    __C.UIImageView? $__lazy_storage_$_infoIconView;
-    __C.UIImageView? $__lazy_storage_$_likeIconView;
+    __C.UIImageView? $__lazy_storage_$_leadingIconView;
+    __C.UIImageView? $__lazy_storage_$_trailingIconView;
 }
 
 @property (nonatomic, weak) UIView *view;

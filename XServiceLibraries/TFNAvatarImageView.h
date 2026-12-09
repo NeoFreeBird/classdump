@@ -42,10 +42,14 @@
 + (id)usePreClippedCircularImagesFeatureSwitch;
 + (void)setUsePreClippedCircularImagesBlock:(id /* block */)block;
 + (_Bool)usePreClippedCircularImages;
++ (id)fadesInNetworkImagesFeatureSwitch;
++ (void)setFadesInNetworkImagesBlock:(id /* block */)block;
++ (_Bool)fadesInNetworkImages;
 
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (void)setPreviewingTarget:(id)target action:(SEL)action;
+- (void)traitCollectionDidChange:(id)change;
 - (void)_tfn_updateImageAndBackgroundColor;
 - (void)_tfn_updateLayer;
 - (void)_tfn_updateHeaderView;
@@ -57,6 +61,7 @@
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 - (id)tip_fetchedImage;
 - (void)setTip_fetchedImage:(id)image;
+- (void)_tfn_fadeInFromPlaceholder;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (void)setPressed:(_Bool)pressed;
 - (id)previewConfigurationForLocation:(struct CGPoint { double x0; double x1; })location;

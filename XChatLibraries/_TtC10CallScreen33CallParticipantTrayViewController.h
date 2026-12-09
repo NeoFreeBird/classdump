@@ -3,7 +3,7 @@
 #define _TtC10CallScreen33CallParticipantTrayViewController_h
 @import Foundation;
 
-@class CallEngine.Call, CallModels.CallImageLoading, CallModels.RemoteCallParticipantID, CallScreen.CallParticipantTrayActionPluginPoint, CallScreen.CallParticipantTrayListActionPluginPoint, CallUI.CallTrayActionButtonRowView, CallUI.CallTrayHeroView, CallUI.CallTrayNameView, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s13XDesignSystem9ListItemsCMn, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class CallEngine.Call, CallModels.CallImageLoading, CallModels.RemoteCallParticipantID, CallScreen.CallParticipantTrayActionPluginPoint, CallScreen.CallParticipantTrayListActionPluginPoint, CallUI.CallTrayActionButtonRowView, CallUI.CallTrayHeroView, CallUI.CallTrayNameView, Swift.Bool, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s13XDesignSystem9ListItemsCMn, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface CallScreen.CallParticipantTrayViewController : type metadata for XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
@@ -17,6 +17,7 @@
     CallUI.CallTrayActionButtonRowView actionButtonRowView;
     nominal type descriptor for XDesignSystem.ListItems list;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
+    Swift.Bool isShowingRingingInvitee;
 }
 
 /* instance methods */

@@ -3,13 +3,12 @@
 #define PTVSketchEngine_h
 @import Foundation;
 
-#include "MTLRenderPipelineState-Protocol.h"
 #include "PTVSketchPointReceivable-Protocol.h"
 #include "PTVVideoProcessorContext.h"
 #include "PTVVideoProcessorEntity-Protocol.h"
 
 @class NSMutableArray, NSObject, NSString;
-@protocol MTLBuffer, MTLTexture;
+@protocol MTLBuffer, MTLRenderPipelineState, MTLTexture;
 
 @interface PTVSketchEngine : NSObject <PTVSketchPointReceivable, PTVVideoProcessorEntity> {
     /* instance variables */

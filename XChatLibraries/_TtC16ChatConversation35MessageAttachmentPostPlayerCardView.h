@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation35MessageAttachmentPostPlayerCardView_h
 @import Foundation;
 
-@class ChatModels.PlayerCardPreview ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, UIView, _$sSo7UILabelC;
+@class ChatModels.PlayerCardPreview ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, Swift.Bool, UIView, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentPostPlayerCardView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     __C.UILabel titleLabel;
     __C.UILabel vanityLabel;
     ChatModels.PlayerCardPreview ? player;
+    Swift.Bool isMediaSensitive;
 }
 
 /* instance methods */

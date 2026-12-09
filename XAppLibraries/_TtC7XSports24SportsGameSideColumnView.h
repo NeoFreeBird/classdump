@@ -5,13 +5,13 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.SportsGameSegmentAccessory ?, XSports.SportsSegmentBarView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem16SheetSurfaceViewCMn, _$sSo6UIViewCSg;
+@class XSports.SportsGameSegmentAccessory ?, XSports.SportsSegmentBarView, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIViewC, _$sSo6UIViewCSg;
 
 @interface XSports.SportsGameSideColumnView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     XSports.SportsSegmentBarView segmentBarView;
     nominal type descriptor for CoreGraphics.CGFloat topInset;
-    nominal type descriptor for XDesignSystem.SheetSurfaceView surfaceView;
+    __C.UIView surfaceView;
     __C.UIView? contentView;
     XSports.SportsGameSegmentAccessory ? accessory;
 }

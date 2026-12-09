@@ -15,6 +15,7 @@
 + (void)endCallsWithAccountID:(id)id completion:(id /* block */)completion;
 + (void)startCallScheduleSessionWithAccount:(id)account;
 + (void)endCallScheduleSessionWithAccountID:(id)id;
++ (id)makeCallScheduleViewControllerWithAccount:(id)account;
 + (id)usernameForIntentHandleValue:(id)value;
 + (_Bool)handleXNumberCallIntentWithHandleValue:(id)value isAudioOnly:(_Bool)only account:(id)account fromViewController:(id)controller;
 + (void)handleAVChatFromCallIntentWithAccount:(id)account conversationID:(id)id isAudioOnly:(_Bool)only startsOnSpeaker:(_Bool)speaker origin:(long long)origin fromViewController:(id)controller;

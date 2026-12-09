@@ -32,6 +32,8 @@
 - (void)didStoreAndOutputLogEntry:(id)entry;
 - (void)didLeave;
 - (void)didReceiveJanusRTPInfoValuesWithJanusSessionId:(unsigned long long)id janusHandlerId:(unsigned long long)id janusPublisherId:(unsigned long long)id;
+- (void)didRestartIceForPublisher:(_Bool)publisher reason:(id)reason shouldNotify:(_Bool)notify;
+- (void)didCollectRTCStats:(id)rtcstats reason:(id)reason;
 
 @end
 

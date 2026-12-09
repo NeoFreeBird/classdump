@@ -21,7 +21,7 @@
     BrazeKit.Braze.LiveActivities liveActivities;
     BrazeKit.BrazeViewStore viewStore;
     BrazeKit.BrazeEnvironment environment;
-    union accessor function sub_696d9f4 _sessionSubscribers;
+    union accessor function sub_7057434 _sessionSubscribers;
     BrazeKit.Braze.Logger logger;
 }
 

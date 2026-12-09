@@ -15,7 +15,6 @@
 + (id)fullHdVideoUpload;
 + (id)noteTweetCreation;
 + (id)canGiftPremiumEnabled;
-+ (id)canHidePremiumCheckmark;
 
 /* instance methods */
 - (id)init;

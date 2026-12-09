@@ -11,7 +11,7 @@
 #include "TFSCacheRegistrant-Protocol.h"
 #include "TFSTwitterLegacyScribeLogMethods-Protocol.h"
 
-@class NSObject, NSString, TFSScribe;
+@class NSMutableArray, NSObject, NSString, TFSScribe;
 @protocol TFNTwitterScribeGlobalParameterProvider;
 
 @interface TIPImageFetchOperation (TFNTwitterScribe)

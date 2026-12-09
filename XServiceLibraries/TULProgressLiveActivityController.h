@@ -11,6 +11,7 @@
     B24@0:8@"NSString"16 observers;
     B24@0:8@"NSString"16 internalState;
     B24@0:8@"NSString"16 currentActivityHolder;
+    B24@0:8@"NSString"16 isRequestingActivity;
     B24@0:8@"NSString"16 _inProgressTitle;
     B24@0:8@"NSString"16 numberOfConcurrentOperations;
 }

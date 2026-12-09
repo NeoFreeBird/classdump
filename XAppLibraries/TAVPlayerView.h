@@ -56,6 +56,7 @@
 @property (retain, nonatomic) UIColor *videoBackgroundColor;
 @property (nonatomic) double outputViewCornerRadius;
 @property (nonatomic) unsigned long long outputViewMaskedCorners;
+@property (nonatomic) _Bool skipsLiveCatchUp;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -120,6 +121,7 @@
 - (void)playerWasDeallocated;
 - (void)playerWillChangeOutputHost:(id)host;
 - (id)presentationStateForPlayer:(id)player;
+- (_Bool)outputViewHostSkipsLiveCatchUp:(id)up;
 - (void)player:(id)player didUpdatePlaybackState:(id)state;
 - (void)player:(id)player didOutputTXXXFrameWithDescription:(id)description value:(id)value;
 - (void)observerDidDetachFromPlayer:(id)player;

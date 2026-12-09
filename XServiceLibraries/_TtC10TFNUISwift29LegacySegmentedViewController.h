@@ -65,6 +65,9 @@
 - (void)tfn_contentScrollViewDidScrollToTop:(id)top;
 - (void)tfn_contentScrollViewWillScrollProgrammatically:(id)programmatically animated:(_Bool)animated;
 - (void)tfn_contentScrollViewDidScrollProgrammatically:(id)programmatically animated:(_Bool)animated;
+- (_Bool)canPerformAction:(SEL)action withSender:(id)sender;
+- (void)handlePreviousTabKeyCommand;
+- (void)handleNextTabKeyCommand;
 - (void)tabBarView:(id)view didSelectTabAt:(long long)at;
 - (void)tabBarView:(id)view didLongPressTabAt:(long long)at;
 - (void)tabBarView:(id)view didSelectInnerTab:(long long)tab atGroupIndex:(long long)index;

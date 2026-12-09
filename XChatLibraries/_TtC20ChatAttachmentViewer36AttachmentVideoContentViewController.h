@@ -3,7 +3,7 @@
 #define _TtC20ChatAttachmentViewer36AttachmentVideoContentViewController_h
 @import Foundation;
 
-@class ChatAttachmentViewer.AttachmentVideoPlayerLease ?, ChatAttachmentViewer.PlayerContainerView, ChatAttachmentViewer.VideoPlaybackStream, ChatAttachmentViewer.ZoomableMediaScrollView ?, ChatUtilities.AudioSessionArbitrating, ChatUtilities.AudioSessionClaim ?, Swift.Bool, UIViewController, _$s10Foundation3URLVMn, _$s12CoreGraphics7CGFloatVMn, _$sSdSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo7UIImageCSgSg, _$sSo8AVPlayerC, _$sySbcSg, _$sypSg;
+@class ChatAttachmentViewer.AttachmentVideoPlayerLease ?, ChatAttachmentViewer.PlayerContainerView, ChatAttachmentViewer.VideoPlaybackStream, ChatAttachmentViewer.ZoomableMediaScrollView ?, ChatUtilities.AudioSessionArbitrating, ChatUtilities.AudioSessionClaim ?, Swift.Bool, UIViewController, _$s10Foundation3URLVMn, _$sSdSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo7UIImageCSgSg, _$sSo8AVPlayerC, _$sySbcSg, _$sypSg;
 
 @interface ChatAttachmentViewer.AttachmentVideoContentViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     ((Swift.Bool) -> ())? mediaZoomActiveChanged;
     ChatUtilities.AudioSessionArbitrating audioSessionArbiter;
     nominal type descriptor for Foundation.URL fileURL;
-    nominal type descriptor for CoreGraphics.CGFloat mediaCornerRadius;
+    Swift.Bool isAlwaysMuted;
     ChatAttachmentViewer.VideoPlaybackStream videoPlaybackStream;
     ChatAttachmentViewer.PlayerContainerView containerView;
     ChatAttachmentViewer.ZoomableMediaScrollView ? $__lazy_storage_$_scrollView;

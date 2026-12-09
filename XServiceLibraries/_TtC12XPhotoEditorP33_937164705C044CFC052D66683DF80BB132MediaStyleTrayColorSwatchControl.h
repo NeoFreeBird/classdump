@@ -8,6 +8,7 @@
 @interface XPhotoEditor.(MediaStyleTrayColorSwatchControl in _937164705C044CFC052D66683DF80BB1) : UIControl { // (Swift)
     /* instance variables */
     B24@0:8@"NSString"16 touchInsets;
+    B24@0:8@"NSString"16 _wheelView;
     B24@0:8@"NSString"16 _ringView;
     B24@0:8@"NSString"16 $__lazy_storage_$__pressEffect;
 }

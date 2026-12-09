@@ -5,18 +5,17 @@
 
 #include "TNLCommunicationAgentObserver-Protocol.h"
 
-@class T1TwitterSwift.AutomationDetailViewModel, TFNItemsDataViewController, _$s13TFSObservable8ObserverCMn T1TwitterSwift.AutomationDetailDisplayState _$sSgGSg ->, _$sySo17TFNToastViewModel_pcSg;
+@class T1TwitterSwift.AutomationDetailViewModel, TFNItemsDataViewController, _$s10XUtilities20MainActorObservationCMn ?, _$sySo17TFNToastViewModel_pcSg;
 
 @interface T1TwitterSwift.AutomationDetailViewController : TFNItemsDataViewController <TNLCommunicationAgentObserver> { // (Swift)
     /* instance variables */
     T1TwitterSwift.AutomationDetailViewModel viewModel;
-    nominal type descriptor for TFSObservable.Observer T1TwitterSwift.AutomationDetailDisplayState _$sSgGSg -> automationDetailDisplayStateObserver;
+    nominal type descriptor for XUtilities.MainActorObservation ? automationDetailDisplayStateObserver;
     ((__C.TFNToastViewModel) -> ())? $__lazy_storage_$_successToastHandler;
 }
 
 /* instance methods */
 - (void)viewWillAppear:(_Bool)appear;
-- (void)dealloc;
 - (void)applicationWillEnterForegroundFromBackground:(id)background;
 - (void)update:(_Bool)update;
 - (void)tnl_communicationAgent:(id)agent didRegisterObserverWithInitialReachabilityFlags:(unsigned int)flags status:(long long)status carrierInfo:(id)info WWANRadioAccessTechnology:(id)technology captivePortalStatus:(long long)status;

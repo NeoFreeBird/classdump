@@ -21,6 +21,7 @@
     @40@0:8:16@24@32 grokBotNavigation;
     @40@0:8:16@24@32 grokBotUpgradeOffers;
     @40@0:8:16@24@32 imagePipeline;
+    @40@0:8:16@24@32 modelContext;
     @40@0:8:16@24@32 navigationStackFactory;
     @40@0:8:16@24@32 notificationSettingStore;
     @40@0:8:16@24@32 postStatusCache;

@@ -5,7 +5,7 @@
 
 #include "TPSFeatureSwitchesAccess-Protocol.h"
 
-@class NSObject;
+@class NSNumber, NSObject;
 
 @interface TTACoreAnatomyFeatures : NSObject
 
@@ -24,6 +24,7 @@
 @property (readonly, nonatomic) _Bool isGrokEditPhotoPostButtonEnabled;
 @property (readonly, nonatomic) _Bool isGrokAnalyzeContextMenuOtherOptionEnabled;
 @property (readonly, nonatomic) _Bool isGrokAnalyzeAdsButtonEnabled;
+@property (readonly, nonatomic) _Bool isGrokAnalyzeButtonInInlineActionsEnabled;
 @property (readonly, nonatomic) _Bool isAskGrokFromTextSelectionEnabled;
 @property (readonly, nonatomic) _Bool unifiedCardEnabled;
 @property (readonly, nonatomic) unsigned long long promotedBadgePlacement;
@@ -105,6 +106,8 @@
 @property (readonly, nonatomic) _Bool isNativeArticlesEnabled;
 @property (readonly, nonatomic) _Bool isNativeArticlesEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isNativeArticleComposerEnabled;
+@property (readonly, nonatomic) NSNumber *articleComposerMediaLimit;
+@property (readonly, nonatomic) NSNumber *articleComposerCharacterLimitInThousands;
 @property (readonly, nonatomic) double audioArticlesFloatingBarCollapseSpeed;
 @property (readonly, nonatomic) _Bool isAudioArticleProgressRestorationEnabled;
 @property (readonly, nonatomic) _Bool isDashHistoryFeedBookmarksEnabled;

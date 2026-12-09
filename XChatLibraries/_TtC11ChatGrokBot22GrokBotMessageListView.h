@@ -28,12 +28,14 @@
     __C.NSLayoutConstraint? accessoryBesideScrollToBottomConstraint;
     __C.NSLayoutConstraint? accessoryTrailingConstraint;
     __C.NSLayoutConstraint? attentionPillAvoidsAccessoryConstraint;
+    ChatGrokBot.GrokBotMessageListContent ? contentAwaitingLayout;
     nominal type descriptor for UIKit.UICollectionViewDiffableDataSource ChatGrokBot.GrokBotMessageListView.Section String? dataSource;
     [Swift.String] displayedItemIDs;
     Swift.Bool hasAppliedContent;
     ChatGrokBot.GrokBotMessageListContent ? heldContent;
     Swift.Dictionary empty-list Swift.String nominal type descriptor for CoreGraphics.CGFloat heightCache;
     Swift.Bool isAwaitingLoadedContent;
+    Swift.Bool isShowingBottomScreenful;
     Swift.Bool isUnreadDividerRevealPending;
     Swift.Bool isWithinOlderPageThreshold;
     __C.CGSize lastSize;
@@ -41,6 +43,7 @@
     Swift.String? olderPageStartRowID;
     Swift.Set<Swift.String> pendingHeightRefreshIDs;
     Swift.Dictionary empty-list Swift.String ChatGrokBot.GrokBotMessageListRow rowsByID;
+    nominal type descriptor for Combine.AnyCancellable ? eventPosterFailureSubscription;
     nominal type descriptor for Combine.AnyCancellable ? signatureImageSubscription;
 }
 

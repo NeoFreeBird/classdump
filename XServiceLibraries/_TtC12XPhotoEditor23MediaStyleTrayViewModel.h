@@ -9,6 +9,7 @@
     /* instance variables */
     XPhotoEditor.MediaStyleTraySurface surface;
     Swift.Bool isColorSpectrumEnabled;
+    Swift.Bool showsColorWheelSwatch;
     XPhotoEditor.MediaStyleTrayCustomColorEntry customColorEntry;
     XPhotoEditor.MediaStyleTrayColors colors;
     XPhotoEditor.MediaStyleTrayFonts fonts;

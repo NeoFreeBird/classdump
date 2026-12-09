@@ -20,7 +20,6 @@
 
 @property (nonatomic, readonly) NSArray *dockedControllers;
 @property (nonatomic, readonly) TFNViewController<T1TwitterSwift.TabBottomSegmentDockable> *activeController;
-@property (nonatomic, readonly) _Bool canAutoDock;
 
 /* instance methods */
 - (void)setActiveController:(id)controller animated:(_Bool)animated;

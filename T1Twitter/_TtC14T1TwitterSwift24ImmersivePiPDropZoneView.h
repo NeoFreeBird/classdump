@@ -3,24 +3,19 @@
 #define _TtC14T1TwitterSwift24ImmersivePiPDropZoneView_h
 @import Foundation;
 
-#include "CAAnimationDelegate-Protocol.h"
+@class T1TwitterSwift.ImmersivePiPDropZoneView.State, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem5GlassCMn, _$sSo11UIImageViewC, _$sSo6UIViewC;
 
-@class Swift.Bool, T1TwitterSwift.ImmersivePiPDropZoneView.State, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem4BlurCMn, _$sSo11UIImageViewC, _$sSo12CAShapeLayerC, _$syycSg;
-
-@interface T1TwitterSwift.ImmersivePiPDropZoneView : UIView <CAAnimationDelegate> { // (Swift)
+@interface T1TwitterSwift.ImmersivePiPDropZoneView : UIView { // (Swift)
     /* instance variables */
     T1TwitterSwift.ImmersivePiPDropZoneView.State state;
-    Swift.Bool isArmed;
     nominal type descriptor for CoreGraphics.CGFloat proximity;
-    (() -> ())? onArmingCompleted;
-    nominal type descriptor for XDesignSystem.Blur blurView;
+    nominal type descriptor for XDesignSystem.Glass glass;
+    __C.UIView contentView;
     __C.UIImageView iconImageView;
-    __C.CAShapeLayer armRingLayer;
-    __C.CAShapeLayer blurMaskLayer;
+    __C.UIImageView hoverIconImageView;
 }
 
 /* instance methods */
-- (void)animationDidStop:(id)stop finished:(_Bool)finished;
 - (id)init;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;

@@ -3,7 +3,7 @@
 #define _TtC11ChatSession28ChatSessionBackgroundFetcher_h
 @import Foundation;
 
-@class ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatIdentityKeyService, ChatSync.ChatInboxFetcher, ChatSync.ChatSQLiteProjectionStore, ChatSync.ChatWatermark, _$s10Foundation3URLVMn, _TtCs12_SwiftObject;
+@class ChatDatabase.ChatSQLiteDatabase, ChatKeys.ChatIdentityKeyService, ChatSession.ChatSessionPushDecrypter, ChatSync.ChatInboxFetcher, ChatSync.ChatSQLiteProjectionStore, ChatSync.ChatWatermark, _$s10Foundation3URLVMn, _TtCs12_SwiftObject;
 
 @interface ChatSession.ChatSessionBackgroundFetcher : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     ChatSync.ChatInboxFetcher inboxFetcher;
     ChatSync.ChatWatermark watermark;
     ChatSync.ChatSQLiteProjectionStore projectionStore;
+    ChatSession.ChatSessionPushDecrypter sessionPushDecrypter;
 }
 
 @end

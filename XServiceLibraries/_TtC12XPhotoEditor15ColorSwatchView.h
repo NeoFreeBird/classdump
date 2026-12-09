@@ -3,13 +3,11 @@
 #define _TtC12XPhotoEditor15ColorSwatchView_h
 @import Foundation;
 
-@class UIView, _$sSo15CAGradientLayerC, _$sSo7CALayerC;
+@class UIView, XPhotoEditor.MediaStyleTrayColorWheelView;
 
 @interface XPhotoEditor.ColorSwatchView : UIView { // (Swift)
     /* instance variables */
-    __C.CALayer wheelLayer;
-    __C.CAGradientLayer hueLayer;
-    __C.CAGradientLayer saturationLayer;
+    XPhotoEditor.MediaStyleTrayColorWheelView wheelView;
 }
 
 /* instance methods */

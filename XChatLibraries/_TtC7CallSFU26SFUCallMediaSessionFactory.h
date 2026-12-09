@@ -3,7 +3,7 @@
 #define _TtC7CallSFU26SFUCallMediaSessionFactory_h
 @import Foundation;
 
-@class CallMedia.CallAudioRedundancy, CallMedia.CallDiagnosticsStream, CallMedia.CallIceCheckRate, CallMedia.CallMediaRuntime, CallMedia.CallNetworkPathStream, CallMedia.CallRequestHeaderProvider, CallMedia.CallStateChannelStream, CallMedia.CallVideoLayers, CallMedia.CallVideoTrackStream, CallMedia.LocalParticipantMedia, CallModels.LocalMediaStateStream, CallSFU.CallSFUMediaSessionStream, CallSFU.CallSlotConfiguration, CallSFU.CallSlotLayoutStream, CallSFU.CallSlotPinsStream, CallSFU.RtcPollConfiguration, CallSFU.SFUNetworkPreferenceConfiguration ?, Swift.Bool, _$s7Combine19CurrentValueSubjectCMn _$sySh -> CallModels.FeedID _$sG _$ss5NeverOMn, _$sSSSg, _TtCs12_SwiftObject;
+@class CallMedia.CallAudioRedundancy, CallMedia.CallDiagnosticsStream, CallMedia.CallIceCheckRate, CallMedia.CallMediaRuntime, CallMedia.CallNetworkPathStream, CallMedia.CallRequestHeaderProvider, CallMedia.CallStateChannelStream, CallMedia.CallVideoLayers, CallMedia.CallVideoTrackStream, CallMedia.LocalParticipantMedia, CallModels.LocalMediaStateStream, CallSFU.CallSFUMediaSessionStream, CallSFU.CallSlotConfiguration, CallSFU.CallSlotLayoutStream, CallSFU.CallSlotPinsStream, CallSFU.CallVideoTrackIDStream, CallSFU.RtcPollConfiguration, CallSFU.SFUNetworkPreferenceConfiguration ?, Swift.Bool, _$s7Combine19CurrentValueSubjectCMn _$sySh -> CallModels.FeedID _$sG _$ss5NeverOMn, _$sSSSg, _TtCs12_SwiftObject;
 
 @interface CallSFU.SFUCallMediaSessionFactory : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -17,6 +17,7 @@
     CallSFU.CallSlotConfiguration slotConfiguration;
     CallSFU.CallSlotLayoutStream callSlotLayoutStream;
     CallSFU.CallSlotPinsStream callSlotPinsStream;
+    CallSFU.CallVideoTrackIDStream callVideoTrackIDStream;
     CallSFU.CallSFUMediaSessionStream callSFUMediaSessionStream;
     CallMedia.CallVideoLayers videoLayers;
     CallMedia.CallAudioRedundancy audioRedundancy;

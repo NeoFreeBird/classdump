@@ -18,6 +18,8 @@
     @40@0:8:16@24@32 _voidedAt;
     @40@0:8:16@24@32 _activatedAt;
     @40@0:8:16@24@32 _checksUsed;
+    @40@0:8:16@24@32 _shipDate;
+    @40@0:8:16@24@32 _voidReason;
 }
 
 @end

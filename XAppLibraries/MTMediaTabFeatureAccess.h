@@ -11,7 +11,6 @@
 }
 
 @property (nonatomic, readonly) _Bool isImmersivePipDockOwnedControllerEnabled;
-@property (nonatomic, readonly) _Bool isImmersiveDockAutoResumeEnabled;
 @property (nonatomic, readonly) _Bool isImmersiveDockMorphCoverFixEnabled;
 @property (nonatomic, readonly) _Bool isImmersiveTappableCaptionsEnabled;
 @property (nonatomic, readonly) _Bool isImmersiveHalfPlaybackSpeedEnabled;

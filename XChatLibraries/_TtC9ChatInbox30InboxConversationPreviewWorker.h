@@ -3,7 +3,7 @@
 #define _TtC9ChatInbox30InboxConversationPreviewWorker_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotAvailabilityStream, ChatInbox.ColdInboxFindFriendsStream, ChatInbox.ColdInboxSuggestionsStream, ChatInbox.InboxConversationPreviewStream, ChatInbox.InboxConversationWindowStream, ChatInbox.InboxFilterStream, ChatSyncState.ChatInboxProviding, _$s11XFoundation13CombineWorkerCN, _$sSi;
+@class ChatGrokBot.GrokBotAvailabilityStream, ChatInbox.ColdInboxFindFriendsStream, ChatInbox.ColdInboxSuggestionsStream, ChatInbox.InboxConversationPreviewStream, ChatInbox.InboxConversationWindowStream, ChatInbox.InboxFilterStream, ChatSyncState.ChatInboxProviding, Swift.Bool, _$s11XFoundation13CombineWorkerCN, _$sSi;
 
 @interface ChatInbox.InboxConversationPreviewWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     ChatInbox.InboxConversationWindowStream inboxConversationWindowStream;
     ChatInbox.InboxFilterStream inboxFilterStream;
     ChatSyncState.ChatInboxProviding inboxProvider;
+    Swift.Bool isNewMessagesPreviewEnabled;
     Swift.Int pageSize;
 }
 

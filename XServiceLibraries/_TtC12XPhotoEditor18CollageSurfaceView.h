@@ -3,19 +3,19 @@
 #define _TtC12XPhotoEditor18CollageSurfaceView_h
 @import Foundation;
 
-@class UIView, XPhotoEditor.CanvasToolControlsView, XPhotoEditor.CollageCanvasView, XPhotoEditor.CollageLayout _$scSg ->, XPhotoEditor.CollageLayoutPickerView, XPhotoEditor.VerticalColorPicker, _$s12CoreGraphics7CGFloatVMn, _$sySicSg, __C.UIEdgeInsets;
+@class UIView, XPhotoEditor.CollageCanvasView, XPhotoEditor.CollageLayout _$scSg ->, XPhotoEditor.CollageLayoutPickerView, XPhotoEditor.CollagePhotoDragInteraction ?, XPhotoEditor.TrashZoneView, _$sySicSg, _$syycSg, __C.UIEdgeInsets;
 
 @interface XPhotoEditor.CollageSurfaceView : UIView { // (Swift)
     /* instance variables */
     ((Swift.Int) -> ())? onEmptySlotTapped;
-    ((Swift.Int) -> ())? onSlotRemoveTapped;
+    ((Swift.Int) -> ())? onPhotoTapped;
+    (() -> ())? onPhotosChanged;
     XPhotoEditor.CollageLayout _$scSg -> onLayoutSelected;
     __C.UIEdgeInsets contentInsets;
-    nominal type descriptor for CoreGraphics.CGFloat toolControlsInset;
     XPhotoEditor.CollageCanvasView canvasView;
     XPhotoEditor.CollageLayoutPickerView layoutPickerView;
-    XPhotoEditor.VerticalColorPicker colorPicker;
-    XPhotoEditor.CanvasToolControlsView toolControlsView;
+    XPhotoEditor.TrashZoneView trashZone;
+    XPhotoEditor.CollagePhotoDragInteraction ? dragInteraction;
 }
 
 /* instance methods */

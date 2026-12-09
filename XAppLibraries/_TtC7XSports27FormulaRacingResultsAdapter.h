@@ -3,7 +3,7 @@
 #define _TtC7XSports27FormulaRacingResultsAdapter_h
 @import Foundation;
 
-@class Swift.Bool, XSports.Athlete _$scSg ->, XSports.FormulaRacingRaceState ?, XSports.FormulaRacingStatsTrayContent _$scSg ->, XSports.SportsGameStatsViewController XSports.FormulaRacingResultsContent ?, _$sSiSg, _$sSo16TIPImagePipelineCSg, _$sySa -> XSports.Athlete _$sGcSg, _$sySicSg, _TtCs12_SwiftObject;
+@class Swift.Bool, XSports.Athlete _$scSg ->, XSports.FormulaRacingRaceState ?, XSports.FormulaRacingStatsTrayContent _$scSg ->, XSports.SportsGameStatsViewController XSports.FormulaRacingResultsContent ?, _$sSiSg, _$sSo16TIPImagePipelineCSg, _$sySScSg, _$sySa -> XSports.Athlete _$sGcSg, _$sySicSg, _TtCs12_SwiftObject;
 
 @interface XSports.FormulaRacingResultsAdapter : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
      empty-list Swift.Array -> XSports.Athlete _$sGcSg onPrewarmAthletes;
     XSports.FormulaRacingStatsTrayContent _$scSg -> onViewAll;
     ((Swift.Int) -> ())? onSelectPart;
+    ((Swift.String) -> ())? onViewPlays;
     __C.TIPImagePipeline? imagePipeline;
     XSports.FormulaRacingRaceState ? race;
     Swift.Bool isUnavailable;

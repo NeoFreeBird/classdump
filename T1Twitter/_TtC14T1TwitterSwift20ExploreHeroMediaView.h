@@ -7,19 +7,14 @@
 #include "TAVAutoplayViewContainer-Protocol.h"
 #include "TAVPlaybackObserver-Protocol.h"
 #include "TAVUIAutoplayable-Protocol.h"
-#include "TFNImageColorExtractorDelegate-Protocol.h"
 #include "TUIImageViewFetchHelperDelegate-Protocol.h"
 #include "TVPPlayerSessionSource-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.BroadcastServiceProviding, T1TwitterSwift.ExploreHeroMediaViewModel ?, UIImage, UIView, _$s13TFSObservable15ObservableInputVMn _$sSo7UIColorCSg, _$s13TFSObservable16ObservableEntityCMn _$sSo7UIColorCSg, _$sSS, _$sSo11UIImageViewC, _$sSo13TAVPlayerViewCSg, _$sSo16TIPImagePipelineCSg, _$sSo22TFNImageColorExtractorCSg, _$sSo23TUIImageViewFetchHelperCSg, _$sSo9TFNButtonCSgXw;
+@class Swift.Bool, T1TwitterSwift.BroadcastServiceProviding, T1TwitterSwift.ExploreHeroMediaViewModel ?, UIImage, UIView, _$sSo11UIImageViewC, _$sSo13TAVPlayerViewCSg, _$sSo16TIPImagePipelineCSg, _$sSo23TUIImageViewFetchHelperCSg, _$sSo9TFNButtonCSgXw;
 
-@interface T1TwitterSwift.ExploreHeroMediaView : UIView <TFNImageColorExtractorDelegate, TAVPlaybackObserver, TUIImageViewFetchHelperDelegate, TAVUIAutoplayable, T1AutoplayableContainer, TAVAutoplayViewContainer> { // (Swift)
+@interface T1TwitterSwift.ExploreHeroMediaView : UIView <TAVPlaybackObserver, TUIImageViewFetchHelperDelegate, TAVUIAutoplayable, T1AutoplayableContainer, TAVAutoplayViewContainer> { // (Swift)
     /* instance variables */
-    nominal type descriptor for TFSObservable.ObservableEntity __C.UIColor? backgroundColorObservable;
     weak __C.TFNButton? muteButton;
-    nominal type descriptor for TFSObservable.ObservableInput __C.UIColor? backgroundColorInput;
-    Swift.String imageIdentifier;
-    __C.TFNImageColorExtractor? $__lazy_storage_$_colorExtractor;
     __C.TIPImagePipeline? imagePipeline;
     Swift.Bool playbackDesired;
     Swift.Bool playbackMuted;
@@ -37,7 +32,6 @@
 @property (nonatomic, readonly) long long autoplayableType;
 
 /* instance methods */
-- (void)imageColorExtractor:(id)extractor didFinishExtractingColors:(id)colors image:(id)image identifier:(id)identifier;
 - (void)player:(id)player didUpdatePlaybackState:(id)state;
 - (void)observerDidAttachToPlayer:(id)player;
 - (long long)tui_scaleAspectFillFocusModeForFetchHelper:(id)helper;

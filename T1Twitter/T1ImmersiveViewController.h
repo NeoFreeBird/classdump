@@ -37,6 +37,7 @@
     NSNumber"16@0:8 *$__lazy_storage_$_panRecognizer;
     NSNumber"16@0:8 *$__lazy_storage_$_tapRecognizer;
     NSNumber"16@0:8 *bottomBarControls;
+    NSNumber"16@0:8 *playlistTitleOverlayView;
     NSNumber"16@0:8 *swipeNudge;
     NSNumber"16@0:8 *$__lazy_storage_$_broadcastNotificationPromptCoordinator;
     NSNumber"16@0:8 *errorView;
@@ -70,13 +71,13 @@
 }
 
 @property (nonatomic, readonly) _Bool isCurrentCardDockEligible;
-@property (nonatomic, readonly) _Bool isAudioSessionMuted;
 @property (nonatomic, weak) id <T1ImmersiveViewControllerDelegate> delegate;
 @property (nonatomic, retain) UIImage *initialPreviewImage;
 @property (nonatomic) _Bool usesSystemNavigationBar;
 @property (nonatomic) _Bool hidesSystemNavigationBarForReplies;
 @property (nonatomic) _Bool isActivePane;
 @property (nonatomic, retain) id <T1ImmersivePinnedBar> pinnedBar;
+@property (nonatomic, readonly) double dropToDockIntentHoldDuration;
 @property (nonatomic, readonly) _Bool allowsUpwardSwipeToDismiss;
 @property (nonatomic, readonly) long long currentMediaIndexForTransition;
 @property (nonatomic, readonly) _Bool isOnFirstCard;
@@ -99,11 +100,10 @@
 - (void)dealloc;
 - (void)viewDidLoad;
 - (void)viewWillLayoutSubviews;
+- (void)viewSafeAreaInsetsDidChange;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewWillFullyAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
-- (id)lingerScribeContextForDock;
-- (void)stopLingerForDock;
 - (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewWillFullyDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;

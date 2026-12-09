@@ -12,8 +12,6 @@
 - (void)tip_makeAllKeysUppercase;
 - (void)tnl_removeObjectsForCaseInsensitiveKey:(id)key;
 - (void)tnl_setObject:(id)object forCaseInsensitiveKey:(id)key;
-- (void)tnl_makeAllKeysLowercase;
-- (void)tnl_makeAllKeysUppercase;
 - (void)tfs_setObjectIfNotNil:(id)nil forKey:(id)key;
 - (void)tfs_setObjectIfNotNil:(id)nil forKeyIfNotNil:(id)nil;
 - (id)tfs_nonnullMutableArrayForKey:(id)key;

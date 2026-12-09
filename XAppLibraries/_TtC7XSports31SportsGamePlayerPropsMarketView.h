@@ -5,15 +5,16 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.SportsGamePlayerPropsMarketView.Content ?, XSports.SportsGamePlayerPropsState.Player _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.Column, _$sSa -> XSports.SportsOddsMarketRowView, _$sSaySo7UILabelCG, _$sSo7UILabelCSg;
+@class XSports.SportsGamePlayerPropsMarketView.Content ?, XSports.SportsGamePlayerPropsState.Player _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.Column, _$sSa -> XSports.PlayerMarkView, _$sSa -> XSports.SportsOddsMarketRowView, _$sSaySo7UILabelCG, _$sSo16TIPImagePipelineCSg, _$sSo7UILabelCSg;
 
 @interface XSports.SportsGamePlayerPropsMarketView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     XSports.SportsGamePlayerPropsState.Player _$scSg -> onPlayerTap;
+    __C.TIPImagePipeline? imagePipeline;
     __C.UILabel? titleLabel;
     [__C.UILabel] columnHeaderLabels;
     Swift.Array -> XSports.SportsOddsMarketRowView playerRows;
-    [__C.UILabel] jerseyLabels;
+    Swift.Array -> XSports.PlayerMarkView playerMarks;
     XSports.SportsGamePlayerPropsMarketView.Content ? content;
     Swift.Array -> XSports.Column columns;
     nominal type descriptor for CoreGraphics.CGFloat columnContentWidth;

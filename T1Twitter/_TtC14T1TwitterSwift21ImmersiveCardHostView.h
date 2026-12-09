@@ -9,6 +9,7 @@
     /* instance variables */
     T1TwitterSwift.ImmersiveViewController ? controller;
     __C.TFNTwitterAccount? account;
+    Swift.Bool isLiveClippingEnabled;
     __C.ImmersiveViewSource ? viewSource;
     __C.T1ExploreRelaunchFeatures? features;
     [__C.TAVUIAutoplayFilterPolicy] autoplayPolicies;
@@ -24,6 +25,7 @@
     Swift.Int _primaryCardIndex;
     nominal type descriptor for CoreGraphics.CGFloat lastFractionalPageIndex;
     Swift.Bool positionsNewCardsAtPageOffset;
+    Swift.Bool scrollsToPage;
 }
 
 /* instance methods */

@@ -3,7 +3,7 @@
 #define _TtC11XNavigation20TabBarEditorItemView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XNavigation.TabBarEditor.Option, _$sSo11UIImageViewC, _$sSo11UIImageViewCSg, _$sSo6UIViewC, _$syycSg;
+@class Swift.Bool, UIView, XNavigation.TabBarEditor.Option, XNavigation.TabBarSelectionLook, _$sSo11UIImageViewC, _$sSo11UIImageViewCSg, _$sSo6UIViewC, _$syycSg;
 
 @interface XNavigation.TabBarEditorItemView : UIView { // (Swift)
     /* instance variables */
@@ -11,12 +11,13 @@
     Swift.Bool isPinned;
     (() -> ())? onAccessibilityActivate;
     Swift.Bool ridesEnclosingAnimation;
+    XNavigation.TabBarSelectionLook selectionLook;
     __C.UIView glyphContainer;
     __C.UIImageView imageView;
     __C.UIView removeBadge;
     __C.UIImageView removeGlyph;
     __C.UIImageView? outgoingImageView;
-    Swift.Bool isSelected;
+    Swift.Bool isDrawnSelected;
     Swift.Bool showsRemoveBadge;
     Swift.Bool isWiggling;
     Swift.Bool isLifted;

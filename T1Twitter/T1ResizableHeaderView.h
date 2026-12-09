@@ -136,6 +136,7 @@
 - (void)_t1_scheduleSystemNavigationBarMeasurementSampleAfterDelay:(double)delay;
 - (double)t1_systemNavigationBarBottom;
 - (double)t1_systemNavigationBarContentHeight;
+- (double)_t1_statusBarNavigationBarRowContentHeight;
 - (double)_t1_collapsedNavigationBarRowContentHeight;
 - (double)t1_emptySystemNavigationBarContentHeight;
 - (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })t1_systemNavigationBarButtonClearanceInView:(id)view;

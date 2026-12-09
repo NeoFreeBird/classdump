@@ -6,7 +6,7 @@
 #include "XPhotoEditorPhotoEditorAnalyticsDelegate-Protocol.h"
 #include "XPhotoEditorPhotoEditorViewControllerDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, UIViewController, XPhotoEditor.EditorChromeController ?, XPhotoEditor.EditorImageDropInteraction ?, XPhotoEditor.EditorPlugin ?, XPhotoEditor.EditorPluginStore ?, XPhotoEditor.EditorPreviewController ?, XPhotoEditor.EditorStageView, XPhotoEditor.EditorSurfaceHost ?, XPhotoEditor.EditorToolOption, XPhotoEditor.EditorToolOption ?, XPhotoEditor.PhotoEditSession, XPhotoEditor.PhotoEditorViewController.HostConfiguration, XPhotoEditor.SaveToGalleryAction, _$sSbSg, _$sSo017XPhotoEditorPhotoB17AnalyticsDelegate_pSgXw, _$sSo017XPhotoEditorPhotoB22ViewControllerDelegate_pSgXw, _$sSo30XPhotoEditorAccountPerspective_p;
+@class Swift.Bool, UIView, UIViewController, XPhotoEditor.EditorChromeController ?, XPhotoEditor.EditorImageDropInteraction ?, XPhotoEditor.EditorPlugin ?, XPhotoEditor.EditorPluginStore ?, XPhotoEditor.EditorPreviewController ?, XPhotoEditor.EditorStageView, XPhotoEditor.EditorSurfaceHost ?, XPhotoEditor.EditorToolOption, XPhotoEditor.EditorToolOption ?, XPhotoEditor.PhotoEditSession, XPhotoEditor.PhotoEditorViewController.HostConfiguration, XPhotoEditor.SaveToGalleryAction, _$s12CoreGraphics7CGFloatVMn stageWidth_AA5insettSg, _$sSbSg, _$sSo017XPhotoEditorPhotoB17AnalyticsDelegate_pSgXw, _$sSo017XPhotoEditorPhotoB22ViewControllerDelegate_pSgXw, _$sSo30XPhotoEditorAccountPerspective_p;
 
 @interface XPhotoEditor.PhotoEditorViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -21,7 +21,9 @@
     XPhotoEditor.EditorPlugin ? activePlugin;
     Swift.Bool hasAppearedBefore;
     Swift.Bool isFinishing;
+    Swift.Bool isRootToolbarHidden;
     XPhotoEditor.EditorToolOption ? reportedActiveTool;
+    nominal type descriptor for CoreGraphics.CGFloat stageWidth_AA5insettSg firstLeadingSlotInset;
     Swift.Bool? $__lazy_storage_$_accountAllowsGrok;
     XPhotoEditor.EditorImageDropInteraction ? $__lazy_storage_$_imageDropInteraction;
     __C.XPhotoEditorAccountPerspective accountPerspective;

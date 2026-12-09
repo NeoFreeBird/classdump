@@ -4,9 +4,9 @@
 @import Foundation;
 
 #include "TFNAudiowaveTheme.h"
-#include "TFNAudiowaveViewModel-Protocol.h"
 
 @class NSMutableArray, NSMutableDictionary, UIView;
+@protocol TFNAudiowaveViewModel;
 
 @interface TFNAudiowaveView : UIView
 

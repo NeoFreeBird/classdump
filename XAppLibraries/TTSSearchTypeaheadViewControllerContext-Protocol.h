@@ -25,8 +25,6 @@
 @property (nonatomic, readonly) TASActionService *actionService;
 
 /* required instance methods */
-- (id)userPresenceBridgedObservableForUserID:(long long)id;
-- (id)userPresenceBridgedObservableForUserID:(long long)id;
 - (void)loadUserPresenceCollectionWithUserIDs:(id)ids completion:(id /* block */)completion;
 - (void)loadUserPresenceCollectionWithUserIDs:(id)ids completion:(id /* block */)completion;
 - (id)makeTypeaheadUserTableRowAdapterContext;

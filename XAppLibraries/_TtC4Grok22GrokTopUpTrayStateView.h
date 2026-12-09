@@ -9,6 +9,7 @@
     /* instance variables */
     Grok.GrokTopUpPackGridView grid;
     (() -> ())? onRetry;
+    __C.UILabel feeNoteLabel;
     __C.UIActivityIndicatorView spinner;
     __C.UILabel errorLabel;
     nominal type descriptor for XDesignSystem.Button ? $__lazy_storage_$_retryButton;

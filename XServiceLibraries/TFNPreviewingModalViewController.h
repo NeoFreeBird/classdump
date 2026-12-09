@@ -6,7 +6,7 @@
 #include "TFNModalContainerViewController-Protocol.h"
 #include "TFNModalContainerViewControllerDelegate-Protocol.h"
 
-@class NSArray, NSString, UIView, UIViewController;
+@class NSString, UIView, UIViewController;
 
 @interface TFNPreviewingModalViewController : UIViewController <TFNModalContainerViewController>
 
@@ -15,7 +15,6 @@
 @property (retain, nonatomic) UIViewController<TFNModalContainerViewController> *originalModalContainerViewController;
 @property (copy, nonatomic) id /* block */ previewDidRun;
 @property (retain, nonatomic) UIViewController *modalContentViewController;
-@property (copy, nonatomic) NSArray *tfn_deprecated_overrideActionItems;
 @property (copy, nonatomic) id /* block */ commitAction;
 @property (readonly, nonatomic) _Bool previewCancelled;
 @property (weak, nonatomic) id <TFNModalContainerViewControllerDelegate> delegate;

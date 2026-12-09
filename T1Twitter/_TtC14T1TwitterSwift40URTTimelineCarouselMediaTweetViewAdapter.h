@@ -13,6 +13,7 @@
     /* instance variables */
     __C.TFNTwitterAccount account;
     T1TwitterSwift.URTCarouselModuleTweetItemScriber scribeHelper;
+    nominal type descriptor for TwitterURT.URTTimelineStatusItemViewModel function type (escaping) revealInterstitialedTweet;
     nominal type descriptor for XVideo.AutoplayManager ? autoplayManager;
     __C.NSHashTable T1TwitterSwift.CarouselMediaTweetView mediaTweetViews;
     __C.NSMapTable empty-list __C.NSIndexPath T1TwitterSwift.CarouselMediaTweetView boundMediaTweetViews;
@@ -24,6 +25,8 @@
 - (void)scrollViewDidScroll:(id)scroll;
 - (struct CGSize { double x0; double x1; })dataViewController:(id)controller collectionViewSizeForItem:(id)item constrainedToSize:(struct CGSize { double x0; double x1; })size withOptions:(id)options atIndexPath:(id)path;
 - (id)dataViewController:(id)controller collectionViewCellForItem:(id)item withOptions:(id)options atIndexPath:(id)path;
+- (_Bool)dataViewController:(id)controller shouldHighlightItem:(id)item withOptions:(id)options atIndexPath:(id)path;
+- (_Bool)dataViewController:(id)controller shouldSelectItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (void)dataViewController:(id)controller didSelectItem:(id)item withOptions:(id)options atIndexPath:(id)path;
 - (id)init;
 

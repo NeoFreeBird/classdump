@@ -6,9 +6,6 @@
 @interface NSURLResponse (TNLCacheAdditions)
 
 /* instance methods */
-- (unsigned long long)tnu_textEncoding;
-- (_Bool)tnu_hasHTMLMIMEType;
-- (_Bool)tnu_hasPassbookMIMEType;
 - (_Bool)tnl_isEqualToResponse:(id)response;
 - (_Bool)tnl_wasCachedResponse;
 

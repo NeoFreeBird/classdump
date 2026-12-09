@@ -15,7 +15,7 @@
     XSports.SportsOddsMarketRowView homeRow;
     XSports.SportsOddsMarketRowView drawRow;
     Swift.Array -> XSports.SportsImageLoader logoLoaders;
-    nominal type descriptor for CoreGraphics.CGFloat columnContentWidth;
+    nominal type descriptor for CoreGraphics.CGFloat columnsMinX;
     XSports.SportsGameOddsMarketsView.Content ? content;
     __C.TIPImagePipeline? imagePipeline;
 }

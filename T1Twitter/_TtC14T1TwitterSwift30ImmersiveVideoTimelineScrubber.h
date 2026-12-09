@@ -14,6 +14,7 @@
     weak __C.UIView? gestureHostView;
     __C.UIImpactFeedbackGenerator softImpactGenerator;
     __C.UIImpactFeedbackGenerator lightImpactGenerator;
+    __C.UIImpactFeedbackGenerator rigidImpactGenerator;
     T1TwitterSwift.ImmersiveScrubPlaybackSuspension ? playbackSuspension;
     __C.UILongPressGestureRecognizer? $__lazy_storage_$_videoScrubLongPressGesture;
     __C.UIPanGestureRecognizer? $__lazy_storage_$_videoScrubPanGesture;

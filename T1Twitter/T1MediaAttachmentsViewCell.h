@@ -54,6 +54,7 @@
 @property (nonatomic) _Bool buttonsHidden;
 @property (readonly, nonatomic) _Bool qualitySelectorButtonVisible;
 @property (nonatomic) _Bool grokImagineActive;
+@property (nonatomic) _Bool suspendsInlineVideoPlayback;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;

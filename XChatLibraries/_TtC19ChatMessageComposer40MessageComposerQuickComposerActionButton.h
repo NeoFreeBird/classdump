@@ -3,13 +3,14 @@
 #define _TtC19ChatMessageComposer40MessageComposerQuickComposerActionButton_h
 @import Foundation;
 
-@class ChatMessageComposer.LongPressPanGestureRecognizer ?, ChatMessageComposer.MessageComposerAction ?, ChatUI.ChatColorProviding, UIButton, _$syycSg;
+@class ChatMessageComposer.LongPressPanGestureRecognizer ?, ChatMessageComposer.MessageComposerAction ?, ChatUI.ChatColorProviding, UIButton, _$sSo6UIViewC, _$syycSg;
 
 @interface ChatMessageComposer.MessageComposerQuickComposerActionButton : UIButton { // (Swift)
     /* instance variables */
     ChatMessageComposer.MessageComposerAction ? action;
     ChatUI.ChatColorProviding colorProvider;
     (() -> ())? pressDidEnd;
+    __C.UIView fillView;
     ChatMessageComposer.LongPressPanGestureRecognizer ? $__lazy_storage_$_longPressPanGestureRecognizer;
 }
 

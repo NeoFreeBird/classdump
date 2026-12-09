@@ -3,7 +3,7 @@
 #define _TtC7XSports18NflTop100ViewModel_h
 @import Foundation;
 
-@class XSports.NflTop100Repository, _$s20TwitterActionService0bC0CMn, _$s7Combine9PublishedVMn XSports.NflTop100State, _$s8TFSModel12ModelContextCMn ?, _$sSDySS _$s13TFSObservable8ObserverCMn _$s14TFSTwitterCore13TwitterStatusVMn, _$sSDySS _$s13TFSObservable8ObserverCMn _$s19GraphQLCachedModels5TweetVMn, _$sScTyyt _$ss5NeverOMn ?, _TtCs12_SwiftObject;
+@class XSports.NflTop100Repository, _$s20TwitterActionService0bC0CMn, _$s7Combine9PublishedVMn XSports.NflTop100State, _$s8TFSModel12ModelContextCMn ?, _$sSDySS _$s10XUtilities20MainActorObservationCMn, _$sScTyyt _$ss5NeverOMn ?, _TtCs12_SwiftObject;
 
 @interface XSports.NflTop100ViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -13,8 +13,8 @@
     nominal type descriptor for TFSModel.ModelContext ? modelContext;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? loadTask;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? discoverTask;
-    Swift.Dictionary empty-list Swift.String nominal type descriptor for TFSObservable.Observer nominal type descriptor for GraphQLCachedModels.Tweet engagementObservers;
-    Swift.Dictionary empty-list Swift.String nominal type descriptor for TFSObservable.Observer nominal type descriptor for TFSTwitterCore.TwitterStatus statusEngagementObservers;
+    Swift.Dictionary empty-list Swift.String nominal type descriptor for XUtilities.MainActorObservation engagementObservers;
+    Swift.Dictionary empty-list Swift.String nominal type descriptor for XUtilities.MainActorObservation statusEngagementObservers;
 }
 
 @end

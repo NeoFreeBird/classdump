@@ -44,7 +44,7 @@
 @property (nonatomic) long long reachabilityStatus;
 @property (retain, nonatomic) id <PTVWebRTCClientNetworkHelperProtocol> networkHelper;
 @property (retain, nonatomic) id <PTVJanusClientHandlerFactoryProtocol> handlerFactory;
-@property (readonly, nonatomic) struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; } features;
+@property (readonly, nonatomic) struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; double x16; } features;
 @property (retain, nonatomic) PTVAudioMonitor *localAudioMonitor;
 @property (readonly, nonatomic) NSString *roomId;
 @property (readonly, nonatomic) unsigned long long numberOfVideoHandlers;
@@ -77,7 +77,7 @@
 - (void)videoRoomPluginHandler:(id)handler didChangeState:(unsigned long long)state;
 - (void)videoRoomPluginHandlerNeedsRestart:(id)restart;
 - (void)videoRoomPluginHandler:(id)handler didAddLog:(id)log;
-- (id)initWithConfiguration:(id)configuration delegate:(id)delegate loggedInUser:(id)user adminUserId:(id)id publisherRole:(unsigned long long)role networkHelper:(id)helper handlerFactory:(id)factory features:(struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; })features;
+- (id)initWithConfiguration:(id)configuration delegate:(id)delegate loggedInUser:(id)user adminUserId:(id)id publisherRole:(unsigned long long)role networkHelper:(id)helper handlerFactory:(id)factory features:(struct { unsigned long long x0; double x1; _Bool x2; _Bool x3; _Bool x4; _Bool x5; _Bool x6; _Bool x7; _Bool x8; _Bool x9; _Bool x10; _Bool x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; double x16; })features;
 - (void)addObserver:(id)observer;
 - (void)removeObserver:(id)observer;
 - (void)notify:(id /* block */)notify;

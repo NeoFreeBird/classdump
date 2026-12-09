@@ -8,6 +8,7 @@
 @interface XVideoEditor.VideoClipProgressBarView : UIControl { // (Swift)
     /* instance variables */
     Swift.Double duration;
+    Swift.Double timestampPillOffset;
     Swift.Double progress;
     XVideoEditor.VideoClipTimestampPillView timestampPill;
     __C.UIView trackView;

@@ -29,7 +29,6 @@
     Swift.Bool includeGrokTranslatedBio;
     Swift.Bool includeIsTranslatable;
     Swift.Bool includeLiveEventPostContext;
-    Swift.Bool includePillGroupsInModules;
     Swift.Bool includeReplyDeviceFollow;
     Swift.Bool includeSportsPostContext;
 }

@@ -6,7 +6,7 @@
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 #include "TFNToasterContextDelegate-Protocol.h"
 
-@class DMConversation.ConversationContentPluginPoint, DMConversation.ConversationFooterPlugin ?, DMConversation.ConversationFooterPluginPoint, DMConversation.ConversationNavigationBarBuilder, DMConversation.ConversationNavigationBarDeclarationStream, DMConversation.ConversationNavigationBarWorkerPluginPoint ?, DMConversation.ConversationOverlayPluginPoint, DMConversation.ConversationVerticalColumnStream, DMConversation.ConversationView ?, DMConversation.ConversationWorkerPluginPoint, DMUI.DMEventScriber, DMUI.RootNavigation, DMUI.ViewControllerVisibilityStream, Swift.Bool, TFNViewController, _$s14ChatModelsCore14ConversationIDOMn, _$s16ChatConversation0B17HeaderPluginPointCMn, _$s23ChatConversationDetails0bC7BuilderCMn, _$s6ChatUI0A22NavigationStackFactoryMp, _$s6ChatUI23UITraitCollectionStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UINavigationItemCSg, _$sSo16UIViewControllerCSg, __C.CGRect ?;
+@class DMConversation.ConversationContentPluginPoint, DMConversation.ConversationFooterPlugin ?, DMConversation.ConversationFooterPluginPoint, DMConversation.ConversationNavigationBarBuilder, DMConversation.ConversationNavigationBarDeclarationStream, DMConversation.ConversationNavigationBarWorkerPluginPoint ?, DMConversation.ConversationOverlayPluginPoint, DMConversation.ConversationVerticalColumnStream, DMConversation.ConversationView ?, DMConversation.ConversationWorkerPluginPoint, DMUI.DMEventScriber, DMUI.RootNavigation, DMUI.ViewControllerVisibilityStream, Swift.Bool, TFNViewController, _$s14ChatModelsCore14ConversationIDOMn, _$s16ChatConversation0B17HeaderPluginPointCMn, _$s23ChatConversationDetails0bC7BuilderCMn, _$s24ChatConversationServices0bA15ThemeTintStreamCMn, _$s6ChatUI0A22NavigationStackFactoryMp, _$s6ChatUI23UITraitCollectionStreamCMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UINavigationItemCSg, _$sSo16UIViewControllerCSg, __C.CGRect ?;
 
 @interface DMConversation.ConversationViewController : TFNViewController <TFNJumpBackToHomeTimelineBehavior, TFNToasterContextDelegate> { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     __C.UIViewController? footerViewController;
     __C.UIViewController? headerViewController;
     __C.UIViewController? overlayViewController;
+    nominal type descriptor for ChatConversationServices.ConversationChatThemeTintStream conversationChatThemeTintStream;
     DMConversation.ConversationContentPluginPoint conversationContentPluginPoint;
     nominal type descriptor for ChatConversationDetails.ConversationDetailsBuilder conversationDetailsBuilder;
     DMConversation.ConversationFooterPluginPoint conversationFooterPluginPoint;

@@ -30,7 +30,6 @@
 + (id)POSTRequestWithURL:(id)url HTTPHeaderFields:(id)fields HTTPBodyStream:(id)stream;
 + (id)POSTRequestWithURL:(id)url HTTPHeaderFields:(id)fields HTTPBodyFilePath:(id)path;
 + (id)GETRequestWithURL:(id)url HTTPHeaderFields:(id)fields;
-+ (id)PUTRequestWithURL:(id)url HTTPHeaderFields:(id)fields;
 + (id)DELETERequestWithURL:(id)url HTTPHeaderFields:(id)fields;
 + (id)HEADRequestWithURL:(id)url HTTPHeaderFields:(id)fields;
 

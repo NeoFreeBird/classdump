@@ -32,6 +32,10 @@
     @40@0:8:16@24@32 _merchantLocked;
     @40@0:8:16@24@32 _spendToday;
     @40@0:8:16@24@32 _isCardholderUnderReview;
+    @40@0:8:16@24@32 _collectPinWhenReplacingEnabled;
+    @40@0:8:16@24@32 _inAppPinChangesEnabled;
+    @40@0:8:16@24@32 _viewPinEnabled;
+    @40@0:8:16@24@32 _unblockPinEnabled;
 }
 
 @end

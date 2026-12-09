@@ -30,6 +30,8 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* class methods */
++ (id)formattedDurationStringForInterval:(double)interval minInterval:(double)interval maxInterval:(double)interval;
++ (id)_formattedStringForDays:(long long)days hours:(long long)hours minutes:(long long)minutes;
 + (id)_arrayWithNumberValuesUpTo:(unsigned long long)to;
 
 /* instance methods */

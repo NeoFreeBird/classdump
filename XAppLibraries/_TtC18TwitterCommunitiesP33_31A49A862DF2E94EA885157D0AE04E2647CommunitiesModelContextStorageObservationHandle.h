@@ -9,7 +9,7 @@
     /* instance variables */
     @40@0:8:16@24@32 storage;
     @40@0:8:16@24@32 communityStorageObserver;
-    @40@0:8:16@24@32 modelContextObserver;
+    @40@0:8:16@24@32 modelContextObservation;
 }
 
 @end

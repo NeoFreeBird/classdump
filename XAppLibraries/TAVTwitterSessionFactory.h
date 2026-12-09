@@ -19,7 +19,7 @@
 + (id)_tfn_sessionForGIFWithSessionSource:(id)source account:(id)account features:(id)features configuration:(id)configuration dynamicAdProvider:(id)provider initialScribeContext:(id)context observers:(id)observers scribe:(id)scribe;
 + (id)_tfn_cardContextForSessionSource:(id)source account:(id)account;
 + (id)_tfn_dynamicAdProviderForSessionSource:(id)source cardContext:(id)context account:(id)account features:(id)features configuration:(id)configuration;
-+ (id)_tfn_playlistItemProviderForBroadcast:(id)broadcast adSessionSource:(id)source account:(id)account features:(id)features playlistItemMetadata:(id)metadata configuration:(id)configuration bufferingConfiguration:(struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; })configuration captionsConfiguration:(id)configuration outputViewFactory:(id)factory latestReplayPlaylist:(_Bool)playlist initialPlaybackTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time;
++ (id)_tfn_playlistItemProviderForBroadcast:(id)broadcast adSessionSource:(id)source account:(id)account features:(id)features playlistItemMetadata:(id)metadata configuration:(id)configuration bufferingConfiguration:(struct { double x0; double x1; double x2; double x3; double x4; double x5; double x6; _Bool x7; })configuration captionsConfiguration:(id)configuration outputViewFactory:(id)factory latestReplayPlaylist:(_Bool)playlist initialPlaybackTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time;
 + (id)_tfn_liveVideoTypeForBroadcast:(id)broadcast sessionSource:(id)source;
 + (id)_tfn_promotedMetadataForSessionSource:(id)source cardContext:(id)context;
 + (id)_tfn_ctaInfoForPrimaryMediaEntity:(id)entity;

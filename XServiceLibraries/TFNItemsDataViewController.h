@@ -3,6 +3,7 @@
 #define TFNItemsDataViewController_h
 @import Foundation;
 
+#include "NSCopying-Protocol.h"
 #include "TFNDataViewCellLayout.h"
 #include "TFNDataViewController.h"
 #include "TFNItemsAnimatorDelegate-Protocol.h"
@@ -11,7 +12,7 @@
 #include "TFNItemsDataViewDelegate-Protocol.h"
 #include "TFNItemsDataViewKeptCell.h"
 
-@class NSArray, NSDictionary, NSHashTable, NSIndexPath, NSMapTable, NSMutableArray, NSString;
+@class NSArray, NSDictionary, NSHashTable, NSIndexPath, NSMapTable, NSMutableArray, NSMutableDictionary, NSString;
 
 @interface TFNItemsDataViewController : TFNDataViewController <TFNItemsDataViewDelegate, TFNItemsDataViewAssociation, TFNItemsAnimatorDelegate> {
     /* instance variables */
@@ -19,6 +20,13 @@
     NSMapTable *_visibleDataViewItemsByCell;
     NSHashTable *_enqueuedCellLayoutOperations;
     _Bool _cellLayoutsCanceledForScroll;
+    _Bool _rowHeightRefinementAskedForReload;
+    _Bool _cellLayoutOperationsFollowRowHeightRefinementReload;
+    _Bool _rowCheckAskedForReload;
+    _Bool _reloadStormReported;
+    unsigned long long _reloadStormReloadCount;
+    unsigned long long _reloadStormRowCheckAskCount;
+    double _reloadStormStartTime;
     _Bool _isDiffableDataSourcesEnabled;
     NSDictionary *_previousInconsistentCellLayoutObjectIdentifierCounts;
     TFNDataViewCellLayout *_lastCellRequestCellLayout;
@@ -34,12 +42,18 @@
     _Bool _keptCellScrollsTowardsStart;
     _Bool _keptCellBuildIsPending;
     _Bool _keptCellIsBeingBuilt;
+    id _keptCellHeldWorkBeingBuilt;
+    id <NSCopying> _keptCellHeldWorkKeyBeingBuilt;
+    NSMutableDictionary *_heldWorkOfDroppedBuilds;
+    NSMutableArray *_heldWorkOfDroppedBuildKeys;
 }
 
 @property (readonly, nonatomic) id <TFNItemsDataViewBackingStore> backingStore;
 @property (copy, nonatomic) NSArray *sections;
 @property (nonatomic) _Bool flashesScrollIndicatorsOnUpdate;
 @property (nonatomic) _Bool nextRowCellKeptBuiltEnabled;
+@property (copy, nonatomic) id /* block */ nextRowCellBuildWrapper;
+@property (copy, nonatomic) id /* block */ nextRowCellHeldWorkSender;
 @property (nonatomic) double nextRowCellBuildMaximumScrollSpeed;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -49,8 +63,16 @@
 /* class methods */
 + (_Bool)isSingleCellLayoutValidationEnabled;
 + (void)setSingleCellLayoutValidationEnabled:(_Bool)enabled;
++ (_Bool)isRowHeightRefinementReloadAskedOncePerListUpdateEnabled;
++ (void)setRowHeightRefinementReloadAskedOncePerListUpdateEnabled:(_Bool)enabled;
++ (_Bool)isReloadStormCountEnabled;
++ (void)setReloadStormCountEnabled:(_Bool)enabled;
++ (id /* block */)reloadStormHandler;
++ (void)setReloadStormHandler:(id /* block */)handler;
 + (_Bool)isInvalidatedRowHeightEstimateEnabled;
 + (void)setInvalidatedRowHeightEstimateEnabled:(_Bool)enabled;
++ (_Bool)isRowHeightEstimateSurvivesCellLayoutReloadEnabled;
++ (void)setRowHeightEstimateSurvivesCellLayoutReloadEnabled:(_Bool)enabled;
 
 /* instance methods */
 - (void)tfn_addDirectlyOwnedViewControllersToMutableArray:(id)array;
@@ -109,6 +131,8 @@
 - (void)updateSections:(id)sections reconfigureItemIdentifiers:(id)identifiers withRowAnimation:(long long)animation completion:(id /* block */)completion;
 - (void)performBatchUpdates:(id /* block */)updates completion:(id /* block */)completion;
 - (void)viewDidLoad;
+- (void)layoutMetricsDidChange:(id)change to:(id)to;
+- (void)_tfn_dynamic_fontSizeDidChange:(id)change;
 - (long long)numberOfSectionsInTableView:(id)view;
 - (long long)numberOfSectionsInCollectionView:(id)view;
 - (long long)tableView:(id)view numberOfRowsInSection:(long long)section;

@@ -27,6 +27,9 @@
     nominal type descriptor for CoreGraphics.CGFloat actionSeparatorInset;
     __C.UIRectCorner borderCornersToRound;
     Swift.Bool isFirstLayout;
+    Swift.Bool showsTopDivider;
+    __C.TFNSolidColorView topHairline;
+    __C.TFNSolidColorView bottomHairline;
 }
 
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } intrinsicContentSize;
@@ -36,6 +39,7 @@
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
+- (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
 - (id)hitTest:(struct CGPoint { double x0; double x1; })test withEvent:(id)event;
 - (void)didSingleTap;
 

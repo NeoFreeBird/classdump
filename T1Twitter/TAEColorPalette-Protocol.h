@@ -13,6 +13,8 @@
 @required
 
 @property (nonatomic) long long primaryColorOption;
+@property (nonatomic, readonly) UIColor *primaryColor;
+@property (nonatomic, readonly) UIColor *primaryColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionBlueColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionBlueColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionYellowColor;
@@ -25,6 +27,20 @@
 @property (nonatomic, readonly) UIColor *primaryColorOptionOrangeColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionGreenColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionGreenColor;
+@property (nonatomic, readonly) UIColor *textColor;
+@property (nonatomic, readonly) UIColor *textColor;
+@property (nonatomic, readonly) UIColor *textDetailsColor;
+@property (nonatomic, readonly) UIColor *textDetailsColor;
+@property (nonatomic, readonly) UIColor *textDetailsLightColor;
+@property (nonatomic, readonly) UIColor *textDetailsLightColor;
+@property (nonatomic, readonly) UIColor *textLinkColor;
+@property (nonatomic, readonly) UIColor *textLinkColor;
+@property (nonatomic, readonly) UIColor *textPlaceholderColor;
+@property (nonatomic, readonly) UIColor *textPlaceholderColor;
+@property (nonatomic, readonly) UIColor *textPlaceholderBackgroundColor;
+@property (nonatomic, readonly) UIColor *textPlaceholderBackgroundColor;
+@property (nonatomic, readonly) UIColor *contentTitleColor;
+@property (nonatomic, readonly) UIColor *contentTitleColor;
 @property (nonatomic, readonly) UIColor *textLinkDisabledColor;
 @property (nonatomic, readonly) UIColor *textLinkDisabledColor;
 @property (nonatomic, readonly) UIColor *textDetailsDarkBackgroundColor;
@@ -33,6 +49,24 @@
 @property (nonatomic, readonly) UIColor *textDetailsLightDarkBackgroundColor;
 @property (nonatomic, readonly) UIColor *textCollapsedResizableHeaderShadowColor;
 @property (nonatomic, readonly) UIColor *textCollapsedResizableHeaderShadowColor;
+@property (nonatomic, readonly) UIColor *faintBackgroundColor;
+@property (nonatomic, readonly) UIColor *faintBackgroundColor;
+@property (nonatomic, readonly) UIColor *highlightBackgroundColor;
+@property (nonatomic, readonly) UIColor *highlightBackgroundColor;
+@property (nonatomic, readonly) UIColor *elevatedBackgroundColor;
+@property (nonatomic, readonly) UIColor *elevatedBackgroundColor;
+@property (nonatomic, readonly) UIColor *disabledColor;
+@property (nonatomic, readonly) UIColor *disabledColor;
+@property (nonatomic, readonly) UIColor *imagePlaceholderColor;
+@property (nonatomic, readonly) UIColor *imagePlaceholderColor;
+@property (nonatomic, readonly) UIColor *backgroundColor;
+@property (nonatomic, readonly) UIColor *backgroundColor;
+@property (nonatomic, readonly) UIColor *darkBackgroundColor;
+@property (nonatomic, readonly) UIColor *darkBackgroundColor;
+@property (nonatomic, readonly) UIColor *itemDarkBackgroundColor;
+@property (nonatomic, readonly) UIColor *itemDarkBackgroundColor;
+@property (nonatomic, readonly) UIColor *alertColor;
+@property (nonatomic, readonly) UIColor *alertColor;
 @property (nonatomic, readonly) UIColor *secondaryBackgroundColor;
 @property (nonatomic, readonly) UIColor *secondaryBackgroundColor;
 @property (nonatomic, readonly) UIColor *highlightDarkBackgroundColor;
@@ -63,12 +97,18 @@
 @property (nonatomic, readonly) UIColor *primaryOverDarkBackgroundColor;
 @property (nonatomic, readonly) UIColor *foregroundSecondaryColor;
 @property (nonatomic, readonly) UIColor *foregroundSecondaryColor;
+@property (nonatomic, readonly) UIColor *navigationBarHandleColor;
+@property (nonatomic, readonly) UIColor *navigationBarHandleColor;
 @property (nonatomic, readonly) UIColor *navigationBarItemShadowColor;
 @property (nonatomic, readonly) UIColor *navigationBarItemShadowColor;
 @property (nonatomic, readonly) UIColor *navigationBarItemDarkBackgroundColor;
 @property (nonatomic, readonly) UIColor *navigationBarItemDarkBackgroundColor;
 @property (nonatomic, readonly) UIColor *tabBarItemColor;
 @property (nonatomic, readonly) UIColor *tabBarItemColor;
+@property (nonatomic, readonly) UIColor *activityIndicatorColor;
+@property (nonatomic, readonly) UIColor *activityIndicatorColor;
+@property (nonatomic, readonly) UIColor *progressBarTrackColor;
+@property (nonatomic, readonly) UIColor *progressBarTrackColor;
 @property (nonatomic, readonly) UIColor *progressBarTrackOverlayingImageColor;
 @property (nonatomic, readonly) UIColor *progressBarTrackOverlayingImageColor;
 @property (nonatomic, readonly) UIColor *pillDefaultBackgroundColor;
@@ -86,6 +126,10 @@
 @property (nonatomic, readonly) UIColor *birdwatchIconStandoutColor;
 @property (nonatomic, readonly) UIColor *brandLogoColor;
 @property (nonatomic, readonly) UIColor *brandLogoColor;
+@property (nonatomic, readonly) UIColor *primaryButtonBackgroundColor;
+@property (nonatomic, readonly) UIColor *primaryButtonBackgroundColor;
+@property (nonatomic, readonly) UIColor *legacyButtonRegularColor;
+@property (nonatomic, readonly) UIColor *legacyButtonRegularColor;
 @property (nonatomic, readonly) UIColor *legacyButtonWeakColor;
 @property (nonatomic, readonly) UIColor *legacyButtonWeakColor;
 @property (nonatomic, readonly) UIColor *legacyButtonDisabledColor;
@@ -283,6 +327,8 @@
 @property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedFontColor;
 @property (nonatomic, readonly) UIColor *highlightedStatusBackgroundColor;
 @property (nonatomic, readonly) UIColor *highlightedStatusBackgroundColor;
+@property (nonatomic, readonly) UIColor *voicePrimaryColor;
+@property (nonatomic, readonly) UIColor *voicePrimaryColor;
 @property (nonatomic, readonly) UIColor *voiceTextOverGradientColor;
 @property (nonatomic, readonly) UIColor *voiceTextOverGradientColor;
 @property (nonatomic, readonly) UIColor *voiceRecordingColor;
@@ -588,6 +634,10 @@
 @property (nonatomic, readonly) UIColor *rankBadgeBronzeTextColor;
 @property (nonatomic, readonly) UIColor *rankBadgeDefaultTextColor;
 @property (nonatomic, readonly) UIColor *rankBadgeDefaultTextColor;
+@property (nonatomic, readonly) UIColor *articlesFloatingBarBorderColor;
+@property (nonatomic, readonly) UIColor *articlesFloatingBarBorderColor;
+@property (nonatomic, readonly) UIColor *audioPlayerBorderColor;
+@property (nonatomic, readonly) UIColor *audioPlayerBorderColor;
 
 /* required instance methods */
 - (id)primaryColorForOption:(long long)option;

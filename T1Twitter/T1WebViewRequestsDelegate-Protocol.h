@@ -15,10 +15,6 @@
 
 @optional
 
-/* optional instance methods */
-- (_Bool)shouldCheckForPassbookContentForError:(id)error;
-- (_Bool)shouldCheckForPassbookContentForError:(id)error;
-
 @end
 
 #endif /* T1WebViewRequestsDelegate_Protocol_h */

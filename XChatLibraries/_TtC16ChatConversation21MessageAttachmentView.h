@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation21MessageAttachmentView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentFileView ?, ChatConversation.MessageAttachmentGifView ?, ChatConversation.MessageAttachmentImageView ?, ChatConversation.MessageAttachmentJetfuelContainerView ?, ChatConversation.MessageAttachmentPaymentReceiptView ?, ChatConversation.MessageAttachmentPostView ?, ChatConversation.MessageAttachmentURLView ?, ChatConversation.MessageAttachmentUnifiedCardContainerView ?, ChatConversation.MessageAttachmentUnknownView ?, ChatConversation.MessageAttachmentVideoView ?, ChatConversation.MessageAttachmentView.Configuration ?, ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBarProgressView, ChatUI.ChatColorProviding ?, ChatUI.MessageAttachmentAudioView ?, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo6UIViewCSg;
+@class ChatConversation.MessageAttachmentGifView ?, ChatConversation.MessageAttachmentImageView ?, ChatConversation.MessageAttachmentJetfuelContainerView ?, ChatConversation.MessageAttachmentPaymentReceiptView ?, ChatConversation.MessageAttachmentPostView ?, ChatConversation.MessageAttachmentURLView ?, ChatConversation.MessageAttachmentUnifiedCardContainerView ?, ChatConversation.MessageAttachmentUnknownView ?, ChatConversation.MessageAttachmentVideoView ?, ChatConversation.MessageAttachmentView.Configuration ?, ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBarProgressView, ChatUI.ChatColorProviding ?, ChatUI.MessageAttachmentAudioView ?, ChatUI.MessageAttachmentFileView ?, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo6UIViewCSg;
 
 @interface ChatConversation.MessageAttachmentView : UIView { // (Swift)
     /* instance variables */
@@ -12,7 +12,7 @@
     ChatConversation.MessageAttachmentImageView ? $__lazy_storage_$_imageView;
     ChatConversation.MessageAttachmentVideoView ? $__lazy_storage_$_videoView;
     ChatConversation.MessageAttachmentGifView ? $__lazy_storage_$_gifView;
-    ChatConversation.MessageAttachmentFileView ? $__lazy_storage_$_fileView;
+    ChatUI.MessageAttachmentFileView ? $__lazy_storage_$_fileView;
     ChatConversation.MessageAttachmentJetfuelContainerView ? $__lazy_storage_$_jetfuelView;
     ChatConversation.MessageAttachmentUnifiedCardContainerView ? $__lazy_storage_$_unifiedCardView;
     ChatConversation.MessageAttachmentURLView ? $__lazy_storage_$_urlView;

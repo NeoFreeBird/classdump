@@ -5,7 +5,7 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class CallModels.CallVideoSource, CallUI.CallPixelBufferVideoView, CallUI.CallVideoFraming, UIView, _$s10Foundation4DateVMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewC, _$sSo13RTCVideoTrackCSg, _$sSo16RTCVideoRenderer_pSg, _$sySbcSg, __C.CGSize;
+@class CallMedia.CallVideoTileStream, CallModels.CallVideoSource, CallModels.FeedID, CallUI.CallPixelBufferVideoView, CallUI.CallVideoFraming, Swift.Bool, UIView, _$s10Foundation4DateVMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewC, _$sSo13RTCVideoTrackCSg, _$sSo16RTCVideoRenderer_pSg, _$sySbcSg, __C.CGSize;
 
 @interface CallUI.ParticipantVideoView : UIView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
@@ -13,14 +13,20 @@
     CallUI.CallVideoFraming framing;
     __C.UIScrollView scrollView;
     CallUI.CallPixelBufferVideoView renderer;
+    CallModels.FeedID feedID;
     CallModels.CallVideoSource source;
+    CallMedia.CallVideoTileStream tiles;
     __C.RTCVideoTrack? attachedTrack;
     __C.RTCVideoRenderer? frameSink;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
     __C.CGSize layoutSize;
+    __C.CGSize tileSize;
+    Swift.Bool isDetached;
     nominal type descriptor for Foundation.Date ? lastFrameAt;
     nominal type descriptor for Foundation.Date ? ignoresFramesUntil;
 }
+
+@property (nonatomic) _Bool hidden;
 
 /* instance methods */
 - (id)viewForZoomingInScrollView:(id)view;
@@ -28,6 +34,8 @@
 - (void)scrollViewDidEndZooming:(id)zooming withView:(id)view atScale:(double)scale;
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
+- (_Bool)isHidden;
+- (void)didMoveToWindow;
 - (void)layoutSubviews;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 

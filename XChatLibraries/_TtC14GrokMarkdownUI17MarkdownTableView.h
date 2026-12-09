@@ -25,6 +25,7 @@
 
 /* instance methods */
 - (id)init;
+- (void)traitCollectionDidChange:(id)change;
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
 - (void)didMoveToWindow;

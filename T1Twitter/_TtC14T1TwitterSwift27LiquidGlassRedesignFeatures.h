@@ -14,7 +14,6 @@
 + (_Bool)isQuickComposerEnabledWithFeatureSwitches:(id)switches;
 + (_Bool)isQuickComposerEnabledNoImpressionWithFeatureSwitches:(id)switches;
 + (_Bool)isPostZoomEnabledWithFeatureSwitches:(id)switches;
-+ (_Bool)isVerticalTabBarBadgeDotsEnabledWithFeatureSwitches:(id)switches;
 
 /* instance methods */
 - (id)initWithFeatureSwitches:(id)switches isSecondFactorSatisfied:(_Bool)satisfied;

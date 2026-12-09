@@ -8,7 +8,6 @@
 @interface T1ImmersiveBroadcastOpenHandler : NSObject { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *broadcastID;
-    NSNumber"16@0:8 *isDockedReopenEnabled;
     NSNumber"16@0:8 *viewControllerBuilder;
 }
 

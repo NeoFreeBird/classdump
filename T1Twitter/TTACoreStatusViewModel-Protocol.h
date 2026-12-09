@@ -25,7 +25,7 @@
 #include "_TtP7TAPUser18TAPUserPerspective_-Protocol.h"
 #include "_TtP8TAPTweet19TAPTweetPerspective_-Protocol.h"
 
-@class NSArray, NSDate, NSDictionary, NSNumber, NSString, TFCCardData, TFNTwitterFeedbackInfo, TFNTwitterStatusConversationContext, TFNTwitterStatusConversationDetails, TFNTwitterSuggestsInfo, TFNTwitterTweetContext, TFSJetfuelAttachment, TFSPCFLabel, TFSReplySortingState, TFSTwitterArticle, TFSTwitterBirdwatchPivot, TFSTwitterCommunityMembership, TFSTwitterCommunityReference, TFSTwitterConversationAnnotation, TFSTwitterConversationControl, TFSTwitterEntitySet, TFSTwitterGeotag, TFSTwitterGrokAnnotation, TFSTwitterGrokTranslation, TFSTwitterLiveEventPostContext, TFSTwitterMediaInfo, TFSTwitterNoteTweet, TFSTwitterPostCtaViewModel, TFSTwitterScribeTweetDetailsItem, TFSTwitterSportsPostContext, TFSTwitterSspMetadata, TFSTwitterStatusQuickPromoteEligibility, TFSTwitterSuperFollowInfo, TFSTwitterUnifiedCard, TFSTwitterUserCommunityRelationshipRole, TFSTwitterUserDesignatorInfo, TFSTwitterVideoMonetizationSettings, TFSTwitterViewCountInfo, TUCUnifiedCard, UIDragItem;
+@class NSArray, NSDate, NSDictionary, NSNumber, NSString, TFCCardData, TFNTwitterFeedbackInfo, TFNTwitterStatusConversationContext, TFNTwitterStatusConversationDetails, TFNTwitterSuggestsInfo, TFNTwitterTweetContext, TFSJetfuelAttachment, TFSPCFLabel, TFSReplySortingState, TFSTwitterArticle, TFSTwitterBirdwatchPivot, TFSTwitterCommunityMembership, TFSTwitterCommunityReference, TFSTwitterConversationAnnotation, TFSTwitterConversationControl, TFSTwitterEntitySet, TFSTwitterGeotag, TFSTwitterGrokAnnotation, TFSTwitterGrokTranslation, TFSTwitterLiveEventPostContext, TFSTwitterMediaInfo, TFSTwitterNoteTweet, TFSTwitterPlaylistRef, TFSTwitterPostCtaViewModel, TFSTwitterScribeTweetDetailsItem, TFSTwitterSportsPostContext, TFSTwitterSspMetadata, TFSTwitterStatusQuickPromoteEligibility, TFSTwitterSuperFollowInfo, TFSTwitterUnifiedCard, TFSTwitterUserCommunityRelationshipRole, TFSTwitterUserDesignatorInfo, TFSTwitterVideoMonetizationSettings, TFSTwitterViewCountInfo, TUCUnifiedCard, UIDragItem;
 @protocol TFNTwitterStatusBanner;
 
 @protocol TTACoreStatusViewModel <NSObject, TFSTwitterCore.TFSTwitterScribableItem, TFNTwitterDismissibleItem, TFNTwitterSuggestedItem, TFNTwitterStatusDisplayTextModel, TTACoreStatusViewModelCardAdditions, TTACoreStatusViewModelDisplayAdditions, TTACoreStatusViewModelPromotedContentAdditions, TTALegacyStatusNotificationIdentifiable, TFCCardDataSourceProvider, TFNTwitterConversationTreeContextProvider, TFCCardDataSourceObject, TFCCardDataSource, TTACoreShareable, TTACoreStatusViewModelURT>
@@ -78,6 +78,7 @@
 @property (nonatomic, readonly) TFSJetfuelAttachment *jetfuelAttachment;
 @property (nonatomic, readonly) TFSTwitterSportsPostContext *sportsPostContext;
 @property (nonatomic, readonly) TFSTwitterLiveEventPostContext *liveEventPostContext;
+@property (nonatomic, readonly) TFSTwitterPlaylistRef *playlist;
 @property (nonatomic, readonly) TFSTwitterPostCtaViewModel *postCtaViewModel;
 @property (nonatomic, readonly) _Bool displayAsWithheld;
 @property (nonatomic, readonly) _Bool isPrerollContent;

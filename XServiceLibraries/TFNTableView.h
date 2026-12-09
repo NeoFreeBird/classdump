@@ -28,6 +28,7 @@
 @property (nonatomic) _Bool hasSnappedHeaderViews;
 @property (readonly, nonatomic) _Bool hidesVerticalSafeAreaFromRows;
 @property (nonatomic) _Bool remembersCellHeights;
+@property (nonatomic) _Bool keepsCellHeightsWhenReloadingCellLayouts;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -103,7 +104,8 @@
 - (void)setCellLayout:(id)layout forObjectIdentifier:(id)identifier;
 - (long long)invalidateCellLayoutsPassingTest:(id /* block */)test;
 - (id)rememberedCellHeightForObjectIdentifier:(id)identifier;
-- (void)forgetCellHeightsExceptForObjectIdentifiers:(id)identifiers;
+- (void)pruneCellHeightsKeepingObjectIdentifiers:(id)identifiers;
+- (void)forgetCellHeights;
 - (void)beginDataViewUpdatesForHelper:(id)helper;
 - (void)endDataViewUpdatesForHelper:(id)helper;
 - (_Bool)dataViewWillUpdateForHelper:(id)helper type:(long long)type;

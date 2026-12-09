@@ -5,12 +5,13 @@
 
 #include "AVVideoCompositionInstruction-Protocol.h"
 
-@class NSArray, NSObject, Swift.Bool, XVideoEditor.FramePlan, XVideoEditor.ProjectRenderContext, _$sSaySo7NSValueCGSg, _$ss5Int32VMn, __C.CMTimeRange;
+@class NSArray, NSObject, Swift.Bool, XVideoEditor.FramePlan, XVideoEditor.ProjectCompositionInstruction.Overlap ?, XVideoEditor.ProjectRenderContext, _$sSaySo7NSValueCGSg, _$ss5Int32VMn, __C.CMTimeRange;
 
 @interface XVideoEditor.ProjectCompositionInstruction : NSObject <AVVideoCompositionInstruction> { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 sourceTrackID;
     XVideoEditor.FramePlan plan;
+    XVideoEditor.ProjectCompositionInstruction.Overlap ? overlap;
     XVideoEditor.ProjectRenderContext context;
 }
 

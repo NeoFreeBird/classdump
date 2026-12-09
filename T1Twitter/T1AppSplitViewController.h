@@ -16,7 +16,7 @@
 #include "TPXAnimationObserver-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSString, TFNTwitterAccount, TPXSpringAnimator, UIImpactFeedbackGenerator, UIPanGestureRecognizer, UIScreenEdgePanGestureRecognizer, UIScrollView, UITapGestureRecognizer, UIView, UIViewController, UIViewPropertyAnimator;
+@class NSString, TFNTwitterAccount, TFSDisplayLink, TPXSpringAnimator, UIImpactFeedbackGenerator, UIPanGestureRecognizer, UIScreenEdgePanGestureRecognizer, UIScrollView, UITapGestureRecognizer, UIView, UIViewController, UIViewPropertyAnimator;
 
 @interface T1AppSplitViewController : UIViewController <T1DashContentPresenterDelegate, T1TabBarViewControllerContainerDelegate, T1TabBottomSegmentViewControllerLayoutDelegate, TFNLayoutMetricsEnvironment, TPXAnimationObserver, UIGestureRecognizerDelegate, T1DashPresenter> {
     /* instance variables */
@@ -35,9 +35,11 @@
     long long _appSplitTransition;
     TPXSpringAnimator *_dashSpringAnimator;
     id /* block */ _dashSpringCompletion;
+    TFSDisplayLink *_dashMotionDisplayLink;
     _Bool _horizontalPagingEnabled;
     _Bool _revealTransitionEnabled;
     _Bool _deferDashHostLoadEnabled;
+    _Bool _dashHighFrameRateEnabled;
     UIImpactFeedbackGenerator *_lightFeedbackGenerator;
     UIImpactFeedbackGenerator *_softFeedbackGenerator;
     _Bool _bottomSegmentAnimationInProgress;
@@ -134,6 +136,9 @@
 - (_Bool)private_canHandleAccountSwitchingCommands;
 - (void)private_updateDashGestureRecognizersEnabled;
 - (void)private_dashPan:(id)pan;
+- (void)private_startDashMotionDisplayLink;
+- (void)private_stopDashMotionDisplayLink;
+- (void)private_dashMotionDisplayLinkDidFire:(id)fire;
 - (void)private_updateDashPan:(id)pan;
 - (void)private_endDashPan:(id)pan finished:(_Bool)finished completion:(id /* block */)completion;
 - (void)private_dashCloseTap:(id)tap;

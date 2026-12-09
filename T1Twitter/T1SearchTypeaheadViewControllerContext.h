@@ -31,7 +31,6 @@
 /* instance methods */
 - (id)initWithAccount:(id)account;
 - (void)loadUserPresenceCollectionWithUserIDs:(id)ids completion:(id /* block */)completion;
-- (id)userPresenceBridgedObservableForUserID:(long long)id;
 - (id)makeTypeaheadUserTableRowAdapterContext;
 - (id)makeRecentSearchCollectionViewCellContext;
 - (id)makeExternalViewContext;

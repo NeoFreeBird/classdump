@@ -1,0 +1,15 @@
+//
+#ifndef _TtCC11ChatGraphQL29SetChatThemeOperationResponse17XchatSetChatTheme_h
+#define _TtCC11ChatGraphQL29SetChatThemeOperationResponse17XchatSetChatTheme_h
+@import Foundation;
+
+@class _$s13GraphQLModels11EnumerationOMn _$s14GraphQLScalars17ConversationErrorOMn ?, _TtCs12_SwiftObject;
+
+@interface ChatGraphQL.SetChatThemeOperationResponse.XchatSetChatTheme : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
+}
+
+@end
+
+#endif /* _TtCC11ChatGraphQL29SetChatThemeOperationResponse17XchatSetChatTheme_h */

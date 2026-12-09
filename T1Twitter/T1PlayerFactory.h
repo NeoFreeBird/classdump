@@ -39,6 +39,7 @@
 - (void)removePlayerForSessionProducer:(id)producer;
 - (void)removeAllPlayers;
 - (void)removeAllNotActivePlayers;
+- (void)removeNotActivePlayersForPlayerFactoryIdentifiers:(id)identifiers;
 - (void)pauseAllPlayersExcept:(id)except;
 - (_Bool)isAnyPlayerPlayingWithAudioOtherThanPlayer:(id)player;
 - (_Bool)shouldReturnCachedPlayer:(id)player forRequestedSessionConfiguration:(id)configuration;

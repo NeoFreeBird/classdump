@@ -8,6 +8,7 @@
 #include "TAVPlayerTechnologyControlState.h"
 #include "TAVPlayerTechnologyState.h"
 #include "TAVPlaylistItem.h"
+#include "TAVStartPeakBitrateCap.h"
 #include "TAVVideoQualityEndpoint.h"
 
 @class NSMutableArray, NSObject;
@@ -22,6 +23,7 @@
 @property (retain, nonatomic) TAVVideoQualityEndpoint *resetQualityEndpoint;
 @property (nonatomic) _Bool hasTimeControlStatusEverBeenPlaying;
 @property (nonatomic) _Bool didEngageUser;
+@property (retain, nonatomic) TAVStartPeakBitrateCap *startPeakBitrateCap;
 @property (nonatomic) unsigned int numberOfAutomaticRetryAttemptsInitiated;
 @property (retain, nonatomic) NSMutableArray *errorsToReportQueue;
 @property (retain, nonatomic) TAVPerformanceState *aggregatedPerformanceStateFromDiscardedTechs;

@@ -43,7 +43,6 @@
     __C.CAGradientLayer? $__lazy_storage_$_bodyScrollFadeLayer;
     __C.TTAStatusBodyTextView? $__lazy_storage_$_tweetBodyView;
     __C.UILabel? $__lazy_storage_$_emptyBodyPlaceholderLabel;
-    __C.UILabel? cohostWaitingLabel;
     __C.UILabel? $__lazy_storage_$_timestampLabel;
 }
 

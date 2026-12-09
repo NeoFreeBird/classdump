@@ -3,12 +3,12 @@
 #define _TtC20TwitterCommunitiesUI16UserToInviteView_h
 @import Foundation;
 
-@class TwitterCommunities.UserToInviteModel ?, TwitterCommunitiesUI.CommunityInviteButton ?, TwitterCommunitiesUI.CommunityUserView ?, TwitterCommunitiesUI.UserToInviteViewDelegate ?, TwitterUISwift.UserBadger ?, UIStackView, _$s13TFSObservable8ObserverCMn TwitterCommunities.UserToInviteModel.State ?, _$sSo16TIPImagePipelineCSg;
+@class TwitterCommunities.UserToInviteModel ?, TwitterCommunitiesUI.CommunityInviteButton ?, TwitterCommunitiesUI.CommunityUserView ?, TwitterCommunitiesUI.UserToInviteViewDelegate ?, TwitterUISwift.UserBadger ?, UIStackView, _$s10XUtilities20MainActorObservationCMn ?, _$sSo16TIPImagePipelineCSg;
 
 @interface TwitterCommunitiesUI.UserToInviteView : UIStackView { // (Swift)
     /* instance variables */
     TwitterCommunitiesUI.UserToInviteViewDelegate ? delegate;
-    nominal type descriptor for TFSObservable.Observer TwitterCommunities.UserToInviteModel.State ? userToInviteObservable;
+    nominal type descriptor for XUtilities.MainActorObservation ? userToInviteObservation;
     TwitterCommunities.UserToInviteModel ? userToInvite;
     TwitterUISwift.UserBadger ? userBadger;
     __C.TIPImagePipeline? imagePipeline;

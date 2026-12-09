@@ -10,20 +10,25 @@
 #include "TAVUIAutoplayable-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.BottomBarControlsStateForwardProtocol ?, T1TwitterSwift.ImmersiveCardLayoutState ?, T1TwitterSwift.ImmersiveCardState, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardView.PlaybackReport ?, T1TwitterSwift.ImmersiveCardViewDelegate ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersiveWatchVisitScriber, T1TwitterSwift.PlaybackDwellLingerScriber ?, T1TwitterSwift.VideoSettingsCoordinator, TAVPlayerSessionProducer, TFNTwitterStatus, UIView, _$s12CoreGraphics7CGFloatVMn, _$s12XVideoEditor13VideoClippingC19ImmersiveClipButtonOMn ?, _$s12XVideoEditor13VideoClippingC21ImmersiveClipPlaybackOMn ?, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$s5TAVUI09PictureInB13DeferredStartCMn ??, _$sSa -> T1TwitterSwift.ImmersivePluginView, _$sSa -> T1TwitterSwift.ImmersivePluginView ?, _$sSfSg, _$sSo17TFNTwitterAccountC, _$sSo22UITapGestureRecognizerCSg, _$sSo22UIViewPropertyAnimatorCSg, _$sSo25T1ExploreRelaunchFeaturesC, _$sSo25UIImpactFeedbackGeneratorC, __C.TFNPreviewingState;
+@class Swift.Bool, T1TwitterSwift.BottomBarControlsStateForwardProtocol ?, T1TwitterSwift.ImmersiveBroadcastCohostToastPluginView ?, T1TwitterSwift.ImmersiveCardLayoutState ?, T1TwitterSwift.ImmersiveCardState, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardView.ClipButtonBroadcastState ?, T1TwitterSwift.ImmersiveCardView.PlaybackReport ?, T1TwitterSwift.ImmersiveCardViewDelegate ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersiveWatchVisitScriber, T1TwitterSwift.PlaybackDwellLingerScriber ?, T1TwitterSwift.VideoSettingsCoordinator, TAVPlayerSessionProducer, TFNTwitterStatus, UIView, _$s12CoreGraphics7CGFloatVMn, _$s12XVideoEditor13VideoClippingC19ImmersiveClipButtonOMn ?, _$s12XVideoEditor13VideoClippingC21ImmersiveClipPlaybackOMn ?, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$s5TAVUI09PictureInB13DeferredStartCMn ??, _$sSa -> T1TwitterSwift.ImmersivePluginView, _$sSa -> T1TwitterSwift.ImmersivePluginView ?, _$sSfSg, _$sSo17TFNTwitterAccountC, _$sSo22UITapGestureRecognizerCSg, _$sSo22UIViewPropertyAnimatorCSg, _$sSo25T1ExploreRelaunchFeaturesC, _$sSo25UIImpactFeedbackGeneratorC, __C.TFNPreviewingState;
 
 @interface T1TwitterSwift.ImmersiveCardView : UIView <T1MediaTaggedUserListViewControllerDelegate, UIGestureRecognizerDelegate, T1ImmersiveCardViewProtocol, TAVUIAutoplayable, T1LockScreenPlaybackCommandDelegate, T1ImmersiveCardViewProtocol, TAVUIAutoplayable> { // (Swift)
     /* instance variables */
     Swift.Array -> T1TwitterSwift.ImmersivePluginView allPlugins;
     nominal type descriptor for CoreGraphics.CGFloat additionalActionsButtonViewBottomInset;
     __C.T1ExploreRelaunchFeatures features;
+    Swift.Bool isLiveClippingEnabled;
+    Swift.Bool hasRunningClipStoodInsideClip;
+    T1TwitterSwift.ImmersiveCardView.ClipButtonBroadcastState ? clipButtonJudgedBroadcastState;
     T1TwitterSwift.ImmersiveCardViewModelProtocol ? viewModel;
     nominal type descriptor for XVideoEditor.VideoClipping.ImmersiveClipPlayback ? clipPlayback;
     nominal type descriptor for XVideoEditor.VideoClipping.ImmersiveClipButton ? clipButton;
+    T1TwitterSwift.ImmersiveBroadcastCohostToastPluginView ? cohostToastPlugin;
     T1TwitterSwift.PlaybackDwellLingerScriber ? dwellLingerScriber;
     __C.TFNTwitterAccount account;
     T1TwitterSwift.ImmersiveFeatureFlags featureFlags;
     Swift.Bool isDockReadinessFixEnabled;
+    Swift.Bool resetsLiveBroadcastToLive;
     Swift.Bool isPlaybackProgressOnlyPassEnabled;
     Swift.Bool updatesOnChangeAtPlaybackReports;
     Swift.Bool isQuickReplyBarSupported;

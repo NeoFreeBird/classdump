@@ -24,7 +24,7 @@
     /* instance variables */
     B24@0:8@"NSString"16 twitterUser;
     B24@0:8@"NSString"16 modelContext;
-    B24@0:8@"NSString"16 observer;
+    B24@0:8@"NSString"16 observation;
 }
 
 @property (nonatomic, readonly) id updateEventDispatcher;

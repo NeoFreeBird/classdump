@@ -9,7 +9,6 @@
     /* instance variables */
     NSNumber"16@0:8 *account;
     NSNumber"16@0:8 *loggedInScribe;
-    NSNumber"16@0:8 *pushSettingsObserver;
     NSNumber"16@0:8 *$__lazy_storage_$_imagePipeline;
     NSNumber"16@0:8 *previewImageFetchOperation;
     NSNumber"16@0:8 *previewImageHeightConstraint;

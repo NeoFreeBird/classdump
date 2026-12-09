@@ -25,6 +25,7 @@
 + (id)communityNotes;
 + (id)communityNotesConsumeWithStatusID:(long long)id;
 + (id)communityNotesContributeWithStatusID:(long long)id;
++ (id)communityNotesContributeFormWithStatusID:(long long)id;
 + (id)communityNoteRequestWithStatusID:(long long)id;
 + (id)communityNotesHistoryWithAlias:(id)alias;
 + (id)communityNotesNoteWithNoteID:(long long)id;

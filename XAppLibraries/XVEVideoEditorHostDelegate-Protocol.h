@@ -18,6 +18,7 @@
 /* optional instance methods */
 - (void)videoEditorDidFail:(id)fail;
 - (void)videoEditor:(id)editor didRequestAppendingPostText:(id)text;
+- (void)videoEditorDidAppear:(id)appear;
 
 @end
 

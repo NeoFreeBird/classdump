@@ -469,6 +469,8 @@
 @property (readonly, nonatomic) TFNTwitterScribeImpressionLogger *impressionLogger;
 @property (readonly, nonatomic) TFNTwitterCompositionOutboxController *outboxController;
 @property (readonly, nonatomic) TFNTwitterCompositionPersistenceManager *compositionPersistenceManager;
+@property (readonly, nonatomic) _Bool savedPostsLoadOffMainThreadEnabled;
+@property (readonly, nonatomic) TFNTwitterCompositionPersistenceManager *compositionPersistenceManagerIfLoaded;
 @property (readonly, nonatomic) TFNTwitterUserDataSource *userDataSource;
 @property (readonly, nonatomic) id <TFSTwitterCanonicalUser> user;
 @property (readonly, nonatomic) TFNTwitterUser *legacyUser;
@@ -747,6 +749,7 @@
 - (_Bool)isPushFavoriteActionOpensPostEnabled;
 - (_Bool)isRepostParentAttributionEnabled;
 - (_Bool)isStatusAssimilationComparesNotePivotByValueEnabled;
+- (_Bool)isAvatarNetworkImageFadeEnabled;
 - (_Bool)isConversationControlChangeTooltipEnabled;
 - (_Bool)isConversationControlPersistenceEnabled;
 - (_Bool)isConversationControlMySubscribersEnabled;
@@ -807,7 +810,6 @@
 - (_Bool)isScribeConversationReplyDwellLingerEnabled;
 - (double)scribeConversationReplyDwellLingerStartDelaySeconds;
 - (_Bool)isScribePlaybackDwellLingerEnabled;
-- (_Bool)isScribeImmersiveDockLingerHandoffEnabled;
 - (double)scribeImmersiveLingerFlushIntervalSeconds;
 - (_Bool)isScribeImmersiveStreamResultsEnabled;
 - (_Bool)isScribeNestedQuotedTweetImpressionEnabled;
@@ -862,6 +864,8 @@
 - (_Bool)isSuperFollowSubscriber;
 - (_Bool)isXPaymentsEnrolled;
 - (_Bool)isUsingRetainedGeoDataForCreatingTweetAllowed;
+- (_Bool)isSavedPostsLoadOffMainThreadEnabled;
+- (void)loadCompositionPersistenceManagerWithCompletion:(id /* block */)completion;
 - (id)_scribeOptions;
 - (id)_scribeOptionsFromDictionary:(id)dictionary;
 - (void)featureSwitchesDidUpdate;

@@ -18,7 +18,6 @@
 
 @property (nonatomic, weak) id <T1TabBottomSegmentViewControllerLayoutDelegate> layoutDelegate;
 @property (nonatomic, retain) TFNViewController<T1TwitterSwift.TabBottomSegmentDockable> *activeController;
-@property (nonatomic, readonly) _Bool canAutoDock;
 @property (nonatomic, readonly) double contentHeight;
 
 /* instance methods */

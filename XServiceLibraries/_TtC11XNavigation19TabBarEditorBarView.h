@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XDesignSystem.Button, XDesignSystem.Glass, XNavigation.TabBarEditorBarView.Touch ?, XNavigation.TabBarFlex ?, XNavigation.TabBarPill, _$s8Dispatch0A8WorkItemCMn ?, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarEditorItemView, _$sSa -> XNavigation.TabBarEditor.Option, _$sSi, _$sSo28UISelectionFeedbackGeneratorC, _$sSo6UIViewC, _$sySi_SitcSg, _$sySicSg, _$syycSg, __C.CGPoint;
+@class Swift.Bool, UIView, XDesignSystem.Button, XDesignSystem.Glass, XNavigation.TabBarEditorBarView.Touch ?, XNavigation.TabBarFlex ?, XNavigation.TabBarPill, XNavigation.TabBarSelectionLook, _$s8Dispatch0A8WorkItemCMn ?, _$sSD -> XNavigation.TabBarController.TabIdentifier XNavigation.TabBarEditorItemView, _$sSa -> XNavigation.TabBarEditor.Option, _$sSi, _$sSo28UISelectionFeedbackGeneratorC, _$sSo6UIViewC, _$sySi_SitcSg, _$sySicSg, _$syycSg, __C.CGPoint;
 
 @interface XNavigation.TabBarEditorBarView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -22,6 +22,7 @@
     Swift.Bool canRemove;
     Swift.Bool canArrange;
     Swift.Bool ridesEnclosingAnimation;
+    XNavigation.TabBarSelectionLook selectionLook;
     __C.UIView platterContainer;
     XDesignSystem.Glass platter;
     XNavigation.TabBarPill pill;

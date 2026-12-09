@@ -17,6 +17,7 @@
 - (id)scribeSection;
 - (id)scribeComponent;
 - (id)initWithAccount:(id)account scribeContext:(id)context;
+- (id)calculatedLayoutMetrics;
 - (void)update:(_Bool)update;
 - (id)initWithCollectionViewLayout:(id)layout isDiffableDataSourcesEnabled:(_Bool)enabled;
 - (id)initWithCollectionViewLayout:(id)layout;

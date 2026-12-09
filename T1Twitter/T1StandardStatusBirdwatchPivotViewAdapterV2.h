@@ -9,6 +9,9 @@
 
 @property (nonatomic) _Bool usesTombstonePivot;
 @property (nonatomic) _Bool rendersCompactForChat;
+@property (nonatomic) _Bool rendersBelowEngagement;
+@property (nonatomic) _Bool rendersInPostDetail;
+@property (nonatomic) _Bool rendersInQuotedStatus;
 
 /* instance methods */
 - (_Bool)shouldBeVisibleForViewModel:(id)model;
@@ -19,6 +22,7 @@
 - (void)viewModel:(id)model didUpdateWithInfo:(id)info forView:(id)view;
 - (_Bool)isLayoutState:(id)state validForViewModel:(id)model layoutMetrics:(id)metrics;
 - (id)layoutStateForViewModel:(id)model layoutMetrics:(id)metrics;
+- (void)setLayoutState:(id)state forView:(id)view;
 - (void)accessibilityPerformTapActionInView:(id)view;
 - (id)initWithViewIdentifier:(long long)identifier;
 

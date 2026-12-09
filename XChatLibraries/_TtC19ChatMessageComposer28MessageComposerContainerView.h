@@ -3,11 +3,12 @@
 #define _TtC19ChatMessageComposer28MessageComposerContainerView_h
 @import Foundation;
 
-@class ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerView ?, ChatUI.ChatColorProviding, UIView, _$sSo18NSLayoutConstraintCSg;
+@class ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerView ?, ChatUI.ChatColorProviding, UIView, _$sSo18NSLayoutConstraintCSg, _$sSo7UIColorCSg;
 
 @interface ChatMessageComposer.MessageComposerContainerView : UIView { // (Swift)
     /* instance variables */
     ChatUI.ChatColorProviding colorProvider;
+    __C.UIColor? chatThemeTint;
     ChatMessageComposer.MediaImageService mediaImageService;
     ChatMessageComposer.MessageComposerView ? $__lazy_storage_$_composerView;
     __C.NSLayoutConstraint? $__lazy_storage_$_minimumHeightConstraint;

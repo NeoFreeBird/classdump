@@ -3,7 +3,7 @@
 #define _TtC12XPhotoEditor27TextStyleTrayViewController_h
 @import Foundation;
 
-@class Swift.Bool, UIViewController, XPhotoEditor.MediaColorViewportPickerView ?, XPhotoEditor.MediaStyleTrayViewController ?, XPhotoEditor.TextCanvasView, XPhotoEditor.TextColorSampler, XPhotoEditor.TextPlacementView ?, XPhotoEditor.TextStyleTrayViewController.ColorSource, _$s7Combine19CurrentValueSubjectCMn XPhotoEditor.MediaStyleTrayColorSelection _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn XPhotoEditor.MediaStyleTrayFillStyle _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySi _$ss5NeverOMn, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo7UIColorC5color_ XPhotoEditor.TextStyleTrayViewController.ColorSource sourcetSg, _$sySo7UIColorC_Sbtc, _$syyc;
+@class Swift.Bool, UIViewController, XPhotoEditor.MediaColorViewportPickerView ?, XPhotoEditor.MediaStyleTrayViewController ?, XPhotoEditor.TextCanvasView, XPhotoEditor.TextColorSampler, XPhotoEditor.TextPlacementView ?, XPhotoEditor.TextStyleTrayViewController.ColorSource, _$s7Combine19CurrentValueSubjectCMn XPhotoEditor.MediaStyleTrayColorSelection _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn XPhotoEditor.MediaStyleTrayFillStyle _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySi _$ss5NeverOMn, _$sSaySo6UIViewCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo7UIColorC5color_ XPhotoEditor.TextStyleTrayViewController.ColorSource sourcetSg, _$sySbc, _$sySo7UIColorC_Sbtc, _$syyc;
 
 @interface XPhotoEditor.TextStyleTrayViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     (__C.UIColor, Swift.Bool) -> () _selectColor;
     XPhotoEditor.TextFontStyle function type (escaping) _selectFont;
     () -> () _cycleFill;
+    (Swift.Bool) -> () _setViewportPickerActive;
     () -> () _dismiss;
     nominal type descriptor for Combine.CurrentValueSubject XPhotoEditor.MediaStyleTrayColorSelection nominal type descriptor for Swift.Never _selectionSubject;
     nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Int nominal type descriptor for Swift.Never _fontIndexSubject;

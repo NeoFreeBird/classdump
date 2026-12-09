@@ -52,6 +52,8 @@
     _Bool _saveAsHQEnabled;
     _Bool _customPreviewEnabled;
     PTVVideoSourceCaptureLayer *_customPreviewLayer;
+    id _previewRotationCoordinator;
+    double _interfaceRotationAngle;
 }
 
 @property _Bool isActive;
@@ -62,6 +64,7 @@
 @property (retain) AVCaptureSession *captureSession;
 @property _Bool enableStabilisation;
 @property (nonatomic) _Bool capturesAudioOnlyWhenAuthorized;
+@property (nonatomic) _Bool turnsPreviewToInterface;
 @property (readonly) _Bool isInterrupted;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -87,6 +90,7 @@
 @property (readonly) _Bool receivingSilentAudio;
 @property long long audioOutputMode;
 @property (readonly) long long captureOrientation;
+@property (readonly) long long interfaceCaptureOrientation;
 
 /* class methods */
 + (_Bool)canGetCameraForPosition:(long long)position;
@@ -131,6 +135,11 @@
 - (void)captureOutput:(id)output didOutputMetadataObjects:(id)objects fromConnection:(id)connection;
 - (_Bool)addVideoIO;
 - (_Bool)updateCaptureSessionPreset;
+- (void)dealloc;
+- (void)ptv_updatePreviewRotationCoordinator;
+- (void)ptv_stopObservingPreviewRotation;
+- (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
+- (void)ptv_applyPreviewRotationAngle:(double)angle;
 - (_Bool)shouldCaptureAudio;
 - (_Bool)addAudioOutput;
 - (void)addPhotoOutput;

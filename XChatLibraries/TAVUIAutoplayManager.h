@@ -22,6 +22,7 @@
 - (void)dealloc;
 - (void)addCandidateAutoplayable:(id)autoplayable;
 - (void)removeCandidateAutoplayable:(id)autoplayable;
+- (void)setNeedsUpdate;
 - (void)debugOverlaySwitchWasEnabled;
 - (void)debugOverlaySwitchWasDisabled;
 - (id)init;

@@ -12,6 +12,10 @@
     __C.UIView titleRow;
     __C.UILabel titleLabel;
     XDesignSystem.Pill ? hostedTitlePill;
+    __C.UIView titleLeadingAccessoryContainer;
+    __C.UIView? hostedTitleLeadingAccessory;
+    __C.NSLayoutConstraint? $__lazy_storage_$_titleLeadingConstraint;
+    __C.NSLayoutConstraint? $__lazy_storage_$_titleLeadingAccessoryCenterConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_titleTrailingConstraint;
     __C.NSLayoutConstraint? titlePillLeadingConstraint;
     __C.UILabel subtitleLabel;
@@ -55,6 +59,7 @@
     __C.NSLayoutConstraint? $__lazy_storage_$_valueIconGapConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_valueLeadingAccessoryWidthConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_valueLeadingAccessoryGapConstraint;
+    __C.NSLayoutConstraint? $__lazy_storage_$_descriptionTopConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_descriptionTrailingConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_segmentsBelowTextConstraint;
     __C.NSLayoutConstraint? $__lazy_storage_$_segmentsBelowDescriptionConstraint;
@@ -78,6 +83,7 @@
     __C.NSLayoutConstraint? $__lazy_storage_$_guideBottomToLinkedSubtitle;
     __C.NSLayoutConstraint? $__lazy_storage_$_leadingTopConstraint;
     nominal type descriptor for CoreGraphics.CGFloat leadingBoxHeight;
+    nominal type descriptor for CoreGraphics.CGFloat textBlockCenteringOffset;
     __C.UIView pressContainer;
     __C.UIView currentMarkView;
     __C.NSLayoutConstraint? $__lazy_storage_$_currentMarkLeadingConstraint;

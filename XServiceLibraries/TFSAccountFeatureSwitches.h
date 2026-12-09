@@ -9,8 +9,10 @@
 
 @interface TFSAccountFeatureSwitches : NSObject // (Swift)
 
-@property (readonly, nonatomic) _Bool isGermanTransparencyDashItemsEnabled;
 @property (readonly, nonatomic) _Bool isInvalidatedRowKeepsHeightEstimateEnabled;
+@property (readonly, nonatomic) _Bool isRowHeightEstimateSurvivesCellLayoutReloadEnabled;
+@property (readonly, nonatomic) _Bool isWaitingReloadKeepsScrollEnabled;
+@property (readonly, nonatomic) _Bool isGermanTransparencyDashItemsEnabled;
 @property (nonatomic, readonly) NSString *accountID;
 @property (nonatomic, readonly) id <TFSFeatureSwitchProvider> provider;
 @property (nonatomic, readonly) id <TFSFeatureSwitchProvider> accessOnceProvider;

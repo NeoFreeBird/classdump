@@ -11,6 +11,7 @@
     T1TwitterSwift.FleetDataStore dataStore;
     nominal type descriptor for TwitterCommunities.CommunityModel ? community;
     Swift.Bool keepsLiveVideoFacepileExpanded;
+    Swift.Bool countsOnlyAccountsOnAir;
 }
 
 @end

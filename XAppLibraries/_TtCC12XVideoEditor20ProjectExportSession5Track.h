@@ -3,12 +3,12 @@
 #define _TtCC12XVideoEditor20ProjectExportSession5Track_h
 @import Foundation;
 
-@class XVideoEditor.ExportFrameCap ?, XVideoEditor.ProjectExportSession.AppendedAudio ?, XVideoEditor.ProjectExportSession.Track.Kind, XVideoEditor.ProjectExportSession.Track.Phase, _$sSdSg, _$sSo18AVAssetWriterInputC, _$sSo19AVAssetReaderOutputC, _TtCs12_SwiftObject;
+@class XVideoEditor.ExportFrameCap ?, XVideoEditor.ProjectExportSession.AppendedAudio ?, XVideoEditor.ProjectExportSession.Track.Kind, XVideoEditor.ProjectExportSession.Track.Phase, XVideoEditor.ProjectExportSession.Track.Source, _$sSdSg, _$sSo18AVAssetWriterInputC, _TtCs12_SwiftObject;
 
 @interface XVideoEditor.ProjectExportSession.Track : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XVideoEditor.ProjectExportSession.Track.Kind kind;
-    __C.AVAssetReaderOutput output;
+    XVideoEditor.ProjectExportSession.Track.Source source;
     __C.AVAssetWriterInput input;
     XVideoEditor.ProjectExportSession.Track.Phase phase;
     XVideoEditor.ProjectExportSession.AppendedAudio ? appendedAudio;

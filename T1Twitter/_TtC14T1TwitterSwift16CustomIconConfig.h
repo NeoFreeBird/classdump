@@ -3,12 +3,12 @@
 #define _TtC14T1TwitterSwift16CustomIconConfig_h
 @import Foundation;
 
-@class T1TwitterSwift.SubscriptionsInfraMigrationHelper, _$s13TFSObservable8ObserverCMn T1TwitterSwift.SubscriptionFeaturesManager.FeatureUpdate ?, _$sSo17TFNTwitterAccountC, _TtCs12_SwiftObject;
+@class T1TwitterSwift.SubscriptionsInfraMigrationHelper, _$sScTyyt _$ss5NeverOMn ?, _$sSo17TFNTwitterAccountC, _TtCs12_SwiftObject;
 
 @interface T1TwitterSwift.CustomIconConfig : Swift._SwiftObject { // (Swift)
     /* instance variables */
     T1TwitterSwift.SubscriptionsInfraMigrationHelper migrationHelper;
-    nominal type descriptor for TFSObservable.Observer T1TwitterSwift.SubscriptionFeaturesManager.FeatureUpdate ? updateObserver;
+    Swift.Task empty-list () nominal type descriptor for Swift.Never ? updateObservation;
     __C.TFNTwitterAccount account;
 }
 

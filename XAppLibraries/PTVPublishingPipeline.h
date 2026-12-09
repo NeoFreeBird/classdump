@@ -44,6 +44,7 @@
 @property (nonatomic) _Bool disableBFrames;
 @property (nonatomic) _Bool locksCaptureOrientationToPortrait;
 @property (nonatomic) _Bool capturesAudioOnlyWhenAuthorized;
+@property (nonatomic) _Bool turnsPreviewToInterface;
 @property (nonatomic) _Bool isHEVCEnabled;
 @property (retain, nonatomic) PTVBitrateController *bitrateControl;
 @property (weak, nonatomic) id <PTVPublishingPipelineDelegate> delegate;
@@ -107,6 +108,7 @@
 - (void)onCameraOrientation:(double)orientation;
 - (void)ptv_updateCaptureOrienation;
 - (long long)captureOrientation;
+- (long long)interfaceCaptureOrientation;
 - (_Bool)startBroadcasting;
 - (void)stopBroadcasting;
 - (void)setDimmingCameraPreview:(_Bool)preview;

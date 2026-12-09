@@ -11,7 +11,7 @@
 @property (nonatomic, readonly) _Bool conversationMuted;
 
 /* class methods */
-+ (id)observableForConversationID:(long long)id modelContext:(id)context;
++ (id)observeConversationMutedWithID:(long long)id modelContext:(id)context update:(id /* block */)update;
 + (id)assimilatePendingMuteForConversationID:(long long)id mute:(_Bool)mute modelContext:(id)context;
 
 /* instance methods */

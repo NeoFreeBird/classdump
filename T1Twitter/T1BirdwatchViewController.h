@@ -17,6 +17,7 @@
 
 /* class methods */
 + (id)contributionViewControllerWithStatusId:(long long)id account:(id)account;
++ (id)contributionFormViewControllerWithStatusId:(long long)id account:(id)account;
 + (id)requestViewControllerWithStatusId:(long long)id account:(id)account;
 + (id)tweetConsumptionViewControllerWithStatusId:(long long)id account:(id)account;
 + (id)suggestionViewControllerWithSuggestionId:(long long)id account:(id)account;

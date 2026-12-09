@@ -99,6 +99,7 @@
 - (void)_tfn_setTitleColor:(id)color forState:(unsigned long long)state;
 - (void)_tfn_updateContentInsets;
 - (void)_tfn_updateCornerCurveSettings;
+- (void)traitCollectionDidChange:(id)change;
 - (void)_tfn_updateAppearance;
 - (void)_tfn_updateAttributedTitleUnderlineForceNil:(_Bool)nil;
 - (void)_tfn_updateAttributedTitleUnderlineForButtonState:(long long)state forceNil:(_Bool)nil;

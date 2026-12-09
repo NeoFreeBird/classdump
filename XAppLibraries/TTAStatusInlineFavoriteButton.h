@@ -6,12 +6,13 @@
 #include "TTAHashflagAnimationTypeProvider-Protocol.h"
 #include "TTAStatusInlineActionButton.h"
 
-@class NSString;
+@class NSNumber, NSString;
 
 @interface TTAStatusInlineFavoriteButton : TTAStatusInlineActionButton {
     /* instance variables */
     NSString *_dismissImageName;
     _Bool _seenAsFavorited;
+    NSNumber *_heartFlipAnimationEnabled;
 }
 
 @property (nonatomic) long long showDisabledEducationForReason;
@@ -30,11 +31,13 @@
 - (id)actionSheetTitle;
 - (void)statusDidUpdate:(id)update options:(unsigned long long)options displayTextOptions:(unsigned long long)options animated:(_Bool)animated featureSwitches:(id)switches;
 - (id)animationTypeForTransitionToSelectedState;
+- (id)animationTypeForTransitionToUnselectedState;
 - (id)createImageView;
 - (id)titleColorForUIControlState:(unsigned long long)state;
 - (id)tintColorForUIControlState:(unsigned long long)state;
 - (id)_t1_generateBrandedLikeHashFlagAnimation;
 - (id)_t1_firstLikeAnimation;
+- (_Bool)_t1_isHeartFlipAnimationEnabled;
 - (_Bool)isEligibleForBrandedLike;
 - (_Bool)shouldShowZeroCountText;
 - (id)zeroCountText;

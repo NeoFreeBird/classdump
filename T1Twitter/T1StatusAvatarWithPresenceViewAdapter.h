@@ -3,12 +3,11 @@
 #define T1StatusAvatarWithPresenceViewAdapter_h
 @import Foundation;
 
-@class NSString, TFNComposableViewAdapter, TFSObservable, TUIAccessibilityCustomAction;
+@class NSString, TFNComposableViewAdapter, TUIAccessibilityCustomAction;
 
 @interface T1StatusAvatarWithPresenceViewAdapter : TFNComposableViewAdapter
 
-@property (retain, nonatomic) TFSObservable *userPresenceObservable;
-@property (retain, nonatomic) id userPresenceObserver;
+@property (retain, nonatomic) id userPresenceObservation;
 @property (copy, nonatomic) NSString *accessibilityUserPresenceLabel;
 @property (retain, nonatomic) TUIAccessibilityCustomAction *accessibilityCustomAction;
 @property (nonatomic) long long displayContext;

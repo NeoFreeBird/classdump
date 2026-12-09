@@ -22,6 +22,7 @@
 @property (nonatomic, readonly) long long iconType;
 @property (nonatomic, readonly) long long footerIconType;
 @property (nonatomic, readonly) long long visualStyle;
+@property (nonatomic, readonly) long long placement;
 @property (nonatomic, readonly) long long hash;
 
 /* instance methods */

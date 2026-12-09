@@ -5,11 +5,12 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class _$s10TFNUISwift25LegacySegmentedTabBarViewCMn, _$sSo6UIViewC;
+@class _$s10TFNUISwift25LegacySegmentedTabBarViewCMn, _$sSo6UIViewC, _$sSo7UIColorCSg;
 
 @interface XSports.SportsSegmentBarView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     nominal type descriptor for TFNUISwift.LegacySegmentedTabBarView tabBarView;
+    __C.UIColor? highlightBarColor;
     __C.UIView dividerView;
 }
 

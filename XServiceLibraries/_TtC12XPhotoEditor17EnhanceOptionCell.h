@@ -10,6 +10,7 @@
     __C.UIView iconBackground;
     __C.UIImageView iconView;
     __C.UILabel nameLabel;
+    __C.UIView activeDotView;
 }
 
 /* instance methods */

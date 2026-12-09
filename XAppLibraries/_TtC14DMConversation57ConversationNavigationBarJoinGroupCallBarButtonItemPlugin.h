@@ -3,7 +3,7 @@
 #define _TtC14DMConversation57ConversationNavigationBarJoinGroupCallBarButtonItemPlugin_h
 @import Foundation;
 
-@class DMConversation.ConversationNavigationBarRightBarButtonItemPluginContext, _$s10ChatModels16CallStatusStreamCMn, _$s10ChatModels26ConversationMetadataStreamCMn, _$s10ChatModels35ConversationCallActionTriggerStreamCMn, _$sSo8UIButtonCSg, _TtCs12_SwiftObject;
+@class DMConversation.ConversationNavigationBarRightBarButtonItemPluginContext, _$s10ChatModels16CallStatusStreamCMn, _$s10ChatModels26ConversationMetadataStreamCMn, _$s10ChatModels35ConversationCallActionTriggerStreamCMn, _$sSo8UIActionCSg, _TtCs12_SwiftObject;
 
 @interface DMConversation.ConversationNavigationBarJoinGroupCallBarButtonItemPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     nominal type descriptor for ChatModels.CallStatusStream callStatusStream;
     DMConversation.ConversationNavigationBarRightBarButtonItemPluginContext context;
     nominal type descriptor for ChatModels.ConversationMetadataStream conversationMetadataStream;
-    __C.UIButton? $__lazy_storage_$_trailingItemButton;
+    __C.UIAction? $__lazy_storage_$_joinAction;
 }
 
 @end

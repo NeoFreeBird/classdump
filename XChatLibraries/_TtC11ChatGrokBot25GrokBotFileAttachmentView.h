@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot25GrokBotFileAttachmentView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotPagePreviewView, Swift.Bool, UIControl, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UIColorC, _$sSo7UILabelC, _$sySo6UIViewCcSg;
+@class ChatGrokBot.GrokBotModelPreviewView, ChatGrokBot.GrokBotPagePreviewView, Swift.Bool, UIControl, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UIColorC, _$sSo7UILabelC, _$sySo6UIViewCcSg;
 
 @interface ChatGrokBot.GrokBotFileAttachmentView : UIControl { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     __C.UIImageView iconView;
     __C.UILabel nameLabel;
     __C.UIView previewSeparatorView;
+    ChatGrokBot.GrokBotModelPreviewView modelPreviewView;
     ChatGrokBot.GrokBotPagePreviewView previewView;
 }
 

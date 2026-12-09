@@ -75,6 +75,7 @@
 - (id)jetfuelAttachment;
 - (id)sportsPostContext;
 - (id)liveEventPostContext;
+- (id)playlist;
 - (_Bool)displaySensitiveContentAppealForAccount:(id)account;
 - (_Bool)displayAsWithheld;
 - (id)withheldScope;
