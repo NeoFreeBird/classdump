@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuotedTweetFragment.ExclusiveTweetInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SuperFollowsUserResultsFragment creatorResults;
+    GraphQLModels.SuperFollowsUserResultsFragment creator_results;
 }
 
 @end

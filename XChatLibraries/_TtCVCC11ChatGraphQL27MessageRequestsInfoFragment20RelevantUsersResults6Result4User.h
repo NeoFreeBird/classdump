@@ -8,7 +8,7 @@
 @interface ChatGraphQL.MessageRequestsInfoFragment.RelevantUsersResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatGraphQL.MessageRequestsInfoFragment.RelevantUsersResults.Result.User.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

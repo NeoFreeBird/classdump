@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.TimelinesDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? controllerData;
-    Swift.String? injectionType;
-    Swift.String? sourceData;
+    Swift.String? controller_data;
+    Swift.String? injection_type;
+    Swift.String? source_data;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityFilteredTimelineOperationResponse.CommunityByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityFilteredTimelineOperationResponse.CommunityByRestId.CommunityFilteredTimeline communityFilteredTimeline;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    TwitterCommunitiesGraphQL.CommunityFilteredTimelineOperationResponse.CommunityByRestId.CommunityFilteredTimeline community_filtered_timeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

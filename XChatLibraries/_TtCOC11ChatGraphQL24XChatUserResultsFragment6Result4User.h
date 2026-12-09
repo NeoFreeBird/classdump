@@ -7,21 +7,21 @@
 
 @interface ChatGraphQL.XChatUserResultsFragment.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatUserResultsFragment.Result.User.AboutProfile ? aboutProfile;
+    ChatGraphQL.XChatUserResultsFragment.Result.User.AboutProfile ? about_profile;
     ChatGraphQL.XChatUserResultsFragment.Result.User.Avatar ? avatar;
-    Swift.Bool? canPay;
-    ChatGraphQL.XChatUserResultsFragment.Result.User.ChatPermissions ? chatPermissions;
+    Swift.Bool? can_pay;
+    ChatGraphQL.XChatUserResultsFragment.Result.User.ChatPermissions ? chat_permissions;
     ChatGraphQL.XChatUserResultsFragment.Result.User.Core ? core;
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? getPublicKeys;
-    Swift.Bool? hasWelcomeMessage;
-    ChatGraphQL.XChatUserResultsFragment.Result.User.IdentityProfileLabelsHighlightedLabel ? identityProfileLabelsHighlightedLabel;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? get_public_keys;
+    Swift.Bool? has_welcome_message;
+    ChatGraphQL.XChatUserResultsFragment.Result.User.IdentityProfileLabelsHighlightedLabel ? identity_profile_labels_highlighted_label;
     ChatGraphQL.XChatUserResultsFragment.Result.User.Privacy ? privacy;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profileImageShape;
-    ChatGraphQL.XChatUserResultsFragment.Result.User.RelationshipCounts ? relationshipCounts;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.Bool? superFollowedBy;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profile_image_shape;
+    ChatGraphQL.XChatUserResultsFragment.Result.User.RelationshipCounts ? relationship_counts;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.Bool? super_followed_by;
     ChatGraphQL.VerificationFragment ? verification;
-    ChatGraphQL.XChatUserResultsFragment.Result.User.XNumberCopy ? xNumberCopy;
+    ChatGraphQL.XChatUserResultsFragment.Result.User.XNumberCopy ? x_number_copy;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.RequestToJoinGroupOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.RequestToJoinGroupOperationResponse.XchatRequestJoinGroup ? xchatRequestJoinGroup;
+    ChatGraphQL.RequestToJoinGroupOperationResponse.XchatRequestJoinGroup ? xchat_request_join_group;
 }
 
 @end

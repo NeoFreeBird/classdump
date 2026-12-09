@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TwitterBlueProfileEditWarningMessageConfigFragment.Confirmation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String cancelButtonLabel;
-    Swift.String confirmButtonLabel;
+    Swift.String cancel_button_label;
+    Swift.String confirm_button_label;
     Swift.String headline;
     Swift.String text;
 }

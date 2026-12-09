@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.LiveMomentFragment.Data.AwardWinnerData : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String category;
-    nominal type descriptor for GraphQLScalars.NumericString ? categoryRestId;
-    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString nomineeEntityRestIds;
-    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString winnerEntityRestIds;
+    nominal type descriptor for GraphQLScalars.NumericString ? category_rest_id;
+    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString nominee_entity_rest_ids;
+    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString winner_entity_rest_ids;
 }
 
 @end

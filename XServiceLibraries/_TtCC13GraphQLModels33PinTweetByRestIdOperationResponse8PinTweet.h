@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PinTweetByRestIdOperationResponse.PinTweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? addedTweetToHighlights;
+    Swift.Bool? added_tweet_to_highlights;
     Swift.String? message;
     Swift.Bool success;
 }

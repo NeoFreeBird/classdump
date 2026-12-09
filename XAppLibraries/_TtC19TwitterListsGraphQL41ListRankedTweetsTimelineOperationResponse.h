@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListRankedTweetsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.ListRankedTweetsTimelineOperationResponse.ListByRestId listByRestId;
+    TwitterListsGraphQL.ListRankedTweetsTimelineOperationResponse.ListByRestId list_by_rest_id;
 }
 
 @end

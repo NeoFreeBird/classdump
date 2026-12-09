@@ -7,8 +7,8 @@
 
 @interface XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories.Categories : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 audioCount;
-    XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories.Categories.CoverArt ? coverArt;
+    nominal type descriptor for Swift.Int64 audio_count;
+    XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories.Categories.CoverArt ? cover_art;
     nominal type descriptor for GraphQLScalars.NumericString id;
     Swift.String name;
 }

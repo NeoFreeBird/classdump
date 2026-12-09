@@ -7,14 +7,14 @@
 
 @interface ChatGraphQL.XChatUserFragment.ChatPermissions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? canBeAddedToGroup;
-    Swift.Bool? canDm;
-    Swift.Bool? canDmOnXchat;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CanDmReason ? canDmReason;
-    Swift.Bool? dmBlocking;
-    Swift.Bool? hasPublicKey;
-    Swift.Bool? isTrusted;
-    Swift.Bool? passesPremiumCheck;
+    Swift.Bool? can_be_added_to_group;
+    Swift.Bool? can_dm;
+    Swift.Bool? can_dm_on_xchat;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CanDmReason ? can_dm_reason;
+    Swift.Bool? dm_blocking;
+    Swift.Bool? has_public_key;
+    Swift.Bool? is_trusted;
+    Swift.Bool? passes_premium_check;
 }
 
 @end

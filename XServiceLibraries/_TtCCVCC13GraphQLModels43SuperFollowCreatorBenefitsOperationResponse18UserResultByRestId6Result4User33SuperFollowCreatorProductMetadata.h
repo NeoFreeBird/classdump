@@ -8,8 +8,8 @@
 @interface GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId.Result.User.SuperFollowCreatorProductMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int64 ? amount;
-    GraphQLModels.Enumeration GraphQLScalars.WebSubscriptionsCurrencyCode ? currencyCode;
-    Swift.String? productId;
+    GraphQLModels.Enumeration GraphQLScalars.WebSubscriptionsCurrencyCode ? currency_code;
+    Swift.String? product_id;
 }
 
 @end

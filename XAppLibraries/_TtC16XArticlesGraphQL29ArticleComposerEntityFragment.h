@@ -7,13 +7,13 @@
 
 @interface XArticlesGraphQL.ArticleComposerEntityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.DraftJsContentStateFragment ? contentState;
-    XArticlesGraphQL.ArticleComposerEntityFragment.CoverMediaResults ? coverMediaResults;
-    XArticlesGraphQL.ArticleComposerEntityFragment.LifecycleState ? lifecycleState;
-    Swift.Array -> XArticlesGraphQL.ArticleComposerEntityFragment.MediaEntitiesResults ? mediaEntitiesResults;
+    XArticlesGraphQL.DraftJsContentStateFragment ? content_state;
+    XArticlesGraphQL.ArticleComposerEntityFragment.CoverMediaResults ? cover_media_results;
+    XArticlesGraphQL.ArticleComposerEntityFragment.LifecycleState ? lifecycle_state;
+    Swift.Array -> XArticlesGraphQL.ArticleComposerEntityFragment.MediaEntitiesResults ? media_entities_results;
     XArticlesGraphQL.ArticleComposerEntityFragment.Metadata ? metadata;
-    Swift.String? previewText;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    Swift.String? preview_text;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     Swift.String? title;
 }
 

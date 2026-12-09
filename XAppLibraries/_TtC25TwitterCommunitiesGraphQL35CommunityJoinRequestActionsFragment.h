@@ -8,8 +8,8 @@
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment.JoinRequestApproveActionResult ? joinRequestApproveActionResult;
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment.JoinRequestDenyActionResult ? joinRequestDenyActionResult;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment.JoinRequestApproveActionResult ? join_request_approve_action_result;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment.JoinRequestDenyActionResult ? join_request_deny_action_result;
 }
 
 @end

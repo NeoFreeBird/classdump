@@ -8,12 +8,12 @@
 @interface GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigCardBlock : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Union GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigCardBlock.Button ? button;
-    GraphQLModels.Enumeration GraphQLScalars.PremiumHubConfigCardBlockType cardBlockType;
+    GraphQLModels.Enumeration GraphQLScalars.PremiumHubConfigCardBlockType card_block_type;
     Swift.String heading;
-    Swift.String? imageUrl;
+    Swift.String? image_url;
     Swift.String key;
     Swift.String? subheading;
-    GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigCardBlock.TextLink ? textLink;
+    GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigCardBlock.TextLink ? text_link;
 }
 
 @end

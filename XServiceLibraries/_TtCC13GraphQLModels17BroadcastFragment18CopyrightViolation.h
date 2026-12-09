@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.BroadcastFragment.CopyrightViolation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? broadcasterAllowlisted;
-    Swift.String? copyrightContentName;
-    Swift.String? copyrightHolderName;
+    Swift.Bool? broadcaster_allowlisted;
+    Swift.String? copyright_content_name;
+    Swift.String? copyright_holder_name;
     Swift.Bool? interstitial;
-    Swift.Bool? matchAccepted;
-    Swift.Bool? matchDisputed;
+    Swift.Bool? match_accepted;
+    Swift.Bool? match_disputed;
 }
 
 @end

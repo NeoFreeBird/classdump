@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityIsNsfwPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityIsNsfwPut;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_is_nsfw_put;
 }
 
 @end

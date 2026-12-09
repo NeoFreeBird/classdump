@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineTagCloudTagFragment.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineTagCloudTagFragment.UserResults.Result.User.Avatar ? avatar;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

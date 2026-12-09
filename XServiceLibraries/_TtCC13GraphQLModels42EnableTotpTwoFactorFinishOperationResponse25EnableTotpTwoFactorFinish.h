@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.EnableTotpTwoFactorFinishOperationResponse.EnableTotpTwoFactorFinish : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? backupCodes;
+    [Swift.String]? backup_codes;
     Swift.Array -> GraphQLModels.EnableTotpTwoFactorFinishOperationResponse.EnableTotpTwoFactorFinish.Errors ? errors;
-    Swift.String nextComponent;
+    Swift.String next_component;
 }
 
 @end

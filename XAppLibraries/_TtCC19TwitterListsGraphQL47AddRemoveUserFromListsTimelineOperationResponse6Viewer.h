@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults ? userResults;
+    TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults ? user_results;
 }
 
 @end

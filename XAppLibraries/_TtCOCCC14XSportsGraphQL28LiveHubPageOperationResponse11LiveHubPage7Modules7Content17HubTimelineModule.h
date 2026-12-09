@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubTimelineModule : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString timelineRestId;
+    nominal type descriptor for GraphQLScalars.NumericString timeline_rest_id;
 }
 
 @end

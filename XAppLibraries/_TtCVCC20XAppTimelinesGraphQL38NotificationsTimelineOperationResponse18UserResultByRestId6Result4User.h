@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.NotificationsTimelineOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.NotificationsTimelineOperationResponse.UserResultByRestId.Result.User.NotificationTimeline notificationTimeline;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XAppTimelinesGraphQL.NotificationsTimelineOperationResponse.UserResultByRestId.Result.User.NotificationTimeline notification_timeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

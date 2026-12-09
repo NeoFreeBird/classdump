@@ -76,6 +76,7 @@
 @property (nonatomic) _Bool liveEventSquishyHeaderSupported;
 @property (nonatomic) _Bool liveEventChromeSyncEnabled;
 @property (nonatomic) _Bool liveEventHeaderLockingEnabled;
+@property (nonatomic) _Bool liveEventCollapsedTitleEnabled;
 @property (retain, nonatomic) UIView *customNavigationBarBackgroundView;
 @property (retain, nonatomic) UIBarButtonItem *shareBarButtonItem;
 @property (retain, nonatomic) UIBarButtonItem *moreBarButtonItem;
@@ -133,6 +134,7 @@
 - (_Bool)accessibilityScroll:(long long)scroll;
 - (double)_yOffsetForAccessibilityScrollDirection:(long long)direction forScrollView:(id)view;
 - (_Bool)prefersSystemNavigationBar;
+- (_Bool)passesSystemNavigationBarBackgroundTouchesToContent;
 - (_Bool)tfn_prefersNavigationBarHidden;
 - (_Bool)tfn_prefersNavigationBarShadowHidden;
 - (_Bool)tfn_prefersNavigationBarExpandedWhenScrolledToBottom;
@@ -304,6 +306,7 @@
 - (_Bool)isLiveEventSquishyHeaderSupported;
 - (_Bool)isLiveEventChromeSyncEnabled;
 - (_Bool)isLiveEventHeaderLockingEnabled;
+- (_Bool)isLiveEventCollapsedTitleEnabled;
 - (_Bool)isLockedHeaderExpanding;
 
 @end

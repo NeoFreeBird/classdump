@@ -10,7 +10,7 @@
     GraphQLScalars.NumericString ? id;
     Swift.Array -> nominal type descriptor for Swift.Int64 indices;
     Swift.String? name;
-    Swift.String screenName;
+    Swift.String screen_name;
 }
 
 @end

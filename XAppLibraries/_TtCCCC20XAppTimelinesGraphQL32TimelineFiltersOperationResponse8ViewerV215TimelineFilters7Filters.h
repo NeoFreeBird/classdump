@@ -7,9 +7,9 @@
 
 @interface XAppTimelinesGraphQL.TimelineFiltersOperationResponse.ViewerV2.TimelineFilters.Filters : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? iconName;
+    Swift.String? icon_name;
     Swift.String label;
-    Swift.String? tabLabel;
+    Swift.String? tab_label;
     Swift.String value;
 }
 

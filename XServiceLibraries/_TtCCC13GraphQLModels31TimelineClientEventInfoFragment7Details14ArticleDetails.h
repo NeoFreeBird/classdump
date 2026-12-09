@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.ArticleDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 articlePosition;
-    nominal type descriptor for Swift.Int32 shareCount;
+    nominal type descriptor for Swift.Int32 article_position;
+    nominal type descriptor for Swift.Int32 share_count;
 }
 
 @end

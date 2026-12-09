@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.TimelineFiltersOperationResponse.ViewerV2.TimelineFilters : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool allowMultiple;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.TimelineFilterType filterType;
+    Swift.Bool allow_multiple;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.TimelineFilterType filter_type;
     Swift.Array -> XAppTimelinesGraphQL.TimelineFiltersOperationResponse.ViewerV2.TimelineFilters.Filters filters;
     Swift.String label;
 }

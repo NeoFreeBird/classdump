@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String league;
     Swift.Array -> XSportsGraphQL.SportsProductTeamDepthChartOperationResponse.SportsProductTeamDepthChart.Positions positions;
-    nominal type descriptor for GraphQLScalars.NumericString teamId;
+    nominal type descriptor for GraphQLScalars.NumericString team_id;
 }
 
 @end

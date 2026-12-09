@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.TargetingCriterionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? apiTargetingType;
-    Swift.String? apiTargetingValue;
+    Swift.String? api_targeting_type;
+    Swift.String? api_targeting_value;
     Swift.String? label;
     GraphQLModels.TargetingCriterionFragment.Metadata ? metadata;
-    Swift.String? richLabel;
+    Swift.String? rich_label;
 }
 
 @end

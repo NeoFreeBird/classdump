@@ -7,12 +7,12 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.DraftInfo ? draftInfo;
-    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults ? mediaEntitiesResults;
-    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.RepliedTweetResults ? repliedTweetResults;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest ? tweetCreateRequest;
-    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.UserResults ? userResults;
+    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.DraftInfo ? draft_info;
+    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults ? media_entities_results;
+    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.RepliedTweetResults ? replied_tweet_results;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest ? tweet_create_request;
+    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.UserResults ? user_results;
 }
 
 @end

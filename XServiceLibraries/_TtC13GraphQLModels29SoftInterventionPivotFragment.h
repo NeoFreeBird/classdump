@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SoftInterventionPivotFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? engagementNudge;
-    GraphQLModels.Enumeration GraphQLScalars.SoftInterventionDisplayType ? pivotDisplayType;
+    Swift.Bool? engagement_nudge;
+    GraphQLModels.Enumeration GraphQLScalars.SoftInterventionDisplayType ? pivot_display_type;
     GraphQLModels.TimelineRichTextFragment text;
     GraphQLModels.TimelineUrlFragment url;
 }

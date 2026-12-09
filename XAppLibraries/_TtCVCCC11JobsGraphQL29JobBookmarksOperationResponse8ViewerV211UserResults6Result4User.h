@@ -7,8 +7,8 @@
 
 @interface JobsGraphQL.JobBookmarksOperationResponse.ViewerV2.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    JobsGraphQL.JobBookmarksOperationResponse.ViewerV2.UserResults.Result.User.SavedJobs ? savedJobs;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    JobsGraphQL.JobBookmarksOperationResponse.ViewerV2.UserResults.Result.User.SavedJobs ? saved_jobs;
 }
 
 @end

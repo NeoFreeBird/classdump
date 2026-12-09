@@ -10,11 +10,11 @@
     GraphQLModels.ApiMediaFragment.Cta ? cta;
     Swift.String id;
     Swift.Bool? is360;
-    GraphQLModels.ApiMediaFragment.MediaAvailability ? mediaAvailability;
-    GraphQLScalars.NumericString ? mediaId;
-    GraphQLModels.Union GraphQLModels.ApiMediaInfoFragment ? mediaInfo;
-    Swift.String? mediaKey;
-    GraphQLModels.SensitiveMediaWarningFragment ? sensitiveMediaWarning;
+    GraphQLModels.ApiMediaFragment.MediaAvailability ? media_availability;
+    GraphQLScalars.NumericString ? media_id;
+    GraphQLModels.Union GraphQLModels.ApiMediaInfoFragment ? media_info;
+    Swift.String? media_key;
+    GraphQLModels.SensitiveMediaWarningFragment ? sensitive_media_warning;
 }
 
 @end

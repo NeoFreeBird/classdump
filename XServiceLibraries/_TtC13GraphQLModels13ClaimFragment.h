@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.ClaimOrigin ? origin;
     Swift.Array -> GraphQLModels.ProductResourceFragment ? resources;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

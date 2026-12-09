@@ -7,8 +7,8 @@
 
 @interface JobsGraphQL.LocationTypeAheadOperationResponse.LocationTypeAhead : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayName;
-    Swift.String locationId;
+    Swift.String display_name;
+    Swift.String location_id;
 }
 
 @end

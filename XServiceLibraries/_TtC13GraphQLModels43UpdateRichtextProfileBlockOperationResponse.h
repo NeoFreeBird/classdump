@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateRichtextProfileBlockOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UpdateRichtextProfileBlockOperationResponse.UpdateRichtextProfileBlock ? updateRichtextProfileBlock;
+    GraphQLModels.UpdateRichtextProfileBlockOperationResponse.UpdateRichtextProfileBlock ? update_richtext_profile_block;
 }
 
 @end

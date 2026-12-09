@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.MarkMessageRequestsSeenOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.MarkMessageRequestsSeenOperationResponse.XchatMarkMessageRequestsSeen ? xchatMarkMessageRequestsSeen;
+    ChatGraphQL.MarkMessageRequestsSeenOperationResponse.XchatMarkMessageRequestsSeen ? xchat_mark_message_requests_seen;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.EditControlInitialFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLScalars.NumericString editTweetIds;
-    GraphQLScalars.NumericString ? editableUntilMsecs;
-    GraphQLScalars.NumericString ? editsRemaining;
-    Swift.Bool? isEditEligible;
+    Swift.Array -> GraphQLScalars.NumericString edit_tweet_ids;
+    GraphQLScalars.NumericString ? editable_until_msecs;
+    GraphQLScalars.NumericString ? edits_remaining;
+    Swift.Bool? is_edit_eligible;
 }
 
 @end

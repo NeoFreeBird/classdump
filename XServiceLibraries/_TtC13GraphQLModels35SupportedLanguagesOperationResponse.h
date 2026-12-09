@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SupportedLanguagesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SupportedLanguagesOperationResponse.SupportedLanguages ? supportedLanguages;
+    GraphQLModels.SupportedLanguagesOperationResponse.SupportedLanguages ? supported_languages;
 }
 
 @end

@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.CalendarUserEventsOperationResponse.UserResultByRestId.Result.User.CalendarEvents.Events.Occurrences : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool allDay;
-    nominal type descriptor for Swift.Int32 durationMin;
+    Swift.Bool all_day;
+    nominal type descriptor for Swift.Int32 duration_min;
     GraphQLModels.Union GraphQLModels.CalendarUserEventsOperationResponse.UserResultByRestId.Result.User.CalendarEvents.Events.Occurrences.Kind ? kind;
-    GraphQLScalars.NumericString occurrenceStartMin;
-    GraphQLScalars.NumericString startMin;
+    GraphQLScalars.NumericString occurrence_start_min;
+    GraphQLScalars.NumericString start_min;
     GraphQLModels.Enumeration GraphQLScalars.CalendarEventStatus status;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineCoverCtaFragment.CtaBehavior.TimelineCoverBehaviorDismiss : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment ? feedbackMessage;
+    GraphQLModels.TimelineRichTextFragment ? feedback_message;
 }
 
 @end

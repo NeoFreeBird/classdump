@@ -11,9 +11,9 @@
     Swift.Array -> XSportsGraphQL.F1ConstructorFragment.Info.Colors colors;
     XSportsGraphQL.SportsDataImageFragment ? logo;
     Swift.String name;
-    Swift.String? shortName;
-    XSportsGraphQL.SportsAthleteXAccountFragment ? xAccount;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserId;
+    Swift.String? short_name;
+    XSportsGraphQL.SportsAthleteXAccountFragment ? x_account;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_id;
 }
 
 @end

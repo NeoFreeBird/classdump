@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions.MediaPreview : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineNotificationMediaSize mediaSize;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineNotificationMediaSize media_size;
 }
 
 @end

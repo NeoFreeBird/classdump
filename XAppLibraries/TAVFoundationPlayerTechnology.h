@@ -45,9 +45,12 @@
 @property (readonly, nonatomic) _Bool disableVideoRendering;
 @property (readonly, nonatomic) _Bool isPlaybackPollingReduced;
 @property (readonly, nonatomic) _Bool isCaptionSelectionReadOnce;
+@property (readonly, nonatomic) _Bool isCaptionSelectionFromSnapshot;
 @property (weak, nonatomic) AVPlayerItem *captionSelectionSettledItem;
+@property (weak, nonatomic) AVPlayerItem *captionSelectionAssumedItem;
 @property (readonly, copy, nonatomic) TAVCaptionsConfiguration *captionsConfiguration;
 @property (readonly, nonatomic) TAVFoundationPlayerEndpointsManager *qualityEndpoints;
+@property _Bool isErrorLogReadOffMainThread;
 @property (retain, nonatomic) AVPictureInPictureController *avPictureInPictureController;
 @property (nonatomic) _Bool isNativePIPRestoring;
 @property (nonatomic) _Bool useSeekableRangeForDurationIfNeeded;
@@ -77,6 +80,7 @@
 - (void)pictureInPictureControllerDidStopPictureInPicture:(id)picture;
 - (void)pictureInPictureController:(id)controller restoreUserInterfaceForPictureInPictureStopWithCompletionHandler:(id /* block */)handler;
 - (void)handleDidPlayToEnd;
+- (id)sync_errorLogAtFailure:(id)failure itemSnapshot:(id)snapshot;
 - (void)sync_reportNewErrorLogEventsFromItemSnapshot:(id)snapshot;
 - (void)handlePlayerSnapshot:(id)snapshot;
 - (void)metadataOutput:(id)output didOutputTimedMetadataGroups:(id)groups fromPlayerItemTrack:(id)track;

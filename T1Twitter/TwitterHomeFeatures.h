@@ -80,6 +80,7 @@
 @property (nonatomic, readonly) double homeTimelineForegroundRefreshMinBackgroundSeconds;
 @property (nonatomic, readonly) _Bool isHomeTimelineSkipSignInActivationRefreshEnabled;
 @property (nonatomic, readonly) _Bool isHomeRowsWithoutVerticalSafeAreaEnabled;
+@property (nonatomic, readonly) _Bool isHomeTimelineRowHeightRefinementKeepsVisibleRowsEnabled;
 @property (nonatomic, readonly) NSString *homePremiumUpsellButtonVariant;
 @property (nonatomic, readonly) long long homePremiumUpsellIntroOfferAmount;
 

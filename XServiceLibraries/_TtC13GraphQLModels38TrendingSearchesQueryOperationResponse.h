@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TrendingSearchesQueryOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TrendingSearchesQueryOperationResponse.GroxTrendBasedSearchQueriesScan ? groxTrendBasedSearchQueriesScan;
+    Swift.Array -> GraphQLModels.TrendingSearchesQueryOperationResponse.GroxTrendBasedSearchQueriesScan ? grox_trend_based_search_queries_scan;
 }
 
 @end

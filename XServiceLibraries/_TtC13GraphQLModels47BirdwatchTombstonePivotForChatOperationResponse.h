@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BirdwatchTombstonePivotForChatOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BirdwatchTombstonePivotForChatOperationResponse.TweetResults tweetResults;
+    GraphQLModels.BirdwatchTombstonePivotForChatOperationResponse.TweetResults tweet_results;
 }
 
 @end

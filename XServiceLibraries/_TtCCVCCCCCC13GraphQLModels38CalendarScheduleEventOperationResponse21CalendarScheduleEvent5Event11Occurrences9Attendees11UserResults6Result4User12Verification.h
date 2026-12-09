@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CalendarScheduleEventOperationResponse.CalendarScheduleEvent.Event.Occurrences.Attendees.UserResults.Result.User.Verification : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isBlueVerified;
-    GraphQLModels.Enumeration GraphQLScalars.ApiVerifiedType ? verifiedType;
+    Swift.Bool? is_blue_verified;
+    GraphQLModels.Enumeration GraphQLScalars.ApiVerifiedType ? verified_type;
 }
 
 @end

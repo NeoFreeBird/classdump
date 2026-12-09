@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiMediaFragment.MediaAvailability.UnavailabilityInfo.MediaUnavailabilityInfoCopyrightViolation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String copyrightHolderName;
+    Swift.String copyright_holder_name;
 }
 
 @end

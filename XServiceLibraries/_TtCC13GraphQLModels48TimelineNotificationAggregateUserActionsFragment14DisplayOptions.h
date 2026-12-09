@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions.MediaPreview ? mediaPreview;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions.QuoteTweet ? quoteTweet;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions.MediaPreview ? media_preview;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions.QuoteTweet ? quote_tweet;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.ApiMediaFragment.Cta : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiMediaFragment.Cta.AppInstall ? appInstall;
-    GraphQLModels.ApiMediaFragment.Cta.VisitSite ? visitSite;
-    GraphQLModels.ApiMediaFragment.Cta.WatchNow ? watchNow;
+    GraphQLModels.ApiMediaFragment.Cta.AppInstall ? app_install;
+    GraphQLModels.ApiMediaFragment.Cta.VisitSite ? visit_site;
+    GraphQLModels.ApiMediaFragment.Cta.WatchNow ? watch_now;
 }
 
 @end

@@ -9,13 +9,13 @@
     /* instance variables */
     Swift.String abbreviation;
     Swift.String? color;
-    Swift.String? darkLogoUrl;
-    Swift.Bool isActive;
-    Swift.Bool isWinner;
-    Swift.String? logoUrl;
+    Swift.String? dark_logo_url;
+    Swift.Bool is_active;
+    Swift.Bool is_winner;
+    Swift.String? logo_url;
     Swift.String name;
     Swift.String? score;
-    GraphQLModels.SportsPostContextFragment.Competitors.TeamRestId teamRestId;
+    GraphQLModels.SportsPostContextFragment.Competitors.TeamRestId team_rest_id;
 }
 
 @end

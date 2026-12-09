@@ -10,7 +10,7 @@
     Swift.String? jersey;
     Swift.String name;
     Swift.Bool played;
-    XSportsGraphQL.NFLPlayerFragment playerId;
+    XSportsGraphQL.NFLPlayerFragment player_id;
     Swift.String position;
     Swift.Bool starter;
 }

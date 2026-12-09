@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.LiveEventStyle : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? backgroundImageUrl;
-    Swift.Bool bigGame;
-    Swift.String? emblemUrl;
+    Swift.String? background_image_url;
+    Swift.Bool big_game;
+    Swift.String? emblem_url;
     Swift.String? nickname;
 }
 

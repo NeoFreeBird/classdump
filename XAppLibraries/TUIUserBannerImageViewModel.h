@@ -8,8 +8,14 @@
 @interface TUIUserBannerImageViewModel : NSObject
 
 @property (readonly, nonatomic) TFSTwitterEntityMedia *mediaEntity;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *darkMediaEntity;
+
+/* class methods */
++ (id)viewModelWithCanonicalUser:(id)user;
++ (id)darkMediaEntityForCanonicalUser:(id)user;
 
 /* instance methods */
+- (id)initWithMediaEntity:(id)entity darkMediaEntity:(id)entity;
 - (id)initWithMediaEntity:(id)entity;
 - (id)init;
 - (_Bool)isEqual:(id)equal;

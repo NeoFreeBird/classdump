@@ -7,10 +7,10 @@
 
 @interface XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info.Candidate.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? displayName;
-    Swift.String? fullName;
+    Swift.String? display_name;
+    Swift.String? full_name;
     XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info.Candidate.Info.Headshot ? headshot;
-    XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info.Candidate.Info.XAccount ? xAccount;
+    XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info.Candidate.Info.XAccount ? x_account;
 }
 
 @end

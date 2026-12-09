@@ -7,22 +7,22 @@
 
 @interface XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.PlayByPlay.Drives : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String defensiveTeam;
-    nominal type descriptor for Swift.Int16 ? defensiveTeamPoints;
+    Swift.String defensive_team;
+    nominal type descriptor for Swift.Int16 ? defensive_team_points;
     Swift.String duration;
-    Swift.String endClock;
-    Swift.String endReason;
-    nominal type descriptor for Swift.Int16 firstDowns;
+    Swift.String end_clock;
+    Swift.String end_reason;
+    nominal type descriptor for Swift.Int16 first_downs;
     Swift.String id;
-    nominal type descriptor for Swift.Int16 netYards;
-    Swift.String offensiveTeam;
-    nominal type descriptor for Swift.Int16 ? offensiveTeamPoints;
-    nominal type descriptor for Swift.Int16 playCount;
+    nominal type descriptor for Swift.Int16 net_yards;
+    Swift.String offensive_team;
+    nominal type descriptor for Swift.Int16 ? offensive_team_points;
+    nominal type descriptor for Swift.Int16 play_count;
     Swift.Array -> XSportsGraphQL.NFLGamePlayFragment plays;
-    Swift.Bool scoringDrive;
+    Swift.Bool scoring_drive;
     nominal type descriptor for Swift.Int16 sequence;
-    Swift.String startClock;
-    Swift.String startReason;
+    Swift.String start_clock;
+    Swift.String start_reason;
 }
 
 @end

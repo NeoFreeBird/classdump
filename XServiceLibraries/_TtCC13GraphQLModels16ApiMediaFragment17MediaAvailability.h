@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.MediaAvailabilityStatusReason ? reason;
     GraphQLModels.Enumeration GraphQLScalars.MediaAvailabilityStatus status;
-    GraphQLModels.Union GraphQLModels.ApiMediaFragment.MediaAvailability.UnavailabilityInfo ? unavailabilityInfo;
+    GraphQLModels.Union GraphQLModels.ApiMediaFragment.MediaAvailability.UnavailabilityInfo ? unavailability_info;
 }
 
 @end

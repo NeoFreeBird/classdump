@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment.RtbAdMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineDspId ? dspId;
-    Swift.String? responseContent;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineDspId ? dsp_id;
+    Swift.String? response_content;
 }
 
 @end

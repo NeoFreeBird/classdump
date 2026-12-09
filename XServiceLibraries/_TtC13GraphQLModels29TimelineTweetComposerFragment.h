@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTweetComposerFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineTweetComposerDisplayType composerDisplayType;
-    Swift.String composerText;
-    GraphQLModels.TimelineUrlFragment composerUrl;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineTweetComposerDisplayType composer_display_type;
+    Swift.String composer_text;
+    GraphQLModels.TimelineUrlFragment composer_url;
 }
 
 @end

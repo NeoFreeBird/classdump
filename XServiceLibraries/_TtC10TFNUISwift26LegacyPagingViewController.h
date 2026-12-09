@@ -14,7 +14,6 @@
     TFNUISwift.LegacyPagingViewControllerDataSource ? dataSource;
     TFNUISwift.LegacyPagingViewControllerDelegate ? delegate;
     Swift.Int currentIndex;
-    Swift.Bool horizontalPagingEnabled;
     Swift.Bool adjustsContentInset;
     TFNUISwift.PagingFlowLayout pagingLayout;
     nominal type descriptor for CoreGraphics.CGFloat pageSpacing;

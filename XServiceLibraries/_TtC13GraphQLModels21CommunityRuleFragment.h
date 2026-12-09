@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String? description;
     Swift.String name;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

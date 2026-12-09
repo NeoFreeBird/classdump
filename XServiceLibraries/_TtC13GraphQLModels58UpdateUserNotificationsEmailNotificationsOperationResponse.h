@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateUserNotificationsEmailNotificationsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userNotificationsEmailNotificationsPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? user_notifications_email_notifications_put;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriberAssociatedGroupChatOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SubscriberAssociatedGroupChatOperationResponse.SubscriberAssociatedGroupChat subscriberAssociatedGroupChat;
+    GraphQLModels.SubscriberAssociatedGroupChatOperationResponse.SubscriberAssociatedGroupChat subscriber_associated_group_chat;
 }
 
 @end

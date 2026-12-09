@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SetNotificationLastSeenCursorOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SetNotificationLastSeenCursorOperationResponse.UserSetNotificationLastSeenCursor ? userSetNotificationLastSeenCursor;
+    GraphQLModels.SetNotificationLastSeenCursorOperationResponse.UserSetNotificationLastSeenCursor ? user_set_notification_last_seen_cursor;
 }
 
 @end

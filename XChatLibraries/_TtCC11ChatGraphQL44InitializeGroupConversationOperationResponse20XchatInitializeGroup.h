@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.InitializeGroupConversationOperationResponse.XchatInitializeGroup : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.InitializeGroupConversationOperationResponse.XchatInitializeGroup.ConversationId ? conversationId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
+    ChatGraphQL.InitializeGroupConversationOperationResponse.XchatInitializeGroup.ConversationId ? conversation_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
 }
 
 @end

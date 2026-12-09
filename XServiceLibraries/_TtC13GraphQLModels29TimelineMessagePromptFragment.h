@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineMessagePromptFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Union GraphQLModels.TimelineMessageContentFragment content;
-    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? impressionCallbacks;
+    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? impression_callbacks;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.FollowUserOperationResponse.FollowUser.FollowInvalidRequestResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.FollowInvalidRequestReason followInvalidRequestReason;
-    GraphQLModels.FollowUserOperationResponse.FollowUser.FollowInvalidRequestResult.ParameterErrorResponse parameterErrorResponse;
+    GraphQLModels.Enumeration GraphQLScalars.FollowInvalidRequestReason follow_invalid_request_reason;
+    GraphQLModels.FollowUserOperationResponse.FollowUser.FollowInvalidRequestResult.ParameterErrorResponse parameter_error_response;
 }
 
 @end

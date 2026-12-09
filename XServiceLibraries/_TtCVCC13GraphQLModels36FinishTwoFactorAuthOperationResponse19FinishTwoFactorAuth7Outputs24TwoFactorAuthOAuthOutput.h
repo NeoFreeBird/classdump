@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.FinishTwoFactorAuthOperationResponse.FinishTwoFactorAuth.Outputs.TwoFactorAuthOAuthOutput : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String oauthSecret;
-    Swift.String oauthToken;
+    Swift.String oauth_secret;
+    Swift.String oauth_token;
 }
 
 @end

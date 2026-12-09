@@ -8,9 +8,9 @@
 @interface XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages.Info.Series : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages.Info.Series.Candidacy ? candidacy;
-    Swift.String? displayName;
+    Swift.String? display_name;
     Swift.String? key;
-    Swift.String? shortLabel;
+    Swift.String? short_label;
 }
 
 @end

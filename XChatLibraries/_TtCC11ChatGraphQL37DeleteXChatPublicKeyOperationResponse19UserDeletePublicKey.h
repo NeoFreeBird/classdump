@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DeleteXChatPublicKeyOperationResponse.UserDeletePublicKey : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.KeyManagementError ? errorCode;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.KeyManagementError ? error_code;
 }
 
 @end

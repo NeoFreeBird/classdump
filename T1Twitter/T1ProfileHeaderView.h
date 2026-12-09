@@ -9,12 +9,13 @@
 #include "TUIImageViewFetchHelperDelegate-Protocol.h"
 #include "TUIUserImageDataSourceDelegate-Protocol.h"
 
-@class NSMutableArray, NSString, ProfileActionButtonsController, TFNTwitterAccount, TFNTwitterUserDataSource, TUITwitterUserContext, TUIUserImageDataSource;
+@class NSMutableArray, NSString, ProfileActionButtonsController, TFNTwitterAccount, TFNTwitterUserDataSource, TFSTwitterEntityMedia, TUIProfileImageVariantResolver, TUITwitterUserContext, TUIUserImageDataSource;
 
 @interface T1ProfileHeaderView : T1ResizableHeaderView <TUIImageViewFetchHelperDelegate, TUIUserImageDataSourceDelegate, TFNLayoutMetricsEnvironment> {
     /* instance variables */
     _Bool _collapsible;
     NSMutableArray *_bannerImagePresentationCompletions;
+    TUIProfileImageVariantResolver *_bannerVariantResolver;
 }
 
 @property (readonly, nonatomic) TUIUserImageDataSource *bannerImageDataSource;
@@ -27,6 +28,8 @@
 @property (retain, nonatomic) NSString *headerSubtitle;
 @property (nonatomic) _Bool showAddAvatarOverlay;
 @property (nonatomic) _Bool shouldObscureProfile;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *displayedBannerMediaEntity;
+@property (copy, nonatomic) id /* block */ displayedBannerMediaEntityDidChange;
 @property (retain, nonatomic) TFNTwitterAccount *account;
 @property (retain, nonatomic) TFNTwitterUserDataSource *userDataSource;
 @property (retain, nonatomic) TUITwitterUserContext *userContext;
@@ -65,9 +68,12 @@
 - (void)_t1_layoutSystemNavigationBarClearance;
 - (id)_t1_activeActionRowView;
 - (void)_t1_updateBannerImageFromDataSource;
+- (void)_t1_updateBannerImageAfterAppearanceChange:(_Bool)change;
 - (void)prepareBannerImageForPresentationWithCompletion:(id /* block */)completion;
 - (void)_t1_finishBannerImagePresentationPreparation;
 - (void)userImageDataSourceDidUpdateBannerImageViewModel:(id)model;
+- (void)traitCollectionDidChange:(id)change;
+- (void)didMoveToWindow;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (id)tip_fetchedImage;
 - (void)setTip_fetchedImage:(id)image;

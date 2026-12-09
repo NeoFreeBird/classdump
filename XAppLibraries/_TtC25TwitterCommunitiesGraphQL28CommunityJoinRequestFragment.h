@@ -9,9 +9,9 @@
     /* instance variables */
     TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment actions;
     Swift.String? answer;
-    nominal type descriptor for Swift.Int64 createdAt;
+    nominal type descriptor for Swift.Int64 created_at;
     Swift.String id;
-    TwitterCommunitiesGraphQL.CommunityJoinRequestUserFragment joinRequestUser;
+    TwitterCommunitiesGraphQL.CommunityJoinRequestUserFragment join_request_user;
 }
 
 @end

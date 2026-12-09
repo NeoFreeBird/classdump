@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionRaceLivePulseOperationResponse.ElectionRaces.Races.Pulse.Candidates : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XElectionsGraphQL.ElectionRaceLivePulseOperationResponse.ElectionRaces.Races.Pulse.Candidates.Candidacy ? candidacy;
-    Swift.Double? voteShare;
+    Swift.Double? vote_share;
 }
 
 @end

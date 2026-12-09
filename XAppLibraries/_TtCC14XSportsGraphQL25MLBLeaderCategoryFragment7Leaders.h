@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.MLBLeaderCategoryFragment.Leaders : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayValue;
+    Swift.String display_value;
     Swift.String? name;
     XSportsGraphQL.MLBPlayerFragment ? player;
     nominal type descriptor for Swift.Int32 rank;
     XSportsGraphQL.MLBLeaderCategoryFragment.Leaders.Team ? team;
-    Swift.String? teamAbbreviation;
+    Swift.String? team_abbreviation;
     Swift.Bool tied;
     Swift.Double value;
 }

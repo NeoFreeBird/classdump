@@ -7,9 +7,9 @@
 
 @interface TwitterCommunitiesGraphQL.UnpinnedTweetResultFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union nominal type descriptor for GraphQLModels.CommunityTweetPinActionResultFragment communityPinActionResult;
-    nominal type descriptor for GraphQLModels.Union nominal type descriptor for GraphQLModels.CommunityTweetPinActionResultFragment communityTweetPinActionResult;
-    nominal type descriptor for GraphQLScalars.NumericString unpinnedTweetId;
+    nominal type descriptor for GraphQLModels.Union nominal type descriptor for GraphQLModels.CommunityTweetPinActionResultFragment community_pin_action_result;
+    nominal type descriptor for GraphQLModels.Union nominal type descriptor for GraphQLModels.CommunityTweetPinActionResultFragment community_tweet_pin_action_result;
+    nominal type descriptor for GraphQLScalars.NumericString unpinned_tweet_id;
 }
 
 @end

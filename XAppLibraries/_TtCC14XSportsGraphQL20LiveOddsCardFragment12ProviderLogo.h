@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.LiveOddsCardFragment.ProviderLogo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String darkUrl;
-    Swift.String lightUrl;
+    Swift.String dark_url;
+    Swift.String light_url;
 }
 
 @end

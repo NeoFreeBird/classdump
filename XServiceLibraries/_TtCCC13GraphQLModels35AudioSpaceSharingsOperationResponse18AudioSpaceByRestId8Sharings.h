@@ -8,7 +8,7 @@
 @interface GraphQLModels.AudioSpaceSharingsOperationResponse.AudioSpaceByRestId.Sharings : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.AudioSpaceSharingFragment items;
-    GraphQLModels.SliceInfoFragment sliceInfo;
+    GraphQLModels.SliceInfoFragment slice_info;
 }
 
 @end

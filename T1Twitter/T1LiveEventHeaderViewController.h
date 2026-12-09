@@ -34,7 +34,7 @@
 
 /* instance methods */
 - (void)addSubheaderViewController:(id)controller topSpacing:(double)spacing bottomSpacing:(double)spacing animated:(_Bool)animated options:(unsigned long long)options completion:(id /* block */)completion;
-- (id)initWithLiveEvent:(id)event status:(id)status account:(id)account muted:(_Bool)muted lockingEnabled:(_Bool)enabled;
+- (id)initWithLiveEvent:(id)event status:(id)status account:(id)account muted:(_Bool)muted lockingEnabled:(_Bool)enabled collapsedTitleEnabled:(_Bool)enabled;
 - (double)collapsedHeaderHeight;
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;

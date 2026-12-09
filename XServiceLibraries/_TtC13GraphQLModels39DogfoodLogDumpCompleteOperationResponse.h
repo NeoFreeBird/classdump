@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DogfoodLogDumpCompleteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? dogfoodLogDumpComplete;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? dogfood_log_dump_complete;
 }
 
 @end

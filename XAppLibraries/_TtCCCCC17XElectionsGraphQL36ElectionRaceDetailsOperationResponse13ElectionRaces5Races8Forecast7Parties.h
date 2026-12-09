@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.Double? margin;
     XElectionsGraphQL.ElectionPartyFieldsFragment ? party;
-    Swift.Double? winProbability;
+    Swift.Double? win_probability;
 }
 
 @end

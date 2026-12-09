@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ProductCatalogItemFragment.Metadata.SubscriptionsMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SubscriptionProductFragment ? parentProduct;
+    GraphQLModels.SubscriptionProductFragment ? parent_product;
 }
 
 @end

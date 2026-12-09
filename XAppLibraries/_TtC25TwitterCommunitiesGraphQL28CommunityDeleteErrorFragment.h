@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityDeleteErrorFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityDeleteErrorReason errorReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityDeleteErrorReason error_reason;
     Swift.String? message;
 }
 

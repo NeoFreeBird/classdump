@@ -7,14 +7,14 @@
 
 @interface ChatGraphQL.XChatGetEnrollmentSessionOperationResponse.XchatGetEnrollmentSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? encryptedKeyMaterial;
-    Swift.String? enrolledDevicePublicKey;
-    Swift.String? enrollmentId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DeviceEnrollmentError ? errorCode;
-    Swift.String? newDevicePublicKey;
-    Swift.String? publicKeyHash;
+    Swift.String? encrypted_key_material;
+    Swift.String? enrolled_device_public_key;
+    Swift.String? enrollment_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DeviceEnrollmentError ? error_code;
+    Swift.String? new_device_public_key;
+    Swift.String? public_key_hash;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatDeviceEnrollmentStatus ? status;
-    Swift.String? userAgent;
+    Swift.String? user_agent;
 }
 
 @end

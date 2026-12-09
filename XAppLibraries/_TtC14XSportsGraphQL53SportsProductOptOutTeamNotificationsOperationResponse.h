@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductOptOutTeamNotificationsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.SportsProductOptOutTeamNotificationsOperationResponse.SportsProductOptOutTeamNotifications sportsProductOptOutTeamNotifications;
+    XSportsGraphQL.SportsProductOptOutTeamNotificationsOperationResponse.SportsProductOptOutTeamNotifications sports_product_opt_out_team_notifications;
 }
 
 @end

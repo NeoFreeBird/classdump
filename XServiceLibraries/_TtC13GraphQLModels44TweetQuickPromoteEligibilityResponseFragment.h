@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TweetQuickPromoteEligibilityResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TweetQuickPromoteEligibilityResponseFragment.AdsAccount ? adsAccount;
-    GraphQLModels.TweetQuickPromoteEligibilityResponseFragment.AdsReviewResults ? adsReviewResults;
+    GraphQLModels.TweetQuickPromoteEligibilityResponseFragment.AdsAccount ? ads_account;
+    GraphQLModels.TweetQuickPromoteEligibilityResponseFragment.AdsReviewResults ? ads_review_results;
     GraphQLModels.Enumeration GraphQLScalars.TweetQuickPromoteEligibility eligibility;
 }
 

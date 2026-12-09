@@ -8,11 +8,11 @@
 @interface GraphQLModels.TimelineUserFacepileFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineMessageTextActionFragment ? action;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineMessageActionType ? actionType;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineUserFacepileDisplayType ? displayType;
-    Swift.Bool? displaysFeaturingText;
-    Swift.Array -> GraphQLModels.UserResultsFragment featuredUsersResults;
-    Swift.Array -> GraphQLModels.UserResultsFragment usersResults;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineMessageActionType ? action_type;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineUserFacepileDisplayType ? display_type;
+    Swift.Bool? displays_featuring_text;
+    Swift.Array -> GraphQLModels.UserResultsFragment featured_users_results;
+    Swift.Array -> GraphQLModels.UserResultsFragment users_results;
 }
 
 @end

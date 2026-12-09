@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsLinkPayoutAccountOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsLinkPayoutAccountOperationResponse.XpaymentsLinkPayoutAccount ? xpaymentsLinkPayoutAccount;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsLinkPayoutAccountOperationResponse.XpaymentsLinkPayoutAccount ? xpayments_link_payout_account;
 }
 
 @end

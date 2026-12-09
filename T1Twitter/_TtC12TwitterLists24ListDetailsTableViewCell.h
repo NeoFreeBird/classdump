@@ -5,7 +5,7 @@
 
 #include "TUIImageViewFetchHelperDelegate-Protocol.h"
 
-@class TFNTableViewCell, TwitterLists.ListDetailsTableViewCell.Style, TwitterLists.ListDetailsTableViewCell.ViewModel ?, TwitterLists.ListDetailsTableViewCellDelegate ?, _$s10TFNUISwift15BadgesImageViewCMn, _$s10TFNUISwift20FixedButtonContainerCMn, _$s13TFSObservable8ObserverCMn _$sySbGSg, _$sSbSg, _$sSo11UIImageViewC, _$sSo16TFNDismissButtonC, _$sSo16TIPImagePipelineCSg, _$sSo18TUIAvatarImageViewC, _$sSo19TUIUserFacepileViewC, _$sSo23ListCopyStringsProvider_pSg, _$sSo6UIViewC, _$sSo7UIImageCSg, _$sSo7UILabelC, _$sSo9TFNButtonC, __C.CGSize ?;
+@class TFNTableViewCell, TwitterLists.ListDetailsTableViewCell.Style, TwitterLists.ListDetailsTableViewCell.ViewModel ?, TwitterLists.ListDetailsTableViewCellDelegate ?, _$s10TFNUISwift15BadgesImageViewCMn, _$s10TFNUISwift20FixedButtonContainerCMn, _$s10XUtilities20MainActorObservationCMn ?, _$sSbSg, _$sSo11UIImageViewC, _$sSo16TFNDismissButtonC, _$sSo16TIPImagePipelineCSg, _$sSo18TUIAvatarImageViewC, _$sSo19TUIUserFacepileViewC, _$sSo23ListCopyStringsProvider_pSg, _$sSo6UIViewC, _$sSo7UIImageCSg, _$sSo7UILabelC, _$sSo9TFNButtonC, __C.CGSize ?;
 
 @interface TwitterLists.ListDetailsTableViewCell : TFNTableViewCell <TUIImageViewFetchHelperDelegate> { // (Swift)
     /* instance variables */
@@ -30,7 +30,7 @@
     TwitterLists.ListDetailsTableViewCell.Style style;
     __C.ListCopyStringsProvider? stringsProvider;
     TwitterLists.ListDetailsTableViewCell.ViewModel ? viewModel;
-    nominal type descriptor for TFSObservable.Observer _$sySbGSg isPinnedObserver;
+    nominal type descriptor for XUtilities.MainActorObservation ? isPinnedObservation;
     Swift.Bool? cachedIsPinned;
     __C.CGSize ? $__lazy_storage_$_enabledPinButtonIntrinsicContentSize;
 }

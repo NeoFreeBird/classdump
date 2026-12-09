@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.ReportFrankedMessageOperationResponse.XchatReportFrankedMessage.ReportFrankedMessageErrorResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ReportFrankedMessageError errorCode;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ReportFrankedMessageError error_code;
 }
 
 @end

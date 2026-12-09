@@ -62,7 +62,6 @@
 - (id)segmentedViewController:(id)controller pageViewControllerAtIndex:(long long)index;
 - (id)segmentedViewController:(id)controller descriptorAtIndex:(long long)index;
 - (long long)dashContentItemType;
-- (void)accountUserDefaultsDidUpdate:(id)update;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

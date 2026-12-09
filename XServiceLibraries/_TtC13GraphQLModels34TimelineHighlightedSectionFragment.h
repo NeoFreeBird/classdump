@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineHighlightedSectionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 endIndex;
-    nominal type descriptor for Swift.Int32 startIndex;
+    nominal type descriptor for Swift.Int32 end_index;
+    nominal type descriptor for Swift.Int32 start_index;
 }
 
 @end

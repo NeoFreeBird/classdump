@@ -15,7 +15,7 @@
 #include "_TtP14DMPasscodeFlow20PasscodeFlowListener_-Protocol.h"
 #include "_TtP23TwitterProfileModulesUI59ProfessionalSettingsViewControllerCategorySelectionDelegate_-Protocol.h"
 
-@class NSArray, NSObject, T1TwitterSwift.SubscriptionTiersFetcherItem ?, T1TwitterSwift.T1CommunitiesNavigation ?, T1TwitterSwift.XTabbedAppNavigationViewController ?, TFNTwitterAccount, UIViewController, _$s11XNavigation16TabBarControllerCMn, _$s2os6LoggerVMn, _$sSa -> T1TwitterSwift.XTabbedAppNavigationTab, _$sSd, _$sShySSG, _$sSo16UIViewControllerCSgXw, _$sSo17TFNTwitterAccountC, _$sSo18T1ComposePresenterCSg, _$sSo24T1OnboardingFlowLauncherC, _$sSo26T1BlockMuteActionPerformerCSg, _$sSo33T1SettingsOnboardingFlowPresenterCSg, _$sSo45TCRConversationControlTypeSelectionControllerCSg;
+@class NSArray, NSObject, T1TwitterSwift.SubscriptionTiersFetcherItem ?, T1TwitterSwift.T1CommunitiesNavigation ?, T1TwitterSwift.XTabbedAppNavigationViewController ?, TFNTwitterAccount, UIViewController, _$s10Foundation4UUIDVMn ?, _$s11XNavigation16TabBarControllerCMn, _$s2os6LoggerVMn, _$sSa -> T1TwitterSwift.XTabbedAppNavigationTab, _$sSd, _$sShySSG, _$sSo16UIViewControllerCSgXw, _$sSo17TFNTwitterAccountC, _$sSo18T1ComposePresenterCSg, _$sSo24T1OnboardingFlowLauncherC, _$sSo26T1BlockMuteActionPerformerCSg, _$sSo33T1SettingsOnboardingFlowPresenterCSg, _$sSo45TCRConversationControlTypeSelectionControllerCSg;
 
 @interface T1TwitterSwift.XTabbedAppNavigation : NSObject <TTDTweetDraftListViewControllerDelegate, TwitterProfileModulesUI.ProfessionalSettingsViewControllerCategorySelectionDelegate, T1WebViewRequestsDelegate, T1ProfileVerificationPolicyViewControllerDelegate, DMPasscodeFlow.PasscodeFlowListener, T1ComposePresenterDelegate, TFNComposerPresenting, T1AppNavigation> { // (Swift)
     /* instance variables */
@@ -32,6 +32,7 @@
     Swift.Set<Swift.String> reportedMessages;
     nominal type descriptor for os.Logger logger;
     Swift.Double lastResignActiveTimestamp;
+    nominal type descriptor for Foundation.UUID ? pendingAutomaticHomeNavigationID;
 }
 
 @property (nonatomic, readonly) NSArray *visiblePanelIDs;
@@ -192,6 +193,7 @@
 - (void)showConversationViewControllerForViewModel:(id)model statusID:(long long)id fromPanel:(long long)panel source:(long long)source navigationContext:(id)context statusNavigationContext:(id)context sourceNavigationMetadata:(id)metadata shouldNotifyDisplayLatestEdit:(_Bool)edit shouldStartQuickPromoteOnOpen:(_Bool)open completion:(id /* block */)completion;
 - (void)showConversationViewControllerAndConversationControlPickerForViewModel:(id)model statusID:(long long)id fromPanel:(long long)panel source:(long long)source navigationContext:(id)context statusNavigationContext:(id)context sourceNavigationMetadata:(id)metadata scribeContext:(id)context account:(id)account completion:(id /* block */)completion;
 - (void)passcodeFlowDidFinishWithViewController:(id)controller;
+- (void)showCallBookingPageWithURL:(id)url source:(long long)source completion:(id /* block */)completion;
 - (void)showXChatWithConversationID:(id)id account:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)showGrokBotsWithAgentID:(id)id account:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)showXChatRequestToJoinWithConversationID:(id)id token:(id)token account:(id)account source:(long long)source completion:(id /* block */)completion;

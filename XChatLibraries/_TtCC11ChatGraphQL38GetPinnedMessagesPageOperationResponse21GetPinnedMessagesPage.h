@@ -8,7 +8,7 @@
 @interface ChatGraphQL.GetPinnedMessagesPageOperationResponse.GetPinnedMessagesPage : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPinnedMessagesPageOperationResponse.GetPinnedMessagesPage.Cursor cursor;
-    [Swift.String] encodedPinnedMessageEvents;
+    [Swift.String] encoded_pinned_message_events;
 }
 
 @end

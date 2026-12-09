@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExchangeAppleAttestationForTokenOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ExchangeAppleAttestationForTokenOperationResponse.ExchangeAppleAttestationForToken ? exchangeAppleAttestationForToken;
+    GraphQLModels.ExchangeAppleAttestationForTokenOperationResponse.ExchangeAppleAttestationForToken ? exchange_apple_attestation_for_token;
 }
 
 @end

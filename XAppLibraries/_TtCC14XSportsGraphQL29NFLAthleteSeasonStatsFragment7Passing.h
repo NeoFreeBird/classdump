@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NFLAthleteSeasonStatsFragment.Passing : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Double? attempts;
-    Swift.Double? completionPercentage;
+    Swift.Double? completion_percentage;
     Swift.Double? completions;
     Swift.Double? interceptions;
     Swift.Double? rating;

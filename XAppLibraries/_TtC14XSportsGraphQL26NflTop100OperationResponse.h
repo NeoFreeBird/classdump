@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NflTop100OperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.NflTop100OperationResponse.NflTop100 ? nflTop100;
+    Swift.Array -> XSportsGraphQL.NflTop100OperationResponse.NflTop100 ? nfl_top100;
 }
 
 @end

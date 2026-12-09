@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokConversationHistoryOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokConversationHistoryOperationResponse.GrokConversationHistory ? grokConversationHistory;
+    GraphQLModels.GrokConversationHistoryOperationResponse.GrokConversationHistory ? grok_conversation_history;
 }
 
 @end

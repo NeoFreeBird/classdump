@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BeginPalmVerificationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BeginPalmVerificationOperationResponse.BeginPalmVerification beginPalmVerification;
+    GraphQLModels.BeginPalmVerificationOperationResponse.BeginPalmVerification begin_palm_verification;
 }
 
 @end

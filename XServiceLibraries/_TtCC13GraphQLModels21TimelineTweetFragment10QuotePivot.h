@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTweetFragment.QuotePivot : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment displayText;
+    GraphQLModels.TimelineRichTextFragment display_text;
 }
 
 @end

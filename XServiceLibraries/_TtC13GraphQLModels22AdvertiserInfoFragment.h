@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AdvertiserInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? advertiserAccountServiceLevels;
-    Swift.String? advertiserAccountType;
+    [Swift.String]? advertiser_account_service_levels;
+    Swift.String? advertiser_account_type;
 }
 
 @end

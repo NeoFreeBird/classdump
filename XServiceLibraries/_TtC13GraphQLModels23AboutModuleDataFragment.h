@@ -9,8 +9,8 @@
     /* instance variables */
     GraphQLModels.BusinessAddressResponseFragment ? address;
     GraphQLModels.BusinessContactFragment ? contact;
-    GraphQLModels.GoogleVerificationDataFragment ? googleVerificationData;
-    GraphQLModels.BusinessOpenTimesResponseFragment ? openTimes;
+    GraphQLModels.GoogleVerificationDataFragment ? google_verification_data;
+    GraphQLModels.BusinessOpenTimesResponseFragment ? open_times;
     GraphQLModels.BusinessTimezoneFragment ? timezone;
     GraphQLModels.ApiShortenedUrlFragment ? website;
 }

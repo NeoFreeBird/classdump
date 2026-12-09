@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player.PlayerHeadshots : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? smallImage;
+    Swift.String? small_image;
 }
 
 @end

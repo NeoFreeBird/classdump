@@ -10,8 +10,8 @@
     nominal type descriptor for Swift.Int16 down;
     Swift.String? possession;
     nominal type descriptor for Swift.Int16 ? yardline;
-    Swift.String? yardlineTeam;
-    nominal type descriptor for Swift.Int16 yardsForFirst;
+    Swift.String? yardline_team;
+    nominal type descriptor for Swift.Int16 yards_for_first;
 }
 
 @end

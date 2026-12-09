@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetMessageReadTimestampsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetMessageReadTimestampsOperationResponse.GetMessageReadTimestamps ? getMessageReadTimestamps;
+    ChatGraphQL.GetMessageReadTimestampsOperationResponse.GetMessageReadTimestamps ? get_message_read_timestamps;
 }
 
 @end

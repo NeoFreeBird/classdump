@@ -3,12 +3,13 @@
 #define _TtC10ChatSearch20SearchViewController_h
 @import Foundation;
 
-@class ChatSearch.SearchActiveSegmentStream, ChatSearch.SearchSegmentedControlAccessoryView ?, ChatUI.SelectedSegmentStream, UIViewController, _$sSa -> ChatSearch.SearchContentPlugin, _$sSaySo16UIViewControllerCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo6UIViewC;
+@class ChatSearch.SearchActiveSegmentStream, ChatSearch.SearchSegmentedControlAccessoryView ?, ChatUI.SelectedSegmentStream, Swift.Bool, UIViewController, _$sSa -> ChatSearch.SearchContentPlugin, _$sSaySo16UIViewControllerCG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo6UIViewC;
 
 @interface ChatSearch.SearchViewController : UIViewController { // (Swift)
     /* instance variables */
     ChatSearch.SearchActiveSegmentStream activeSegmentStream;
     Swift.Array -> ChatSearch.SearchContentPlugin contentPlugins;
+    Swift.Bool placesSegmentedControlInNavigationBar;
     __C.UIView segmentedControlView;
     ChatSearch.SearchSegmentedControlAccessoryView ? segmentedControlAccessoryView;
     ChatUI.SelectedSegmentStream selectedSegmentStream;

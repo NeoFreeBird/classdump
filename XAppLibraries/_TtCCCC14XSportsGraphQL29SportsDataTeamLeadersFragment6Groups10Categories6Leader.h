@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsDataTeamLeadersFragment.Groups.Categories.Leader : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? detail;
-    Swift.String displayValue;
+    Swift.String display_value;
     XSportsGraphQL.SportsDataTeamLeadersFragment.Groups.Categories.Leader.Player player;
 }
 

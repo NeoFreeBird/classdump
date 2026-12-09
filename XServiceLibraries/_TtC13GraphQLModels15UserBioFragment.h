@@ -9,10 +9,10 @@
     /* instance variables */
     Swift.String? description;
     GraphQLModels.UserEntitiesFragment ? entities;
-    Swift.String? withHeldScope;
-    Swift.String? withheldDescription;
-    GraphQLModels.UserEntitiesFragment ? withheldEntities;
-    [Swift.String]? withheldInCountries;
+    Swift.String? with_held_scope;
+    Swift.String? withheld_description;
+    GraphQLModels.UserEntitiesFragment ? withheld_entities;
+    [Swift.String]? withheld_in_countries;
 }
 
 @end

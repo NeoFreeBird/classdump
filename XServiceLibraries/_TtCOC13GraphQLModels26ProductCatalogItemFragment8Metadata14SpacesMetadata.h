@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ProductCatalogItemFragment.Metadata.SpacesMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String ticketGroupId;
+    Swift.String ticket_group_id;
 }
 
 @end

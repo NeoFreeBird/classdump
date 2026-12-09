@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.VerifyAppleIntegrityAttestationV2OperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.VerifyAppleIntegrityAttestationV2OperationResponse.VerifyAppleIntegrityAttestationV2 ? verifyAppleIntegrityAttestationV2;
+    GraphQLModels.VerifyAppleIntegrityAttestationV2OperationResponse.VerifyAppleIntegrityAttestationV2 ? verify_apple_integrity_attestation_v2;
 }
 
 @end

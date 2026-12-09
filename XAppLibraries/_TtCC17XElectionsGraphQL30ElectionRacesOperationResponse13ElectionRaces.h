@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionRacesOperationResponse.ElectionRaces : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? nextCursor;
+    Swift.String? next_cursor;
     Swift.Array -> XElectionsGraphQL.ElectionRaceFieldsFragment ? races;
     nominal type descriptor for Swift.Int64 ? total;
 }

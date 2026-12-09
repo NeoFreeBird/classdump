@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.ContentDisclosureFragment.AiGeneratedDisclosure : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.AiGeneratedDetectionSource ? aiGeneratedDetectionSource;
-    Swift.Bool? canEdit;
-    Swift.Bool hasAiGeneratedMedia;
+    GraphQLModels.Enumeration GraphQLScalars.AiGeneratedDetectionSource ? ai_generated_detection_source;
+    Swift.Bool? can_edit;
+    Swift.Bool has_ai_generated_media;
 }
 
 @end

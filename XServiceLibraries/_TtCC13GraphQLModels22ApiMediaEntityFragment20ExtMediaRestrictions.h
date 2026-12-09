@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.ExtMediaRestrictions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isDmca;
+    Swift.Bool is_dmca;
 }
 
 @end

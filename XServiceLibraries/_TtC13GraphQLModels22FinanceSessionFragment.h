@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.FinanceSessionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString endTimestampMs;
-    GraphQLModels.Enumeration GraphQLScalars.FinanceSessionType sessionType;
-    GraphQLScalars.NumericString startTimestampMs;
+    GraphQLScalars.NumericString end_timestamp_ms;
+    GraphQLModels.Enumeration GraphQLScalars.FinanceSessionType session_type;
+    GraphQLScalars.NumericString start_timestamp_ms;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UnfollowUserOperationResponse.UnfollowUser.UnfollowInvalidRequestResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UnfollowUserOperationResponse.UnfollowUser.UnfollowInvalidRequestResult.ParameterErrorResponse parameterErrorResponse;
-    GraphQLModels.Enumeration GraphQLScalars.UnfollowInvalidRequestReason unfollowInvalidRequestReason;
+    GraphQLModels.UnfollowUserOperationResponse.UnfollowUser.UnfollowInvalidRequestResult.ParameterErrorResponse parameter_error_response;
+    GraphQLModels.Enumeration GraphQLScalars.UnfollowInvalidRequestReason unfollow_invalid_request_reason;
 }
 
 @end

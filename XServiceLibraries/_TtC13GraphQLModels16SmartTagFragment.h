@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String id;
     GraphQLModels.FinanceGetSmartTagInfoResponseFragment info;
-    Swift.String restId;
+    Swift.String rest_id;
     GraphQLModels.SmartTagTimelinesFragment ? timelines;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.NativeEditorInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? editedWithNativeEditor;
+    Swift.Bool? edited_with_native_editor;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SendPostToGrokBotOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SendPostToGrokBotOperationResponse.SendPostToGrokBot sendPostToGrokBot;
+    GraphQLModels.SendPostToGrokBotOperationResponse.SendPostToGrokBot send_post_to_grok_bot;
 }
 
 @end

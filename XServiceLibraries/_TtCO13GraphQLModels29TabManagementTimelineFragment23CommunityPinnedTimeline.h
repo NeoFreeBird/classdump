@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults communityResults;
+    GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults community_results;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineLabelFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? disclosureIndicator;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineLabelDisplayType ? labelDisplayType;
-    Swift.String labelText;
+    Swift.Bool? disclosure_indicator;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineLabelDisplayType ? label_display_type;
+    Swift.String label_text;
     Swift.String? subtext;
     GraphQLModels.TimelineUrlFragment ? url;
 }

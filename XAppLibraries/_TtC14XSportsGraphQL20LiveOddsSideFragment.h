@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveOddsSideFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? entityRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? entity_rest_id;
     XSportsGraphQL.LiveOddsLineFragment ? moneyline;
     XSportsGraphQL.LiveOddsLineFragment ? spread;
     XSportsGraphQL.LiveOddsLineFragment ? total;

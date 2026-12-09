@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityPinnedHashtagsSliceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityPinnedHashtagsSliceOperationResponse.CommunityByRestId communityByRestId;
+    TwitterCommunitiesGraphQL.CommunityPinnedHashtagsSliceOperationResponse.CommunityByRestId community_by_rest_id;
 }
 
 @end

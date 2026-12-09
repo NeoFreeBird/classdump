@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ConversationTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.TimelineTimelineFragment ? threadedConversationWithInjectionsV2;
+    nominal type descriptor for GraphQLModels.TimelineTimelineFragment ? threaded_conversation_with_injections_v2;
 }
 
 @end

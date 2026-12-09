@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NBATeamSeasonStatsFragment.OpponentStats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? gamesPlayed;
+    nominal type descriptor for Swift.Int32 ? games_played;
     nominal type descriptor for Swift.Int32 ? points;
 }
 

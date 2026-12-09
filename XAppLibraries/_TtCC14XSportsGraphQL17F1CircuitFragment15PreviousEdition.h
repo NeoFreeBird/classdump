@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.F1CircuitFragment.PreviousEdition : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.F1CircuitFragment.PreviousEdition.Pole ? pole;
-    Swift.String? poleTime;
+    Swift.String? pole_time;
     XSportsGraphQL.F1CircuitFragment.PreviousEdition.Winner ? winner;
     nominal type descriptor for Swift.Int32 year;
 }

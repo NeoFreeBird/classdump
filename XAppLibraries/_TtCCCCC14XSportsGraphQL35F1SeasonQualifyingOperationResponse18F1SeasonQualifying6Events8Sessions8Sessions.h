@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.F1SeasonQualifyingOperationResponse.F1SeasonQualifying.Events.Sessions.Sessions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.F1SeasonQualifyingOperationResponse.F1SeasonQualifying.Events.Sessions.Sessions.Classification classification;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.Bool sprintQualifying;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.Bool sprint_qualifying;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1SessionStatus status;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1SessionType type;
 }

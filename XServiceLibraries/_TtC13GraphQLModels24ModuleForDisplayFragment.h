@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ModuleForDisplayFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString moduleId;
+    GraphQLScalars.NumericString module_id;
 }
 
 @end

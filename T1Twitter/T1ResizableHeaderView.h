@@ -142,6 +142,7 @@
 - (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })t1_systemNavigationBarButtonClearanceInView:(id)view;
 - (double)t1_systemNavigationBarButtonsCenterOffset;
 - (double)t1_systemNavigationBarCenteredTitleInsetInView:(id)view;
+- (double)t1_headerButtonsCenteredTitleInset;
 - (id)_t1_stackDrawnNavigationBarItemFrames;
 - (void)_t1_measureSystemNavigationBarButtonsIfNeeded;
 - (void)_t1_scheduleSystemNavigationBarMeasurementRetry;

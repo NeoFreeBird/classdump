@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.GetPublicKeysOperationResponse.UserResultsByRestIds.Result.User.ChatPermissions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? canDm;
-    Swift.Bool? canDmOnXchat;
-    Swift.Bool? dmBlocking;
-    Swift.Bool? passesPremiumCheck;
+    Swift.Bool? can_dm;
+    Swift.Bool? can_dm_on_xchat;
+    Swift.Bool? dm_blocking;
+    Swift.Bool? passes_premium_check;
 }
 
 @end

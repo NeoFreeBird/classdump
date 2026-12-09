@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListMemberRemoveOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.ListFragment ? listMemberRemoveV3;
+    nominal type descriptor for GraphQLModels.ListFragment ? list_member_remove_v3;
 }
 
 @end

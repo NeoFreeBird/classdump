@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String identifier;
     Swift.String? token;
-    GraphQLModels.Union GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails ? transparentGuideDetails;
+    GraphQLModels.Union GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails ? transparent_guide_details;
 }
 
 @end

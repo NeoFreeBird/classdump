@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String challenge;
     Swift.String id;
-    PaymentsGraphQL.XPaymentsTwoFactorLoginVerificationRequestFragment.TwoFactorAuthMethod twoFactorAuthMethod;
+    PaymentsGraphQL.XPaymentsTwoFactorLoginVerificationRequestFragment.TwoFactorAuthMethod two_factor_auth_method;
     Swift.Bool? verified;
 }
 

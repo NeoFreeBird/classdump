@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SpamReportInsertOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? spamReportInsert;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? spam_report_insert;
 }
 
 @end

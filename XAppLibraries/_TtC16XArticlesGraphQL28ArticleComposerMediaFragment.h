@@ -7,9 +7,9 @@
 
 @interface XArticlesGraphQL.ArticleComposerMediaFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleComposerMediaFragment.CoverMediaResults ? coverMediaResults;
-    Swift.Array -> XArticlesGraphQL.ArticleComposerMediaFragment.MediaEntitiesResults ? mediaEntitiesResults;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XArticlesGraphQL.ArticleComposerMediaFragment.CoverMediaResults ? cover_media_results;
+    Swift.Array -> XArticlesGraphQL.ArticleComposerMediaFragment.MediaEntitiesResults ? media_entities_results;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokConversationItemsByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId ? grokConversationItemsByRestId;
+    GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId ? grok_conversation_items_by_rest_id;
 }
 
 @end

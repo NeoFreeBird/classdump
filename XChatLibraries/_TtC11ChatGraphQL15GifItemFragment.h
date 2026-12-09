@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.GifItemFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GifItemFragment.FullImage fullImage;
+    ChatGraphQL.GifItemFragment.FullImage full_image;
     Swift.String id;
-    ChatGraphQL.GifItemFragment.PreviewImage ? previewImage;
-    Swift.Array -> ChatGraphQL.GifItemFragment.ThumbnailImages thumbnailImages;
+    ChatGraphQL.GifItemFragment.PreviewImage ? preview_image;
+    Swift.Array -> ChatGraphQL.GifItemFragment.ThumbnailImages thumbnail_images;
 }
 
 @end

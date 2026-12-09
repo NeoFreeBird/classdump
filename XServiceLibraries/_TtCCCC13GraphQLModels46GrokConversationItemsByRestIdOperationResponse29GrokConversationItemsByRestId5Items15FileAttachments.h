@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.FileAttachments : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? fileName;
-    GraphQLScalars.NumericString ? mediaId;
-    Swift.String? mimeType;
+    Swift.String? file_name;
+    GraphQLScalars.NumericString ? media_id;
+    Swift.String? mime_type;
     Swift.String? url;
 }
 

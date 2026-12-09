@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.NotificationDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String impressionId;
+    Swift.String impression_id;
     Swift.String metadata;
 }
 

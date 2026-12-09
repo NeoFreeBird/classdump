@@ -8,15 +8,15 @@
 @interface ChatGraphQL.MessageEventsPageResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union ChatGraphQL.MessageEventsPageResponseFragment.Cursor ? cursor;
-    Swift.Bool? enabledGrokBotInXChat;
-    [Swift.String] encodedMessageEvents;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.GetMessageEventsErrorType ? errorCode;
-    ChatGraphQL.GrokBotPromptFragment ? grokBotPrompt;
-    nominal type descriptor for Swift.Int32 ? messageRequestsCount;
-    ChatGraphQL.MessageRequestsInfoFragment ? messageRequestsInfo;
-    Swift.String? usernameChangeWarningBody;
-    Swift.String? usernameChangeWarningHeader;
-    Swift.String? usernameChangeWarningText;
+    Swift.Bool? enabled_grok_bot_in_x_chat;
+    [Swift.String] encoded_message_events;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.GetMessageEventsErrorType ? error_code;
+    ChatGraphQL.GrokBotPromptFragment ? grok_bot_prompt;
+    nominal type descriptor for Swift.Int32 ? message_requests_count;
+    ChatGraphQL.MessageRequestsInfoFragment ? message_requests_info;
+    Swift.String? username_change_warning_body;
+    Swift.String? username_change_warning_header;
+    Swift.String? username_change_warning_text;
 }
 
 @end

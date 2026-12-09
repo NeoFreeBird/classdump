@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LimitedActionResultsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.LimitedActionFragment limitedActions;
+    Swift.Array -> GraphQLModels.LimitedActionFragment limited_actions;
 }
 
 @end

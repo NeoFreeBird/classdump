@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.BroadcastViewersOperationResponse.BroadcastViewersGql : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 nLiveWatched;
-    nominal type descriptor for Swift.Int64 nReplayWatched;
-    nominal type descriptor for Swift.Int64 nTotalWatched;
-    nominal type descriptor for Swift.Int64 totalWatchedTime;
-    nominal type descriptor for Swift.Int64 totalWatchedTimePerUser;
+    nominal type descriptor for Swift.Int64 n_live_watched;
+    nominal type descriptor for Swift.Int64 n_replay_watched;
+    nominal type descriptor for Swift.Int64 n_total_watched;
+    nominal type descriptor for Swift.Int64 total_watched_time;
+    nominal type descriptor for Swift.Int64 total_watched_time_per_user;
 }
 
 @end

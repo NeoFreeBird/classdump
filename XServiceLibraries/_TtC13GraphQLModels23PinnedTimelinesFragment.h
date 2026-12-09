@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PinnedTimelinesFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Union GraphQLModels.PinnedTimelineFragment pinnedTimelines;
+    Swift.Array -> GraphQLModels.Union GraphQLModels.PinnedTimelineFragment pinned_timelines;
 }
 
 @end

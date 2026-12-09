@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.SimilarToRecommendationsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.SimilarToRecommendationsTimelineOperationResponse.SimilarToRecommendationsTimeline ? similarToRecommendationsTimeline;
+    XAppTimelinesGraphQL.SimilarToRecommendationsTimelineOperationResponse.SimilarToRecommendationsTimeline ? similar_to_recommendations_timeline;
 }
 
 @end

@@ -7,11 +7,11 @@
 
 @interface PaymentsGraphQL.PaymentsCheckTransfersEligibilityOperationResponse.CheckTransfersEligibility : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? availableCountryCodes;
-    Swift.String? detectedCountryCode;
-    Swift.String? eligiblePhoneNumber;
+    [Swift.String]? available_country_codes;
+    Swift.String? detected_country_code;
+    Swift.String? eligible_phone_number;
     Swift.Array -> PaymentsGraphQL.PaymentsCheckTransfersEligibilityOperationResponse.CheckTransfersEligibility.Requirements requirements;
-    Swift.Bool? requiresLiveVerification;
+    Swift.Bool? requires_live_verification;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ApiMediaEntityVideoInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> nominal type descriptor for Swift.Int64 ? aspectRatio;
-    nominal type descriptor for Swift.Int64 ? durationMillis;
+    Swift.Array -> nominal type descriptor for Swift.Int64 ? aspect_ratio;
+    nominal type descriptor for Swift.Int64 ? duration_millis;
     Swift.Array -> GraphQLModels.ApiMediaEntityVideoVariantFragment ? variants;
 }
 

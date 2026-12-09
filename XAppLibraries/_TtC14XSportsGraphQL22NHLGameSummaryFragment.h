@@ -7,25 +7,25 @@
 
 @interface XSportsGraphQL.NHLGameSummaryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? actualEndMs;
-    nominal type descriptor for GraphQLScalars.NumericString ? actualStartMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? actual_end_ms;
+    nominal type descriptor for GraphQLScalars.NumericString ? actual_start_ms;
     XSportsGraphQL.NHLGameTeamFragment away;
     Swift.String? clock;
     XSportsGraphQL.NHLGameTeamFragment home;
     nominal type descriptor for Swift.Int32 ? period;
-    Swift.String? periodLabel;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLPeriodType ? periodType;
-    nominal type descriptor for GraphQLScalars.NumericString scheduledMs;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLSeasonType ? seasonType;
-    nominal type descriptor for Swift.Int32 ? seasonYear;
+    Swift.String? period_label;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLPeriodType ? period_type;
+    nominal type descriptor for GraphQLScalars.NumericString scheduled_ms;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLSeasonType ? season_type;
+    nominal type descriptor for Swift.Int32 ? season_year;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLGameStatus status;
-    Swift.String? statusDetail;
+    Swift.String? status_detail;
     Swift.String title;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
     XSportsGraphQL.SportsDataVenueFragment ? venue;
     nominal type descriptor for Swift.Int64 version;
-    Swift.Bool wentToOvertime;
-    Swift.Bool wentToShootout;
+    Swift.Bool went_to_overtime;
+    Swift.Bool went_to_shootout;
 }
 
 @end

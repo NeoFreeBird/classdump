@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.AllowDownloadStatus : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? allowDownload;
+    Swift.Bool? allow_download;
 }
 
 @end

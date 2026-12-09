@@ -8,7 +8,7 @@
 @interface GraphQLModels.StartSelfieAgeVerificationOperationResponse.StartSelfieAgeVerification : Swift._SwiftObject { // (Swift)
     /* instance variables */
     [Swift.String]? errors;
-    Swift.String? transactionId;
+    Swift.String? transaction_id;
 }
 
 @end

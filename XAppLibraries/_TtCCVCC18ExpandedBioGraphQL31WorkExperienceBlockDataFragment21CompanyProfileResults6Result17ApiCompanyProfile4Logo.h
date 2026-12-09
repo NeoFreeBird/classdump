@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.WorkExperienceBlockDataFragment.CompanyProfileResults.Result.ApiCompanyProfile.Logo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? normalUrl;
+    Swift.String? normal_url;
 }
 
 @end

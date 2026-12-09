@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTimelineReactionExecutionFragment.TimelineRemoteTimelineReaction : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.RequestParamsEntryFragment requestParams;
-    nominal type descriptor for Swift.Int16 ? timeoutInSeconds;
+    Swift.Array -> GraphQLModels.RequestParamsEntryFragment request_params;
+    nominal type descriptor for Swift.Int16 ? timeout_in_seconds;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteBoostContentCheckOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.QuickPromoteBoostContentCheckOperationResponse.TweetResultByRestId tweetResultByRestId;
+    GraphQLModels.QuickPromoteBoostContentCheckOperationResponse.TweetResultByRestId tweet_result_by_rest_id;
 }
 
 @end

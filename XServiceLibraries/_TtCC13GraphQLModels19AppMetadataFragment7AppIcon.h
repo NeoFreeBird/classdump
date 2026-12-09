@@ -8,7 +8,7 @@
 @interface GraphQLModels.AppMetadataFragment.AppIcon : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Union GraphQLModels.ApiMediaInfoFragment ? mediaInfo;
+    GraphQLModels.Union GraphQLModels.ApiMediaInfoFragment ? media_info;
 }
 
 @end

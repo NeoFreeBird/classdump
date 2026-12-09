@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTwitterListFragment.ListContextualData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isMember;
-    GraphQLScalars.NumericString restId;
+    Swift.Bool? is_member;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -18,6 +18,7 @@
     __C.UIView? accentDotContainer;
     __C.NSAttributedString? deferredInfoAttributedText;
     __C.UIViewPropertyAnimator? scrollAnimator;
+    Swift.Bool limitsAnimationFrameRate;
     Swift.Bool avatarsAreCollapsed;
     __C.NSAttributedString? infoAttributedText;
     __C.UIColor? accentDotColor;

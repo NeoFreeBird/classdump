@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.ApiPlaceFragment.VendorInfo.Yelp : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? businessId;
-    Swift.String? mobileUrl;
+    Swift.String? business_id;
+    Swift.String? mobile_url;
     Swift.Double? rating;
-    nominal type descriptor for Swift.Int32 ? reviewCount;
+    nominal type descriptor for Swift.Int32 ? review_count;
     Swift.String? url;
 }
 

@@ -10,7 +10,7 @@
     Swift.String name;
     nominal type descriptor for Swift.Int32 ? podiums;
     Swift.Double? points;
-    nominal type descriptor for Swift.Int32 ? polePositions;
+    nominal type descriptor for Swift.Int32 ? pole_positions;
     nominal type descriptor for Swift.Int32 ? position;
     Swift.Array -> XSportsGraphQL.F1StandingRoundFragment rounds;
     XSportsGraphQL.F1ConstructorFragment team;

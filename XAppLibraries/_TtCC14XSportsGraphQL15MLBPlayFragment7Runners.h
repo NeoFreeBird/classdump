@@ -8,14 +8,14 @@
 @interface XSportsGraphQL.MLBPlayFragment.Runners : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? description;
-    nominal type descriptor for Swift.Int32 ? endingBase;
+    nominal type descriptor for Swift.Int32 ? ending_base;
     Swift.String name;
     Swift.Bool out;
     Swift.String? outcome;
-    Swift.String? outcomeId;
+    Swift.String? outcome_id;
     XSportsGraphQL.MLBPlayFragment.Runners.Player ? player;
     Swift.Bool scored;
-    nominal type descriptor for Swift.Int32 ? startingBase;
+    nominal type descriptor for Swift.Int32 ? starting_base;
 }
 
 @end

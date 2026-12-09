@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.AdindexDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? serializedControllerData;
+    Swift.String? serialized_controller_data;
 }
 
 @end

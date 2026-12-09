@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiGrokTranslateAssociatedDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? pollTranslations;
+    [Swift.String]? poll_translations;
 }
 
 @end

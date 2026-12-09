@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ReplyDeviceFollowOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.ReplyDeviceFollowOperationResponse.ReplyDeviceFollow ? replyDeviceFollow;
+    GraphQLModels.Union GraphQLModels.ReplyDeviceFollowOperationResponse.ReplyDeviceFollow ? reply_device_follow;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LimitedActionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.LimitedActionType limitedActionType;
+    GraphQLModels.Enumeration GraphQLScalars.LimitedActionType limited_action_type;
     GraphQLModels.Union GraphQLModels.LimitedActionPromptFragment ? prompt;
 }
 

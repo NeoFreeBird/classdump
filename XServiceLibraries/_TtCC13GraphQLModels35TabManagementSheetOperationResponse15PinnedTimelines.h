@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TabManagementSheetOperationResponse.PinnedTimelines : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment pinnedTimelines;
+    Swift.Array -> GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment pinned_timelines;
 }
 
 @end

@@ -7,20 +7,20 @@
 
 @interface XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? calledMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? called_ms;
     XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Chamber ? chamber;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.ControllingParty ? controllingParty;
-    Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.CurrentSeats ? currentSeats;
-    nominal type descriptor for Swift.Int32 ? majorityNeeded;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.ControllingParty ? controlling_party;
+    Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.CurrentSeats ? current_seats;
+    nominal type descriptor for Swift.Int32 ? majority_needed;
     Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Parties ? parties;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.PriorControllingParty ? priorControllingParty;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.PriorControllingParty ? prior_controlling_party;
     Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Ratings ? ratings;
     Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats ? seats;
-    Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.SeatsNotUp ? seatsNotUp;
-    nominal type descriptor for Swift.Int32 ? totalSeats;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    Swift.Array -> XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.SeatsNotUp ? seats_not_up;
+    nominal type descriptor for Swift.Int32 ? total_seats;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
     nominal type descriptor for Swift.Int32 ? vacancies;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.WinnerParty ? winnerParty;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.WinnerParty ? winner_party;
 }
 
 @end

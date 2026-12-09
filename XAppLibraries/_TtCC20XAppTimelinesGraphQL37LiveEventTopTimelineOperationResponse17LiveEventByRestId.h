@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.LiveEventTopTimelineOperationResponse.LiveEventByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.LiveEventTopTimelineOperationResponse.LiveEventByRestId.EventsPage ? eventsPage;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XAppTimelinesGraphQL.LiveEventTopTimelineOperationResponse.LiveEventByRestId.EventsPage ? events_page;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

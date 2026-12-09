@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId.Result.User.RecruitingOrganizationResults.Result.ApiRecruitingOrganization.ConsumerJobSearch : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId.Result.User.RecruitingOrganizationResults.Result.ApiRecruitingOrganization.ConsumerJobSearch.ItemsResults itemsResults;
-    GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId.Result.User.RecruitingOrganizationResults.Result.ApiRecruitingOrganization.ConsumerJobSearch.SliceInfo sliceInfo;
-    nominal type descriptor for Swift.Int32 totalCount;
+    Swift.Array -> GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId.Result.User.RecruitingOrganizationResults.Result.ApiRecruitingOrganization.ConsumerJobSearch.ItemsResults items_results;
+    GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId.Result.User.RecruitingOrganizationResults.Result.ApiRecruitingOrganization.ConsumerJobSearch.SliceInfo slice_info;
+    nominal type descriptor for Swift.Int32 total_count;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.TweetEditHistoryTimelineOperationResponse.TweetResultByRestId.Result.Tweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.TweetEditHistoryTimelineOperationResponse.TweetResultByRestId.Result.Tweet.EditHistoryTimeline ? editHistoryTimeline;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XAppTimelinesGraphQL.TweetEditHistoryTimelineOperationResponse.TweetResultByRestId.Result.Tweet.EditHistoryTimeline ? edit_history_timeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExampleComposedTimelineAndDataOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ExampleComposedTimelineAndDataOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.ExampleComposedTimelineAndDataOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

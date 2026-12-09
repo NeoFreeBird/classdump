@@ -7,9 +7,9 @@
 
 @interface ExpandedBioGraphQL.ExpandedBioProfileSectionsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ExpandedBioGraphQL.ExpandedBioProfileSectionsOperationResponse.UserResultByRestId.Result.User.ExpandedProfileResults ? expandedProfileResults;
-    Swift.Bool? hasProfileBlocks;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    ExpandedBioGraphQL.ExpandedBioProfileSectionsOperationResponse.UserResultByRestId.Result.User.ExpandedProfileResults ? expanded_profile_results;
+    Swift.Bool? has_profile_blocks;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

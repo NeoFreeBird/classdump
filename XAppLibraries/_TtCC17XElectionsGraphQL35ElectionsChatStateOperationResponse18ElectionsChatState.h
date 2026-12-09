@@ -8,8 +8,8 @@
 @interface XElectionsGraphQL.ElectionsChatStateOperationResponse.ElectionsChatState : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool available;
-    Swift.String broadcastId;
-    XElectionsGraphQL.ElectionsChatStateOperationResponse.ElectionsChatState.OpensIn ? opensIn;
+    Swift.String broadcast_id;
+    XElectionsGraphQL.ElectionsChatStateOperationResponse.ElectionsChatState.OpensIn ? opens_in;
 }
 
 @end

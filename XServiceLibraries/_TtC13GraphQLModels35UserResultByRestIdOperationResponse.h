@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserResultByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserLookupResultsFragment userResults;
+    GraphQLModels.UserLookupResultsFragment user_results;
 }
 
 @end

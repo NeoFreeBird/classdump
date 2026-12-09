@@ -8,7 +8,7 @@
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events events;
-    Swift.String? viewerMetadata;
+    Swift.String? viewer_metadata;
 }
 
 @end

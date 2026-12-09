@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.CommunityAnalysisViewerStateOperationResponse.BirdwatchNoteByRestId.Content : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? earlierVersionCount;
-    nominal type descriptor for Swift.Int32 ? helpfulRatingCount;
-    nominal type descriptor for Swift.Int32 ? incorporatedSuggestionCount;
+    nominal type descriptor for Swift.Int32 ? earlier_version_count;
+    nominal type descriptor for Swift.Int32 ? helpful_rating_count;
+    nominal type descriptor for Swift.Int32 ? incorporated_suggestion_count;
 }
 
 @end

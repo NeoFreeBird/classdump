@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateParodyLabelOperationResponse.UpdateParodyLabel.PCFLabelUpdateError : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.PCFLabelUpdateErrorType errorCode;
+    GraphQLModels.Enumeration GraphQLScalars.PCFLabelUpdateErrorType error_code;
     Swift.String? message;
 }
 

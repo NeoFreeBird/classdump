@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NHLPlayByPlayFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? latestSequence;
+    nominal type descriptor for GraphQLScalars.NumericString ? latest_sequence;
     Swift.Array -> XSportsGraphQL.NHLPlayByPlayFragment.Periods periods;
 }
 

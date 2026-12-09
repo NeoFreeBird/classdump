@@ -7,20 +7,20 @@
 
 @interface XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.BatterArtwork ? batterArtwork;
+    XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.BatterArtwork ? batter_artwork;
     XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Boxscore ? boxscore;
     Swift.Array -> XSportsGraphQL.SportsDataBroadcastFragment broadcasts;
     XSportsGraphQL.MLBDecisionsFragment ? decisions;
     Swift.String id;
-    XSportsGraphQL.MLBLineScoreFragment ? lineScore;
+    XSportsGraphQL.MLBLineScoreFragment ? line_score;
     XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Lineups ? lineups;
     XSportsGraphQL.MLBLiveStateFragment ? live;
     Swift.Array -> XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Odds odds;
     XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Park ? park;
     XSportsGraphQL.MLBPlayByPlayFragment ? plays;
-    XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.ProbablePitchers ? probablePitchers;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.SeriesSummary ? seriesSummary;
+    XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.ProbablePitchers ? probable_pitchers;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.SeriesSummary ? series_summary;
     XSportsGraphQL.MLBGameSummaryFragment ? summary;
 }
 

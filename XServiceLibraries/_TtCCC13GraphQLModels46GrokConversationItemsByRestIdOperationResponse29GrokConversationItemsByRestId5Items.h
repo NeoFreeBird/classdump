@@ -7,21 +7,21 @@
 
 @interface GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? cardAttachments;
-    GraphQLScalars.NumericString ? chatItemId;
-    nominal type descriptor for Swift.Int64 ? createdAtMs;
-    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders ? deepsearchHeaders;
+    [Swift.String]? card_attachments;
+    GraphQLScalars.NumericString ? chat_item_id;
+    nominal type descriptor for Swift.Int64 ? created_at_ms;
+    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders ? deepsearch_headers;
     GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.Entities ? entities;
-    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.FileAttachments ? fileAttachments;
-    GraphQLModels.Enumeration GraphQLScalars.GrokMode ? grokMode;
-    Swift.Bool? isPartial;
+    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.FileAttachments ? file_attachments;
+    GraphQLModels.Enumeration GraphQLScalars.GrokMode ? grok_mode;
+    Swift.Bool? is_partial;
     Swift.String? message;
-    Swift.Array -> GraphQLModels.TweetResultsFragment ? postIdsResults;
-    GraphQLScalars.NumericString ? responseToChatItemId;
-    GraphQLModels.Enumeration GraphQLScalars.GrokConversationSenderType ? senderType;
-    Swift.String? thinkingTrace;
-    GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.UiLayout ? uiLayout;
-    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.WebResults ? webResults;
+    Swift.Array -> GraphQLModels.TweetResultsFragment ? post_ids_results;
+    GraphQLScalars.NumericString ? response_to_chat_item_id;
+    GraphQLModels.Enumeration GraphQLScalars.GrokConversationSenderType ? sender_type;
+    Swift.String? thinking_trace;
+    GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.UiLayout ? ui_layout;
+    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.WebResults ? web_results;
 }
 
 @end

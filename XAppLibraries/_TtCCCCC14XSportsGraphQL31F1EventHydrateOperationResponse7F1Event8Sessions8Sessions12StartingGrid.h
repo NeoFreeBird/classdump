@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.F1EventHydrateOperationResponse.F1Event.Sessions.Sessions.StartingGrid : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.F1DriverFragment driver;
-    Swift.String? driverAbbreviation;
-    Swift.String driverName;
+    Swift.String? driver_abbreviation;
+    Swift.String driver_name;
     nominal type descriptor for Swift.Int32 position;
     XSportsGraphQL.F1ConstructorFragment ? team;
 }

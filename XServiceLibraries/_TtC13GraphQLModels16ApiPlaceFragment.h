@@ -8,15 +8,15 @@
 @interface GraphQLModels.ApiPlaceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ApiPlaceFragment.Attributes ? attributes;
-    GraphQLModels.ApiPlaceFragment.BoundingBoxPolygon ? boundingBoxPolygon;
+    GraphQLModels.ApiPlaceFragment.BoundingBoxPolygon ? bounding_box_polygon;
     [Swift.Double]? centroid;
     Swift.String? country;
-    Swift.String? countryCode;
-    Swift.String? fullName;
+    Swift.String? country_code;
+    Swift.String? full_name;
     Swift.String? id;
     Swift.String? name;
-    Swift.String? placeType;
-    GraphQLModels.ApiPlaceFragment.VendorInfo ? vendorInfo;
+    Swift.String? place_type;
+    GraphQLModels.ApiPlaceFragment.VendorInfo ? vendor_info;
 }
 
 @end

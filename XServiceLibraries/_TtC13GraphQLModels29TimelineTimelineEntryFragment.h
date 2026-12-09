@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineTimelineEntryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Union GraphQLModels.TimelineTimelineEntryFragment.Content content;
-    Swift.String entryId;
-    GraphQLScalars.NumericString sortIndex;
+    Swift.String entry_id;
+    GraphQLScalars.NumericString sort_index;
 }
 
 @end

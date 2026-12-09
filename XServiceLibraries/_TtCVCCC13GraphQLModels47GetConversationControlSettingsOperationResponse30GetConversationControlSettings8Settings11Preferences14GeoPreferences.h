@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetConversationControlSettingsOperationResponse.GetConversationControlSettings.Settings.Preferences.GeoPreferences : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.GetConversationControlSettingsOperationResponse.GetConversationControlSettings.Settings.Preferences.GeoPreferences.AvailablePreferences availablePreferences;
+    Swift.Array -> GraphQLModels.GetConversationControlSettingsOperationResponse.GetConversationControlSettings.Settings.Preferences.GeoPreferences.AvailablePreferences available_preferences;
 }
 
 @end

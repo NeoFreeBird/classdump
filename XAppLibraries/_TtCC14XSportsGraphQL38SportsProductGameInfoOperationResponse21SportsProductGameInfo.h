@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.Broadcasts broadcasts;
-    nominal type descriptor for GraphQLScalars.NumericString gameId;
+    nominal type descriptor for GraphQLScalars.NumericString game_id;
     Swift.String league;
-    XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.LiveEventStyle ? liveEventStyle;
+    XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.LiveEventStyle ? live_event_style;
     Swift.String? title;
     XSportsGraphQL.SportsProductVenueDetailFragment ? venue;
     XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.Weather ? weather;

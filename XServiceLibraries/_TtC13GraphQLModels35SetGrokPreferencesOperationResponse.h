@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SetGrokPreferencesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SetGrokPreferencesOperationResponse.SetGrokPreferences ? setGrokPreferences;
+    GraphQLModels.SetGrokPreferencesOperationResponse.SetGrokPreferences ? set_grok_preferences;
 }
 
 @end

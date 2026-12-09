@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig.PromptRevisions.ToolOverrides : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? imageGen;
-    Swift.Bool? trendsSearch;
-    Swift.Bool? webSearch;
-    Swift.Bool? xMediaSearch;
-    Swift.Bool? xPostAnalyze;
-    Swift.Bool? xSearch;
+    Swift.Bool? image_gen;
+    Swift.Bool? trends_search;
+    Swift.Bool? web_search;
+    Swift.Bool? x_media_search;
+    Swift.Bool? x_post_analyze;
+    Swift.Bool? x_search;
 }
 
 @end

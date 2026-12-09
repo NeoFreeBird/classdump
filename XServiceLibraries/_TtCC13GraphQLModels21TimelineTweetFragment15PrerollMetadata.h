@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineTweetFragment.PrerollMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll ? preroll;
-    GraphQLModels.TimelineTweetFragment.PrerollMetadata.PromotedContent ? promotedContent;
-    Swift.String? videoAnalyticsScribePassthrough;
+    GraphQLModels.TimelineTweetFragment.PrerollMetadata.PromotedContent ? promoted_content;
+    Swift.String? video_analytics_scribe_passthrough;
 }
 
 @end

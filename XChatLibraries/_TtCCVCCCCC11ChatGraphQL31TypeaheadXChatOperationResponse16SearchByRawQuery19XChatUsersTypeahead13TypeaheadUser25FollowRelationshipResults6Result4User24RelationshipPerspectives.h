@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User.RelationshipPerspectives : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? followedBy;
+    Swift.Bool? followed_by;
     Swift.Bool? following;
 }
 

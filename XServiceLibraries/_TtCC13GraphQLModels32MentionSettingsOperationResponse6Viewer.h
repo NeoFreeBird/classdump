@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.MentionSettingsOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.MentionSettingsOperationResponse.Viewer.UserResults ? userResults;
+    GraphQLModels.MentionSettingsOperationResponse.Viewer.UserResults ? user_results;
 }
 
 @end

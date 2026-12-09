@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.ProfileSeasonScheduleOperationResponse.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XSportsGraphQL.ProfileSeasonScheduleOperationResponse.UserResults.Result.User.SportsProfile ? sportsProfile;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XSportsGraphQL.ProfileSeasonScheduleOperationResponse.UserResults.Result.User.SportsProfile ? sports_profile;
 }
 
 @end

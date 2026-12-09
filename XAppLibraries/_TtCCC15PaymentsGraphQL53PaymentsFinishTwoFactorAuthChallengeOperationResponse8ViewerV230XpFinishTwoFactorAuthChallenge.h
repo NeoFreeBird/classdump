@@ -8,7 +8,7 @@
 @interface PaymentsGraphQL.PaymentsFinishTwoFactorAuthChallengeOperationResponse.ViewerV2.XpFinishTwoFactorAuthChallenge : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsTwoFactorLoginErrorStatus ? error;
-    PaymentsGraphQL.XPaymentsTwoFactorLoginVerificationRequestFragment ? loginRequest;
+    PaymentsGraphQL.XPaymentsTwoFactorLoginVerificationRequestFragment ? login_request;
 }
 
 @end

@@ -8,9 +8,9 @@
 @interface GraphQLModels.ApiMediaEntityTagFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? name;
-    Swift.String? screenName;
+    Swift.String? screen_name;
     Swift.String? type;
-    Swift.String? userId;
+    Swift.String? user_id;
 }
 
 @end

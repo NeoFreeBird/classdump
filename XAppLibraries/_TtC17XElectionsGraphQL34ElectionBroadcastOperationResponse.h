@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionBroadcastOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionBroadcastOperationResponse.BroadcastByElection ? broadcastByElection;
+    XElectionsGraphQL.ElectionBroadcastOperationResponse.BroadcastByElection ? broadcast_by_election;
 }
 
 @end

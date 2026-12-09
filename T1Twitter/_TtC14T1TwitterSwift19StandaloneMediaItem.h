@@ -12,7 +12,7 @@
     Swift.Dictionary -> nominal type descriptor for Foundation.UUID _$syc updateObservers;
 }
 
-@property (nonatomic, readonly) NSURL *url;
+@property (nonatomic, copy) NSURL *url;
 @property (nonatomic, retain) UIImage *image;
 @property (nonatomic, copy) NSData *imageData;
 @property (nonatomic) struct CGSize { double x0; double x1; } dimensions;
@@ -30,6 +30,7 @@
 
 /* instance methods */
 - (void)updateImage:(id)image imageData:(id)data;
+- (void)updateURL:(id)url;
 - (id)initWithUrl:(id)url image:(id)image imageData:(id)data dimensions:(struct CGSize { double x0; double x1; })dimensions previewImage:(id)image imageTransformer:(id)transformer defaultZoomScale:(double)scale contentCornerRadiusRatio:(double)ratio mediaType:(long long)type localVideoURL:(id)url;
 - (id)init;
 

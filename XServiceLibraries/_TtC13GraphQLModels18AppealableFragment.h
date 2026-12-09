@@ -8,7 +8,7 @@
 @interface GraphQLModels.AppealableFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.AppealablePromptFragment ? prompt;
-    nominal type descriptor for Swift.Int16 ? violationOfLevel;
+    nominal type descriptor for Swift.Int16 ? violation_of_level;
 }
 
 @end

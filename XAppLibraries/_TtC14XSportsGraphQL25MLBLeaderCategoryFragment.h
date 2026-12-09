@@ -12,7 +12,7 @@
     Swift.Array -> XSportsGraphQL.MLBLeaderCategoryFragment.Leaders leaders;
     Swift.String league;
     Swift.String name;
-    Swift.String statKey;
+    Swift.String stat_key;
 }
 
 @end

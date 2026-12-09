@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineTwitterListFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ListFragment list;
-    GraphQLModels.TimelineTwitterListFragment.ListContextualData listContextualData;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineTwitterListDisplayType ? listDisplayType;
+    GraphQLModels.TimelineTwitterListFragment.ListContextualData list_contextual_data;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineTwitterListDisplayType ? list_display_type;
 }
 
 @end

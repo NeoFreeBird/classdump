@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DmBlockOperationResponse.UserDmBlock : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? errorCode;
+    nominal type descriptor for GraphQLScalars.NumericString ? error_code;
 }
 
 @end

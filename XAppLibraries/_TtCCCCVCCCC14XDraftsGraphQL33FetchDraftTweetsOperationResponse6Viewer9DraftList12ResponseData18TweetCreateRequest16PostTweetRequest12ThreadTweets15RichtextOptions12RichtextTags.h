@@ -7,9 +7,9 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.RichtextOptions.RichtextTags : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 fromIndex;
-    Swift.Array -> nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NoteTweetRichtextType richtextTypes;
-    nominal type descriptor for Swift.Int64 toIndex;
+    nominal type descriptor for Swift.Int64 from_index;
+    Swift.Array -> nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NoteTweetRichtextType richtext_types;
+    nominal type descriptor for Swift.Int64 to_index;
 }
 
 @end

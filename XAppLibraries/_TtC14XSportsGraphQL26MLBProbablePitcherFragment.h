@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.MLBProbablePitcherFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcher ? probablePitcher;
-    XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcherSeason ? probablePitcherSeason;
+    XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcher ? probable_pitcher;
+    XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcherSeason ? probable_pitcher_season;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DownvoteTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.DownvoteTweetOperationResponse.CreateDownvote ? createDownvote;
+    GraphQLModels.DownvoteTweetOperationResponse.CreateDownvote ? create_downvote;
 }
 
 @end

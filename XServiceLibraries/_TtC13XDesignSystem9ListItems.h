@@ -7,7 +7,7 @@
 #include "UITableViewDragDelegate-Protocol.h"
 #include "UITableViewDropDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XDesignSystem.ListItems.RowStyle, XDesignSystem.ListRow ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s5UIKit29UITableViewDiffableDataSourceCMn _$ss11AnyHashableVMn _$sABGSg ->, _$sSD -> _$ss11AnyHashableVMn XDesignSystem.ListItem, _$sSa -> XDesignSystem.ListSection, _$sSa -> XDesignSystem.ListSection _$sG8sections_Sb8animatedtSg, _$sSi, _$sSo11UITableViewC, _$sSo28UISelectionFeedbackGeneratorC, _$sSo31UINotificationFeedbackGeneratorC, _$sySh -> _$ss11AnyHashableVMn _$sGcSg, _$syycSg, _$syyyccSg;
+@class Swift.Bool, UIView, XDesignSystem.ListItems.RowStyle, XDesignSystem.ListRow ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s5UIKit29UITableViewDiffableDataSourceCMn XDesignSystem.ListItems.DiffableID _$sABGSg ->, _$sSD -> _$ss11AnyHashableVMn XDesignSystem.ListItem, _$sSa -> XDesignSystem.ListSection, _$sSa -> XDesignSystem.ListSection _$sG8sections_Sb8animatedtSg, _$sSi, _$sSo11UITableViewC, _$sSo28UISelectionFeedbackGeneratorC, _$sSo31UINotificationFeedbackGeneratorC, _$sySh -> _$ss11AnyHashableVMn _$sGcSg, _$syycSg, _$syyyccSg;
 
 @interface XDesignSystem.ListItems : UIView <UITableViewDropDelegate, UITableViewDragDelegate, UITableViewDelegate> { // (Swift)
     /* instance variables */
@@ -19,7 +19,7 @@
     XDesignSystem.ListItems.RowStyle rowStyle;
     __C.UITableView tableView;
     XDesignSystem.ListRow ? openSwipeRow;
-    nominal type descriptor for UIKit.UITableViewDiffableDataSource nominal type descriptor for Swift.AnyHashable _$sABGSg -> dataSource;
+    nominal type descriptor for UIKit.UITableViewDiffableDataSource XDesignSystem.ListItems.DiffableID _$sABGSg -> dataSource;
     ((() -> ()) -> ())? animatedApplyCoordinator;
     Swift.Array -> XDesignSystem.ListSection sections;
     Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable XDesignSystem.ListItem itemsByID;

@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityDeleteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityDeleteResultFragment ? communityDelete;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityDeleteResultFragment ? community_delete;
 }
 
 @end

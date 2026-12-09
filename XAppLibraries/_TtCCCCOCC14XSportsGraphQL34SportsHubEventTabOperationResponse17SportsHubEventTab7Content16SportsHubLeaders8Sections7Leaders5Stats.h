@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders.Sections.Leaders.Stats : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String label;
-    Swift.String statKey;
+    Swift.String stat_key;
     Swift.String value;
 }
 

@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.NBAScheduleGameFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NBABettingOddsFragment ? bettingOddsV2;
+    XSportsGraphQL.NBABettingOddsFragment ? betting_odds_v2;
     Swift.String id;
     XSportsGraphQL.NBALiveStateFragment ? live;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.String? sideCourtDark;
-    Swift.String? sideCourtLight;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.String? side_court_dark;
+    Swift.String? side_court_light;
     XSportsGraphQL.NBAGameSummaryFragment ? summary;
-    XSportsGraphQL.NBAScheduleGameFragment.WatchLink ? watchLink;
+    XSportsGraphQL.NBAScheduleGameFragment.WatchLink ? watch_link;
 }
 
 @end

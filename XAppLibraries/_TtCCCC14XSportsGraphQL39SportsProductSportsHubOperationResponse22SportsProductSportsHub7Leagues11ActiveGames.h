@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductSportsHubOperationResponse.SportsProductSportsHub.Leagues.ActiveGames : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString starts_at_ms;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductGameState state;
 }
 

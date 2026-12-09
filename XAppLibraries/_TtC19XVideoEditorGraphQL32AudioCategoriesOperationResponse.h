@@ -7,7 +7,7 @@
 
 @interface XVideoEditorGraphQL.AudioCategoriesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories getAudioCategories;
+    XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories get_audio_categories;
 }
 
 @end

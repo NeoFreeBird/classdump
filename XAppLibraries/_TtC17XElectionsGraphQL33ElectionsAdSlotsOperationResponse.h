@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionsAdSlotsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionsAdSlotsOperationResponse.ElectionsAdSlots electionsAdSlots;
+    XElectionsGraphQL.ElectionsAdSlotsOperationResponse.ElectionsAdSlots elections_ad_slots;
 }
 
 @end

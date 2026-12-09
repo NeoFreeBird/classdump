@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.UserPublicKeysFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? getPublicKeys;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? get_public_keys;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

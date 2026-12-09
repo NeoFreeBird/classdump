@@ -7,8 +7,8 @@
 
 @interface TwitterListsGraphQL.ListTweetsTimelineOperationResponse.ListByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    TwitterListsGraphQL.ListTweetsTimelineOperationResponse.ListByRestId.TweetsTimeline ? tweetsTimeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    TwitterListsGraphQL.ListTweetsTimelineOperationResponse.ListByRestId.TweetsTimeline ? tweets_timeline;
 }
 
 @end

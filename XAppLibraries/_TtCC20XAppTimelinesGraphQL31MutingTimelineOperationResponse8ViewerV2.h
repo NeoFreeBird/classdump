@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.MutingTimelineOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.MutingTimelineOperationResponse.ViewerV2.MutingTimeline ? mutingTimeline;
+    XAppTimelinesGraphQL.MutingTimelineOperationResponse.ViewerV2.MutingTimeline ? muting_timeline;
 }
 
 @end

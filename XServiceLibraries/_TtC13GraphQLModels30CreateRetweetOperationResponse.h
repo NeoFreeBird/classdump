@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateRetweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CreateRetweetOperationResponse.CreateRetweet ? createRetweet;
+    GraphQLModels.CreateRetweetOperationResponse.CreateRetweet ? create_retweet;
 }
 
 @end

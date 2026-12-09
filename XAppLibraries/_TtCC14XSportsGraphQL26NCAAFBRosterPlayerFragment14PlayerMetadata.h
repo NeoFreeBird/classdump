@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBRosterPlayerFragment.PlayerMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? birthPlace;
+    Swift.String? birth_place;
     Swift.String? birthdate;
     Swift.String? college;
     Swift.String? eligibility;

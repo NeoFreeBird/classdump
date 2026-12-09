@@ -15,6 +15,7 @@
     Swift.Double? refreshInterval;
     Swift.Double? minimumAutoRefreshInterval;
     Swift.Bool insetsPageContentToHorizontalSafeArea;
+    Swift.Bool addsSpacingBelowTabStrip;
     T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizations T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizationContext _$scSg timelineCustomizations;
     T1TwitterSwift.URTChromeViewController.Tab _$sScMYccSg -> onSelectedTabChange;
     T1TwitterSwift.URTChromeViewController.DataSource ? dataSource;
@@ -41,7 +42,6 @@
 /* instance methods */
 - (void)genericViewControllerCollectionWithDidSelectContentViewController:(id)controller at:(long long)at indexChanged:(_Bool)changed;
 - (void)tfn_addDirectlyOwnedViewControllersToMutableArray:(id)array;
-- (void)accountUserDefaultsDidUpdate:(id)update;
 - (_Bool)tfn_isContentScrolledToBottom;
 - (_Bool)becomeFirstResponder;
 - (id)scribe;

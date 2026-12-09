@@ -8,7 +8,7 @@
 @interface ChatGraphQL.GetUsersByIdsForXChatOperationResponse.GetMemberResults.Results.SocialProofUsersResults.Result.User.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? name;
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

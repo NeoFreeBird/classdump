@@ -8,7 +8,7 @@
 @interface PaymentsGraphQL.PaymentsGetXMoneyApiCheckoutSessionPreviewOperationResponse.GetXMoneyApiCheckoutSessionPreview.XMoneyApiGetCheckoutSessionPreviewSuccess.Business : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String name;
-    PaymentsGraphQL.PaymentsGetXMoneyApiCheckoutSessionPreviewOperationResponse.GetXMoneyApiCheckoutSessionPreview.XMoneyApiGetCheckoutSessionPreviewSuccess.Business.UserResults ? userResults;
+    PaymentsGraphQL.PaymentsGetXMoneyApiCheckoutSessionPreviewOperationResponse.GetXMoneyApiCheckoutSessionPreview.XMoneyApiGetCheckoutSessionPreviewSuccess.Business.UserResults ? user_results;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls calls;
-    Swift.Bool hasMore;
-    Swift.String? nextCursor;
+    Swift.Bool has_more;
+    Swift.String? next_cursor;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NFLWeeklyInjuriesOperationResponse.WeeklyInjuries : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.NFLWeeklyInjuriesOperationResponse.WeeklyInjuries.Teams teams;
-    nominal type descriptor for Swift.Int16 weekNumber;
+    nominal type descriptor for Swift.Int16 week_number;
 }
 
 @end

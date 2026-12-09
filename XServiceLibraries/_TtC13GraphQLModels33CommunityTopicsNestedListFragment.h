@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityTopicsNestedListFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.CommunityTopicNestedFragment communityTopics;
+    Swift.Array -> GraphQLModels.CommunityTopicNestedFragment community_topics;
 }
 
 @end

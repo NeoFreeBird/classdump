@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetSubscriberChatOverviewOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetSubscriberChatOverviewOperationResponse.SubscriberChatOverview subscriberChatOverview;
+    ChatGraphQL.GetSubscriberChatOverviewOperationResponse.SubscriberChatOverview subscriber_chat_overview;
 }
 
 @end

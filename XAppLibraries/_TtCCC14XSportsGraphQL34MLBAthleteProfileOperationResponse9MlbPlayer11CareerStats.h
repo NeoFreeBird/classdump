@@ -9,8 +9,8 @@
     /* instance variables */
     XSportsGraphQL.MLBBattingStatsFragment ? batting;
     XSportsGraphQL.MLBPitchingStatsFragment ? pitching;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBSeasonType seasonType;
-    nominal type descriptor for Swift.Int32 seasonYear;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBSeasonType season_type;
+    nominal type descriptor for Swift.Int32 season_year;
 }
 
 @end

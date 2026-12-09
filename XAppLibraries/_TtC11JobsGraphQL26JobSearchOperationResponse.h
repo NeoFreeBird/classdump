@@ -7,7 +7,7 @@
 
 @interface JobsGraphQL.JobSearchOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    JobsGraphQL.JobSearchOperationResponse.JobSearch ? jobSearch;
+    JobsGraphQL.JobSearchOperationResponse.JobSearch ? job_search;
 }
 
 @end

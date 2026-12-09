@@ -3,7 +3,7 @@
 #define _TtC4Grok26GrokSearchSummaryViewModel_h
 @import Foundation;
 
-@class Grok.GrokGatewayConnectionPrewarmer, Grok.GrokSearchItem ?, Grok.GrokSearchOverviewConversationStore, Grok.GrokSearchSummaryController, Grok.GrokSearchSummaryQueryEligibilityConfiguration, Grok.GrokSearchSummaryViewModelDelegate ?, Grok.GrokSearchSummaryVisibilityTracker, Swift.Bool, _$s10Foundation4DateVMn ?, _$s12CoreGraphics7CGFloatVMn, _$s7Combine9PublishedVMn Grok.GrokSearchItem ?, _$s7Combine9PublishedVMn Grok.GrokSearchSummaryViewModel.FeedbackVoteState, _$s7Combine9PublishedVMn Grok.GrokSearchSummaryViewModel.SummaryState, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$syScTyyt _$ss5NeverOMn ?, _$sSS, _$sScTyyt _$ss5NeverOMn ?, _$sSd, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo25UIImpactFeedbackGeneratorC, _$ss5Int64VMn ?, _TtCs12_SwiftObject;
+@class Grok.GrokGatewayConnectionPrewarmer, Grok.GrokSearchItem ?, Grok.GrokSearchOverviewConversationStore, Grok.GrokSearchSummaryController, Grok.GrokSearchSummaryQueryEligibilityConfiguration, Grok.GrokSearchSummaryViewModel.MeasuredSummaryRender ?, Grok.GrokSearchSummaryViewModelDelegate ?, Grok.GrokSearchSummaryVisibilityTracker, Swift.Bool, _$s10Foundation4DateVMn ?, _$s12CoreGraphics7CGFloatVMn, _$s7Combine9PublishedVMn Grok.GrokSearchItem ?, _$s7Combine9PublishedVMn Grok.GrokSearchSummaryViewModel.FeedbackVoteState, _$s7Combine9PublishedVMn Grok.GrokSearchSummaryViewModel.SummaryState, _$s7Combine9PublishedVMn Grok.GrokSearchSummaryViewModel.SummaryTextFit, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSS, _$s7Combine9PublishedVMn _$syScTyyt _$ss5NeverOMn ?, _$sSS, _$sScTyyt _$ss5NeverOMn ?, _$sSd, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo25UIImpactFeedbackGeneratorC, _$ss5Int64VMn ?, _TtCs12_SwiftObject;
 
 @interface Grok.GrokSearchSummaryViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -34,8 +34,9 @@
     Swift.Bool isCellVisible;
     nominal type descriptor for Combine.Published Grok.GrokSearchSummaryViewModel.SummaryState _state;
     Swift.Bool pendingScrollToTop;
-    nominal type descriptor for Combine.Published Swift.Bool _isExpanded;
-    nominal type descriptor for Combine.Published Swift.Bool _isStreamingTextOverflowing;
+    nominal type descriptor for Combine.Published Swift.Bool _didUserExpand;
+    nominal type descriptor for Combine.Published Grok.GrokSearchSummaryViewModel.SummaryTextFit _summaryTextFit;
+    Grok.GrokSearchSummaryViewModel.MeasuredSummaryRender ? latestMeasuredRender;
     nominal type descriptor for CoreGraphics.CGFloat contentHeight;
     nominal type descriptor for CoreGraphics.CGFloat buttonHeight;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;

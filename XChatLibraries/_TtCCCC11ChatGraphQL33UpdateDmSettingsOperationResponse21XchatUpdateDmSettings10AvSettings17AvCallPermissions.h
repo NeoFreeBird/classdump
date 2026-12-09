@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.UpdateDmSettingsOperationResponse.XchatUpdateDmSettings.AvSettings.AvCallPermissions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? acceptCallsFromAddressbook;
-    Swift.Bool? acceptCallsFromEveryone;
-    Swift.Bool? acceptCallsFromFollowing;
-    Swift.Bool? acceptCallsFromVerified;
+    Swift.Bool? accept_calls_from_addressbook;
+    Swift.Bool? accept_calls_from_everyone;
+    Swift.Bool? accept_calls_from_following;
+    Swift.Bool? accept_calls_from_verified;
 }
 
 @end

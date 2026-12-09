@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NFLGameTeamStatLineFragment.Summary : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 timeOfPossessionSeconds;
-    nominal type descriptor for Swift.Int16 totalYards;
+    nominal type descriptor for Swift.Int32 time_of_possession_seconds;
+    nominal type descriptor for Swift.Int16 total_yards;
     nominal type descriptor for Swift.Int16 turnovers;
 }
 

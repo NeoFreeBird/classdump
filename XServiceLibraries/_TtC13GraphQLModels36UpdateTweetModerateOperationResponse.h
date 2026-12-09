@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateTweetModerateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweetModeratePut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweet_moderate_put;
 }
 
 @end

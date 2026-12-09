@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BadgeCountsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BadgeCountsOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.BadgeCountsOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

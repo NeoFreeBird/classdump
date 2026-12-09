@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokConversationHistoryOperationResponse.GrokConversationHistory.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? createdAtMs;
+    nominal type descriptor for Swift.Int64 ? created_at_ms;
     GraphQLModels.GrokConversationHistoryOperationResponse.GrokConversationHistory.Items.GrokConversation grokConversation;
     Swift.String title;
 }

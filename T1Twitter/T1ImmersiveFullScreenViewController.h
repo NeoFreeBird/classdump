@@ -5,18 +5,19 @@
 
 #include "T1ExploreRelaunchFeatures.h"
 #include "T1ImmersiveAnimatorDelegate-Protocol.h"
+#include "T1ImmersiveHost-Protocol.h"
 #include "T1ImmersiveMediaOriginController.h"
 #include "T1ImmersiveMediaOriginSnapshot.h"
 #include "T1ImmersivePinnedBar-Protocol.h"
 #include "T1ImmersiveTransitionAnimating-Protocol.h"
+#include "T1ImmersiveViewController.h"
 #include "T1ImmersiveViewControllerDelegate-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "XNAVConfigurationProviding-Protocol.h"
 
 @class NSArray, NSString, TFNTwitterAccount, TFNTwitterStatus, TFNViewController, TFSTwitterBroadcast, UIPanGestureRecognizer, UIScrollView, UIView, UIViewController, XNAVConfiguration;
-@protocol T1ImmersiveViewControllerProtocol;
 
-@interface T1ImmersiveFullScreenViewController : TFNViewController <XNAVConfigurationProviding, T1ImmersiveViewControllerDelegate, T1ImmersiveAnimatorDelegate, UIGestureRecognizerDelegate> {
+@interface T1ImmersiveFullScreenViewController : TFNViewController <T1ImmersiveHost, XNAVConfigurationProviding, T1ImmersiveViewControllerDelegate, T1ImmersiveAnimatorDelegate, UIGestureRecognizerDelegate> {
     /* instance variables */
     _Bool _keepsDockWhileDocking;
 }
@@ -51,8 +52,10 @@
 @property (readonly, nonatomic) UIView *currentCardPlayerView;
 @property (readonly, nonatomic) _Bool isDockingToPictureInPicture;
 @property (readonly, nonatomic) _Bool isDismissGestureActive;
+@property (readonly, nonatomic) _Bool hostsPlayerOnStack;
+@property (readonly, nonatomic) _Bool isPlayerLeavingStack;
 @property (readonly, nonatomic) UIView *containerView;
-@property (readonly, nonatomic) UIViewController<T1ImmersiveViewControllerProtocol> *immersive;
+@property (readonly, nonatomic) T1ImmersiveViewController *immersive;
 @property (readonly, nonatomic) T1ImmersiveMediaOriginSnapshot *sourceOriginSnapshot;
 @property (readonly, nonatomic) double sourceCornerRadius;
 @property (readonly, nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } sourceViewControllerFrame;
@@ -102,6 +105,7 @@
 - (id)dismissForegroundOverlayViews;
 - (id)dismissCoveringView;
 - (_Bool)transitionOverlaysScaleWithMorph;
+- (void)setSourceBackingVisible:(_Bool)visible;
 - (_Bool)shouldUseFallbackSourceVisibility;
 - (_Bool)restoreHiddenSources;
 - (void)didDropOnDockZone;

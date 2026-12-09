@@ -8,7 +8,7 @@
 @interface XArticlesGraphQL.DraftJsContentStateFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.Blocks blocks;
-    Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.EntityMap entityMap;
+    Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.EntityMap entity_map;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineRichTextFragment.Entities.Ref.TimelineRichTextMention : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String screenName;
-    GraphQLModels.UserResultsFragment userResults;
+    Swift.String screen_name;
+    GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

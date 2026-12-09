@@ -8,8 +8,8 @@
 @interface XAppTimelinesGraphQL.SearchTimelineOperationResponse.SearchByRawQuery : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    Swift.String restId;
-    XAppTimelinesGraphQL.SearchTimelineOperationResponse.SearchByRawQuery.SearchTimeline ? searchTimeline;
+    Swift.String rest_id;
+    XAppTimelinesGraphQL.SearchTimelineOperationResponse.SearchByRawQuery.SearchTimeline ? search_timeline;
 }
 
 @end

@@ -7,24 +7,24 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? allowSpineClicks;
-    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.BoostCta ? boostCta;
-    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.DestinationUrlParams ? destinationUrlParams;
-    Swift.Bool? isExternalBrowser;
-    Swift.Bool? isQuickPromote;
-    Swift.Bool? likelyToOpenLink;
-    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.OverlayMediaResults ? overlayMediaResults;
-    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.PromotedByResults ? promotedByResults;
-    Swift.Bool? removePromotedAttributionForPreroll;
-    Swift.Bool? renderLegacyWebsiteCard;
-    Swift.Bool? renderSalesCtaWebsiteCard;
-    Swift.Bool? showOverlayOnFirstCard;
-    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.SkAdNetworkDataList ? skAdNetworkDataList;
-    Swift.String? sponsorshipCandidate;
-    Swift.String? sponsorshipOrganization;
-    Swift.String? sponsorshipOrganizationWebsite;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineSponsorshipType ? sponsorshipType;
-    Swift.String? unifiedCardOverride;
+    Swift.Bool? allow_spine_clicks;
+    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.BoostCta ? boost_cta;
+    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.DestinationUrlParams ? destination_url_params;
+    Swift.Bool? is_external_browser;
+    Swift.Bool? is_quick_promote;
+    Swift.Bool? likely_to_open_link;
+    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.OverlayMediaResults ? overlay_media_results;
+    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.PromotedByResults ? promoted_by_results;
+    Swift.Bool? remove_promoted_attribution_for_preroll;
+    Swift.Bool? render_legacy_website_card;
+    Swift.Bool? render_sales_cta_website_card;
+    Swift.Bool? show_overlay_on_first_card;
+    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.SkAdNetworkDataList ? sk_ad_network_data_list;
+    Swift.String? sponsorship_candidate;
+    Swift.String? sponsorship_organization;
+    Swift.String? sponsorship_organization_website;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineSponsorshipType ? sponsorship_type;
+    Swift.String? unified_card_override;
 }
 
 @end

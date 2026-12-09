@@ -155,6 +155,7 @@
 - (void)_t1_composeTweetWithScribeContext:(id)context composition:(id)composition fromFloatingActionButton:(_Bool)button;
 - (double)_t1_heightForNavigationBar;
 - (void)_t1_viewImage:(unsigned long long)image;
+- (id)_t1_immersiveImageURLForType:(unsigned long long)type;
 - (void)_t1_viewImageImmersive:(unsigned long long)immersive;
 - (void)_t1_logPromotedEvent:(long long)event;
 - (void)_t1_updateActionButtonsVisibility;

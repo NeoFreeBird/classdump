@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.MLBBattingLineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? battingOrder;
-    Swift.String? jerseyNumber;
+    nominal type descriptor for Swift.Int32 ? batting_order;
+    Swift.String? jersey_number;
     Swift.String name;
     XSportsGraphQL.MLBBattingLineFragment.Player player;
     Swift.String? position;

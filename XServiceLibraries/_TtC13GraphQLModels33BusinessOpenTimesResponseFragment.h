@@ -8,8 +8,8 @@
 @interface GraphQLModels.BusinessOpenTimesResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.OpenCloseTimeNextFragment ? closes;
-    Swift.Bool? isOpen;
-    GraphQLModels.Enumeration GraphQLScalars.BusinessOpenTimesType ? openTimesType;
+    Swift.Bool? is_open;
+    GraphQLModels.Enumeration GraphQLScalars.BusinessOpenTimesType ? open_times_type;
     GraphQLModels.OpenCloseTimeNextFragment ? opens;
     Swift.Array -> GraphQLModels.BusinessOpenTimesRegularFragment ? regular;
 }

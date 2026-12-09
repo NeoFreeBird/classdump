@@ -12,6 +12,7 @@
     B24@0:8@"NSString"16 footerLabel;
     B24@0:8@"NSString"16 buttons;
     B24@0:8@"NSString"16 lastSubviewBottomConstraint;
+    B24@0:8@"NSString"16 titleColumnConstraints;
 }
 
 /* instance methods */

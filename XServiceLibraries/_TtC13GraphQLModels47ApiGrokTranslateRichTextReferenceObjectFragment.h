@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.ApiGrokTranslateRichTextReferenceObjectFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? displayUrl;
-    Swift.String? expandedUrl;
+    Swift.String? display_url;
+    Swift.String? expanded_url;
     GraphQLScalars.NumericString ? id;
-    Swift.String? screenName;
+    Swift.String? screen_name;
     Swift.String? text;
     Swift.String type;
     Swift.String? url;
-    Swift.String? urlType;
+    Swift.String? url_type;
 }
 
 @end

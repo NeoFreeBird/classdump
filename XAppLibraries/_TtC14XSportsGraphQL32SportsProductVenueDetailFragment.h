@@ -10,15 +10,15 @@
     Swift.String? address;
     nominal type descriptor for Swift.Int32 ? capacity;
     Swift.String? city;
-    Swift.String? countryCode;
+    Swift.String? country_code;
     Swift.Double? lat;
     Swift.Double? lng;
     Swift.String name;
-    Swift.String? roofType;
+    Swift.String? roof_type;
     Swift.String? state;
     Swift.String? surface;
     Swift.String? timezone;
-    nominal type descriptor for GraphQLScalars.NumericString venueId;
+    nominal type descriptor for GraphQLScalars.NumericString venue_id;
     Swift.String? zip;
 }
 

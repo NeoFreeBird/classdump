@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunitiesEligibleForProfileSpotlightSliceOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunitiesEligibleForProfileSpotlightSliceOperationResponse.ViewerV2.UserResults ? userResults;
+    TwitterCommunitiesGraphQL.CommunitiesEligibleForProfileSpotlightSliceOperationResponse.ViewerV2.UserResults ? user_results;
 }
 
 @end

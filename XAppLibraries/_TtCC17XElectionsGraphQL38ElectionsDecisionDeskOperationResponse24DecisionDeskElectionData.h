@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionsDecisionDeskOperationResponse.DecisionDeskElectionData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionsDecisionDeskOperationResponse.DecisionDeskElectionData.HorizontalLogo horizontalLogo;
+    XElectionsGraphQL.ElectionsDecisionDeskOperationResponse.DecisionDeskElectionData.HorizontalLogo horizontal_logo;
     Swift.String name;
 }
 

@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.Chamber : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

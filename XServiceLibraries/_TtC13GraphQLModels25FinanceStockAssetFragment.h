@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String currency;
     Swift.String exchange;
-    Swift.String exchangeShortName;
+    Swift.String exchange_short_name;
 }
 
 @end

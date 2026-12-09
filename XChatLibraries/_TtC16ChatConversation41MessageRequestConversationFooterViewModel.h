@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation41MessageRequestConversationFooterViewModel_h
 @import Foundation;
 
-@class ChatConversation.MessageRequestActing, ChatConversation.MessageRequestConversationFooterViewModelListener ?, ChatConversationServices.ConversationNavigation, ChatKotlin.ObjectGraphProvider, ChatModels.ChatToastActionTriggerStream, ChatModels.ConversationMetadataStream, ChatModelsCore.ConversationID, _$s7Combine9PublishedVMn ChatModelsCore.ChatConversationMetadata ?, _$s7Combine9PublishedVMn Swift.Bool, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _TtCs12_SwiftObject;
+@class ChatConversation.MessageRequestActing, ChatConversation.MessageRequestConversationFooterViewModelListener ?, ChatConversationServices.ConversationNavigation, ChatModels.ChatToastActionTriggerStream, ChatModels.ConversationMetadataStream, ChatModelsCore.ConversationID, _$s7Combine9PublishedVMn ChatModelsCore.ChatConversationMetadata ?, _$s7Combine9PublishedVMn Swift.Bool, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _TtCs12_SwiftObject;
 
 @interface ChatConversation.MessageRequestConversationFooterViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,7 +15,6 @@
     ChatModels.ConversationMetadataStream conversationMetadataStream;
     ChatConversationServices.ConversationNavigation conversationNavigation;
     ChatConversation.MessageRequestActing messageRequestActionSender;
-    ChatKotlin.ObjectGraphProvider objectGraphProvider;
     ChatModels.ChatToastActionTriggerStream toastActionTriggerStream;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }

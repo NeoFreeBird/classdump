@@ -13,24 +13,25 @@
     B24@0:8@"NSString"16 lastUserPrefetchAttemptTime;
     B24@0:8@"NSString"16 sendingUserPrefetchRequest;
     B24@0:8@"NSString"16 retryingUserPrefetchRequest;
-    B24@0:8@"NSString"16 persistentUsersObserver;
-    B24@0:8@"NSString"16 recentHashtagsObserver;
+    B24@0:8@"NSString"16 recentHashtagsObservation;
     B24@0:8@"NSString"16 pendingRecentHashtagResultBlocks;
     B24@0:8@"NSString"16 recentHashtags;
-    B24@0:8@"NSString"16 prefetchedUsersObserver;
+    B24@0:8@"NSString"16 prefetchedUsersObservation;
     B24@0:8@"NSString"16 prefetchedUsers;
     B24@0:8@"NSString"16 rankedPrefetchedUsers;
     B24@0:8@"NSString"16 pendingLocalLookups;
     B24@0:8@"NSString"16 localLookupResultCountLimit;
     B24@0:8@"NSString"16 localLookupTimeout;
+    B24@0:8@"NSString"16 cachedDarkProfileImageLookupTimeout;
 }
 
 @property (nonatomic) double lastUserPrefetchSuccessTime;
 @property (nonatomic) double userPrefetchBackoffTime;
 
 /* instance methods */
-- (id)observableForTypeaheadUsers;
+- (id)observeTypeaheadUsersWithUpdate:(id /* block */)update;
 - (id)initWithModelContext:(id)context userPrefetchInterval:(long long)interval lastUserPrefetchSuccessTime:(double)time userPrefetchBackoffTime:(double)time lookupWorker:(id)worker;
+- (void)dealloc;
 - (id)localLookupWithQuery:(id)query resultType:(long long)type resultsBlock:(id /* block */)block;
 - (void)cancelLocalLookupWithIdentifier:(id)identifier;
 - (void)prepareLocalUserLookup;

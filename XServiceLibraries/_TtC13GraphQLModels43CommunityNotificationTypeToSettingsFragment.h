@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CommunityNotificationTypeToSettingsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.CommunityNotificationSetting notificationSetting;
-    GraphQLModels.Enumeration GraphQLScalars.CommunityNotificationType notificationType;
+    GraphQLModels.Enumeration GraphQLScalars.CommunityNotificationSetting notification_setting;
+    GraphQLModels.Enumeration GraphQLScalars.CommunityNotificationType notification_type;
 }
 
 @end

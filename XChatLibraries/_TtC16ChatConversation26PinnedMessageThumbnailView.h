@@ -8,6 +8,7 @@
 @interface ChatConversation.PinnedMessageThumbnailView : UIView { // (Swift)
     /* instance variables */
     ChatConversation.PinnedMessageThumbnail ? thumbnail;
+    __C.UIImageView bookingLinkIconView;
     nominal type descriptor for XGif.GifImageLoader gifImageLoader;
     ChatUI.ChatImageLoading imageLoader;
     ChatUtilities.VideoImageLoader videoImageLoader;

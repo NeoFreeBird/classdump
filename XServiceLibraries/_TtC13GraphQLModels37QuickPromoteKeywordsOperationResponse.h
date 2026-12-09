@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteKeywordsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? getRecommendedKeywords;
+    [Swift.String]? get_recommended_keywords;
 }
 
 @end

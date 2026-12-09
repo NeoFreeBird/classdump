@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FetchUserCommunityTopicsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunityTopicsNestedListFragment ? fetchUserCommunityTopics;
+    GraphQLModels.CommunityTopicsNestedListFragment ? fetch_user_community_topics;
 }
 
 @end

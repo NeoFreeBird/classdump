@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListPutBannerMediaOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.ListFragment ? listPutBannerMediaV2;
+    nominal type descriptor for GraphQLModels.ListFragment ? list_put_banner_media_v2;
 }
 
 @end

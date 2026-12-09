@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? advertiserName;
-    Swift.String? advertiserProfileImageUrl;
-    GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo.CallToAction ? callToAction;
-    nominal type descriptor for Swift.Int32 ? durationMillis;
-    GraphQLModels.UserResultsFragment ? publisherResults;
-    Swift.Bool? renderAdByAdvertiserName;
+    Swift.String? advertiser_name;
+    Swift.String? advertiser_profile_image_url;
+    GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo.CallToAction ? call_to_action;
+    nominal type descriptor for Swift.Int32 ? duration_millis;
+    GraphQLModels.UserResultsFragment ? publisher_results;
+    Swift.Bool? render_ad_by_advertiser_name;
     Swift.String? uuid;
-    Swift.Array -> GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo.VideoVariants ? videoVariants;
+    Swift.Array -> GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo.VideoVariants ? video_variants;
 }
 
 @end

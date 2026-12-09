@@ -21,8 +21,11 @@
 @property (retain, nonatomic) id <NSObject> mediaSelectionDidChangeObserver;
 @property (readonly, nonatomic) TAVKVOProxy *kvoProxy;
 @property (readonly, nonatomic) TAVFoundationAVPlayerObserverInternalState *internalState;
+@property (readonly, nonatomic) NSObject<OS_dispatch_queue> *errorLogReadQueue;
 @property (readonly, nonatomic) _Bool isPlaybackPollingReduced;
+@property (readonly, nonatomic) _Bool isCaptionSelectionFromSnapshot;
 @property (nonatomic) _Bool useSeekableRangeForDurationIfNeeded;
+@property (readonly, nonatomic) _Bool isErrorLogReadOffMainThread;
 
 /* instance methods */
 - (id)initWithAVPlayer:(id)avplayer delegate:(id)delegate;
@@ -42,6 +45,7 @@
 - (void)kvo_willChangeObservedValue;
 - (void)kvo_didChangeObservedValueForKeyPath:(id)path newValue:(id)value;
 - (void)errorLogEntryNotification:(id)notification;
+- (void)readErrorLogOffMainThreadForPlayerItem:(id)item;
 - (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
 - (void)dealloc;
 - (id)init;

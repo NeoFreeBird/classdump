@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubScheduleGroupsModule.Groups : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? endsAtMs;
-    Swift.String groupKey;
-    Swift.Bool isCurrent;
-    nominal type descriptor for GraphQLScalars.NumericString ? startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? ends_at_ms;
+    Swift.String group_key;
+    Swift.Bool is_current;
+    nominal type descriptor for GraphQLScalars.NumericString ? starts_at_ms;
     Swift.String title;
 }
 

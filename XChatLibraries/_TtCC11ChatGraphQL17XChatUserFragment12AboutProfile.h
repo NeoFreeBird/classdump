@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatUserFragment.AboutProfile : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatUserFragment.AboutProfile.UsernameChanges ? usernameChanges;
+    ChatGraphQL.XChatUserFragment.AboutProfile.UsernameChanges ? username_changes;
 }
 
 @end

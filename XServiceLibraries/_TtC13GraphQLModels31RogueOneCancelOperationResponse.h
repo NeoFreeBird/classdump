@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.RogueOneCancelOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? cancelProductSubscriptionDelete;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? cancel_product_subscription_delete;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateShareLinkOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CreateShareLinkOperationResponse.CreateShareLink createShareLink;
+    GraphQLModels.CreateShareLinkOperationResponse.CreateShareLink create_share_link;
 }
 
 @end

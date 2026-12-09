@@ -7,24 +7,24 @@
 
 @interface GraphQLModels.NotificationsEmailNotificationsOperationResponse.UserResultByRestId.Result.User.NotificationsEmailNotifications : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool sendAccountUpdatesEmail;
-    Swift.Bool sendActivationEmail;
-    Swift.Bool sendAddressBookNotificationEmail;
-    Swift.Bool sendEmailNewsletter;
-    Swift.Bool sendEmailVitWeekly;
-    Swift.Bool sendFollowRecsEmail;
-    Swift.Bool sendLoginNotificationEmail;
-    Swift.Bool sendNetworkActivityEmail;
-    GraphQLModels.Enumeration GraphQLScalars.DigestSchedule sendNetworkDigest;
-    Swift.Bool sendNewDirectTextEmail;
-    Swift.Bool sendPartnerEmail;
-    GraphQLModels.Enumeration GraphQLScalars.DigestSchedule sendPerformanceDigest;
-    Swift.Bool sendResurrectionEmail;
-    Swift.Bool sendSharedTweetEmail;
-    Swift.Bool sendSimilarPeopleEmail;
-    Swift.Bool sendSmbSalesMarketingEmail;
-    Swift.Bool sendSurveyEmail;
-    Swift.Bool sendTwitterEmails;
+    Swift.Bool send_account_updates_email;
+    Swift.Bool send_activation_email;
+    Swift.Bool send_address_book_notification_email;
+    Swift.Bool send_email_newsletter;
+    Swift.Bool send_email_vit_weekly;
+    Swift.Bool send_follow_recs_email;
+    Swift.Bool send_login_notification_email;
+    Swift.Bool send_network_activity_email;
+    GraphQLModels.Enumeration GraphQLScalars.DigestSchedule send_network_digest;
+    Swift.Bool send_new_direct_text_email;
+    Swift.Bool send_partner_email;
+    GraphQLModels.Enumeration GraphQLScalars.DigestSchedule send_performance_digest;
+    Swift.Bool send_resurrection_email;
+    Swift.Bool send_shared_tweet_email;
+    Swift.Bool send_similar_people_email;
+    Swift.Bool send_smb_sales_marketing_email;
+    Swift.Bool send_survey_email;
+    Swift.Bool send_twitter_emails;
 }
 
 @end

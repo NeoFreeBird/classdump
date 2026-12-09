@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.Cursor.XChatGetGroupJoinRequestsPageContinueCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? cursorId;
+    Swift.String? cursor_id;
 }
 
 @end

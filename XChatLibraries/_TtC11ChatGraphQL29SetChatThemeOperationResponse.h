@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SetChatThemeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.SetChatThemeOperationResponse.XchatSetChatTheme ? xchatSetChatTheme;
+    ChatGraphQL.SetChatThemeOperationResponse.XchatSetChatTheme ? xchat_set_chat_theme;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NCAAFBGamePollRankingsFragment.Rankings : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int16 rank;
-    XSportsGraphQL.NCAAFBGamePollRankingsFragment.Rankings.TeamId teamId;
+    XSportsGraphQL.NCAAFBGamePollRankingsFragment.Rankings.TeamId team_id;
 }
 
 @end

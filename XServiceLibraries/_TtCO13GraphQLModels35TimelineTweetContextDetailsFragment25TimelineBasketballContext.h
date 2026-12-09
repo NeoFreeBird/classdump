@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.TimelineTweetContextDetailsFragment.TimelineBasketballContext : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? awayTeamName;
-    nominal type descriptor for Swift.Int16 ? awayTeamScore;
+    Swift.String? away_team_name;
+    nominal type descriptor for Swift.Int16 ? away_team_score;
     Swift.String? clock;
-    Swift.String? homeTeamName;
-    nominal type descriptor for Swift.Int16 ? homeTeamScore;
+    Swift.String? home_team_name;
+    nominal type descriptor for Swift.Int16 ? home_team_score;
     Swift.String? status;
     GraphQLModels.TimelineUrlFragment url;
 }

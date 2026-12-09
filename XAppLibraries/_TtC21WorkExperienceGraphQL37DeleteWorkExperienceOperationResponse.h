@@ -7,7 +7,7 @@
 
 @interface WorkExperienceGraphQL.DeleteWorkExperienceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    WorkExperienceGraphQL.DeleteWorkExperienceOperationResponse.DeleteWorkExperience deleteWorkExperience;
+    WorkExperienceGraphQL.DeleteWorkExperienceOperationResponse.DeleteWorkExperience delete_work_experience;
 }
 
 @end

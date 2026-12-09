@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetPublicKeysOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ChatGraphQL.GetPublicKeysOperationResponse.UserResultsByRestIds ? userResultsByRestIds;
+    Swift.Array -> ChatGraphQL.GetPublicKeysOperationResponse.UserResultsByRestIds ? user_results_by_rest_ids;
 }
 
 @end

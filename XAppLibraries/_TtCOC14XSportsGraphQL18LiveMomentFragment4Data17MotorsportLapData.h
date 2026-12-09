@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.LiveMomentFragment.Data.MotorsportLapData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? gapToLeaderMs;
-    nominal type descriptor for Swift.Int32 ? lapNumber;
-    nominal type descriptor for GraphQLScalars.NumericString ? lapTimeMs;
-    nominal type descriptor for GraphQLScalars.NumericString ? pitDurationMs;
-    nominal type descriptor for Swift.Int32 ? pitStopNumber;
-    nominal type descriptor for Swift.Int32 ? positionAfter;
-    nominal type descriptor for Swift.Int32 ? positionBefore;
+    nominal type descriptor for GraphQLScalars.NumericString ? gap_to_leader_ms;
+    nominal type descriptor for Swift.Int32 ? lap_number;
+    nominal type descriptor for GraphQLScalars.NumericString ? lap_time_ms;
+    nominal type descriptor for GraphQLScalars.NumericString ? pit_duration_ms;
+    nominal type descriptor for Swift.Int32 ? pit_stop_number;
+    nominal type descriptor for Swift.Int32 ? position_after;
+    nominal type descriptor for Swift.Int32 ? position_before;
 }
 
 @end

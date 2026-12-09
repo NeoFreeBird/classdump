@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.MLBPitchingLineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? decision;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
     XSportsGraphQL.MLBPitchingLineFragment.Player player;
     Swift.Bool starter;

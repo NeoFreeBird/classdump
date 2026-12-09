@@ -31,6 +31,8 @@
 @property (readonly, nonatomic) _Bool hasStructuredLocation;
 @property (readonly, nonatomic) TFSTwitterEntityMedia *profileImageMediaEntity;
 @property (readonly, nonatomic) TFSTwitterEntityMedia *profileBannerMediaEntity;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *darkProfileImageMediaEntity;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *darkProfileBannerMediaEntity;
 @property (readonly, nonatomic) long long profileInterstitialType;
 @property (readonly, nonatomic) unsigned int profileLinkColorHexTriplet;
 @property (readonly, nonatomic) long long numberOfFollowing;

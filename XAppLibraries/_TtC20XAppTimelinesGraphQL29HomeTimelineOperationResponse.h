@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.HomeTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.HomeTimelineOperationResponse.HomeTimeline ? homeTimeline;
+    XAppTimelinesGraphQL.HomeTimelineOperationResponse.HomeTimeline ? home_timeline;
 }
 
 @end

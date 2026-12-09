@@ -8,10 +8,10 @@
 @interface GraphQLModels.TimelineModuleItemFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool? dispensable;
-    Swift.String entryId;
+    Swift.String entry_id;
     GraphQLModels.TimelineTimelineItemFragment item;
-    Swift.String? pillGroup;
-    GraphQLModels.TimelineModuleItemTreeDisplayFragment ? treeDisplay;
+    Swift.String? pill_group;
+    GraphQLModels.TimelineModuleItemTreeDisplayFragment ? tree_display;
 }
 
 @end

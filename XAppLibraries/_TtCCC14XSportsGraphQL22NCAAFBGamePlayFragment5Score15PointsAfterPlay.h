@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBGamePlayFragment.Score.PointsAfterPlay : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballPlayType playType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballPlayType play_type;
     nominal type descriptor for GraphQLScalars.NumericString sequence;
 }
 

@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatRecoverMediaOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatRecoverMediaOperationResponse.XchatRecoverMedia xchatRecoverMedia;
+    CallGraphQL.XChatRecoverMediaOperationResponse.XchatRecoverMedia xchat_recover_media;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.SearchTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.SearchTimelineOperationResponse.SearchByRawQuery ? searchByRawQuery;
+    XAppTimelinesGraphQL.SearchTimelineOperationResponse.SearchByRawQuery ? search_by_raw_query;
 }
 
 @end

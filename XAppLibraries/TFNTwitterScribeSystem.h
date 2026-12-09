@@ -24,6 +24,7 @@
 /* class methods */
 + (id)compactPersistenceSwitch;
 + (id)flushAllPersistenceSwitch;
++ (id)enqueueCoalescingSwitch;
 + (id)sharedSystem;
 + (void)setSharedSystemClientProvider:(id)provider;
 

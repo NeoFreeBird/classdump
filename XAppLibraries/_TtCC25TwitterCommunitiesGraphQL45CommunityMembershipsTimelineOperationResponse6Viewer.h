@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityMembershipsTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityMembershipsTimelineOperationResponse.Viewer.UserResults ? userResults;
+    TwitterCommunitiesGraphQL.CommunityMembershipsTimelineOperationResponse.Viewer.UserResults ? user_results;
 }
 
 @end

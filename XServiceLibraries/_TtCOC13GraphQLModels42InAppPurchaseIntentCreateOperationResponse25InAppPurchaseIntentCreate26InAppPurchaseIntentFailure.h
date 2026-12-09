@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.InAppPurchaseIntentCreateOperationResponse.InAppPurchaseIntentCreate.InAppPurchaseIntentFailure : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.InAppPurchaseIntentErrorCode errorCode;
+    GraphQLModels.Enumeration GraphQLScalars.InAppPurchaseIntentErrorCode error_code;
 }
 
 @end

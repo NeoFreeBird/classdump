@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestsSliceOperationResponse.CommunityByRestId.JoinRequestsResult.CommunityJoinRequests : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityJoinRequestsSliceOperationResponse.CommunityByRestId.JoinRequestsResult.CommunityJoinRequests.PendingJoinRequestsSlice pendingJoinRequestsSlice;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    TwitterCommunitiesGraphQL.CommunityJoinRequestsSliceOperationResponse.CommunityByRestId.JoinRequestsResult.CommunityJoinRequests.PendingJoinRequestsSlice pending_join_requests_slice;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

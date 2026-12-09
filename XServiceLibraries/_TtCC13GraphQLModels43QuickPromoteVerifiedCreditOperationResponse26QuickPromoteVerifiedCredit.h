@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit.AdsAccount ? adsAccount;
+    GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit.AdsAccount ? ads_account;
     GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit.Amount ? amount;
-    Swift.Bool isEligible;
+    Swift.Bool is_eligible;
     GraphQLModels.Enumeration GraphQLScalars.QuickPromoteVerifiedCreditReason reason;
 }
 

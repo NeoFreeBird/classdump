@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTextResultFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? hitHighlights;
-    Swift.String? querySource;
+    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? hit_highlights;
+    Swift.String? query_source;
     Swift.Double? score;
     Swift.String text;
 }

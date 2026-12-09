@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User.RelationshipPerspectives ? relationshipPerspectives;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults.Result.User.RelationshipPerspectives ? relationship_perspectives;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

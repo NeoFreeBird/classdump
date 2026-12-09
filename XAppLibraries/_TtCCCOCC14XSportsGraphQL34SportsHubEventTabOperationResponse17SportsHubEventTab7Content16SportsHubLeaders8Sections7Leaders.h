@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders.Sections.Leaders : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? detail;
-    Swift.String? headshotUrl;
+    Swift.String? headshot_url;
     Swift.String name;
-    nominal type descriptor for GraphQLScalars.NumericString personRestId;
+    nominal type descriptor for GraphQLScalars.NumericString person_rest_id;
     Swift.Array -> XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders.Sections.Leaders.Stats stats;
 }
 

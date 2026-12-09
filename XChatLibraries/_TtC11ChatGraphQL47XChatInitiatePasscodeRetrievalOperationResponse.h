@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatInitiatePasscodeRetrievalOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatInitiatePasscodeRetrievalOperationResponse.XchatInitiatePasscodeRetrieval ? xchatInitiatePasscodeRetrieval;
+    ChatGraphQL.XChatInitiatePasscodeRetrievalOperationResponse.XchatInitiatePasscodeRetrieval ? xchat_initiate_passcode_retrieval;
 }
 
 @end

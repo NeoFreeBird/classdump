@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Kind.ExternalCalendarEvent.Attendees : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? displayName;
+    Swift.String? display_name;
     Swift.String email;
-    Swift.Bool isOrganizer;
-    Swift.Bool isResource;
-    Swift.Bool isSelf;
+    Swift.Bool is_organizer;
+    Swift.Bool is_resource;
+    Swift.Bool is_self;
     Swift.Bool optional;
     GraphQLModels.Enumeration GraphQLScalars.ExternalAttendeeResponse response;
 }

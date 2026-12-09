@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.EnableTotpTwoFactorBeginOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.EnableTotpTwoFactorBeginOperationResponse.EnableTotpTwoFactorBegin ? enableTotpTwoFactorBegin;
+    GraphQLModels.EnableTotpTwoFactorBeginOperationResponse.EnableTotpTwoFactorBegin ? enable_totp_two_factor_begin;
 }
 
 @end

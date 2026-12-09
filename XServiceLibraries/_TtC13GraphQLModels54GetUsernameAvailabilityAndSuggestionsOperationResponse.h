@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetUsernameAvailabilityAndSuggestionsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetUsernameAvailabilityAndSuggestionsOperationResponse.GetUsernameAvailabilityAndSuggestions ? getUsernameAvailabilityAndSuggestions;
+    GraphQLModels.GetUsernameAvailabilityAndSuggestionsOperationResponse.GetUsernameAvailabilityAndSuggestions ? get_username_availability_and_suggestions;
 }
 
 @end

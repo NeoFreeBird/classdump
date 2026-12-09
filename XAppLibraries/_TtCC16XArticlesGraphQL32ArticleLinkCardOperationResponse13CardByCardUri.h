@@ -8,7 +8,7 @@
 @interface XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri.Legacy ? legacy;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

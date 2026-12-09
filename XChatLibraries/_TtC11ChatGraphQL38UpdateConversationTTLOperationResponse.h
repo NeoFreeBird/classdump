@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UpdateConversationTTLOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UpdateConversationTTLOperationResponse.XchatUpdateConversationMessageDuration ? xchatUpdateConversationMessageDuration;
+    ChatGraphQL.UpdateConversationTTLOperationResponse.XchatUpdateConversationMessageDuration ? xchat_update_conversation_message_duration;
 }
 
 @end

@@ -12,6 +12,7 @@
 @property (readonly, nonatomic) id <TPSFeatureSwitchesAccess> featureSwitches;
 @property (readonly, nonatomic) long long itemsLeftFetchThreshold;
 @property (readonly, nonatomic) long long autoAdvanceDurationThreshold;
+@property (readonly, nonatomic) _Bool isImmersivePromotedPostLoopEnabled;
 @property (readonly, nonatomic) _Bool immersiveVideoAttributionEnabled;
 @property (readonly, nonatomic) _Bool videoAttributionOpensImmersiveEnabled;
 @property (readonly, nonatomic) _Bool videoAttributionFastFocalLoadEnabled;
@@ -44,7 +45,9 @@
 @property (readonly, nonatomic) _Bool isLiveChatEngagementOverlayEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isVideoEngagementOverlayEnabled;
 @property (readonly, nonatomic) _Bool isVideoEngagementOverlayEnabledNoImpression;
+@property (readonly, nonatomic) _Bool isRepliesSheetMuteOnlyWhileMutedEnabledNoImpression;
 @property (readonly, copy, nonatomic) NSString *immersiveSprintChromeLayout;
+@property (readonly, copy, nonatomic) NSString *immersiveSprintChromeLayoutNoImpression;
 @property (readonly, nonatomic) _Bool isImmersiveSprintStandardLayoutGlassBarItemsEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveSprintSharedLinkChatReplyBarEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveSprintVideoTabEnabled;
@@ -70,12 +73,14 @@
 @property (readonly, nonatomic) _Bool isBroadcastNotificationPromptEnabled;
 @property (readonly, nonatomic) double broadcastNotificationPromptMinWatchSeconds;
 @property (readonly, nonatomic) _Bool isBroadcastNotificationBellEnabled;
+@property (readonly, nonatomic) _Bool isBroadcastNotificationLiveFollowEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveRepostCountIncludesQuotesEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveRepostCountIncludesQuotesEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isImmersiveMenuAuthorRowOpensProfileEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveSessionRestoreEnabled;
 @property (readonly, nonatomic) double immersiveSessionRestoreWindowSeconds;
 @property (readonly, nonatomic) _Bool isImmersiveLandscapeOnlyFeedEnabled;
+@property (readonly, nonatomic) _Bool isImmersivePostPlaylistEnabled;
 
 /* instance methods */
 - (id)initWithFeatureSwitches:(id)switches;

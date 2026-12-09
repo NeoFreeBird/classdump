@@ -3,19 +3,21 @@
 #define _TtC12XVideoEditor22MusicWaveformStripView_h
 @import Foundation;
 
-@class NSString, UIView, XVideoEditor.DisplayLinkTicker, XVideoEditor.EditorStrings.Music, XVideoEditor.MusicWaveformStripView.Waveform, XVideoEditor.MusicWaveformStripView._Drag ?, XVideoEditor.MusicWaveformStripView._Settle ?, XVideoEditor.MusicWindow, XVideoEditor.MusicWindow _$s_SbtcSg ->, _$sSaySdGSg, _$sSo11UIImageViewC, _$sSo12CAShapeLayerC, _$sSo22UIPanGestureRecognizerC, _$sSo23UIActivityIndicatorViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class NSString, UIView, XVideoEditor.DisplayLinkTicker, XVideoEditor.EdgeAutoscroller, XVideoEditor.EditorStrings.Music, XVideoEditor.MusicWaveformStripView.Waveform, XVideoEditor.MusicWaveformStripView._Drag ?, XVideoEditor.MusicWaveformStripView._Settle ?, XVideoEditor.MusicWindow, XVideoEditor.MusicWindow _$s_SbtcSg ->, XVideoEditor.ProjectTime ?, XVideoEditor.SelectionFrameLayer, _$sSo12CAShapeLayerC, _$sSo22UIPanGestureRecognizerC, _$sSo23UIActivityIndicatorViewC, _$sSo6UIViewC, _$sSo7CALayerC, _$sSo7UILabelC;
 
 @interface XVideoEditor.MusicWaveformStripView : UIView { // (Swift)
     /* instance variables */
     XVideoEditor.MusicWaveformStripView.Waveform waveform;
     XVideoEditor.MusicWindow musicWindow;
+    XVideoEditor.ProjectTime ? playbackTime;
     XVideoEditor.MusicWindow _$s_SbtcSg -> onChange;
     XVideoEditor.EditorStrings.Music _strings;
     __C.CAShapeLayer _dimBars;
     __C.CAShapeLayer _litBars;
-    __C.UIView _windowView;
-    __C.UIImageView _startHandle;
-    __C.UIImageView _endHandle;
+    __C.CALayer _litMask;
+    __C.CALayer _playedMask;
+    __C.CALayer _wholeMask;
+    XVideoEditor.SelectionFrameLayer _selectionFrame;
     __C.UIView _lengthChip;
     __C.UILabel _lengthLabel;
     __C.UIActivityIndicatorView _spinner;
@@ -23,7 +25,8 @@
     XVideoEditor.MusicWaveformStripView._Drag ? _drag;
     XVideoEditor.MusicWaveformStripView._Settle ? _settling;
     XVideoEditor.DisplayLinkTicker _settleTicker;
-    [Swift.Double]? _bars;
+    XVideoEditor.EdgeAutoscroller _autoscroller;
+    XVideoEditor.ProjectTime ? _revealTime;
 }
 
 @property (nonatomic, copy) NSString *accessibilityValue;

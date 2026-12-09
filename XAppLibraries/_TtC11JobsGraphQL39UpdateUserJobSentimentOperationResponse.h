@@ -7,7 +7,7 @@
 
 @interface JobsGraphQL.UpdateUserJobSentimentOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    JobsGraphQL.UpdateUserJobSentimentOperationResponse.UpdateUserJobSentiment ? updateUserJobSentiment;
+    JobsGraphQL.UpdateUserJobSentimentOperationResponse.UpdateUserJobSentiment ? update_user_job_sentiment;
 }
 
 @end

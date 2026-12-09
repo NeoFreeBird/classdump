@@ -35,7 +35,7 @@
 - (id)initWithStyle:(long long)style reuseIdentifier:(id)identifier;
 - (id)calculatedLayoutMetrics;
 - (void)layoutSubviews;
-- (void)configureWithText:(id)text detailText:(id)text image:(id)image context:(id)context contextIcon:(unsigned long long)icon contextIconURLString:(id)urlstring imagePipeline:(id)pipeline badges:(id)badges identityType:(long long)type;
+- (void)configureWithText:(id)text detailText:(id)text image:(id)image darkImage:(id)image context:(id)context contextIcon:(unsigned long long)icon contextIconURLString:(id)urlstring imagePipeline:(id)pipeline badges:(id)badges identityType:(long long)type;
 - (void)_tts_didTapMessageButton;
 - (_Bool)_tts_performMessageAccessibilityAction;
 

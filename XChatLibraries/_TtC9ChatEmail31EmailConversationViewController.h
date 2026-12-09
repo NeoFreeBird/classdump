@@ -3,9 +3,11 @@
 #define _TtC9ChatEmail31EmailConversationViewController_h
 @import Foundation;
 
-@class ChatConversationServices.ConversationNavigation, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationDetailsBuilder, ChatEmail.EmailConversationView ?, ChatEmail.EmailConversationVisibilityStream, ChatEmail.EmailConversationWorkerPluginPoint, ChatEmail.EmailInboxStateStream, ChatEmail.EmailMessageComposerBuilder, ChatEmail.EmailOutgoingReplyStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailThread, ChatEmail.EmailThreadDetailsStream, ChatEmail.EmailThreadLoadStateStream, ChatUI.AvatarTitlePillView ?, ChatUI.ChatColorProviding, ChatUI.ChatNavigationStackFactory, Swift.Bool, UIViewController, _$s5UIKit29UITableViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatEmail.EmailConversationItem, _$sSS, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, __C.CGRect ?;
+#include "UITableViewDelegate-Protocol.h"
 
-@interface ChatEmail.EmailConversationViewController : UIViewController { // (Swift)
+@class ChatConversationServices.ConversationNavigation, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationDetailsBuilder, ChatEmail.EmailConversationView ?, ChatEmail.EmailConversationVisibilityStream, ChatEmail.EmailConversationWorkerPluginPoint, ChatEmail.EmailInboxStateStream, ChatEmail.EmailMessageComposerBuilder, ChatEmail.EmailOutgoingReplyStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailThread, ChatEmail.EmailThreadDetailsStream, ChatEmail.EmailThreadLoadStateStream, ChatModels.ChatToastActionTriggerStream, ChatUI.AvatarTitlePillView ?, ChatUI.ChatColorProviding, ChatUI.ChatNavigationStackFactory, Swift.Bool, UIViewController, _$s5UIKit29UITableViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatEmail.EmailConversationItem, _$sSS, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, __C.CGRect ?;
+
+@interface ChatEmail.EmailConversationViewController : UIViewController <UITableViewDelegate> { // (Swift)
     /* instance variables */
     ChatEmail.EmailConversationView ? $__lazy_storage_$_internalView;
     nominal type descriptor for UIKit.UITableViewDiffableDataSource _$sySiSSGSg $__lazy_storage_$_dataSource;
@@ -28,6 +30,7 @@
     ChatEmail.EmailThreadDetailsStream threadDetailsStream;
     ChatEmail.EmailThreadLoadStateStream threadLoadStateStream;
     ChatEmail.EmailRefreshTriggerStream threadRefreshTriggerStream;
+    ChatModels.ChatToastActionTriggerStream toastActionTriggerStream;
     ChatEmail.EmailConversationVisibilityStream visibilityStream;
     Swift.Bool hasScrolledToBottom;
     Swift.Bool isApplicationActive;
@@ -40,6 +43,9 @@
 }
 
 /* instance methods */
+- (id)tableView:(id)view contextMenuConfigurationForRowAtIndexPath:(id)path point:(struct CGPoint { double x0; double x1; })point;
+- (id)tableView:(id)view previewForHighlightingContextMenuWithConfiguration:(id)configuration;
+- (id)tableView:(id)view previewForDismissingContextMenuWithConfiguration:(id)configuration;
 - (id)initWithCoder:(id)coder;
 - (void)loadView;
 - (void)viewDidLoad;

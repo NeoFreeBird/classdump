@@ -9,6 +9,7 @@
     /* instance variables */
     struct { unsigned int didOverride:1; unsigned int didSucceed:1; unsigned int didEncounterFailure:1; unsigned int didStart:1; } _flags;
     NSError *_uploadError;
+    unsigned long long _uploadAttemptCount;
     unsigned long long _executionSteps;
     unsigned long long _nextStep;
 }
@@ -51,6 +52,10 @@
 - (void)_t1_presentAlertController:(id)controller retryCount:(long long)count failureBlock:(id /* block */)block;
 - (void)_t1_updateImage:(unsigned long long)image imageFile:(id)file imageSize:(struct CGSize { double x0; double x1; })size responseBlock:(id /* block */)block;
 - (void)_t1_requestForcedUserRefreshAndCompleteOperation;
+- (long long)_t1_scribeKind;
+- (long long)_t1_uploadByteCount;
+- (void)_t1_scribeUploadSuccessWithStartDate:(id)date;
+- (void)_t1_scribeUploadFailureAtStage:(long long)stage error:(id)error startDate:(id)date;
 - (void)_t1_scribePerfProcessingEvent;
 - (void)_t1_scribePerfFullEvent;
 

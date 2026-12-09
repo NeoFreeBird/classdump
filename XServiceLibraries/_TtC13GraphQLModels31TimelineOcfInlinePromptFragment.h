@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineOcfInlinePromptFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineOcfPromptFragment ocfPrompt;
+    GraphQLModels.TimelineOcfPromptFragment ocf_prompt;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead.Result.XChatTypeaheadGrokBot : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead.Result.XChatTypeaheadGrokBot.GrokBot grokBot;
+    ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead.Result.XChatTypeaheadGrokBot.GrokBot grok_bot;
 }
 
 @end

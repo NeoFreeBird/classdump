@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserHighlightsInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool canHighlightTweets;
-    GraphQLScalars.NumericString highlightedTweets;
+    Swift.Bool can_highlight_tweets;
+    GraphQLScalars.NumericString highlighted_tweets;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ArticleTweetsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.ArticleTweetsTimelineOperationResponse.ArticleByRestId ? articleByRestId;
+    XAppTimelinesGraphQL.ArticleTweetsTimelineOperationResponse.ArticleByRestId ? article_by_rest_id;
 }
 
 @end

@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.TimelineShowAlertFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineAlertType alertType;
-    nominal type descriptor for Swift.Int32 ? displayDurationMs;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineShowAlertDisplayLocation displayLocation;
-    GraphQLModels.TimelineShowAlertFragment.IconDisplayInfo ? iconDisplayInfo;
-    GraphQLModels.TimelineShowAlertFragment.NavigationMetadata ? navigationMetadata;
-    GraphQLModels.TimelineRichTextFragment ? richText;
-    nominal type descriptor for Swift.Int32 ? triggerDelayMs;
-    Swift.Array -> GraphQLModels.UserResultsFragment ? usersResults;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineAlertType alert_type;
+    nominal type descriptor for Swift.Int32 ? display_duration_ms;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineShowAlertDisplayLocation display_location;
+    GraphQLModels.TimelineShowAlertFragment.IconDisplayInfo ? icon_display_info;
+    GraphQLModels.TimelineShowAlertFragment.NavigationMetadata ? navigation_metadata;
+    GraphQLModels.TimelineRichTextFragment ? rich_text;
+    nominal type descriptor for Swift.Int32 ? trigger_delay_ms;
+    Swift.Array -> GraphQLModels.UserResultsFragment ? users_results;
 }
 
 @end

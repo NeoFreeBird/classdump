@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String? alias;
     Swift.String name;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

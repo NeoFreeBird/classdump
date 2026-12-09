@@ -9,8 +9,8 @@
     /* instance variables */
     Swift.String? detail;
     Swift.String headline;
-    Swift.String playId;
-    GraphQLScalars.NumericString ? teamRestId;
+    Swift.String play_id;
+    GraphQLScalars.NumericString ? team_rest_id;
 }
 
 @end

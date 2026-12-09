@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UndoDownvoteTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UndoDownvoteTweetOperationResponse.DeleteDownvote ? deleteDownvote;
+    GraphQLModels.UndoDownvoteTweetOperationResponse.DeleteDownvote ? delete_downvote;
 }
 
 @end

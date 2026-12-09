@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.EnableGroupInviteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.EnableGroupInviteOperationResponse.XchatEnableGroupInvite ? xchatEnableGroupInvite;
+    ChatGraphQL.EnableGroupInviteOperationResponse.XchatEnableGroupInvite ? xchat_enable_group_invite;
 }
 
 @end

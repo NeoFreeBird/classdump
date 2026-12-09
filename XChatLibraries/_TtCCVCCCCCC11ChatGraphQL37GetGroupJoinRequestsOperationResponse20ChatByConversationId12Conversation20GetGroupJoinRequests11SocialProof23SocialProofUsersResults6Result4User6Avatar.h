@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Avatar : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? imageUrl;
+    Swift.String? image_url;
 }
 
 @end

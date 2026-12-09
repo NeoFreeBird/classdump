@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.SportsProductTeamInjuriesOperationResponse.SportsProductTeamInjuries.Injuries : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? bodyPart;
+    Swift.String? body_part;
     Swift.String? description;
-    nominal type descriptor for GraphQLScalars.NumericString ? gameId;
-    nominal type descriptor for GraphQLScalars.NumericString playerId;
-    Swift.String playerName;
-    Swift.String? practiceStatus;
-    nominal type descriptor for GraphQLScalars.NumericString ? reportedAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? game_id;
+    nominal type descriptor for GraphQLScalars.NumericString player_id;
+    Swift.String player_name;
+    Swift.String? practice_status;
+    nominal type descriptor for GraphQLScalars.NumericString ? reported_at_ms;
     Swift.String status;
 }
 

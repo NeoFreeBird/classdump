@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ProfileAnalyticsOperationResponse.UserResultByRestId.Result.User.FreeMetricsRollup : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.AnalyticsMetricType metricType;
-    Swift.Double? metricValue;
+    GraphQLModels.Enumeration GraphQLScalars.AnalyticsMetricType metric_type;
+    Swift.Double? metric_value;
 }
 
 @end

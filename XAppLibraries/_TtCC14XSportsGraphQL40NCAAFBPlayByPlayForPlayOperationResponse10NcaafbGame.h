@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.NCAAFBPlayByPlayForPlayOperationResponse.NcaafbGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    Swift.Array -> XSportsGraphQL.NCAAFBPlayByPlayForPlayOperationResponse.NcaafbGame.PlayByPlayForPlay ? playByPlayForPlay;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    Swift.Array -> XSportsGraphQL.NCAAFBPlayByPlayForPlayOperationResponse.NcaafbGame.PlayByPlayForPlay ? play_by_play_for_play;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

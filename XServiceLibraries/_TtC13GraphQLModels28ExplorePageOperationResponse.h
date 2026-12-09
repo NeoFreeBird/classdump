@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExplorePageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PageFragment ? explorePage;
+    GraphQLModels.PageFragment ? explore_page;
 }
 
 @end

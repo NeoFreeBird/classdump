@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UnarchiveConversationOperationResponse.XchatUnarchiveConversation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
 }
 
 @end

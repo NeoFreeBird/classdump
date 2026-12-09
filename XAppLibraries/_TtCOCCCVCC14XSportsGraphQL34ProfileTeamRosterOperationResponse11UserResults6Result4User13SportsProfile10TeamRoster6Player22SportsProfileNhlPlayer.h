@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.ProfileTeamRosterOperationResponse.UserResults.Result.User.SportsProfile.TeamRoster.Player.SportsProfileNhlPlayer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NHLRosterPlayerFragment nhlPlayer;
+    XSportsGraphQL.NHLRosterPlayerFragment nhl_player;
 }
 
 @end

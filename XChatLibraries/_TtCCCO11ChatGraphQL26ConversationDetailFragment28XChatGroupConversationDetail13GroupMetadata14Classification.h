@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata.Classification : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatGroupType ? groupType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatGroupType ? group_type;
 }
 
 @end

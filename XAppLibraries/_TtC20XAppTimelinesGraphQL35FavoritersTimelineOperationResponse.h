@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.FavoritersTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.FavoritersTimelineOperationResponse.FavoritersTimeline ? favoritersTimeline;
+    XAppTimelinesGraphQL.FavoritersTimelineOperationResponse.FavoritersTimeline ? favoriters_timeline;
 }
 
 @end

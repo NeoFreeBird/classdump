@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FollowUserOperationResponse.FollowUser.FollowInvalidRequestResult.ParameterErrorResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.FollowUserOperationResponse.FollowUser.FollowInvalidRequestResult.ParameterErrorResponse.ParameterErrors parameterErrors;
+    Swift.Array -> GraphQLModels.FollowUserOperationResponse.FollowUser.FollowInvalidRequestResult.ParameterErrorResponse.ParameterErrors parameter_errors;
 }
 
 @end

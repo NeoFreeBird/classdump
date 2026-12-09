@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.InAppPurchaseOfferRedeemOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.InAppPurchaseOfferRedeemOperationResponse.InAppPurchaseRedeemOffer ? inAppPurchaseRedeemOffer;
+    GraphQLModels.Union GraphQLModels.InAppPurchaseOfferRedeemOperationResponse.InAppPurchaseRedeemOffer ? in_app_purchase_redeem_offer;
 }
 
 @end

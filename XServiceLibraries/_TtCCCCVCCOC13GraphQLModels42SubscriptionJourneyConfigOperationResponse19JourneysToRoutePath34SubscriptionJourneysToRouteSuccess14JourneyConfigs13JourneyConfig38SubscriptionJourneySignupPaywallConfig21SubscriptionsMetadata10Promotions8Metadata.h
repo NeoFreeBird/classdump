@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata.Promotions.Metadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? durationInInterval;
-    nominal type descriptor for Swift.Int32 ? freeTrialDays;
-    Swift.Double? percentOff;
+    nominal type descriptor for Swift.Int32 ? duration_in_interval;
+    nominal type descriptor for Swift.Int32 ? free_trial_days;
+    Swift.Double? percent_off;
 }
 
 @end

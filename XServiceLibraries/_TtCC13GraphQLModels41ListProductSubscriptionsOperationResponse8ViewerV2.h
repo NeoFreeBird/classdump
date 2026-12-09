@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ListProductSubscriptionsOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.ProductSubscriptionFragment ? listProductSubscriptions;
+    Swift.Array -> GraphQLModels.ProductSubscriptionFragment ? list_product_subscriptions;
 }
 
 @end

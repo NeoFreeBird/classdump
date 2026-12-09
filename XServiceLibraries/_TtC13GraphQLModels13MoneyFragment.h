@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.MoneyFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String currencyCode;
+    Swift.String currency_code;
     nominal type descriptor for Swift.Int32 nanos;
     GraphQLScalars.NumericString units;
 }

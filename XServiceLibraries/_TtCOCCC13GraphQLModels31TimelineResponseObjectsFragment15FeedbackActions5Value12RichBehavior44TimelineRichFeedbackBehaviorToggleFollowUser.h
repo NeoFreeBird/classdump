@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorToggleFollowUser : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorToggleFollowUser.UserResults userResults;
+    GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorToggleFollowUser.UserResults user_results;
 }
 
 @end

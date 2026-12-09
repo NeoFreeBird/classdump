@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.ApiCardBindingValueFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? booleanValue;
-    Swift.Double? doubleValue;
-    GraphQLModels.ApiMediaEntityColorPaletteFragment ? imageColorValue;
-    GraphQLModels.ApiCardBindingValueFragment.ImageValue ? imageValue;
-    nominal type descriptor for Swift.Int64 ? integerValue;
-    Swift.String? scribeKey;
-    Swift.String? stringValue;
-    GraphQLModels.ApiCardBindingValueFragment.UserValue ? userValue;
+    Swift.Bool? boolean_value;
+    Swift.Double? double_value;
+    GraphQLModels.ApiMediaEntityColorPaletteFragment ? image_color_value;
+    GraphQLModels.ApiCardBindingValueFragment.ImageValue ? image_value;
+    nominal type descriptor for Swift.Int64 ? integer_value;
+    Swift.String? scribe_key;
+    Swift.String? string_value;
+    GraphQLModels.ApiCardBindingValueFragment.UserValue ? user_value;
 }
 
 @end

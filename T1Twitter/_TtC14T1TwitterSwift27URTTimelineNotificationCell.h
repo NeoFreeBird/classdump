@@ -10,7 +10,7 @@
 #include "TUICardViewDelegate-Protocol.h"
 #include "TVPPlayerSessionSource-Protocol.h"
 
-@class NSArray, T1TwitterSwift.URTTimelineNotificationCell _$scSg ->, T1TwitterSwift.URTTimelineNotificationCell.ViewModel ?, T1TwitterSwift.VoiceRoomCardView ?, TFNTableViewCell, TwitterNotificationsUI.NotificationsStatusView ?, UIImage, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$sSaySo28TUIAccessibilityCustomActionCGSg, _$sScTyyt _$ss5NeverOMn ?, _$sSo031T1StatusViewAttachmentContainerC0CSg, _$sSo11UIImageViewCSg, _$sSo16TFNDismissButtonCSg, _$sSo16TIPImagePipelineCSg, _$sSo18TUCUnifiedCardView_So6UIViewCXcSgSg, _$sSo19TUIUserFacepileViewCSg, _$sSo20TFNTappableImageViewCSg, _$sSo21TFNAttributedTextViewC, _$sSo21TFNAttributedTextViewCSg, _$sSo25TUCUnifiedCardViewFactory_pSg, _$sSo26T1QuotedStandardStatusViewCSg, _$sSo26TTAAdaptiveMediaParametersCSg, _$sSo26TTAStatusInlineActionsViewCSg, _$sSo31T1VoiceRoomCardViewEventHandlerCSg, _$sSo40T1StandardStatusInlineActionsViewAdapterCSg, _$sSo8UIButtonCSg, _$sySo16TFNDismissButtonCcSg, _$sySo6UIViewCSgcSg, _$sySo8UIButtonCcSg, _$sypSgSo21TUCComponentViewEventC_So014TUCUnifiedCardB0_So6UIViewCXctcSg;
+@class NSArray, Swift.Bool, T1TwitterSwift.URTTimelineNotificationCell _$scSg ->, T1TwitterSwift.URTTimelineNotificationCell.ViewModel ?, T1TwitterSwift.VoiceRoomCardView ?, TFNTableViewCell, TwitterNotificationsUI.NotificationsStatusView ?, UIImage, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$sSaySo28TUIAccessibilityCustomActionCGSg, _$sScTyyt _$ss5NeverOMn ?, _$sSo031T1StatusViewAttachmentContainerC0CSg, _$sSo11UIImageViewCSg, _$sSo16TFNDismissButtonCSg, _$sSo16TIPImagePipelineCSg, _$sSo18TUCUnifiedCardView_So6UIViewCXcSgSg, _$sSo19TUIUserFacepileViewCSg, _$sSo20TFNTappableImageViewCSg, _$sSo21TFNAttributedTextViewC, _$sSo21TFNAttributedTextViewCSg, _$sSo25TUCUnifiedCardViewFactory_pSg, _$sSo26T1QuotedStandardStatusViewCSg, _$sSo26TTAAdaptiveMediaParametersCSg, _$sSo26TTAStatusInlineActionsViewCSg, _$sSo31T1VoiceRoomCardViewEventHandlerCSg, _$sSo40T1StandardStatusInlineActionsViewAdapterCSg, _$sSo8UIButtonCSg, _$sySo16TFNDismissButtonCcSg, _$sySo6UIViewCSgcSg, _$sySo8UIButtonCcSg, _$sypSgSo21TUCComponentViewEventC_So014TUCUnifiedCardB0_So6UIViewCXctcSg;
 
 @interface T1TwitterSwift.URTTimelineNotificationCell : TFNTableViewCell <T1StatusPhotoVideoForwardViewDelegate, TAVAutoplayViewContainer, T1AutoplayableContainer, TUICardViewDelegate, TUCComponentViewEventDelegate> { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     __C.TTAAdaptiveMediaParameters? mediaParameters;
     __C.TIPImagePipeline? imagePipeline;
     __C.TUCUnifiedCardViewFactory? unifiedCardViewFactory;
+    Swift.Bool facepileInsertionAnimationEnabled;
     (__C.UIView & __C.TUCUnifiedCardView)?? $__lazy_storage_$_cardView;
     T1TwitterSwift.VoiceRoomCardView ? $__lazy_storage_$_legacyVoiceRoomCardView;
     __C.T1VoiceRoomCardViewEventHandler? $__lazy_storage_$_legacyVoiceRoomViewEventHandler;

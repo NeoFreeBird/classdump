@@ -3,11 +3,13 @@
 #define _TtC11ChatGrokBot20GrokBotOrderCardView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotConnectHeaderView, ChatGrokBot.GrokBotOrder.Presentation ?, ChatGrokBot.GrokBotOrderFieldRowView ?, ChatGrokBot.GrokBotOrderGiftView, ChatGrokBot.GrokBotOrderItemSummaryView, ChatGrokBot.GrokBotOrderPaymentView, ChatGrokBot.GrokBotOrderResultRowView, UIView, _$sSa -> ChatGrokBot.GrokBotOrderAmountRowView, _$sSa -> ChatGrokBot.GrokBotOrderItemRowView, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatGrokBot.GrokBotCardButton, ChatGrokBot.GrokBotConnectHeaderView, ChatGrokBot.GrokBotOrder.Presentation ?, ChatGrokBot.GrokBotOrderAutoApproveToggleView, ChatGrokBot.GrokBotOrderCardHoldPolicyView, ChatGrokBot.GrokBotOrderFieldRowView ?, ChatGrokBot.GrokBotOrderGiftView, ChatGrokBot.GrokBotOrderItemSummaryView, ChatGrokBot.GrokBotOrderPaymentView, ChatGrokBot.GrokBotOrderResultRowView, Swift.Bool, UIView, _$sSa -> ChatGrokBot.GrokBotOrderAmountRowView, _$sSa -> ChatGrokBot.GrokBotOrderItemRowView, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatGrokBot.GrokBotOrderCardView : UIView { // (Swift)
     /* instance variables */
+    ChatGrokBot.GrokBotOrderAutoApproveToggleView autoApproveToggleView;
     ChatGrokBot.GrokBotCardButton cancelButton;
+    ChatGrokBot.GrokBotOrderCardHoldPolicyView cardHoldPolicyView;
     ChatGrokBot.GrokBotOrderGiftView giftView;
     ChatGrokBot.GrokBotConnectHeaderView headerView;
     ChatGrokBot.GrokBotOrderItemSummaryView itemSummaryView;
@@ -18,10 +20,12 @@
     __C.UILabel shipToLabel;
     __C.UILabel statusLabel;
     __C.UIView ruleView;
+    ChatGrokBot.GrokBotOrderFieldRowView ? $__lazy_storage_$_cardHoldPolicyRowView;
     ChatGrokBot.GrokBotOrderFieldRowView ? $__lazy_storage_$_giftRowView;
     ChatGrokBot.GrokBotOrderFieldRowView ? $__lazy_storage_$_payWithRowView;
     ChatGrokBot.GrokBotOrderFieldRowView ? $__lazy_storage_$_shipToRowView;
     Swift.Array -> ChatGrokBot.GrokBotOrderAmountRowView amountRowViews;
+    Swift.Bool isButtonStackVertical;
     Swift.Array -> ChatGrokBot.GrokBotOrderItemRowView itemRowViews;
     ChatGrokBot.GrokBotOrder.Presentation ? presentation;
 }

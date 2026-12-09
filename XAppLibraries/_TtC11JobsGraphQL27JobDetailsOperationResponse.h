@@ -7,7 +7,7 @@
 
 @interface JobsGraphQL.JobDetailsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    JobsGraphQL.JobDetailsOperationResponse.JobByRestId ? jobByRestId;
+    JobsGraphQL.JobDetailsOperationResponse.JobByRestId ? job_by_rest_id;
 }
 
 @end

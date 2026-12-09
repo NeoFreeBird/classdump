@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetCreatorSubscriptionsStatusOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetCreatorSubscriptionsStatusOperationResponse.SubscriptionsByAuthorId ? subscriptionsByAuthorId;
+    ChatGraphQL.GetCreatorSubscriptionsStatusOperationResponse.SubscriptionsByAuthorId ? subscriptions_by_author_id;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.SoccerLineupTeamFragment.Players.Player : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    XSportsGraphQL.SoccerLineupTeamFragment.Players.Player.PlayerInformation ? playerInformation;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XSportsGraphQL.SoccerLineupTeamFragment.Players.Player.PlayerInformation ? player_information;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SearchHashtagTypeaheadOperationResponse.SearchByRawQuery.HashtagSearchTypeahead.Metadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.SearchHashtagTypeaheadOperationResponse.SearchByRawQuery.HashtagSearchTypeahead.Metadata.ResultContext ? resultContext;
+    ChatGraphQL.SearchHashtagTypeaheadOperationResponse.SearchByRawQuery.HashtagSearchTypeahead.Metadata.ResultContext ? result_context;
 }
 
 @end

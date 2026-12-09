@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.SportsProductTeamBroadcastFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String broadcastId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductBroadcastType broadcastType;
-    nominal type descriptor for GraphQLScalars.NumericString ? endedAtMs;
-    Swift.Bool favoriteTeam;
+    Swift.String broadcast_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductBroadcastType broadcast_type;
+    nominal type descriptor for GraphQLScalars.NumericString ? ended_at_ms;
+    Swift.Bool favorite_team;
     nominal type descriptor for GraphQLModels.TweetResultsFragment post;
-    Swift.Bool replayAvailable;
-    nominal type descriptor for GraphQLScalars.NumericString startedAtMs;
+    Swift.Bool replay_available;
+    nominal type descriptor for GraphQLScalars.NumericString started_at_ms;
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductLeagueTeamFragment team;
 }
 

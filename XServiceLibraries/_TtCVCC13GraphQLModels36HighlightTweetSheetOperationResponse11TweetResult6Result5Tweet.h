@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.HighlightTweetSheetOperationResponse.TweetResult.Result.Tweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.HighlightTweetSheetOperationResponse.TweetResult.Result.Tweet.HighlightsInfo ? highlightsInfo;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.HighlightTweetSheetOperationResponse.TweetResult.Result.Tweet.HighlightsInfo ? highlights_info;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

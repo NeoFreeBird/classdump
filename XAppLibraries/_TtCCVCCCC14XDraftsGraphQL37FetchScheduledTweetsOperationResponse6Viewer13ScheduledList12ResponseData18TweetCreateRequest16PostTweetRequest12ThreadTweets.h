@@ -7,12 +7,12 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? attachmentUrl;
-    Swift.Array -> XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.CashtagAttachmentOptions ? cashtagAttachmentOptions;
-    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString ? mediaIds;
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.MediaOptions ? mediaOptions;
-    Swift.Bool? possiblySensitive;
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.RichtextOptions ? richtextOptions;
+    Swift.String? attachment_url;
+    Swift.Array -> XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.CashtagAttachmentOptions ? cashtag_attachment_options;
+    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString ? media_ids;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.MediaOptions ? media_options;
+    Swift.Bool? possibly_sensitive;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.RichtextOptions ? richtext_options;
     Swift.String status;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateLinkModuleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userCreateLinkModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_create_link_module;
 }
 
 @end

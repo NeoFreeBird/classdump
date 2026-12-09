@@ -8,7 +8,7 @@
 @interface GraphQLModels.ApiMediaEntityVideoVariantFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int64 ? bitrate;
-    Swift.String? contentType;
+    Swift.String? content_type;
     Swift.String? url;
 }
 

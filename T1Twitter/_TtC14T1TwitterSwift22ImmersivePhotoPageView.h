@@ -7,7 +7,7 @@
 #include "T1ImageDisplayViewDownloadDelegate-Protocol.h"
 #include "T1ZoomableImageViewZoomDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo18T1ImageDisplayViewC, _$sySbcSg, _$sySo18T1ImageDisplayViewC_ __C.CGPoint _$stcSg, _$syycSg, __C.CGSize;
+@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo12CAShapeLayerC, _$sSo17TFNTwitterAccountC, _$sSo18T1ImageDisplayViewC, _$sSo24TIPImageFetchTransformer_pSg, _$sySbcSg, _$sySo18T1ImageDisplayViewC_ __C.CGPoint _$stcSg, _$syycSg, __C.CGSize;
 
 @interface T1TwitterSwift.ImmersivePhotoPageView : UIView <T1ZoomableImageViewZoomDelegate, T1ImageDisplayViewDelegate, T1ImageDisplayViewDownloadDelegate> { // (Swift)
     /* instance variables */
@@ -21,6 +21,8 @@
     __C.CGSize imageDimensions;
     nominal type descriptor for CoreGraphics.CGFloat lastZoomScale;
     nominal type descriptor for CoreGraphics.CGFloat cornerRadiusRatio;
+    __C.TIPImageFetchTransformer? imageTransformer;
+    __C.TFNTwitterAccount account;
     __C.CAShapeLayer mediaCornerMaskLayer;
     nominal type descriptor for CoreGraphics.CGFloat defaultZoomScale;
 }

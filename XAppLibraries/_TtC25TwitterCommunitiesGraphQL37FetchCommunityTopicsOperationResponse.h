@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.FetchCommunityTopicsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityTopicsNestedListFragment ? fetchCommunityTopics;
+    nominal type descriptor for GraphQLModels.CommunityTopicsNestedListFragment ? fetch_community_topics;
 }
 
 @end

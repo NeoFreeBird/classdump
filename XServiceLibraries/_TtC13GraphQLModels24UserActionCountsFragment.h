@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserActionCountsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? favoritesCount;
+    nominal type descriptor for Swift.Int64 ? favorites_count;
 }
 
 @end

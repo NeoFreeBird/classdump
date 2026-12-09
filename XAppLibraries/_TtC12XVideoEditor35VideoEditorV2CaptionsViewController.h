@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor35VideoEditorV2CaptionsViewController_h
 @import Foundation;
 
-@class UIViewController, XVideoEditor.VideoEditorSliderView, XVideoEditor.VideoEditorV2CaptionsEditResult _$s_ -> XVideoEditor.CaptionsToolExit _$stcSg, XVideoEditor.VideoEditorV2CaptionsViewController._Lifecycle, XVideoEditor.VideoEditorV2CaptionsViewModel, XVideoEditor.VideoEditorV2SizeSliderBinding, XVideoEditor.VideoEditorV2TextFaceViewModel, XVideoEditor.VideoEditorV2TextFontViewModel, XVideoEditor.VideoEditorV2TextPreviewPlacement, _$s12CoreGraphics7CGFloatVMn, _$s12XPhotoEditor28MediaStyleTrayViewControllerCMn, _$s7Combine18PassthroughSubjectCMn XVideoEditor.VideoEditorV2TextPreviewRequest _$ss5NeverOMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$syycSg;
+@class UIViewController, XVideoEditor.VideoEditorSliderView, XVideoEditor.VideoEditorV2CaptionsEditResult _$s_ -> XVideoEditor.CaptionsToolExit _$stcSg, XVideoEditor.VideoEditorV2CaptionsViewController._Lifecycle, XVideoEditor.VideoEditorV2CaptionsViewModel, XVideoEditor.VideoEditorV2SizeSliderBinding, XVideoEditor.VideoEditorV2TextFaceViewModel, XVideoEditor.VideoEditorV2TextFontViewModel, XVideoEditor.VideoEditorV2TextPreviewPlacement, XVideoEditor.VideoEditorV2ToolTrayTransition _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$s12XPhotoEditor28MediaStyleTrayViewControllerCMn, _$s7Combine18PassthroughSubjectCMn XVideoEditor.VideoEditorV2TextPreviewRequest _$ss5NeverOMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$syycSg;
 
 @interface XVideoEditor.VideoEditorV2CaptionsViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -20,6 +20,7 @@
     nominal type descriptor for CoreGraphics.CGFloat controlsRowHeight;
     XVideoEditor.VideoEditorV2CaptionsEditResult  first-element-marker  -> XVideoEditor.CaptionsToolExit _$stcSg onFinish;
     (() -> ())? onFinishWillBegin;
+    XVideoEditor.VideoEditorV2ToolTrayTransition _$scSg -> onTrayTransition;
 }
 
 /* instance methods */

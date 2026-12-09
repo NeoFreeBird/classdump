@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CommerceProductFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ProductCoreDataFragment ? productCoreData;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.ProductCoreDataFragment ? product_core_data;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

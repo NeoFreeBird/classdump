@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.UserCommunityInviteMutationErrorFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserCommunityInviteMutationErrorReason inviteMutationErrorReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserCommunityInviteMutationErrorReason invite_mutation_error_reason;
     Swift.String? message;
 }
 

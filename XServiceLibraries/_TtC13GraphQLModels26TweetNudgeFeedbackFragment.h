@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.TweetNudgeFeedbackFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? ctaOption1;
-    Swift.String? ctaOption2;
+    Swift.String? cta_option1;
+    Swift.String? cta_option2;
     Swift.String? heading;
-    Swift.String? iconName;
-    Swift.String? linkText;
-    Swift.String? postFeedbackText;
+    Swift.String? icon_name;
+    Swift.String? link_text;
+    Swift.String? post_feedback_text;
     Swift.String? subheading;
     Swift.String? text;
 }

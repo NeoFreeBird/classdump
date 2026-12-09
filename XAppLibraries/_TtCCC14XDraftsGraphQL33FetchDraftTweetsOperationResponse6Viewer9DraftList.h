@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData ? responseData;
+    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData ? response_data;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.ResetPasscodeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.ResetPasscodeOperationResponse.XchatResetPasscode ? xchatResetPasscode;
+    ChatGraphQL.ResetPasscodeOperationResponse.XchatResetPasscode ? xchat_reset_passcode;
 }
 
 @end

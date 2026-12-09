@@ -9,7 +9,7 @@
     /* instance variables */
     ExpandedBioGraphQL.WorkExperienceBlockDataFragment.CompanyProfileResults.Result.ApiCompanyProfile.Core ? core;
     ExpandedBioGraphQL.WorkExperienceBlockDataFragment.CompanyProfileResults.Result.ApiCompanyProfile.Logo ? logo;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

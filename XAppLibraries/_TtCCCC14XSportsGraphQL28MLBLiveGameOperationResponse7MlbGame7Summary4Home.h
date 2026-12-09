@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.MLBLiveGameOperationResponse.MlbGame.Summary.Home : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBPitcherLineFragment ? currentPitcher;
+    XSportsGraphQL.MLBPitcherLineFragment ? current_pitcher;
     nominal type descriptor for Swift.Int32 ? errors;
     nominal type descriptor for Swift.Int32 ? hits;
     nominal type descriptor for Swift.Int32 ? runs;

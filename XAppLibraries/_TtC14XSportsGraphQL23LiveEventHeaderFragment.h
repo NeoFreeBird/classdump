@@ -7,22 +7,22 @@
 
 @interface XSportsGraphQL.LiveEventHeaderFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? badgeText;
-    nominal type descriptor for GraphQLScalars.NumericString ? clockObservedAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString ? clockRemainingMs;
+    Swift.String? badge_text;
+    nominal type descriptor for GraphQLScalars.NumericString ? clock_observed_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString ? clock_remaining_ms;
     Swift.Array -> XSportsGraphQL.LiveEntityFragment competitors;
-    Swift.String? flagCountryCode;
-    Swift.Bool isClockRunning;
+    Swift.String? flag_country_code;
+    Swift.Bool is_clock_running;
     XSportsGraphQL.LiveEntityFragment ? leading;
     XSportsGraphQL.LiveEventHeaderFragment.Logo ? logo;
-    Swift.String? periodHalf;
-    nominal type descriptor for Swift.Int32 ? periodNumber;
-    Swift.String? periodType;
-    Swift.String primaryStatusText;
-    nominal type descriptor for Swift.Int32 ? regulationPeriods;
-    Swift.String? secondaryStatusText;
+    Swift.String? period_half;
+    nominal type descriptor for Swift.Int32 ? period_number;
+    Swift.String? period_type;
+    Swift.String primary_status_text;
+    nominal type descriptor for Swift.Int32 ? regulation_periods;
+    Swift.String? secondary_status_text;
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.LiveEventHeaderFragment.Situation ? situation;
-    nominal type descriptor for GraphQLScalars.NumericString ? startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? starts_at_ms;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveHeaderTemplate template;
     Swift.String? title;
     XSportsGraphQL.LiveEntityFragment ? trailing;

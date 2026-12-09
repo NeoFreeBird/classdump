@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokDeleteConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokDeleteConversationOperationResponse.DeleteGrokConversation ? deleteGrokConversation;
+    GraphQLModels.GrokDeleteConversationOperationResponse.DeleteGrokConversation ? delete_grok_conversation;
 }
 
 @end

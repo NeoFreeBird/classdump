@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ClearGrokConversationsOperationResponse.ClearGrokConversations.GrokDeletionError : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.GrokErrorCode errorCode;
+    GraphQLModels.Enumeration GraphQLScalars.GrokErrorCode error_code;
 }
 
 @end

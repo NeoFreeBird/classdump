@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListManagementTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.ListManagementTimelineOperationResponse.Viewer.ListManagementTimeline ? listManagementTimeline;
+    TwitterListsGraphQL.ListManagementTimelineOperationResponse.Viewer.ListManagementTimeline ? list_management_timeline;
 }
 
 @end

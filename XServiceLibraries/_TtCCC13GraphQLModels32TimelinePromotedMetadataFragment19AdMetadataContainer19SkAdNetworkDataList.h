@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.SkAdNetworkDataList : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? adNetworkId;
-    GraphQLScalars.NumericString ? campaignId;
-    Swift.String? dstAppId;
-    nominal type descriptor for Swift.Int64 ? fidelityType;
-    nominal type descriptor for Swift.Int64 ? impressionTimeInMillis;
+    Swift.String? ad_network_id;
+    GraphQLScalars.NumericString ? campaign_id;
+    Swift.String? dst_app_id;
+    nominal type descriptor for Swift.Int64 ? fidelity_type;
+    nominal type descriptor for Swift.Int64 ? impression_time_in_millis;
     Swift.String? nonce;
     Swift.String? signature;
-    Swift.String? srcAppId;
+    Swift.String? src_app_id;
     Swift.String? version;
 }
 

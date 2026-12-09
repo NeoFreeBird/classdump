@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ImmersiveProfileViewerOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ImmersiveProfileViewerOperationResponse.ProfileViewerExploreMixerTimeline ? profileViewerExploreMixerTimeline;
+    GraphQLModels.ImmersiveProfileViewerOperationResponse.ProfileViewerExploreMixerTimeline ? profile_viewer_explore_mixer_timeline;
 }
 
 @end

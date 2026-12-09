@@ -8,9 +8,9 @@
 @interface GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2.Nudge : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLScalars.NumericString id;
-    GraphQLModels.Union GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2.Nudge.NudgeType nudgeType;
-    Swift.String? proposedTweetLanguage;
-    GraphQLModels.Union GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2.Nudge.TweetNudge ? tweetNudge;
+    GraphQLModels.Union GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2.Nudge.NudgeType nudge_type;
+    Swift.String? proposed_tweet_language;
+    GraphQLModels.Union GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2.Nudge.TweetNudge ? tweet_nudge;
 }
 
 @end

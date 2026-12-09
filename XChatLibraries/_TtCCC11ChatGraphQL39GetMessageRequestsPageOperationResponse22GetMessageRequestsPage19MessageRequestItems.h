@@ -7,13 +7,13 @@
 
 @interface ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String conversationId;
-    [Swift.String]? encodedConversationKeyChangeEvents;
-    Swift.String? encodedMessageCreateEvent;
-    [Swift.String]? latestMessageEvents;
-    Swift.Array -> ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.LatestReadEventsPerParticipant ? latestReadEventsPerParticipant;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MessageRequestType ? messageRequestType;
-    Swift.Array -> ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults ? socialProofUsersResults;
+    Swift.String conversation_id;
+    [Swift.String]? encoded_conversation_key_change_events;
+    Swift.String? encoded_message_create_event;
+    [Swift.String]? latest_message_events;
+    Swift.Array -> ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.LatestReadEventsPerParticipant ? latest_read_events_per_participant;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MessageRequestType ? message_request_type;
+    Swift.Array -> ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults ? social_proof_users_results;
 }
 
 @end

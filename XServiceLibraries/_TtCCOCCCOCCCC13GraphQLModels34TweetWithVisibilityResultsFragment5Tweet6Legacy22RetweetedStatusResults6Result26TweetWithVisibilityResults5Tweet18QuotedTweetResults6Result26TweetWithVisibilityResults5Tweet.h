@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults.Tweet.QuotedTweetResults.Result.TweetWithVisibilityResults.Tweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

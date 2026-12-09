@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DeleteMobileAppModuleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userDeleteAppModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_delete_app_module;
 }
 
 @end

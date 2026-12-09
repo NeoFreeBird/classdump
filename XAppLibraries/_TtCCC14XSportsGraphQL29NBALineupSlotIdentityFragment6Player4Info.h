@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NBALineupSlotIdentityFragment.Player.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.SportsDataImageFragment ? headshot;
-    XSportsGraphQL.SportsAthleteXAccountFragment ? xAccount;
+    XSportsGraphQL.SportsAthleteXAccountFragment ? x_account;
 }
 
 @end

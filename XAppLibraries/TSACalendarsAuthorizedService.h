@@ -17,6 +17,8 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* class methods */
++ (_Bool)statusReadOffMainThread;
++ (void)setStatusReadOffMainThread:(_Bool)thread;
 + (long long)_mapStatus:(long long)status;
 
 /* instance methods */

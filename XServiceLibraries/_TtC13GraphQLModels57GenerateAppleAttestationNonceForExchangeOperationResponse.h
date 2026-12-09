@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GenerateAppleAttestationNonceForExchangeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GenerateAppleAttestationNonceForExchangeOperationResponse.GenerateAttestationNonce ? generateAttestationNonce;
+    GraphQLModels.GenerateAppleAttestationNonceForExchangeOperationResponse.GenerateAttestationNonce ? generate_attestation_nonce;
 }
 
 @end

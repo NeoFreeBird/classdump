@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SendMessageCreateOperationResponse.XchatSendCreateMessageEvent : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? encodedMessageEvent;
+    Swift.String? encoded_message_event;
 }
 
 @end

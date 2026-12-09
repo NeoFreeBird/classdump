@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.AboutModuleConfigFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? enableCall;
-    Swift.Bool? enableDm;
-    Swift.Bool? enableEmail;
-    Swift.Bool? enableLocationMap;
-    Swift.Bool? enableSms;
-    Swift.Bool? showDirections;
-    GraphQLScalars.NumericString ? venueId;
+    Swift.Bool? enable_call;
+    Swift.Bool? enable_dm;
+    Swift.Bool? enable_email;
+    Swift.Bool? enable_location_map;
+    Swift.Bool? enable_sms;
+    Swift.Bool? show_directions;
+    GraphQLScalars.NumericString ? venue_id;
 }
 
 @end

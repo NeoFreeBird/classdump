@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatRequestTokenOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatRequestTokenOperationResponse.XchatRequestToken xchatRequestToken;
+    CallGraphQL.XChatRequestTokenOperationResponse.XchatRequestToken xchat_request_token;
 }
 
 @end

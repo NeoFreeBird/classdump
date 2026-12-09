@@ -71,7 +71,6 @@
 - (id)calculatedLayoutMetrics;
 - (void)didTapInlineActionButton:(id)button;
 - (void)didTapInlineActionButton:(id)button withPrompt:(id)prompt menuItem:(long long)item;
-- (void)didTapSecondaryInlineActionButton:(id)button;
 - (void)inlineActionButtonDidRecognizeLongPressBegan:(id)began;
 - (_Bool)isAlternateActionEnabledForInlineActionButton:(id)button;
 - (void)didTriggerAlternateActionInInlineActionButton:(id)button;

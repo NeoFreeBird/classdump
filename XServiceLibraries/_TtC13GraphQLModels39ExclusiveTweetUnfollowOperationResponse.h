@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExclusiveTweetUnfollowOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.ExclusiveTweetUnfollowOperationResponse.ExclusiveTweetUnfollow ? exclusiveTweetUnfollow;
+    GraphQLModels.Union GraphQLModels.ExclusiveTweetUnfollowOperationResponse.ExclusiveTweetUnfollow ? exclusive_tweet_unfollow;
 }
 
 @end

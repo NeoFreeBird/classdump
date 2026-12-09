@@ -9,9 +9,9 @@
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? attendance;
     Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment.Content.InfoCardModule.Broadcasts broadcasts;
-    nominal type descriptor for GraphQLScalars.NumericString ? startsAtMs;
-    Swift.String? venueLocation;
-    Swift.String? venueName;
+    nominal type descriptor for GraphQLScalars.NumericString ? starts_at_ms;
+    Swift.String? venue_location;
+    Swift.String? venue_name;
 }
 
 @end

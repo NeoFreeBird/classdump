@@ -15,7 +15,6 @@
 
 /* class methods */
 + (_Bool)supportsSecureCoding;
-+ (void)setSupportsSecureCoding:(_Bool)coding;
 
 /* instance methods */
 - (id)initWithLatitude:(double)latitude longitude:(double)longitude;

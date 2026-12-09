@@ -8,15 +8,15 @@
 @interface XSportsGraphQL.SportsProductTeamTransactionsOperationResponse.SportsProductTeamTransactions.Transactions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String description;
-    Swift.String effectiveDate;
+    Swift.String effective_date;
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductLeagueTeamFragment ? from;
-    nominal type descriptor for GraphQLScalars.NumericString ? playerId;
-    Swift.String playerName;
+    nominal type descriptor for GraphQLScalars.NumericString ? player_id;
+    Swift.String player_name;
     Swift.String? position;
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductLeagueTeamFragment ? to;
-    Swift.String? transactionCode;
-    Swift.String transactionId;
-    Swift.String? transactionType;
+    Swift.String? transaction_code;
+    Swift.String transaction_id;
+    Swift.String? transaction_type;
 }
 
 @end

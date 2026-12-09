@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.EnableTotpTwoFactorFinishOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.EnableTotpTwoFactorFinishOperationResponse.EnableTotpTwoFactorFinish ? enableTotpTwoFactorFinish;
+    GraphQLModels.EnableTotpTwoFactorFinishOperationResponse.EnableTotpTwoFactorFinish ? enable_totp_two_factor_finish;
 }
 
 @end

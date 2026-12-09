@@ -7,17 +7,17 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.ExtStickerInfo.Stickers : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? annotationId;
-    Swift.Double aspectRatio;
-    GraphQLScalars.NumericString ? groupAnnotationId;
+    GraphQLScalars.NumericString ? annotation_id;
+    Swift.Double aspect_ratio;
+    GraphQLScalars.NumericString ? group_annotation_id;
     GraphQLScalars.NumericString id;
-    GraphQLScalars.NumericString ? stickerSetAnnotationId;
-    Swift.Double transformA;
-    Swift.Double transformB;
-    Swift.Double transformC;
-    Swift.Double transformD;
-    Swift.Double transformTx;
-    Swift.Double transformTy;
+    GraphQLScalars.NumericString ? sticker_set_annotation_id;
+    Swift.Double transform_a;
+    Swift.Double transform_b;
+    Swift.Double transform_c;
+    Swift.Double transform_d;
+    Swift.Double transform_tx;
+    Swift.Double transform_ty;
 }
 
 @end

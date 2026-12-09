@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastViewersOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastViewersOperationResponse.BroadcastViewersGql broadcastViewersGql;
+    GraphQLModels.BroadcastViewersOperationResponse.BroadcastViewersGql broadcast_viewers_gql;
 }
 
 @end

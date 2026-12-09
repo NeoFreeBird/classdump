@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetResultsByRestIdsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TweetResultsFragment ? tweetResultsByRestIds;
+    Swift.Array -> GraphQLModels.TweetResultsFragment ? tweet_results_by_rest_ids;
 }
 
 @end

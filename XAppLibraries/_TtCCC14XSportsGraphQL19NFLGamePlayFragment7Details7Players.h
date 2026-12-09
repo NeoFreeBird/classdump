@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLGamePlayFragment.Details.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NFLPlayerFragment playerId;
+    XSportsGraphQL.NFLPlayerFragment player_id;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballDetailRole role;
 }
 

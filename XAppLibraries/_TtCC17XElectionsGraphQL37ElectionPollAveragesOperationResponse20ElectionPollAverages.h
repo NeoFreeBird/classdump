@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages ? pollAverages;
+    Swift.Array -> XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages ? poll_averages;
 }
 
 @end

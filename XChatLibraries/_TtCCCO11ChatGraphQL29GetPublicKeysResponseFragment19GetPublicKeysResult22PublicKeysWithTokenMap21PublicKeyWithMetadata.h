@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap.PublicKeyWithMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap.PublicKeyWithMetadata.PublicKey publicKey;
+    ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap.PublicKeyWithMetadata.PublicKey public_key;
     nominal type descriptor for GraphQLScalars.NumericString version;
 }
 

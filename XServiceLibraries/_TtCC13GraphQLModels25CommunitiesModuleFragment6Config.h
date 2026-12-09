@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunitiesModuleFragment.Config : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunitiesModuleFragment.Config.CommunityResults communityResults;
+    GraphQLModels.CommunitiesModuleFragment.Config.CommunityResults community_results;
 }
 
 @end

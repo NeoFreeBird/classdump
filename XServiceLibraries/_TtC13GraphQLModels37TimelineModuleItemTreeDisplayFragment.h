@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineModuleItemTreeDisplayFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleDisplayType ? displayType;
-    Swift.Bool? indentFromParent;
-    Swift.Bool? isAnchorChild;
-    Swift.String? parentModuleItemEntryId;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleDisplayType ? display_type;
+    Swift.Bool? indent_from_parent;
+    Swift.Bool? is_anchor_child;
+    Swift.String? parent_module_item_entry_id;
 }
 
 @end

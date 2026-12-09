@@ -20,6 +20,7 @@
     Swift.Bool? skipAuthorCommunityRelationship;
     Swift.Bool? includeUnmentionInfoOverride;
     GraphQLScalars.CtaDisplayLocationInput ? ctaDisplayLocation;
+    Swift.Bool? includeCohostInvite;
     Swift.Bool includeCanPay;
     Swift.Bool includeCommunityAnalysis;
     Swift.Bool includeCta;

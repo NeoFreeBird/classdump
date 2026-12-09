@@ -8,24 +8,24 @@
 @interface XSportsGraphQL.SportsProductTeamProfileOperationResponse.SportsProductTeamProfile : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? abbreviation;
-    Swift.String? championshipSeasons;
-    nominal type descriptor for Swift.Int32 ? championshipsWon;
+    Swift.String? championship_seasons;
+    nominal type descriptor for Swift.Int32 ? championships_won;
     Swift.Array -> XSportsGraphQL.SportsProductCoachFragment coaches;
     Swift.String? conference;
-    nominal type descriptor for Swift.Int32 ? conferenceTitles;
+    nominal type descriptor for Swift.Int32 ? conference_titles;
     Swift.String? division;
-    nominal type descriptor for Swift.Int32 ? divisionTitles;
+    nominal type descriptor for Swift.Int32 ? division_titles;
     nominal type descriptor for Swift.Int32 ? founded;
-    Swift.String? generalManager;
-    XSportsGraphQL.SportsProductCoachFragment ? headCoach;
+    Swift.String? general_manager;
+    XSportsGraphQL.SportsProductCoachFragment ? head_coach;
     Swift.String league;
     Swift.String? market;
     Swift.String? mascot;
     Swift.String? name;
     Swift.String? owner;
-    nominal type descriptor for Swift.Int32 ? playoffAppearances;
+    nominal type descriptor for Swift.Int32 ? playoff_appearances;
     Swift.String? president;
-    nominal type descriptor for GraphQLScalars.NumericString teamId;
+    nominal type descriptor for GraphQLScalars.NumericString team_id;
     XSportsGraphQL.SportsProductVenueDetailFragment ? venue;
 }
 

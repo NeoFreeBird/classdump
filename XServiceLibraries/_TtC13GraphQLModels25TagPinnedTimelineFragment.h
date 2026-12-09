@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.TagPinnedTimelineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? iconImageUrl;
-    Swift.String iconName;
+    Swift.String? icon_image_url;
+    Swift.String icon_name;
     Swift.String name;
     Swift.String scribe;
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.TagPinnedTimelineSpecialEffect _$sGGSg -> specialEffects;
-    Swift.String? tabLabel;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.TagPinnedTimelineSpecialEffect _$sGGSg -> special_effects;
+    Swift.String? tab_label;
     Swift.String tag;
 }
 

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.VerifyXChatNumberOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.VerifyXChatNumberOperationResponse.XchatVerifyXNumber xchatVerifyXNumber;
+    ChatGraphQL.VerifyXChatNumberOperationResponse.XchatVerifyXNumber xchat_verify_x_number;
 }
 
 @end

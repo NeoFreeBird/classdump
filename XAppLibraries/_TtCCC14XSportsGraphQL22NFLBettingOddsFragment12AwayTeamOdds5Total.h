@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLBettingOddsFragment.AwayTeamOdds.Total : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? subTitle;
+    Swift.String? sub_title;
     Swift.String title;
 }
 

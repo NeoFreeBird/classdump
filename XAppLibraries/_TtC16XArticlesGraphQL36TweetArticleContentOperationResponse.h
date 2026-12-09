@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.TweetArticleContentOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.TweetArticleContentOperationResponse.TweetResultByRestId tweetResultByRestId;
+    XArticlesGraphQL.TweetArticleContentOperationResponse.TweetResultByRestId tweet_result_by_rest_id;
 }
 
 @end

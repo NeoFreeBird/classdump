@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.RejectJoinGroupOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.RejectJoinGroupOperationResponse.XchatRejectJoinGroup ? xchatRejectJoinGroup;
+    ChatGraphQL.RejectJoinGroupOperationResponse.XchatRejectJoinGroup ? xchat_reject_join_group;
 }
 
 @end

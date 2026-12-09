@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserPropertiesFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? hasExtendedProfile;
-    Swift.Bool? hasNoScreenName;
+    Swift.Bool? has_extended_profile;
+    Swift.Bool? has_no_screen_name;
 }
 
 @end

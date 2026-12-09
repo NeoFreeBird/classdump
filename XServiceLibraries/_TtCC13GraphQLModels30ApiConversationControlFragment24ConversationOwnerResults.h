@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiConversationControlFragment.ConversationOwnerResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.ApiConversationControlFragment.ConversationOwnerResults.Result ? result;
 }
 

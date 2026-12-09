@@ -9,18 +9,18 @@
     /* instance variables */
     GraphQLModels.TimelineBadgeFragment ? badge;
     GraphQLModels.TimelineEventSummaryFragment.Event event;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineEventSummaryDisplayType eventDisplayType;
-    GraphQLModels.TimelineUrlFragment eventUrl;
-    Swift.Array -> GraphQLModels.TimelineGroupedTrendFragment ? groupedTrends;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineEventSummaryDisplayType event_display_type;
+    GraphQLModels.TimelineUrlFragment event_url;
+    Swift.Array -> GraphQLModels.TimelineGroupedTrendFragment ? grouped_trends;
     GraphQLModels.TimelineImageVariantFragment ? image;
     GraphQLModels.TimelineMediaFragment ? media;
-    GraphQLModels.TimelinePromotedMetadataFragment ? promotedMetadata;
-    GraphQLModels.UserResultsFragment ? publisherResults;
-    GraphQLModels.TimelineRichTextFragment ? richContext;
-    GraphQLModels.TimelineScoreEventFragment ? scoreEvent;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
-    Swift.String? supportingText;
-    Swift.String? timeString;
+    GraphQLModels.TimelinePromotedMetadataFragment ? promoted_metadata;
+    GraphQLModels.UserResultsFragment ? publisher_results;
+    GraphQLModels.TimelineRichTextFragment ? rich_context;
+    GraphQLModels.TimelineScoreEventFragment ? score_event;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
+    Swift.String? supporting_text;
+    Swift.String? time_string;
     Swift.String title;
 }
 

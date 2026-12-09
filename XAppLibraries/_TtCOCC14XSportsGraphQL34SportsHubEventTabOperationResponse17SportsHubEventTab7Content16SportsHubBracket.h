@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubBracket : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString bracketRestId;
+    nominal type descriptor for GraphQLScalars.NumericString bracket_rest_id;
     XSportsGraphQL.SportsHubCompetitorFragment ? champion;
     Swift.Array -> XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubBracket.Columns columns;
     Swift.Array -> XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubBracket.Matchups matchups;
     Swift.Array -> XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubBracket.Regions regions;
-    nominal type descriptor for Swift.Int32 rowCount;
+    nominal type descriptor for Swift.Int32 row_count;
     Swift.String title;
 }
 

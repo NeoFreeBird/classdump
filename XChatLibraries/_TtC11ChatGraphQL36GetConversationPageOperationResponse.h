@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetConversationPageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetConversationPageOperationResponse.GetConversationPage ? getConversationPage;
+    ChatGraphQL.GetConversationPageOperationResponse.GetConversationPage ? get_conversation_page;
 }
 
 @end

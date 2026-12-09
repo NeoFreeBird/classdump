@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer.HotZones ? hotZones;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer.SeasonStats ? seasonStats;
+    XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer.HotZones ? hot_zones;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer.SeasonStats ? season_stats;
 }
 
 @end

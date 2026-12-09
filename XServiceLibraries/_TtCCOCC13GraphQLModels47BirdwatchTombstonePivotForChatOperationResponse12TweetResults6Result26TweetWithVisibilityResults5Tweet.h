@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.BirdwatchTombstonePivotForChatOperationResponse.TweetResults.Result.TweetWithVisibilityResults.Tweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BirdwatchPivotFragment ? birdwatchTombstonePivot;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.BirdwatchPivotFragment ? birdwatch_tombstone_pivot;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

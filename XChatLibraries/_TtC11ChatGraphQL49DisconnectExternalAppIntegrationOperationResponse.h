@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DisconnectExternalAppIntegrationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DisconnectExternalAppIntegrationOperationResponse.XchatDisconnectExternalAppIntegration ? xchatDisconnectExternalAppIntegration;
+    ChatGraphQL.DisconnectExternalAppIntegrationOperationResponse.XchatDisconnectExternalAppIntegration ? xchat_disconnect_external_app_integration;
 }
 
 @end

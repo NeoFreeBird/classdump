@@ -7,20 +7,20 @@
 
 @interface XSportsGraphQL.F1TeamProfileOperationResponse.F1Team.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? baseLocation;
-    Swift.String? carChassis;
-    Swift.String? carEngine;
-    Swift.String? carName;
-    Swift.String? countryCode;
+    Swift.String? base_location;
+    Swift.String? car_chassis;
+    Swift.String? car_engine;
+    Swift.String? car_name;
+    Swift.String? country_code;
     Swift.String? debut;
-    Swift.String? firstPole;
-    Swift.String? firstVictory;
-    nominal type descriptor for Swift.Int32 ? foundationYear;
+    Swift.String? first_pole;
+    Swift.String? first_victory;
+    nominal type descriptor for Swift.Int32 ? foundation_year;
     Swift.String? nationality;
-    Swift.String? teamPrincipal;
-    Swift.String? technicalDirector;
-    nominal type descriptor for Swift.Int32 ? worldChampionships;
-    XSportsGraphQL.SportsRosterXAccountFragment ? xAccount;
+    Swift.String? team_principal;
+    Swift.String? technical_director;
+    nominal type descriptor for Swift.Int32 ? world_championships;
+    XSportsGraphQL.SportsRosterXAccountFragment ? x_account;
 }
 
 @end

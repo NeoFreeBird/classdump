@@ -7,7 +7,7 @@
 
 @interface XBookmarksGraphQL.BookmarkFolderTweetPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? bookmarkCollectionTweetPut;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? bookmark_collection_tweet_put;
 }
 
 @end

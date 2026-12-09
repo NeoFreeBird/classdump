@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokBotInXChatSettingsOperationResponse.GrokBotInXChatSettings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool allBotsPushEnabled;
+    Swift.Bool all_bots_push_enabled;
 }
 
 @end

@@ -10,7 +10,7 @@
     JobsGraphQL.JobResultFragment.ApiJob.CompanyProfileResults.Result.ApiCompanyProfile.Core ? core;
     Swift.String id;
     JobsGraphQL.JobResultFragment.ApiJob.CompanyProfileResults.Result.ApiCompanyProfile.Logo ? logo;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

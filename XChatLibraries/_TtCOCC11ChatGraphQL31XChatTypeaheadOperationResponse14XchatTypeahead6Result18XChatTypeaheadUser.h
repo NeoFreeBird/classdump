@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead.Result.XChatTypeaheadUser : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatUserResultsFragment userResults;
+    ChatGraphQL.XChatUserResultsFragment user_results;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatSendGrokMessagePlaintextOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatSendGrokMessagePlaintextOperationResponse.XchatSendGrokMessage ? xchatSendGrokMessage;
+    ChatGraphQL.XChatSendGrokMessagePlaintextOperationResponse.XchatSendGrokMessage ? xchat_send_grok_message;
 }
 
 @end

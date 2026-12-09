@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? createdAtMs;
+    nominal type descriptor for Swift.Int64 ? created_at_ms;
     Swift.String? name;
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

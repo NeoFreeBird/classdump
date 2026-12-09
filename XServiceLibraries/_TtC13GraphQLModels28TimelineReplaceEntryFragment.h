@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineReplaceEntryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineTimelineEntryFragment entry;
-    Swift.String entryIdToReplace;
+    Swift.String entry_id_to_replace;
 }
 
 @end

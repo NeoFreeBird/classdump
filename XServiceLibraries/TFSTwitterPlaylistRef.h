@@ -8,6 +8,7 @@
 @interface TFSTwitterPlaylistRef : NSObject { // (Swift)
     /* instance variables */
     B24@0:8@"NSString"16 metadata;
+    B24@0:8@"NSString"16 autoAdvance;
 }
 
 @property (nonatomic, readonly) NSString *playlistID;

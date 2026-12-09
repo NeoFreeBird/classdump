@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ApiGrokAnnotationsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isComicTranslationAvailable;
-    Swift.Bool? isImageEditableByGrok;
+    Swift.Bool? is_comic_translation_available;
+    Swift.Bool? is_image_editable_by_grok;
 }
 
 @end

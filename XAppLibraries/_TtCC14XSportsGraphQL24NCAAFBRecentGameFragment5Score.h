@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NCAAFBRecentGameFragment.Score : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballGameStatus status;
-    XSportsGraphQL.NCAAFBRecentGameFragment.Score.TeamScoreSummaries teamScoreSummaries;
+    XSportsGraphQL.NCAAFBRecentGameFragment.Score.TeamScoreSummaries team_score_summaries;
 }
 
 @end

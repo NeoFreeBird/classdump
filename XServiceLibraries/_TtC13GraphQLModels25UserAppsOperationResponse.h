@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserAppsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserAppsOperationResponse.WriteUserInstalledApps writeUserInstalledApps;
+    GraphQLModels.UserAppsOperationResponse.WriteUserInstalledApps write_user_installed_apps;
 }
 
 @end

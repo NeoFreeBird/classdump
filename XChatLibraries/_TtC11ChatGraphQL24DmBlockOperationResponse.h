@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DmBlockOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DmBlockOperationResponse.UserDmBlock ? userDmBlock;
+    ChatGraphQL.DmBlockOperationResponse.UserDmBlock ? user_dm_block;
 }
 
 @end

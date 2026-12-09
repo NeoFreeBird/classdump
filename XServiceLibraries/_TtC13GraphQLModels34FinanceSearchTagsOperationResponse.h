@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinanceSearchTagsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.FinanceSearchAssetsResponseFragment ? financeSearchTags;
+    GraphQLModels.FinanceSearchAssetsResponseFragment ? finance_search_tags;
 }
 
 @end

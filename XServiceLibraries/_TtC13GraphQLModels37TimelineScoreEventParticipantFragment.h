@@ -9,15 +9,15 @@
     /* instance variables */
     Swift.String? affiliation;
     GraphQLModels.TimelineColorFragment ? color;
-    Swift.String? fullName;
+    Swift.String? full_name;
     Swift.String id;
     GraphQLModels.TimelineImageVariantFragment ? logo;
-    Swift.String? participantType;
-    Swift.Array -> GraphQLModels.TimelineScoreEventParticipantFragment.PeriodScores ? periodScores;
+    Swift.String? participant_type;
+    Swift.Array -> GraphQLModels.TimelineScoreEventParticipantFragment.PeriodScores ? period_scores;
     Swift.String? score;
-    Swift.String? secondaryScore;
-    Swift.String? shortName;
-    GraphQLScalars.NumericString ? twitterUserId;
+    Swift.String? secondary_score;
+    Swift.String? short_name;
+    GraphQLScalars.NumericString ? twitter_user_id;
 }
 
 @end

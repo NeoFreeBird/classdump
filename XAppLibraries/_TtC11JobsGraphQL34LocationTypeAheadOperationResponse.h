@@ -7,7 +7,7 @@
 
 @interface JobsGraphQL.LocationTypeAheadOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> JobsGraphQL.LocationTypeAheadOperationResponse.LocationTypeAhead ? locationTypeAhead;
+    Swift.Array -> JobsGraphQL.LocationTypeAheadOperationResponse.LocationTypeAhead ? location_type_ahead;
 }
 
 @end

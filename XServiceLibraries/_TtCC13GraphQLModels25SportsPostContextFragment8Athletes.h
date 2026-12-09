@@ -7,15 +7,15 @@
 
 @interface GraphQLModels.SportsPostContextFragment.Athletes : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? gameDayLabel;
-    Swift.String? headshotUrl;
-    Swift.Bool isHome;
+    Swift.String? game_day_label;
+    Swift.String? headshot_url;
+    Swift.Bool is_home;
     Swift.String name;
-    Swift.String? opponentAbbreviation;
-    GraphQLScalars.NumericString playerRestId;
-    Swift.String? shortName;
-    Swift.String statLine;
-    GraphQLScalars.NumericString ? teamRestId;
+    Swift.String? opponent_abbreviation;
+    GraphQLScalars.NumericString player_rest_id;
+    Swift.String? short_name;
+    Swift.String stat_line;
+    GraphQLScalars.NumericString ? team_rest_id;
 }
 
 @end

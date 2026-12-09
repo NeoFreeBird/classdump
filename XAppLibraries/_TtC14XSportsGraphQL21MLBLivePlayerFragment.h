@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.MLBLivePlayerFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
     XSportsGraphQL.MLBLivePlayerFragment.Player ? player;
     Swift.String? position;

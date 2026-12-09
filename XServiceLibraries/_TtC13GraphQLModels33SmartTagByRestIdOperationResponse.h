@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SmartTagByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SmartTagByRestIdOperationResponse.SmartTagByRestId ? smartTagByRestId;
+    GraphQLModels.SmartTagByRestIdOperationResponse.SmartTagByRestId ? smart_tag_by_rest_id;
 }
 
 @end

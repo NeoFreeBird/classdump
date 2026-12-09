@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ConversationControlDeleteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweetConversationControlDelete;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweet_conversation_control_delete;
 }
 
 @end

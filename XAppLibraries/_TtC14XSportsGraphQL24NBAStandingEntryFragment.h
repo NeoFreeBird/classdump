@@ -9,23 +9,23 @@
     /* instance variables */
     Swift.String? abbreviation;
     XSportsGraphQL.NBALeagueRefFragment ? conference;
-    nominal type descriptor for Swift.Int32 ? conferenceRank;
+    nominal type descriptor for Swift.Int32 ? conference_rank;
     XSportsGraphQL.NBALeagueRefFragment ? division;
-    nominal type descriptor for Swift.Int32 ? divisionRank;
-    Swift.Double? gamesBehindConference;
-    Swift.Double? gamesBehindDivision;
+    nominal type descriptor for Swift.Int32 ? division_rank;
+    Swift.Double? games_behind_conference;
+    Swift.Double? games_behind_division;
     XSportsGraphQL.NBARecordFragment ? home;
-    XSportsGraphQL.NBARecordFragment ? last10;
+    XSportsGraphQL.NBARecordFragment ? last_10;
     nominal type descriptor for Swift.Int32 losses;
     Swift.String name;
-    Swift.Double? pointDiff;
-    Swift.Double? pointsAgainst;
-    Swift.Double? pointsFor;
+    Swift.Double? point_diff;
+    Swift.Double? points_against;
+    Swift.Double? points_for;
     XSportsGraphQL.NBARecordFragment ? road;
     Swift.String? streak;
     XSportsGraphQL.NBATeamFragment team;
-    XSportsGraphQL.NBARecordFragment ? vsConference;
-    XSportsGraphQL.NBARecordFragment ? vsDivision;
+    XSportsGraphQL.NBARecordFragment ? vs_conference;
+    XSportsGraphQL.NBARecordFragment ? vs_division;
     nominal type descriptor for Swift.Int32 wins;
 }
 

@@ -9,7 +9,7 @@
     /* instance variables */
     XSportsGraphQL.NCAAFBPlayerFragment.PlayerInformation.UserResults.Result.User.Avatar ? avatar;
     XSportsGraphQL.NCAAFBPlayerFragment.PlayerInformation.UserResults.Result.User.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.NCAAFBPlayerFragment.PlayerInformation.UserResults.Result.User.Verification ? verification;
 }
 

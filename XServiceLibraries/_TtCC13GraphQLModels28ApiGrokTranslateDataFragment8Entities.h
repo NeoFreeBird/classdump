@@ -11,7 +11,7 @@
     Swift.Array -> GraphQLModels.ApiGrokTranslateDataFragment.Entities.Symbols symbols;
     Swift.Array -> GraphQLModels.ApiGrokTranslateDataFragment.Entities.Timestamps timestamps;
     Swift.Array -> GraphQLModels.ApiGrokTranslateDataFragment.Entities.Urls urls;
-    Swift.Array -> GraphQLModels.ApiGrokTranslateDataFragment.Entities.UserMentions userMentions;
+    Swift.Array -> GraphQLModels.ApiGrokTranslateDataFragment.Entities.UserMentions user_mentions;
 }
 
 @end

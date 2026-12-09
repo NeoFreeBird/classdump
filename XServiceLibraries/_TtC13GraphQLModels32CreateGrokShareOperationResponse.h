@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateGrokShareOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.CreateGrokShareOperationResponse.CreateGrokShare ? createGrokShare;
+    GraphQLModels.Union GraphQLModels.CreateGrokShareOperationResponse.CreateGrokShare ? create_grok_share;
 }
 
 @end

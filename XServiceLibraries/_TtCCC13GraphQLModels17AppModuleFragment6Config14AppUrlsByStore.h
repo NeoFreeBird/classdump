@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AppModuleFragment.Config.AppUrlsByStore : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? appleAppStore;
-    [Swift.String]? googlePlayStore;
+    [Swift.String]? apple_app_store;
+    [Swift.String]? google_play_store;
 }
 
 @end

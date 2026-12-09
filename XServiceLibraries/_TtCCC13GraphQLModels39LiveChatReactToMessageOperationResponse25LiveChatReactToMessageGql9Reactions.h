@@ -9,7 +9,7 @@
     /* instance variables */
     nominal type descriptor for Swift.Int64 count;
     Swift.String emoji;
-    Swift.Array -> GraphQLScalars.NumericString reactorIds;
+    Swift.Array -> GraphQLScalars.NumericString reactor_ids;
 }
 
 @end

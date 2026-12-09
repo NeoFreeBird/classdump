@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DismissInboxSuggestionOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DismissInboxSuggestionOperationResponse.XchatDismissInboxSuggestion ? xchatDismissInboxSuggestion;
+    ChatGraphQL.DismissInboxSuggestionOperationResponse.XchatDismissInboxSuggestion ? xchat_dismiss_inbox_suggestion;
 }
 
 @end

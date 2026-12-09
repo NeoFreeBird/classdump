@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SportsPostContextFragment.GameId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

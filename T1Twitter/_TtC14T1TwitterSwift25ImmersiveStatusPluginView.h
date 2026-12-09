@@ -10,7 +10,7 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostInviteButton ?, T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$s12TweetDetails28GrokTranslateButtonViewStateCMn ?, _$sSa -> _$ss5Int64VMn, _$sSaySo28TUIAccessibilityCustomActionCG, _$sSi, _$sSo12UIScrollViewCSg, _$sSo15CAGradientLayerCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIAvatarImageViewCSg, _$sSo19TTAStatusAuthorViewCSg, _$sSo19TUIUserFacepileViewCSg, _$sSo21TTAStatusBodyTextViewCSg, _$sSo24TFNTwitterUserDataSourceCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg;
+@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCohostInviteButton ?, T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveFeatureFlags, T1TwitterSwift.ImmersivePluginFirstReveal, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s12TweetDetails23GrokTranslateButtonViewCMn ?, _$s12TweetDetails28GrokTranslateButtonViewStateCMn ?, _$sSa -> _$ss5Int64VMn, _$sSaySo28TUIAccessibilityCustomActionCG, _$sSi, _$sSo12UIScrollViewCSg, _$sSo15CAGradientLayerCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIAvatarImageViewCSg, _$sSo19TTAStatusAuthorViewCSg, _$sSo19TUIUserFacepileViewCSg, _$sSo21TTAStatusBodyTextViewCSg, _$sSo22UITapGestureRecognizerCSg, _$sSo24TFNTwitterUserDataSourceCSg, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewCSg, _$sSo7UILabelCSg;
 
 @interface T1TwitterSwift.ImmersiveStatusPluginView : UIView <UIScrollViewDelegate, TTAStatusAuthorViewDelegate, UIContextMenuInteractionDelegate, TTAStatusBodyTextViewDelegate, TFNLayoutMetricsEnvironment, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -27,6 +27,7 @@
     T1TwitterSwift.ImmersivePluginFirstReveal firstReveal;
     Swift.Bool isExpanded;
     __C.UIView? $__lazy_storage_$_authorContainerView;
+    __C.UITapGestureRecognizer? $__lazy_storage_$_authorTapRecognizer;
     __C.UILongPressGestureRecognizer? $__lazy_storage_$_authorLongPressRecognizer;
     __C.TUIAvatarImageView? $__lazy_storage_$_avatarView;
     __C.TTAStatusAuthorView? $__lazy_storage_$_authorView;
@@ -63,9 +64,11 @@
 - (void)bodyTextView:(id)view didTapActiveTextRange:(id)range;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (_Bool)gestureRecognizerShouldBegin:(id)begin;
+- (_Bool)gestureRecognizer:(id)recognizer shouldReceiveTouch:(id)touch;
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
 - (void)layoutSubviews;
+- (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
 - (id)hitTest:(struct CGPoint { double x0; double x1; })test withEvent:(id)event;
 - (void)tapAvatarAction;
 - (void)tapAuthorAction;

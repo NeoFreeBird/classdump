@@ -9,10 +9,10 @@
     /* instance variables */
     Swift.String? email;
     Swift.Array -> GraphQLModels.GrokAccountsOperationResponse.GrokAccounts.Accounts.Entitlements entitlements;
-    Swift.String grokUserId;
-    GraphQLScalars.NumericString ? lastConversationTimestampMs;
-    Swift.String linkToken;
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.GrokAccountMatchReason matchReasons;
+    Swift.String grok_user_id;
+    GraphQLScalars.NumericString ? last_conversation_timestamp_ms;
+    Swift.String link_token;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.GrokAccountMatchReason match_reasons;
 }
 
 @end

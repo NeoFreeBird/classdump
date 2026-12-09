@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityResultsByIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityResultsFragment communityResultsByRestId;
+    nominal type descriptor for GraphQLModels.CommunityResultsFragment community_results_by_rest_id;
 }
 
 @end

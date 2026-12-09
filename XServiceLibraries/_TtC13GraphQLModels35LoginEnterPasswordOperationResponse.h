@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LoginEnterPasswordOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.LoginEnterPasswordOperationResponse.LoginEnterPassword ? loginEnterPassword;
+    GraphQLModels.LoginEnterPasswordOperationResponse.LoginEnterPassword ? login_enter_password;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.QuickPromoteBoostContentCheckOperationResponse.TweetResultByRestId.Result.TweetWithVisibilityResults.Tweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isPending;
-    GraphQLModels.QuickPromoteBoostContentCheckOperationResponse.TweetResultByRestId.Result.TweetWithVisibilityResults.Tweet.QuickPromoteBoostContentCheck ? quickPromoteBoostContentCheck;
-    GraphQLScalars.NumericString restId;
+    Swift.Bool? is_pending;
+    GraphQLModels.QuickPromoteBoostContentCheckOperationResponse.TweetResultByRestId.Result.TweetWithVisibilityResults.Tweet.QuickPromoteBoostContentCheck ? quick_promote_boost_content_check;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

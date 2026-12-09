@@ -33,6 +33,7 @@
 - (unsigned long long)_t1_protocolRouter:(id)router handleURL:(id)url context:(id)context routeCompletion:(id /* block */)completion;
 - (void)_t1_loginWithTokenForPasswordReset:(id)reset completion:(id /* block */)completion;
 - (_Bool)_t1_handleIntentRoute:(id)route appNavigation:(id)navigation source:(long long)source arguments:(id)arguments account:(id)account referrer:(id)referrer completion:(id /* block */)completion;
+- (id)_t1_callBookingURLForAction:(id)action;
 - (_Bool)_t1_shouldDenyAccessForTeamsAccount:(id)account;
 - (void)_t1_showDisabledSettingsForTeamsAccount:(id)account completion:(id /* block */)completion;
 - (void)_t1_showDisabledProfileForTeamsAccount:(id)account completion:(id /* block */)completion;

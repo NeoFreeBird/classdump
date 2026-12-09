@@ -8,34 +8,34 @@
 @interface GraphQLModels.CommunityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.CommunityActionsFragment actions;
-    GraphQLModels.UserResultsFragment adminResults;
-    GraphQLModels.CommunityAutomoderationSettingsFragment ? automoderationSettings;
-    GraphQLModels.CommunityTopicPairFragment ? communityTopic;
-    nominal type descriptor for Swift.Int64 createdAt;
-    GraphQLModels.UserResultsFragment creatorResults;
-    GraphQLModels.CommunityBannerMediaFragment ? customBannerMedia;
-    GraphQLModels.CommunityBannerMediaFragment defaultBannerMedia;
+    GraphQLModels.UserResultsFragment admin_results;
+    GraphQLModels.CommunityAutomoderationSettingsFragment ? automoderation_settings;
+    GraphQLModels.CommunityTopicPairFragment ? community_topic;
+    nominal type descriptor for Swift.Int64 created_at;
+    GraphQLModels.UserResultsFragment creator_results;
+    GraphQLModels.CommunityBannerMediaFragment ? custom_banner_media;
+    GraphQLModels.CommunityBannerMediaFragment default_banner_media;
     Swift.String? description;
-    GraphQLModels.Enumeration GraphQLScalars.CommunityInvitesPolicy invitesPolicy;
-    GraphQLModels.Union GraphQLModels.CommunityInvitesResultFragment invitesResult;
-    Swift.Bool? isNsfw;
-    Swift.Bool? isPinned;
-    GraphQLModels.Enumeration GraphQLScalars.CommunityJoinPolicy joinPolicy;
-    GraphQLModels.Union GraphQLModels.CommunityJoinRequestsResultFragment joinRequestsResult;
-    nominal type descriptor for Swift.Int64 ? lastActiveAt;
-    nominal type descriptor for Swift.Int64 ? lastViewedAt;
-    nominal type descriptor for Swift.Int32 memberCount;
-    Swift.Array -> GraphQLModels.UserResultsFragment membersFacepileResults;
+    GraphQLModels.Enumeration GraphQLScalars.CommunityInvitesPolicy invites_policy;
+    GraphQLModels.Union GraphQLModels.CommunityInvitesResultFragment invites_result;
+    Swift.Bool? is_nsfw;
+    Swift.Bool? is_pinned;
+    GraphQLModels.Enumeration GraphQLScalars.CommunityJoinPolicy join_policy;
+    GraphQLModels.Union GraphQLModels.CommunityJoinRequestsResultFragment join_requests_result;
+    nominal type descriptor for Swift.Int64 ? last_active_at;
+    nominal type descriptor for Swift.Int64 ? last_viewed_at;
+    nominal type descriptor for Swift.Int32 member_count;
+    Swift.Array -> GraphQLModels.UserResultsFragment members_facepile_results;
     GraphQLModels.CommunityFragment.Moderation ? moderation;
-    nominal type descriptor for Swift.Int32 moderatorCount;
+    nominal type descriptor for Swift.Int32 moderator_count;
     Swift.String name;
-    nominal type descriptor for Swift.Int32 newTweetCountSinceLastViewed;
-    Swift.Array -> GraphQLModels.CommunityNotificationTypeToSettingsFragment ? notificationSettings;
+    nominal type descriptor for Swift.Int32 new_tweet_count_since_last_viewed;
+    Swift.Array -> GraphQLModels.CommunityNotificationTypeToSettingsFragment ? notification_settings;
     Swift.String? question;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     Swift.Array -> GraphQLModels.CommunityRuleFragment rules;
-    GraphQLModels.Enumeration GraphQLScalars.CommunitySpamFilterSetting ? spamFilterSetting;
-    GraphQLModels.CommunityViewerRelationshipFragment ? viewerRelationship;
+    GraphQLModels.Enumeration GraphQLScalars.CommunitySpamFilterSetting ? spam_filter_setting;
+    GraphQLModels.CommunityViewerRelationshipFragment ? viewer_relationship;
 }
 
 @end

@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubDirectoryModule.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? brandColorHex;
-    nominal type descriptor for Swift.Int32 liveCount;
+    Swift.String? brand_color_hex;
+    nominal type descriptor for Swift.Int32 live_count;
     XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubDirectoryModule.Items.Logo ? logo;
     Swift.String name;
-    Swift.String profileKey;
+    Swift.String profile_key;
     XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubDirectoryModule.Items.Route route;
     Swift.String slug;
     Swift.String? subtitle;

@@ -51,6 +51,8 @@
 @property (nonatomic, readonly) unsigned int profileLinkColorHexTriplet;
 @property (nonatomic, readonly) NSNumber *profileLinkColorHexTripletNumber;
 @property (nonatomic, readonly) TFSTwitterEntityMedia *profileBannerMediaEntity;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileImageMediaEntity;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileBannerMediaEntity;
 @property (nonatomic, readonly) NSString *bio;
 @property (nonatomic, readonly) TFSTwitterEntitySet *bioEntities;
 @property (nonatomic, readonly) NSString *bioLanguage;

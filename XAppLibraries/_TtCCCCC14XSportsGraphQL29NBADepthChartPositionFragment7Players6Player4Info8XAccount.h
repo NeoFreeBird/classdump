@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NBADepthChartPositionFragment.Players.Player.Info.XAccount : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.NBADepthChartPositionFragment.Players.Player.Info.XAccount.Result ? result;
 }
 

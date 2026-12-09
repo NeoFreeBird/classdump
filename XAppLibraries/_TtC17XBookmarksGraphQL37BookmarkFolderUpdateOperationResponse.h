@@ -7,7 +7,7 @@
 
 @interface XBookmarksGraphQL.BookmarkFolderUpdateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XBookmarksGraphQL.BookmarkFolderFragment ? bookmarkCollectionUpdate;
+    XBookmarksGraphQL.BookmarkFolderFragment ? bookmark_collection_update;
 }
 
 @end

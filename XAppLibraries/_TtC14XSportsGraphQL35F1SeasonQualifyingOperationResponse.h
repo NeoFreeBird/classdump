@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1SeasonQualifyingOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1SeasonQualifyingOperationResponse.F1SeasonQualifying f1SeasonQualifying;
+    XSportsGraphQL.F1SeasonQualifyingOperationResponse.F1SeasonQualifying f1_season_qualifying;
 }
 
 @end

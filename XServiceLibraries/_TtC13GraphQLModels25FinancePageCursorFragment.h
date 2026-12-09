@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinancePageCursorFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? nextToken;
+    Swift.String? next_token;
 }
 
 @end

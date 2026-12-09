@@ -9,8 +9,8 @@
     /* instance variables */
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.IdentityProfileLabelsHighlightedLabel.Label.Badge ? badge;
     Swift.String description;
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelDisplayType ? userLabelDisplayType;
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelType ? userLabelType;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelDisplayType ? user_label_display_type;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelType ? user_label_type;
 }
 
 @end

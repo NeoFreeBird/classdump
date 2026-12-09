@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CommunityFragment.Moderation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    nominal type descriptor for Swift.Int32 tweetCaseCount;
+    GraphQLScalars.NumericString rest_id;
+    nominal type descriptor for Swift.Int32 tweet_case_count;
 }
 
 @end

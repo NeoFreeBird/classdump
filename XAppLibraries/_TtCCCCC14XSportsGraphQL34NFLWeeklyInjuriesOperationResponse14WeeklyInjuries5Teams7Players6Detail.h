@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.NFLWeeklyInjuriesOperationResponse.WeeklyInjuries.Teams.Players.Detail : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.PracticeStatus practiceStatus;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.PracticeStatus practice_status;
     Swift.String primary;
     Swift.String? secondary;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.InjuryStatus status;
-    Swift.String statusDate;
+    Swift.String status_date;
 }
 
 @end

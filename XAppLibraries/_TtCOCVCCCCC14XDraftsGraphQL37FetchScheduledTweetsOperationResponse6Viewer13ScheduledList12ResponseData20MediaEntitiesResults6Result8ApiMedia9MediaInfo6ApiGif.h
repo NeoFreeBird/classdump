@@ -7,8 +7,8 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? altText;
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.PreviewImage ? previewImage;
+    Swift.String? alt_text;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.PreviewImage ? preview_image;
     Swift.Array -> XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.Variants variants;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateGrokShareOperationResponse.CreateGrokShare.GrokShareId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String shareId;
+    Swift.String share_id;
 }
 
 @end

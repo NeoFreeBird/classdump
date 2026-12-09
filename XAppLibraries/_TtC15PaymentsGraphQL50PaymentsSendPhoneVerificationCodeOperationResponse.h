@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsSendPhoneVerificationCodeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsSendPhoneVerificationCodeOperationResponse.SendPaymentsPhoneVerificationCode ? sendPaymentsPhoneVerificationCode;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsSendPhoneVerificationCodeOperationResponse.SendPaymentsPhoneVerificationCode ? send_payments_phone_verification_code;
 }
 
 @end

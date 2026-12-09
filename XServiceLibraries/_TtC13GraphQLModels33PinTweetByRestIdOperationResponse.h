@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PinTweetByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PinTweetByRestIdOperationResponse.PinTweet ? pinTweet;
+    GraphQLModels.PinTweetByRestIdOperationResponse.PinTweet ? pin_tweet;
 }
 
 @end

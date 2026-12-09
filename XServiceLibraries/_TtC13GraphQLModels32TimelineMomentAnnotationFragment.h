@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineMomentAnnotationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString annotationId;
-    GraphQLModels.TimelineRichTextFragment ? annotationText;
+    GraphQLScalars.NumericString annotation_id;
+    GraphQLModels.TimelineRichTextFragment ? annotation_text;
     GraphQLModels.TimelineRichTextFragment ? header;
 }
 

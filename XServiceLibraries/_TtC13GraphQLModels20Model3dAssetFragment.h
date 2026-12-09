@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.Model3dAssetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String contentType;
+    Swift.String content_type;
     Swift.String url;
 }
 

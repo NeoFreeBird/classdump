@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.Footer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleFooterDisplayType displayType;
-    GraphQLModels.TimelineUrlFragment ? landingUrl;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleFooterDisplayType display_type;
+    GraphQLModels.TimelineUrlFragment ? landing_url;
     Swift.String text;
     Swift.String? url;
 }

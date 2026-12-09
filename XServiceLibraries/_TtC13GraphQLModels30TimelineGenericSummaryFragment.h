@@ -10,11 +10,11 @@
     GraphQLModels.TimelineGenericSummaryFragment.Context ? context;
     GraphQLModels.TimelineRichTextFragment headline;
     GraphQLModels.TimelineMediaFragment ? media;
-    GraphQLModels.TimelineGenericSummaryFragment.OnClickAction ? onClickAction;
-    GraphQLModels.TimelinePromotedMetadataFragment ? promotedMetadata;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineGenericSummaryDisplayType summaryDisplayType;
+    GraphQLModels.TimelineGenericSummaryFragment.OnClickAction ? on_click_action;
+    GraphQLModels.TimelinePromotedMetadataFragment ? promoted_metadata;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineGenericSummaryDisplayType summary_display_type;
     GraphQLScalars.DateTime ? timestamp;
-    Swift.Array -> GraphQLModels.UserResultsFragment userAttributionResults;
+    Swift.Array -> GraphQLModels.UserResultsFragment user_attribution_results;
 }
 
 @end

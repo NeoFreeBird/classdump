@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.NotificationsEmailNotificationsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.NotificationsEmailNotificationsOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.NotificationsEmailNotificationsOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

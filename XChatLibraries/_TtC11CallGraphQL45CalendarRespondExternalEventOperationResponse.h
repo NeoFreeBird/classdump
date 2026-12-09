@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.CalendarRespondExternalEventOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.CalendarRespondExternalEventOperationResponse.CalendarRespondExternalEvent calendarRespondExternalEvent;
+    CallGraphQL.CalendarRespondExternalEventOperationResponse.CalendarRespondExternalEvent calendar_respond_external_event;
 }
 
 @end

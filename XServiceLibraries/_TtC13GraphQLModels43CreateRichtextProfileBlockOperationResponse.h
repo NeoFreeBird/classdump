@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateRichtextProfileBlockOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CreateRichtextProfileBlockOperationResponse.CreateRichtextProfileBlock ? createRichtextProfileBlock;
+    GraphQLModels.CreateRichtextProfileBlockOperationResponse.CreateRichtextProfileBlock ? create_richtext_profile_block;
 }
 
 @end

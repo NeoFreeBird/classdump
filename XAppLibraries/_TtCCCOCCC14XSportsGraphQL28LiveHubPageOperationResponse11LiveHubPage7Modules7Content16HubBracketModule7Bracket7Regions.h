@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubBracketModule.Bracket.Regions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubBracketModule.Bracket.Regions.Logo ? logo;
-    Swift.String regionKey;
+    Swift.String region_key;
     Swift.String title;
 }
 

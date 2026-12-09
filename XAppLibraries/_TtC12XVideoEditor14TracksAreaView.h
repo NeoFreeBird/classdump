@@ -12,6 +12,7 @@
     /* instance variables */
     XVideoEditor.TracksAreaViewDelegate ? delegate;
     XVideoEditor.ProjectTime _$sycSg playbackTime;
+    Swift.Bool followsPlayback;
     (() -> Swift.Bool)? isScrollTracked;
     XVideoEditor.TracksScrollView scrollView;
     XVideoEditor.ScrubberView scrubber;

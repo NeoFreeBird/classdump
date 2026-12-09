@@ -16,6 +16,7 @@
 @property (retain, nonatomic) id <TFNAudiowaveViewModel> viewModel;
 @property (nonatomic) double displayedDuration;
 @property (readonly, nonatomic) unsigned long long displayedNumberOfBars;
+@property (nonatomic) _Bool limitsBarAnimationFrameRate;
 
 /* class methods */
 + (double)widthForDuration:(double)duration theme:(id)theme;
@@ -24,6 +25,7 @@
 - (id)initWithViewModel:(id)model;
 - (void)tfn_applyTheme;
 - (void)traitCollectionDidChange:(id)change;
+- (id)tfn_limitedFrameRateBarActions;
 - (void)tfn_display;
 - (struct CGSize { double x0; double x1; })intrinsicContentSize;
 - (void)layoutSubviews;

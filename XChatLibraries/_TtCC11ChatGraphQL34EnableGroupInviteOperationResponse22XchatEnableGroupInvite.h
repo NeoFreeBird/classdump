@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.EnableGroupInviteOperationResponse.XchatEnableGroupInvite : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
-    ChatGraphQL.GroupInviteDetailsFragment ? groupInviteDetails;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
+    ChatGraphQL.GroupInviteDetailsFragment ? group_invite_details;
 }
 
 @end

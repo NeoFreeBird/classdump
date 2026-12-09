@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionLiveResultsOperationResponse.ElectionLiveResults.Results.Race.Pulse : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XElectionsGraphQL.ElectionLiveResultsOperationResponse.ElectionLiveResults.Results.Race.Pulse.Candidates ? candidates;
-    Swift.Bool? isHidden;
+    Swift.Bool? is_hidden;
 }
 
 @end

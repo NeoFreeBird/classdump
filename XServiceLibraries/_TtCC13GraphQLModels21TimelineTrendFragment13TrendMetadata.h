@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTrendFragment.TrendMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? domainContext;
-    Swift.String? metaDescription;
-    GraphQLModels.TimelineUrlFragment ? trendMetadataUrl;
+    Swift.String? domain_context;
+    Swift.String? meta_description;
+    GraphQLModels.TimelineUrlFragment ? trend_metadata_url;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityResultsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.CommunityResultsFragment.Result ? result;
 }
 

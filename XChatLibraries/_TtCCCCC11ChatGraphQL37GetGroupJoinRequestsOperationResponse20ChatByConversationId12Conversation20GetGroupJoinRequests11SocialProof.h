@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults ? socialProofUsersResults;
-    ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.UserIdResults userIdResults;
+    Swift.Array -> ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults ? social_proof_users_results;
+    ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.UserIdResults user_id_results;
 }
 
 @end

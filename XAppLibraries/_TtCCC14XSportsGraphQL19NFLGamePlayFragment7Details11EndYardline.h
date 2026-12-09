@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLGamePlayFragment.Details.EndYardline : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? sideOfPitch;
+    Swift.String? side_of_pitch;
     nominal type descriptor for Swift.Int16 ? yards;
 }
 

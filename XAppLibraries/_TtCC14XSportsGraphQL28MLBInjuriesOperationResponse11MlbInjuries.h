@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.MLBInjuriesOperationResponse.MlbInjuries : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.MLBInjuryFragment injuries;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
 }
 
 @end

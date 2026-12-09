@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokAccountJwtOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokAccountJwtOperationResponse.GrokAccountJwt grokAccountJwt;
+    GraphQLModels.GrokAccountJwtOperationResponse.GrokAccountJwt grok_account_jwt;
 }
 
 @end

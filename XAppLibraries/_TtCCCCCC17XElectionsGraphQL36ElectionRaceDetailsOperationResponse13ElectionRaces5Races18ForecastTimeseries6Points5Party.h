@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionRaceDetailsOperationResponse.ElectionRaces.Races.ForecastTimeseries.Points.Party : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

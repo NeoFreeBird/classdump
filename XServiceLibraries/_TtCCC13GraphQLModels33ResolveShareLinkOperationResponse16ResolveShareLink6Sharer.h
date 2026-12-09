@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink.Sharer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink.Sharer.Result ? result;
 }
 

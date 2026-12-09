@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.F1PlayFragment.TopTime : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool improvedOwnTime;
-    nominal type descriptor for GraphQLScalars.NumericString ? improvementMs;
-    Swift.String? previousDriverLastName;
-    Swift.Bool provisionalPole;
+    Swift.Bool improved_own_time;
+    nominal type descriptor for GraphQLScalars.NumericString ? improvement_ms;
+    Swift.String? previous_driver_last_name;
+    Swift.Bool provisional_pole;
 }
 
 @end

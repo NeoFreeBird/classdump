@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.InAppPurchaseIntentCreateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.InAppPurchaseIntentCreateOperationResponse.InAppPurchaseIntentCreate ? inAppPurchaseIntentCreate;
+    GraphQLModels.Union GraphQLModels.InAppPurchaseIntentCreateOperationResponse.InAppPurchaseIntentCreate ? in_app_purchase_intent_create;
 }
 
 @end

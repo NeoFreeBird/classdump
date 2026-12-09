@@ -8,10 +8,10 @@
 @interface GraphQLModels.DelegationMembershipFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Enumeration GraphQLScalars.DelegationRole ? role;
     GraphQLModels.Enumeration GraphQLScalars.DelegationInvitationStatus ? status;
-    GraphQLModels.UserResultsFragment ? userResults;
+    GraphQLModels.UserResultsFragment ? user_results;
 }
 
 @end

@@ -8,10 +8,10 @@
 @interface XSportsGraphQL.NCAAFBPlayerFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    XSportsGraphQL.NCAAFBPlayerFragment.PlayerHeadshots ? playerHeadshots;
-    XSportsGraphQL.NCAAFBPlayerFragment.PlayerInformation ? playerInformation;
-    XSportsGraphQL.NCAAFBPlayerFragment.PlayerMetadata ? playerMetadata;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XSportsGraphQL.NCAAFBPlayerFragment.PlayerHeadshots ? player_headshots;
+    XSportsGraphQL.NCAAFBPlayerFragment.PlayerInformation ? player_information;
+    XSportsGraphQL.NCAAFBPlayerFragment.PlayerMetadata ? player_metadata;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.NCAAFBTeamFragment ? team;
 }
 

@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubDirectoryModule.Items.Route : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String nativeUri;
-    Swift.String universalUrl;
+    Swift.String native_uri;
+    Swift.String universal_url;
 }
 
 @end

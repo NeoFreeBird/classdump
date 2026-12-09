@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineScoreEventCardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineScoreEventCardDisplayType eventCardDisplayType;
-    GraphQLModels.TimelineScoreEventFragment eventCardScoreEvent;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineScoreEventCardDisplayType event_card_display_type;
+    GraphQLModels.TimelineScoreEventFragment event_card_score_event;
 }
 
 @end

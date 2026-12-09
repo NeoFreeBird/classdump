@@ -8,7 +8,7 @@
 @interface GraphQLModels.LoginEnterPasswordOperationResponse.LoginEnterPassword : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.LoginEnterPasswordOperationResponse.LoginEnterPassword.Errors ? errors;
-    Swift.String nextComponent;
+    Swift.String next_component;
 }
 
 @end

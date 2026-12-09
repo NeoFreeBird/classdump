@@ -8,16 +8,16 @@
 @interface XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? district;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.HolderParty ? holderParty;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.HolderParty ? holder_party;
     Swift.String? label;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.LeaderParty ? leaderParty;
-    Swift.Double? percentIn;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.LeaderParty ? leader_party;
+    Swift.Double? percent_in;
     XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.Race ? race;
     Swift.String? rating;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.RatingParty ? ratingParty;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.RatingParty ? rating_party;
     Swift.String? state;
-    Swift.Double? winProbability;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.WinnerParty ? winnerParty;
+    Swift.Double? win_probability;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Seats.WinnerParty ? winner_party;
 }
 
 @end

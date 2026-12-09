@@ -31,7 +31,7 @@
 - (void)pauseForImmersiveUnlessOwning:(id)owning;
 - (void)immersiveDidDismiss;
 - (void)presentImmersiveViewer;
-- (_Bool)startWithPlayer:(id)player playerView:(id)view playerSessionProducer:(id)producer status:(id)status broadcast:(id)broadcast account:(id)account viewSource:(long long)source scribeContext:(id)context mediaIndex:(long long)index completion:(id /* block */)completion;
+- (_Bool)startWithPlayer:(id)player playerView:(id)view playerSessionProducer:(id)producer status:(id)status broadcast:(id)broadcast playlist:(id)playlist account:(id)account viewSource:(long long)source scribeContext:(id)context mediaIndex:(long long)index completion:(id /* block */)completion;
 
 @end
 

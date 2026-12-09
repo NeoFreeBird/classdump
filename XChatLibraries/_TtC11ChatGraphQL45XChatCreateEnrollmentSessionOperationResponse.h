@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatCreateEnrollmentSessionOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatCreateEnrollmentSessionOperationResponse.XchatCreateEnrollmentSession ? xchatCreateEnrollmentSession;
+    ChatGraphQL.XChatCreateEnrollmentSessionOperationResponse.XchatCreateEnrollmentSession ? xchat_create_enrollment_session;
 }
 
 @end

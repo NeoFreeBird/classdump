@@ -3,7 +3,7 @@
 #define _TtC8ChatSend43ChatConversationSettingsActionHandlerPlugin_h
 @import Foundation;
 
-@class ChatModelsCore.UserID, ChatSend.ChatActionSigner, ChatSync.ChatProjection, ChatSyncState.ChatActionTrigger, ChatSyncState.ChatSessionScribing, ChatTransport.ChatGraphQLClient, _TtCs12_SwiftObject;
+@class ChatModelsCore.UserID, ChatSend.ChatActionSigner, ChatSend.ChatRetryJobFactory, ChatSend.ChatRetryJobStream, ChatSend.ChatUserMetadataSyncType, ChatSync.ChatProjection, ChatSyncState.ChatActionTrigger, ChatSyncState.ChatSessionScribing, ChatTransport.ChatGraphQLClient, _TtCs12_SwiftObject;
 
 @interface ChatSend.ChatConversationSettingsActionHandlerPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -13,6 +13,9 @@
     ChatSync.ChatProjection projection;
     ChatModelsCore.UserID owner;
     ChatSyncState.ChatSessionScribing scriber;
+    ChatSend.ChatRetryJobStream retryJobStream;
+    ChatSend.ChatRetryJobFactory jobFactory;
+    ChatSend.ChatUserMetadataSyncType userMetadataSyncType;
 }
 
 @end

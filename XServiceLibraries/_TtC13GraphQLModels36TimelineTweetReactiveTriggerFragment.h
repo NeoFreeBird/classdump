@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineTweetReactiveTriggerFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineTimelineReactionFragment reaction;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineTweetAction tweetAction;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineTweetAction tweet_action;
 }
 
 @end

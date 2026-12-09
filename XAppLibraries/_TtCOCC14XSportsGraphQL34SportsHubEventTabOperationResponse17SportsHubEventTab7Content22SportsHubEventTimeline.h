@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubEventTimeline : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString timelineId;
+    nominal type descriptor for GraphQLScalars.NumericString timeline_id;
 }
 
 @end

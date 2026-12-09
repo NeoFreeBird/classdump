@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PostReminderSubscribeOperationResponse.PostReminderNotificationSubscribe : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.PostReminderSubscribeOperationResponse.PostReminderNotificationSubscribe.Subscription ? subscription;
 }
 

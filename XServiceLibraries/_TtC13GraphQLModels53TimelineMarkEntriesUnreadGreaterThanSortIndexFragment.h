@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineMarkEntriesUnreadGreaterThanSortIndexFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString sortIndex;
+    GraphQLScalars.NumericString sort_index;
 }
 
 @end

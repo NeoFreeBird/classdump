@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.DefaultBannerMedia.MediaInfo.ApiImage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String originalImgUrl;
+    Swift.String original_img_url;
 }
 
 @end

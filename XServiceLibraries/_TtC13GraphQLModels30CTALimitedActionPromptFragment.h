@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CTALimitedActionPromptFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.LimitedActionCtaType ctaType;
+    GraphQLModels.Enumeration GraphQLScalars.LimitedActionCtaType cta_type;
     GraphQLModels.TimelineRichTextFragment headline;
     GraphQLModels.TimelineRichTextFragment subtext;
 }

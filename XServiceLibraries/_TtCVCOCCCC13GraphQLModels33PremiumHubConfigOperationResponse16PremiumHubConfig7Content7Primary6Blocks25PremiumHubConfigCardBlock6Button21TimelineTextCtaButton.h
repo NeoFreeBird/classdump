@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigCardBlock.Button.TimelineTextCtaButton : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String buttonText;
+    Swift.String button_text;
     GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigCardBlock.Button.TimelineTextCtaButton.Url url;
 }
 

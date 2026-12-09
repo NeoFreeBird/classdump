@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileSectionType ? sectionType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileSectionType ? section_type;
     Swift.String? title;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ExpandedProfileVisibility ? visibility;
 }

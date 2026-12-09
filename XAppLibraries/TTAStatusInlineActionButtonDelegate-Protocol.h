@@ -14,7 +14,6 @@
 /* optional instance methods */
 - (void)didTapInlineActionButton:(id)button;
 - (void)didTapInlineActionButton:(id)button withPrompt:(id)prompt menuItem:(long long)item;
-- (void)didTapSecondaryInlineActionButton:(id)button;
 - (void)didTapInlineActionButtonFromAccessibilitySheet:(id)sheet;
 - (_Bool)isAlternateActionEnabledForInlineActionButton:(id)button;
 - (void)didTriggerAlternateActionInInlineActionButton:(id)button;

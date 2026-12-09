@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTimelineItemFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment ? clientEventInfo;
+    GraphQLModels.TimelineClientEventInfoFragment ? client_event_info;
     GraphQLModels.Union GraphQLModels.TimelineTimelineItemFragment.Content content;
-    GraphQLModels.TimelineFeedbackInfoFragment ? feedbackInfo;
+    GraphQLModels.TimelineFeedbackInfoFragment ? feedback_info;
 }
 
 @end

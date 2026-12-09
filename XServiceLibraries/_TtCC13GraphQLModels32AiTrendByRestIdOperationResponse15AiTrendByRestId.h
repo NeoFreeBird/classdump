@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AiTrendByRestIdOperationResponse.AiTrendByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.AiTrendByRestIdOperationResponse.AiTrendByRestId.Result ? result;
 }
 

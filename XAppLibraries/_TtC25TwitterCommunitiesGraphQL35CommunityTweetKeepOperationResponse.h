@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityTweetKeepOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityTweetKeep;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_tweet_keep;
 }
 
 @end

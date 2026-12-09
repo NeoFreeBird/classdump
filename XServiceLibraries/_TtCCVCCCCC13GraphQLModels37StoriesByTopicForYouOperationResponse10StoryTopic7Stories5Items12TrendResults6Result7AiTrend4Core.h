@@ -8,7 +8,7 @@
 @interface GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.AiTrendCategory ? category;
-    nominal type descriptor for Swift.Int64 createdAtMs;
+    nominal type descriptor for Swift.Int64 created_at_ms;
     Swift.String name;
 }
 

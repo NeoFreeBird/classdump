@@ -8,10 +8,10 @@
 @interface XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.Weather : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? condition;
-    nominal type descriptor for Swift.Int32 ? humidityPct;
-    nominal type descriptor for Swift.Int32 ? temperatureF;
-    Swift.String? windDirection;
-    nominal type descriptor for Swift.Int32 ? windSpeedMph;
+    nominal type descriptor for Swift.Int32 ? humidity_pct;
+    nominal type descriptor for Swift.Int32 ? temperature_f;
+    Swift.String? wind_direction;
+    nominal type descriptor for Swift.Int32 ? wind_speed_mph;
 }
 
 @end

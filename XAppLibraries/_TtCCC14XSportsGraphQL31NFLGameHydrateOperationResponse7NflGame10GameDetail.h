@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.GameDetail : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.GameDetail.NextPlay ? nextPlay;
-    Swift.String? periodStatus;
-    XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.GameDetail.PlayClock ? playClock;
+    XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.GameDetail.NextPlay ? next_play;
+    Swift.String? period_status;
+    XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.GameDetail.PlayClock ? play_clock;
 }
 
 @end

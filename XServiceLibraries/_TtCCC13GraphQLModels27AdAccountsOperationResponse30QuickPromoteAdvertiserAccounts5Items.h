@@ -8,10 +8,10 @@
 @interface GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts.Items.Campaigns ? campaigns;
-    Swift.String? countryCode;
-    GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts.Items.FundingSources ? fundingSources;
-    Swift.Bool? quickPromoteNeedsVat;
-    GraphQLScalars.NumericString restId;
+    Swift.String? country_code;
+    GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts.Items.FundingSources ? funding_sources;
+    Swift.Bool? quick_promote_needs_vat;
+    GraphQLScalars.NumericString rest_id;
     Swift.String? timezone;
 }
 

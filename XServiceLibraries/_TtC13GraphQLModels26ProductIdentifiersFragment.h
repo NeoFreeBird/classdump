@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ProductIdentifiersFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? customProductType;
-    GraphQLModels.GoogleProductCategoryFragment ? googleProductCategory;
+    [Swift.String]? custom_product_type;
+    GraphQLModels.GoogleProductCategoryFragment ? google_product_category;
 }
 
 @end

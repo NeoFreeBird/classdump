@@ -7,13 +7,14 @@
 
 @interface GraphQLModels.PlaylistOperationResponse.Playlist.Chapters : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String chapterKey;
-    Swift.String? darkLogoUrl;
-    Swift.String? logoUrl;
+    Swift.String chapter_key;
+    Swift.String? dark_logo_url;
+    Swift.String? logo_url;
     GraphQLModels.Union GraphQLModels.PlaylistOperationResponse.Playlist.Chapters.Metadata ? metadata;
     Swift.Double? position;
-    GraphQLScalars.NumericString postId;
-    GraphQLModels.TweetResultsFragment postResults;
+    GraphQLScalars.NumericString post_id;
+    GraphQLModels.TweetResultsFragment post_results;
+    Swift.String? section_title;
     Swift.String? subtitle;
     Swift.String title;
 }

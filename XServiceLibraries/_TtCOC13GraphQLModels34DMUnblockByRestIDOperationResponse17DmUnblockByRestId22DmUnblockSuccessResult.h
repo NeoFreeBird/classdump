@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DMUnblockByRestIDOperationResponse.DmUnblockByRestId.DmUnblockSuccessResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DmUnblockSuccessReason dmUnblockSuccessReason;
+    GraphQLModels.Enumeration GraphQLScalars.DmUnblockSuccessReason dm_unblock_success_reason;
 }
 
 @end

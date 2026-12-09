@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ArticleNudgeDomainsOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? articleNudgeDomains;
+    [Swift.String]? article_nudge_domains;
 }
 
 @end

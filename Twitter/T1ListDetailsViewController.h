@@ -17,7 +17,7 @@
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listFeatures;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 spaceCreationGate;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listHeaderDataFetcher;
-    v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listObserver;
+    v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listObservation;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 list;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 pushReadiness;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 rankingMode;
@@ -34,6 +34,7 @@
 - (id)initWithAccount:(id)account listID:(long long)id;
 - (id)initWithAccount:(id)account listID:(long long)id acceptCachedRepresentation:(_Bool)representation;
 - (id)initWithCoder:(id)coder;
+- (void)dealloc;
 - (void)viewDidLoad;
 - (void)shareTappedWithTapGestureRecognizer:(id)recognizer;
 - (void)moreTappedWithSender:(id)sender;

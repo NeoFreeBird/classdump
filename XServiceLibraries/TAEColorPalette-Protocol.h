@@ -13,8 +13,6 @@
 @required
 
 @property (nonatomic) long long primaryColorOption;
-@property (nonatomic, readonly) UIColor *primaryColor;
-@property (nonatomic, readonly) UIColor *primaryColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionBlueColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionBlueColor;
 @property (nonatomic, readonly) UIColor *primaryColorOptionYellowColor;
@@ -315,16 +313,6 @@
 @property (nonatomic, readonly) UIColor *businessVerifiedColor;
 @property (nonatomic, readonly) UIColor *govVerifiedColor;
 @property (nonatomic, readonly) UIColor *govVerifiedColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonBackgroundColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonBackgroundColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonFontColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonFontColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedBackgroundColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedBackgroundColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedBorderColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedBorderColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedFontColor;
-@property (nonatomic, readonly) UIColor *pilledFavoriteButtonSelectedFontColor;
 @property (nonatomic, readonly) UIColor *highlightedStatusBackgroundColor;
 @property (nonatomic, readonly) UIColor *highlightedStatusBackgroundColor;
 @property (nonatomic, readonly) UIColor *voicePrimaryColor;

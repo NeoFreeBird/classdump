@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NBAScheduleGameFragment.WatchLink : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String gamePageUrl;
-    Swift.String scheduleUrl;
-    Swift.String scoreUnitUrl;
+    Swift.String game_page_url;
+    Swift.String schedule_url;
+    Swift.String score_unit_url;
 }
 
 @end

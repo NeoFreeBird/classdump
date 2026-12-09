@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityResultByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleEntityResultByRestIdOperationResponse.ArticleResultByRestId ? articleResultByRestId;
+    XArticlesGraphQL.ArticleEntityResultByRestIdOperationResponse.ArticleResultByRestId ? article_result_by_rest_id;
 }
 
 @end

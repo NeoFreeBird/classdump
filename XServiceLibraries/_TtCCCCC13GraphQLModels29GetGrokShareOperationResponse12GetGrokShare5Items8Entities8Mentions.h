@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.Entities.Mentions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 endIdx;
-    Swift.String screenName;
-    nominal type descriptor for Swift.Int32 startIdx;
+    nominal type descriptor for Swift.Int32 end_idx;
+    Swift.String screen_name;
+    nominal type descriptor for Swift.Int32 start_idx;
 }
 
 @end

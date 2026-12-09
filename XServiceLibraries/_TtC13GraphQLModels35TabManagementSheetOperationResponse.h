@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TabManagementSheetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TabManagementSheetOperationResponse.PinnableTimelines ? pinnableTimelines;
-    GraphQLModels.TabManagementSheetOperationResponse.PinnedTimelines ? pinnedTimelines;
+    GraphQLModels.TabManagementSheetOperationResponse.PinnableTimelines ? pinnable_timelines;
+    GraphQLModels.TabManagementSheetOperationResponse.PinnedTimelines ? pinned_timelines;
 }
 
 @end

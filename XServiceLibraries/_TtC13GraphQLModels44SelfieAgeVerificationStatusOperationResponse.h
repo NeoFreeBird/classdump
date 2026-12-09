@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SelfieAgeVerificationStatusOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SelfieAgeVerificationStatusOperationResponse.GetSelfieAgeVerificationStatus ? getSelfieAgeVerificationStatus;
+    GraphQLModels.SelfieAgeVerificationStatusOperationResponse.GetSelfieAgeVerificationStatus ? get_selfie_age_verification_status;
 }
 
 @end

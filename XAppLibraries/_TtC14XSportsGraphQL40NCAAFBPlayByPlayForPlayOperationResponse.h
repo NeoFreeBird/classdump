@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBPlayByPlayForPlayOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBPlayByPlayForPlayOperationResponse.NcaafbGame ? ncaafbGame;
+    XSportsGraphQL.NCAAFBPlayByPlayForPlayOperationResponse.NcaafbGame ? ncaafb_game;
 }
 
 @end

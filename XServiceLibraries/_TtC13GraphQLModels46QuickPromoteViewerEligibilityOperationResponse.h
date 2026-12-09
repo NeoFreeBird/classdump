@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteViewerEligibilityOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.QuickPromoteViewerEligibilityOperationResponse.QuickPromoteEligibility ? quickPromoteEligibility;
+    GraphQLModels.QuickPromoteViewerEligibilityOperationResponse.QuickPromoteEligibility ? quick_promote_eligibility;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetFragment.Legacy.RetweetedStatusResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.TweetFragment.Legacy.RetweetedStatusResults.Result ? result;
 }
 

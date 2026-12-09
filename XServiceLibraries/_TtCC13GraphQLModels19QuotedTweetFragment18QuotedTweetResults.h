@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuotedTweetFragment.QuotedTweetResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.QuotedTweetFragment.QuotedTweetResults.Result ? result;
 }
 

@@ -7,18 +7,18 @@
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata.AdminSettings ? adminSettings;
+    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata.AdminSettings ? admin_settings;
     ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata.Classification ? classification;
-    nominal type descriptor for GraphQLScalars.NumericString ? createdAtMsec;
+    nominal type descriptor for GraphQLScalars.NumericString ? created_at_msec;
     Swift.String? description;
-    nominal type descriptor for GraphQLScalars.NumericString ? descriptionCkeyVersion;
-    Swift.String? groupAvatarUrl;
-    ChatGraphQL.GroupInviteDetailsFragment ? groupInviteDetails;
-    Swift.String? groupName;
-    Swift.Bool? isGrokEnabled;
-    nominal type descriptor for GraphQLScalars.NumericString ? messageTtlMsec;
-    Swift.Bool? screenCaptureBlockingEnabled;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedAtMsec;
+    nominal type descriptor for GraphQLScalars.NumericString ? description_ckey_version;
+    Swift.String? group_avatar_url;
+    ChatGraphQL.GroupInviteDetailsFragment ? group_invite_details;
+    Swift.String? group_name;
+    Swift.Bool? is_grok_enabled;
+    nominal type descriptor for GraphQLScalars.NumericString ? message_ttl_msec;
+    Swift.Bool? screen_capture_blocking_enabled;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_at_msec;
 }
 
 @end

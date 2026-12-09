@@ -7,18 +7,18 @@
 
 @interface GraphQLModels.BirdwatchPivotFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BirdwatchPivotCallToActionFragment ? callToAction;
-    Swift.String destinationUrl;
+    GraphQLModels.BirdwatchPivotCallToActionFragment ? call_to_action;
+    Swift.String destination_url;
     GraphQLModels.TimelineRichTextFragment ? footer;
-    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotIconType ? footerIconType;
-    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotIconType ? iconType;
+    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotIconType ? footer_icon_type;
+    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotIconType ? icon_type;
     GraphQLModels.BirdwatchNoteFragment ? note;
     GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotPlacement ? placement;
     Swift.String? shorttitle;
     GraphQLModels.TimelineRichTextFragment ? subtitle;
     Swift.String title;
-    Swift.String? titleDetail;
-    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotVisualStyle ? visualStyle;
+    Swift.String? title_detail;
+    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotVisualStyle ? visual_style;
 }
 
 @end

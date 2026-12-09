@@ -347,6 +347,7 @@
 - (void)showJetfuelPageWithPath:(id)path account:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)showJetfuelDockWithPath:(id)path account:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)showJetfuelDockWithPeekPath:(id)path collapsedPath:(id)path account:(id)account source:(long long)source completion:(id /* block */)completion;
+- (void)showCallBookingPageWithURL:(id)url source:(long long)source completion:(id /* block */)completion;
 - (void)showXChatWithConversationID:(id)id account:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)showGrokBotsWithAgentID:(id)id account:(id)account source:(long long)source completion:(id /* block */)completion;
 - (void)showXChatRequestToJoinWithConversationID:(id)id token:(id)token account:(id)account source:(long long)source completion:(id /* block */)completion;

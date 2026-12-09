@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.FinanceWidget ? financeWidget;
-    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.SportWidget ? sportWidget;
+    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.FinanceWidget ? finance_widget;
+    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.SportWidget ? sport_widget;
     GraphQLModels.Enumeration GraphQLScalars.ApiGrokWidgetType ? type;
 }
 

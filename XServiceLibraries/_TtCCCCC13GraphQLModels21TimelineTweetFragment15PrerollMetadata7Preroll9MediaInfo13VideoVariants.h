@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo.VideoVariants : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? bitrate;
-    Swift.String? contentType;
+    Swift.String? content_type;
     Swift.String? url;
 }
 

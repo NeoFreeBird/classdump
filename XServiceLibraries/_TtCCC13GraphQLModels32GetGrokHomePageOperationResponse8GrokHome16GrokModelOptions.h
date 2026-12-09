@@ -8,16 +8,16 @@
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.GrokModelOptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String description;
-    Swift.String? iconName;
+    Swift.String? icon_name;
     Swift.String id;
-    Swift.Bool? isAnalyzeEnabled;
-    Swift.Bool? isCompanionPersonalityEnabled;
-    Swift.Bool isEnabled;
-    Swift.Bool? isEnhanceEnabled;
-    Swift.Bool? isFree;
+    Swift.Bool? is_analyze_enabled;
+    Swift.Bool? is_companion_personality_enabled;
+    Swift.Bool is_enabled;
+    Swift.Bool? is_enhance_enabled;
+    Swift.Bool? is_free;
     Swift.String? mode;
     Swift.String name;
-    Swift.Bool? showInSubDropdown;
+    Swift.Bool? show_in_sub_dropdown;
 }
 
 @end

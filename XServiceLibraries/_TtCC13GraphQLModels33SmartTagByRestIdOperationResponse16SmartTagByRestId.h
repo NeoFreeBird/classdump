@@ -8,7 +8,7 @@
 @interface GraphQLModels.SmartTagByRestIdOperationResponse.SmartTagByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.FinanceGetSmartTagInfoResponseFragment info;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

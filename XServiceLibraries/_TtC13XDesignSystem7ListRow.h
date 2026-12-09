@@ -3,7 +3,7 @@
 #define _TtC13XDesignSystem7ListRow_h
 @import Foundation;
 
-@class NSString, Swift.Bool, UITableViewCell, XDesignSystem.Button ?, XDesignSystem.LinkedText, XDesignSystem.ListAccessoryGlyphView ?, XDesignSystem.ListItem ?, XDesignSystem.ListItems.RowStyle, XDesignSystem.ListMenuControl ?, XDesignSystem.ListRow _$scSg ->, XDesignSystem.ListRowSwipeActionsController ?, XDesignSystem.Pill ?, XDesignSystem.PressEffect ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSaySSG, _$sSbycSg, _$sSo11UIImageViewC, _$sSo11UIStackViewC, _$sSo13UILayoutGuideC, _$sSo18NSLayoutConstraintCSg, _$sSo18UISegmentedControlC, _$sSo22UITapGestureRecognizerC, _$sSo22UIViewPropertyAnimatorCSgXw, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$sSo8UISwitchC, _$sySicSg, __C.CGPoint ?;
+@class NSString, Swift.Bool, UITableViewCell, XDesignSystem.Button ?, XDesignSystem.LinkedText, XDesignSystem.ListAccessoryGlyphView ?, XDesignSystem.ListItem ?, XDesignSystem.ListItems.RowStyle, XDesignSystem.ListMenuControl ?, XDesignSystem.ListRow _$scSg ->, XDesignSystem.ListRowSwipeActionsController ?, XDesignSystem.ListTitleColorBlend ?, XDesignSystem.Pill ?, XDesignSystem.PressEffect ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSaySSG, _$sSbycSg, _$sSo11UIImageViewC, _$sSo11UIStackViewC, _$sSo13UILayoutGuideC, _$sSo18NSLayoutConstraintCSg, _$sSo18UISegmentedControlC, _$sSo22UITapGestureRecognizerC, _$sSo22UIViewPropertyAnimatorCSgXw, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC, _$sSo8UISwitchC, _$sySicSg, __C.CGPoint ?;
 
 @interface XDesignSystem.ListRow : UITableViewCell { // (Swift)
     /* instance variables */
@@ -29,6 +29,8 @@
     XDesignSystem.Button ? hostedTrailingButton;
     __C.NSLayoutConstraint? hostedTrailingButtonWidthConstraint;
     weak __C.UIViewPropertyAnimator? trailingButtonAnimator;
+    weak __C.UIViewPropertyAnimator? rowChangeAnimator;
+    XDesignSystem.ListTitleColorBlend ? titleColorBlend;
     XDesignSystem.ListMenuControl ? trailingButtonMenuControl;
     __C.UITapGestureRecognizer disabledTrailingButtonTapAbsorber;
     XDesignSystem.LinkedText descriptionView;
@@ -113,6 +115,7 @@
 - (id)initWithStyle:(long long)style reuseIdentifier:(id)identifier;
 - (id)initWithCoder:(id)coder;
 - (void)prepareForReuse;
+- (void)didMoveToWindow;
 - (void)layoutSubviews;
 - (_Bool)accessibilityActivate;
 - (void)segmentedControlValueChanged;

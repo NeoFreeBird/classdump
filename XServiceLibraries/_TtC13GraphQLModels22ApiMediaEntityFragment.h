@@ -7,35 +7,35 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo ? additionalMediaInfo;
-    GraphQLModels.ApiMediaEntityFragment.AllowDownloadStatus ? allowDownloadStatus;
-    Swift.String? displayUrl;
-    Swift.String? expandedUrl;
-    Swift.String? extAltText;
-    Swift.Array -> GraphQLModels.ApiMediaPlaylistEntryFragment ? extMasterPlaylistOnly;
-    GraphQLModels.ApiMediaEntityFragment.ExtMediaAvailability ? extMediaAvailability;
-    GraphQLModels.ApiMediaEntityColorPaletteFragment ? extMediaColor;
-    GraphQLModels.ApiMediaEntityFragment.ExtMediaRestrictions ? extMediaRestrictions;
-    GraphQLModels.ApiMediaEntityFragment.ExtMediaStats ? extMediaStats;
-    Swift.Array -> GraphQLModels.ApiMediaPlaylistEntryFragment ? extPlaylists;
-    GraphQLModels.ApiMediaEntityFragment.ExtStickerInfo ? extStickerInfo;
+    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo ? additional_media_info;
+    GraphQLModels.ApiMediaEntityFragment.AllowDownloadStatus ? allow_download_status;
+    Swift.String? display_url;
+    Swift.String? expanded_url;
+    Swift.String? ext_alt_text;
+    Swift.Array -> GraphQLModels.ApiMediaPlaylistEntryFragment ? ext_master_playlist_only;
+    GraphQLModels.ApiMediaEntityFragment.ExtMediaAvailability ? ext_media_availability;
+    GraphQLModels.ApiMediaEntityColorPaletteFragment ? ext_media_color;
+    GraphQLModels.ApiMediaEntityFragment.ExtMediaRestrictions ? ext_media_restrictions;
+    GraphQLModels.ApiMediaEntityFragment.ExtMediaStats ? ext_media_stats;
+    Swift.Array -> GraphQLModels.ApiMediaPlaylistEntryFragment ? ext_playlists;
+    GraphQLModels.ApiMediaEntityFragment.ExtStickerInfo ? ext_sticker_info;
     GraphQLModels.ApiMediaEntityFeaturesFragment ? features;
-    Swift.String? grokPostId;
-    Swift.String? idStr;
+    Swift.String? grok_post_id;
+    Swift.String? id_str;
     Swift.Array -> nominal type descriptor for Swift.Int64 ? indices;
-    Swift.String? mediaKey;
-    GraphQLModels.ApiMediaEntityFragment.MediaResults ? mediaResults;
-    Swift.String? mediaUrlHttps;
-    GraphQLModels.ApiMediaEntityFragment.NativeEditorInfo ? nativeEditorInfo;
-    GraphQLModels.ApiMediaEntityFragment.OriginalInfo ? originalInfo;
-    GraphQLModels.SensitiveMediaWarningFragment ? sensitiveMediaWarning;
+    Swift.String? media_key;
+    GraphQLModels.ApiMediaEntityFragment.MediaResults ? media_results;
+    Swift.String? media_url_https;
+    GraphQLModels.ApiMediaEntityFragment.NativeEditorInfo ? native_editor_info;
+    GraphQLModels.ApiMediaEntityFragment.OriginalInfo ? original_info;
+    GraphQLModels.SensitiveMediaWarningFragment ? sensitive_media_warning;
     GraphQLModels.ApiMediaEntitySizesFragment ? sizes;
-    Swift.String? sourceStatusIdStr;
-    Swift.String? sourceUserIdStr;
-    GraphQLModels.UserResultsFragment ? sourceUserResults;
+    Swift.String? source_status_id_str;
+    Swift.String? source_user_id_str;
+    GraphQLModels.UserResultsFragment ? source_user_results;
     Swift.String? type;
     Swift.String? url;
-    GraphQLModels.ApiMediaEntityVideoInfoFragment ? videoInfo;
+    GraphQLModels.ApiMediaEntityVideoInfoFragment ? video_info;
 }
 
 @end

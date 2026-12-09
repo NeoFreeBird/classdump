@@ -9,15 +9,15 @@
     /* instance variables */
     Swift.String? direction;
     nominal type descriptor for Swift.Int32 ? down;
-    Swift.String? driveId;
+    Swift.String? drive_id;
     Swift.String? penalty;
-    Swift.String playType;
-    Swift.String? scoreType;
-    Swift.Bool underReview;
+    Swift.String play_type;
+    Swift.String? score_type;
+    Swift.Bool under_review;
     nominal type descriptor for Swift.Int32 ? yardline;
-    nominal type descriptor for GraphQLScalars.NumericString ? yardlineEntityRestId;
-    nominal type descriptor for Swift.Int32 ? yardsGained;
-    nominal type descriptor for Swift.Int32 ? yardsToGo;
+    nominal type descriptor for GraphQLScalars.NumericString ? yardline_entity_rest_id;
+    nominal type descriptor for Swift.Int32 ? yards_gained;
+    nominal type descriptor for Swift.Int32 ? yards_to_go;
 }
 
 @end

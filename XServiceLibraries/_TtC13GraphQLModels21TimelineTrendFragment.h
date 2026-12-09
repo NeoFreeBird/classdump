@@ -7,18 +7,18 @@
 
 @interface GraphQLModels.TimelineTrendFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.CardFragment ? associatedCards;
-    Swift.Array -> GraphQLModels.TweetResultsFragment ? associatedTweetsResults;
+    Swift.Array -> GraphQLModels.CardFragment ? associated_cards;
+    Swift.Array -> GraphQLModels.TweetResultsFragment ? associated_tweets_results;
     Swift.String? description;
-    Swift.Array -> GraphQLModels.TimelineGroupedTrendFragment ? groupedTrends;
+    Swift.Array -> GraphQLModels.TimelineGroupedTrendFragment ? grouped_trends;
     Swift.Array -> GraphQLModels.TimelineTrendFragment.Images ? images;
     Swift.String name;
-    GraphQLModels.TimelinePromotedMetadataFragment ? promotedMetadata;
+    GraphQLModels.TimelinePromotedMetadataFragment ? promoted_metadata;
     Swift.String? rank;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
-    GraphQLModels.TimelineTrendFragment.ThumbnailImage ? thumbnailImage;
-    GraphQLModels.TimelineTrendFragment.TrendMetadata ? trendMetadata;
-    GraphQLModels.TimelineUrlFragment trendUrl;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
+    GraphQLModels.TimelineTrendFragment.ThumbnailImage ? thumbnail_image;
+    GraphQLModels.TimelineTrendFragment.TrendMetadata ? trend_metadata;
+    GraphQLModels.TimelineUrlFragment trend_url;
 }
 
 @end

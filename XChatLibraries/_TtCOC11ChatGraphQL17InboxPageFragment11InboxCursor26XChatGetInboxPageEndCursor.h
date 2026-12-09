@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.InboxPageFragment.InboxCursor.XChatGetInboxPageEndCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? graphSnapshotId;
-    Swift.Bool? inboxExhausted;
+    Swift.String? graph_snapshot_id;
+    Swift.Bool? inbox_exhausted;
 }
 
 @end

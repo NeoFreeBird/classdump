@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatStartCallOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatStartCallOperationResponse.XchatStartCall xchatStartCall;
+    CallGraphQL.XChatStartCallOperationResponse.XchatStartCall xchat_start_call;
 }
 
 @end

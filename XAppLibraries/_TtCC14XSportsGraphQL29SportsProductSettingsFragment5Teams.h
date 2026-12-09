@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.SportsProductSettingsFragment.Teams : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool gameNotifications;
-    nominal type descriptor for GraphQLScalars.NumericString semanticCoreId;
+    Swift.Bool game_notifications;
+    nominal type descriptor for GraphQLScalars.NumericString semantic_core_id;
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductLeagueTeamFragment team;
-    Swift.Bool trendNotifications;
+    Swift.Bool trend_notifications;
 }
 
 @end

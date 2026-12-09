@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinishPasskeyRegistrationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.FinishPasskeyRegistrationOperationResponse.FinishPasskeyRegistration ? finishPasskeyRegistration;
+    GraphQLModels.FinishPasskeyRegistrationOperationResponse.FinishPasskeyRegistration ? finish_passkey_registration;
 }
 
 @end

@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? alternateOdds;
-    Swift.Bool isOpenForBetting;
+    Swift.String? alternate_odds;
+    Swift.Bool is_open_for_betting;
     Swift.String? line;
-    Swift.Double? lineValue;
+    Swift.Double? line_value;
     Swift.String odds;
     XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player player;
-    Swift.String playerName;
+    Swift.String player_name;
     nominal type descriptor for Swift.Int32 rank;
     XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Team ? team;
 }

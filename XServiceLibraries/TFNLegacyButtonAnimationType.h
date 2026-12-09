@@ -15,7 +15,6 @@
 + (id)heartAnimationType;
 + (id)heartFlipAnimationType;
 + (id)footballHeartAnimationType;
-+ (id)thumbHeartAnimationType;
 + (id)_tae_bundle;
 + (id)imageScaleUpDownAnimationType;
 + (id)selectedImageFadeOutAnimationType;

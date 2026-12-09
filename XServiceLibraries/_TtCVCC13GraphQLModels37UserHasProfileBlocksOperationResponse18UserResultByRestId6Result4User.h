@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserHasProfileBlocksOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? hasProfileBlocks;
-    GraphQLScalars.NumericString restId;
+    Swift.Bool? has_profile_blocks;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

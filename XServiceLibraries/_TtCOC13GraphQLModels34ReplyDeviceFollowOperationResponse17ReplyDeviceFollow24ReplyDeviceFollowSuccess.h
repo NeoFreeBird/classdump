@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ReplyDeviceFollowOperationResponse.ReplyDeviceFollow.ReplyDeviceFollowSuccess : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ReplyDeviceFollowSuccessReason replyDeviceFollowSuccessReason;
+    GraphQLModels.Enumeration GraphQLScalars.ReplyDeviceFollowSuccessReason reply_device_follow_success_reason;
 }
 
 @end

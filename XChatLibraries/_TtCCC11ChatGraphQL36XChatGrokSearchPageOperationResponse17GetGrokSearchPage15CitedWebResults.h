@@ -7,19 +7,19 @@
 
 @interface ChatGraphQL.XChatGrokSearchPageOperationResponse.GetGrokSearchPage.CitedWebResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? cachedPageUrl;
+    Swift.String? cached_page_url;
     Swift.String? creator;
-    Swift.String? dateLastCrawled;
-    Swift.String? datePublished;
+    Swift.String? date_last_crawled;
+    Swift.String? date_published;
     Swift.String? description;
     Swift.String? favicon;
-    Swift.String? faviconBase64;
+    Swift.String? favicon_base64;
     Swift.String? image;
     Swift.String? language;
-    Swift.String? parsedText;
-    Swift.String? siteName;
+    Swift.String? parsed_text;
+    Swift.String? site_name;
     Swift.String? snippet;
-    Swift.String? timeAccessed;
+    Swift.String? time_accessed;
     Swift.String? title;
     Swift.String url;
 }

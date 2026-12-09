@@ -7,21 +7,21 @@
 
 @interface XSportsGraphQL.SoccerTimelineEventFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayScore;
-    Swift.String? breakName;
+    nominal type descriptor for Swift.Int32 ? away_score;
+    Swift.String? break_name;
     [Swift.String] commentaries;
     Swift.String? competitor;
-    nominal type descriptor for Swift.Int32 ? homeScore;
+    nominal type descriptor for Swift.Int32 ? home_score;
     nominal type descriptor for GraphQLScalars.NumericString id;
-    nominal type descriptor for Swift.Int32 ? matchTime;
+    nominal type descriptor for Swift.Int32 ? match_time;
     Swift.String? method;
     Swift.String? outcome;
     nominal type descriptor for Swift.Int32 ? period;
-    Swift.String? periodType;
+    Swift.String? period_type;
     Swift.Array -> XSportsGraphQL.SoccerTimelineEventFragment.Players players;
-    nominal type descriptor for Swift.Int32 ? stoppageTime;
+    nominal type descriptor for Swift.Int32 ? stoppage_time;
     Swift.String type;
-    Swift.Array -> XSportsGraphQL.SoccerTimelineEventFragment.VideoPosts videoPosts;
+    Swift.Array -> XSportsGraphQL.SoccerTimelineEventFragment.VideoPosts video_posts;
     nominal type descriptor for Swift.Int32 ? x;
     nominal type descriptor for Swift.Int32 ? y;
 }

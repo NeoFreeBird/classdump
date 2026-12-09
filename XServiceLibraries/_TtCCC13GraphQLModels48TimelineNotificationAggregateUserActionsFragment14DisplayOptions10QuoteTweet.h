@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions.QuoteTweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? showQuoteTweetMedia;
+    Swift.Bool? show_quote_tweet_media;
 }
 
 @end

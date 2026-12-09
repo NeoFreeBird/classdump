@@ -9,6 +9,7 @@
 
 @interface TFNUIDefaultColorPalette : NSObject <TFNUIColorPalette>
 
+@property (readonly, nonatomic) UIColor *primaryColor;
 @property (readonly, nonatomic) UIColor *backgroundOverlayColor;
 @property (readonly, nonatomic) UIColor *highlightOverlayColor;
 @property (readonly, nonatomic) UIColor *elevatedBackgroundShadowColor;

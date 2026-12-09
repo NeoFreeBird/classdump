@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.UnlockXChatNumberOperationResponse.XchatUnlockXNumber : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool alreadyTrusted;
-    nominal type descriptor for GraphQLScalars.NumericString userId;
+    Swift.Bool already_trusted;
+    nominal type descriptor for GraphQLScalars.NumericString user_id;
 }
 
 @end

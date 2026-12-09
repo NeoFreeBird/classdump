@@ -8,7 +8,7 @@
 @interface GraphQLModels.FollowersSliceOperationResponse.User.Result.User.FollowersSlice.UsersSliceSuccessResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.UserResultsFragment items;
-    GraphQLModels.SliceInfoFragment sliceInfo;
+    GraphQLModels.SliceInfoFragment slice_info;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.Metadata.AdsMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? carouselId;
+    GraphQLScalars.NumericString ? carousel_id;
 }
 
 @end

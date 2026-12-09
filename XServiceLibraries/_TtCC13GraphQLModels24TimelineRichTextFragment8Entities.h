@@ -8,9 +8,9 @@
 @interface GraphQLModels.TimelineRichTextFragment.Entities : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.TimelineRichTextFormat ? format;
-    nominal type descriptor for Swift.Int32 fromIndex;
+    nominal type descriptor for Swift.Int32 from_index;
     GraphQLModels.Union GraphQLModels.TimelineRichTextFragment.Entities.Ref ? ref;
-    nominal type descriptor for Swift.Int32 toIndex;
+    nominal type descriptor for Swift.Int32 to_index;
 }
 
 @end

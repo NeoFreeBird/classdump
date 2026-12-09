@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityUsersToInviteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityUsersToInviteOperationResponse.CommunityByRestId communityByRestId;
+    TwitterCommunitiesGraphQL.CommunityUsersToInviteOperationResponse.CommunityByRestId community_by_rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBGameTeamStatLineFragment.Fumbles : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int16 lostFumbles;
+    nominal type descriptor for Swift.Int16 lost_fumbles;
 }
 
 @end

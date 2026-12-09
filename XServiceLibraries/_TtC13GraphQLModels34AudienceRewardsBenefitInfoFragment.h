@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AudienceRewardsBenefitInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.AudienceRewardsBenefitFeature benefitType;
+    GraphQLModels.Enumeration GraphQLScalars.AudienceRewardsBenefitFeature benefit_type;
     Swift.String? description;
     Swift.String? title;
 }

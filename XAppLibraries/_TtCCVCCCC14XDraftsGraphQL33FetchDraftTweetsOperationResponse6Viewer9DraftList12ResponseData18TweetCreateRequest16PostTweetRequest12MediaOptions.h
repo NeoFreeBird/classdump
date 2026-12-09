@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.MediaOptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.MediaOptions.InlineMedia inlineMedia;
+    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.MediaOptions.InlineMedia inline_media;
 }
 
 @end

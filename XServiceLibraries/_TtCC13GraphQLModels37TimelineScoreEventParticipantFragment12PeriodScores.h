@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineScoreEventParticipantFragment.PeriodScores : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String periodName;
+    Swift.String period_name;
     Swift.String? score;
 }
 

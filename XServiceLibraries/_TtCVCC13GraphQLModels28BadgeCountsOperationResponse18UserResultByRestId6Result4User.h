@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.BadgeCountsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BadgeCountsOperationResponse.UserResultByRestId.Result.User.BadgeCounts ? badgeCounts;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.BadgeCountsOperationResponse.UserResultByRestId.Result.User.BadgeCounts ? badge_counts;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

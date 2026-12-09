@@ -8,12 +8,12 @@
 @interface GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.AppealableFragment ? appealable;
-    GraphQLModels.LimitedActionResultsFragment ? limitedActionResults;
-    GraphQLModels.MediaVisibilityResultsFragment ? mediaVisibilityResults;
-    GraphQLModels.SoftInterventionPivotFragment ? softInterventionPivot;
+    GraphQLModels.LimitedActionResultsFragment ? limited_action_results;
+    GraphQLModels.MediaVisibilityResultsFragment ? media_visibility_results;
+    GraphQLModels.SoftInterventionPivotFragment ? soft_intervention_pivot;
     GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults.Tweet tweet;
-    GraphQLModels.Union GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults.TweetInterstitial ? tweetInterstitial;
-    GraphQLModels.TweetVisibilityNudgeFragment ? tweetVisibilityNudge;
+    GraphQLModels.Union GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults.TweetInterstitial ? tweet_interstitial;
+    GraphQLModels.TweetVisibilityNudgeFragment ? tweet_visibility_nudge;
 }
 
 @end

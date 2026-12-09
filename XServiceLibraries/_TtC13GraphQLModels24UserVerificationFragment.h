@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.UserVerificationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isBlueVerified;
+    Swift.Bool? is_blue_verified;
     Swift.Bool? verified;
-    GraphQLModels.Enumeration GraphQLScalars.ApiVerifiedType ? verifiedType;
+    GraphQLModels.Enumeration GraphQLScalars.ApiVerifiedType ? verified_type;
 }
 
 @end

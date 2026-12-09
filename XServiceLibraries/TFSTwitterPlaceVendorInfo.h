@@ -18,7 +18,6 @@
 
 /* class methods */
 + (_Bool)supportsSecureCoding;
-+ (void)setSupportsSecureCoding:(_Bool)coding;
 
 /* instance methods */
 - (id)initWithFoursquareInfo:(id)info yelpInfo:(id)info;

@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.PasskeyAuthSettingsOperationResponse.UserResultByRestId.Result.User.PasskeyAuthSettingsWithView : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? clientApplicationId;
-    Swift.String? clientType;
-    GraphQLScalars.NumericString ? createdAtMs;
-    Swift.String? externalDisplayName;
+    GraphQLScalars.NumericString ? client_application_id;
+    Swift.String? client_type;
+    GraphQLScalars.NumericString ? created_at_ms;
+    Swift.String? external_display_name;
     GraphQLScalars.NumericString id;
     Swift.String? purpose;
-    GraphQLScalars.NumericString userId;
+    GraphQLScalars.NumericString user_id;
 }
 
 @end

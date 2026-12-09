@@ -8,10 +8,10 @@
 @interface GraphQLModels.PageFragment.PageBody.SegmentedTimelines.Timelines : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineHorizonIcon ? labelIcon;
-    Swift.String labelText;
-    nominal type descriptor for Swift.Int64 ? refreshIntervalSec;
-    GraphQLModels.TimelineTimelineScribeConfigFragment ? scribeConfig;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineHorizonIcon ? label_icon;
+    Swift.String label_text;
+    nominal type descriptor for Swift.Int64 ? refresh_interval_sec;
+    GraphQLModels.TimelineTimelineScribeConfigFragment ? scribe_config;
     GraphQLModels.PageFragment.PageBody.SegmentedTimelines.Timelines.Timeline timeline;
 }
 

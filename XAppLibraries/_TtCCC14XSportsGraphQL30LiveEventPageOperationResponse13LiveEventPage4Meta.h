@@ -7,23 +7,23 @@
 
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Meta : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? askGrokPrompt;
-    Swift.String canonicalUrl;
+    Swift.String? ask_grok_prompt;
+    Swift.String canonical_url;
     Swift.String domain;
-    nominal type descriptor for GraphQLScalars.NumericString eventRestId;
-    nominal type descriptor for GraphQLScalars.NumericString generatedAtMs;
-    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Meta.IpPolicy ipPolicy;
+    nominal type descriptor for GraphQLScalars.NumericString event_rest_id;
+    nominal type descriptor for GraphQLScalars.NumericString generated_at_ms;
+    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Meta.IpPolicy ip_policy;
     Swift.String locale;
     Swift.String mode;
-    Swift.String modulesVersion;
-    nominal type descriptor for Swift.Int32 pollIntervalMs;
-    Swift.String profileKey;
-    nominal type descriptor for GraphQLScalars.NumericString serverTimeMs;
+    Swift.String modules_version;
+    nominal type descriptor for Swift.Int32 poll_interval_ms;
+    Swift.String profile_key;
+    nominal type descriptor for GraphQLScalars.NumericString server_time_ms;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveEventState state;
-    Swift.String stateVersion;
-    Swift.String tabsVersion;
-    nominal type descriptor for GraphQLScalars.NumericString timelineWatermarkSeq;
-    Swift.String verticalSlug;
+    Swift.String state_version;
+    Swift.String tabs_version;
+    nominal type descriptor for GraphQLScalars.NumericString timeline_watermark_seq;
+    Swift.String vertical_slug;
 }
 
 @end

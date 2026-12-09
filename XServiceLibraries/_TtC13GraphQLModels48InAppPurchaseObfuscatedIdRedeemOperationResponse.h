@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.InAppPurchaseObfuscatedIdRedeemOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.InAppPurchaseObfuscatedIdRedeemOperationResponse.InAppPurchaseObfuscatedIdRedeem ? inAppPurchaseObfuscatedIdRedeem;
+    GraphQLModels.InAppPurchaseObfuscatedIdRedeemOperationResponse.InAppPurchaseObfuscatedIdRedeem ? in_app_purchase_obfuscated_id_redeem;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteLocationSearchOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TargetingCriterionFragment ? targetingCatalogSearch;
+    Swift.Array -> GraphQLModels.TargetingCriterionFragment ? targeting_catalog_search;
 }
 
 @end

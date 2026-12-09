@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.MLBLiveStateFragment.AbsChallenges : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayRemaining;
-    nominal type descriptor for Swift.Int32 ? awayUsedFailed;
-    nominal type descriptor for Swift.Int32 ? awayUsedSuccessful;
-    nominal type descriptor for Swift.Int32 ? homeRemaining;
-    nominal type descriptor for Swift.Int32 ? homeUsedFailed;
-    nominal type descriptor for Swift.Int32 ? homeUsedSuccessful;
+    nominal type descriptor for Swift.Int32 ? away_remaining;
+    nominal type descriptor for Swift.Int32 ? away_used_failed;
+    nominal type descriptor for Swift.Int32 ? away_used_successful;
+    nominal type descriptor for Swift.Int32 ? home_remaining;
+    nominal type descriptor for Swift.Int32 ? home_used_failed;
+    nominal type descriptor for Swift.Int32 ? home_used_successful;
 }
 
 @end

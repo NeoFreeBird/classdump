@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.CreateGroupConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.CreateGroupConversationOperationResponse.XchatCreateGroup ? xchatCreateGroup;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.CreateGroupConversationOperationResponse.XchatCreateGroup ? xchat_create_group;
 }
 
 @end

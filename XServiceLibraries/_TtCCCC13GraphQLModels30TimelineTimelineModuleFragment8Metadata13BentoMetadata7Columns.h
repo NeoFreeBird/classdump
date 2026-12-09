@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.Metadata.BentoMetadata.Columns : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 itemCount;
+    nominal type descriptor for Swift.Int64 item_count;
     GraphQLModels.Enumeration GraphQLScalars.TimelineBentoColumnKind kind;
-    Swift.Bool? postOnTop;
+    Swift.Bool? post_on_top;
 }
 
 @end

@@ -9,8 +9,8 @@
     /* instance variables */
     ChatGraphQL.HighlightedUserLabelFragment.Badge ? badge;
     Swift.String description;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserLabelDisplayType ? userLabelDisplayType;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserLabelType ? userLabelType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserLabelDisplayType ? user_label_display_type;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserLabelType ? user_label_type;
 }
 
 @end

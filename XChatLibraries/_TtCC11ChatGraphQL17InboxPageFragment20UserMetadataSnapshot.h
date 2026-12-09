@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.InboxPageFragment.UserMetadataSnapshot : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? nicknamesEvent;
-    Swift.String? pinnedConversationsEvent;
-    Swift.String? verifiedUsersEvent;
+    Swift.String? nicknames_event;
+    Swift.String? pinned_conversations_event;
+    Swift.String? verified_users_event;
 }
 
 @end

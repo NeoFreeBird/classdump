@@ -3,7 +3,7 @@
 #define _TtC19ChatMessageComposer28ComposerContentAccessoryView_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerActionAccessoryButton ?, ChatMessageComposer.ComposerActionDataSource ChatMessageComposer.ComposerActionAccessoryCell ?, ChatMessageComposer.ComposerCollectionView ?, ChatMessageComposer.ComposerContentAccessoryViewPosition, ChatMessageComposer.ComposerStackedLayout ?, ChatMessageComposer.MessageComposerAction ?, ChatUI.ChatColorProviding, UIView, _$sSD -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerAction, _$sSa -> ChatMessageComposer.MessageComposerAction, _$sSo22UICollectionViewLayoutC;
+@class ChatControlMenu.ComposerCollectionView ?, ChatMessageComposer.ComposerActionAccessoryButton ?, ChatMessageComposer.ComposerActionDataSource ChatMessageComposer.ComposerActionAccessoryCell ?, ChatMessageComposer.ComposerContentAccessoryViewPosition, ChatMessageComposer.ComposerStackedLayout ?, ChatMessageComposer.MessageComposerAction ?, ChatUI.ChatColorProviding, UIView, _$sSD -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerAction, _$sSa -> ChatMessageComposer.MessageComposerAction, _$sSo22UICollectionViewLayoutC;
 
 @interface ChatMessageComposer.ComposerContentAccessoryView : UIView { // (Swift)
     /* instance variables */
@@ -12,7 +12,7 @@
     ChatUI.ChatColorProviding colorProvider;
     __C.UICollectionViewLayout horizontalLayout;
     ChatMessageComposer.ComposerStackedLayout ? $__lazy_storage_$_stackedLayout;
-    ChatMessageComposer.ComposerCollectionView ? $__lazy_storage_$_collectionView;
+    ChatControlMenu.ComposerCollectionView ? $__lazy_storage_$_collectionView;
     ChatMessageComposer.ComposerActionDataSource ChatMessageComposer.ComposerActionAccessoryCell ? $__lazy_storage_$_dataSource;
     ChatMessageComposer.ComposerContentAccessoryViewPosition position;
     Swift.Array -> ChatMessageComposer.MessageComposerAction displayedActions;

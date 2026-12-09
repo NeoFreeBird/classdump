@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Tabs.Chat : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool available;
-    Swift.String broadcastId;
-    nominal type descriptor for GraphQLScalars.NumericString ? opensAtMs;
+    Swift.String broadcast_id;
+    nominal type descriptor for GraphQLScalars.NumericString ? opens_at_ms;
 }
 
 @end

@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.UserRelationshipPerspectivesFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? blockedBy;
+    Swift.Bool? blocked_by;
     Swift.Bool? blocking;
-    Swift.Bool? dmBlockedBy;
-    Swift.Bool? dmBlocking;
-    Swift.Bool? followedBy;
+    Swift.Bool? dm_blocked_by;
+    Swift.Bool? dm_blocking;
+    Swift.Bool? followed_by;
     Swift.Bool? following;
-    Swift.Bool? liveFollowing;
+    Swift.Bool? live_following;
     Swift.Bool? muting;
 }
 

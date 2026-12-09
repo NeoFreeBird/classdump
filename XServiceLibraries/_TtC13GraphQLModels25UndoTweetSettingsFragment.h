@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.UndoTweetSettingsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? undoOriginalTweetEnabled;
-    Swift.Bool? undoPollTweetEnabled;
-    Swift.Bool? undoQuoteTweetEnabled;
-    Swift.Bool? undoReplyTweetEnabled;
-    Swift.Bool? undoThreadTweetEnabled;
-    nominal type descriptor for Swift.Int32 ? undoTweetDurationSecs;
-    Swift.Bool? viewTweetAfterSendingEnabled;
+    Swift.Bool? undo_original_tweet_enabled;
+    Swift.Bool? undo_poll_tweet_enabled;
+    Swift.Bool? undo_quote_tweet_enabled;
+    Swift.Bool? undo_reply_tweet_enabled;
+    Swift.Bool? undo_thread_tweet_enabled;
+    nominal type descriptor for Swift.Int32 ? undo_tweet_duration_secs;
+    Swift.Bool? view_tweet_after_sending_enabled;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.NoteTweetMediaOptionsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.NoteTweetInlineMediaFragment inlineMedia;
+    Swift.Array -> GraphQLModels.NoteTweetInlineMediaFragment inline_media;
 }
 
 @end

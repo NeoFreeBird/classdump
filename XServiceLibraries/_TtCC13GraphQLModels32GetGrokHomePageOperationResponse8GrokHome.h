@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.GrokMode ? defaultGrokMode;
-    Swift.String? defaultGrokModelOptionId;
-    Swift.Bool? eligibleForGrok;
-    Swift.Bool? freeAccessEnabled;
-    Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.GrokModelOptions ? grokModelOptions;
-    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.GrokPersonality ? grokPersonality;
-    Swift.String? grokVersion;
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.GrokAccessIneligibleReason _$sGGSg -> ineligibleReasons;
+    GraphQLModels.Enumeration GraphQLScalars.GrokMode ? default_grok_mode;
+    Swift.String? default_grok_model_option_id;
+    Swift.Bool? eligible_for_grok;
+    Swift.Bool? free_access_enabled;
+    Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.GrokModelOptions ? grok_model_options;
+    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.GrokPersonality ? grok_personality;
+    Swift.String? grok_version;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.GrokAccessIneligibleReason _$sGGSg -> ineligible_reasons;
     GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout ? layout;
     Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Prompts ? prompts;
 }

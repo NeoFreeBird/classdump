@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTimelineMetadataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineTimelineScribeConfigFragment ? scribeConfig;
+    GraphQLModels.TimelineTimelineScribeConfigFragment ? scribe_config;
     Swift.String? title;
 }
 

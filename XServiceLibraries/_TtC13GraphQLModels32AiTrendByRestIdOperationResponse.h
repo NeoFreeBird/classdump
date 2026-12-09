@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AiTrendByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AiTrendByRestIdOperationResponse.AiTrendByRestId ? aiTrendByRestId;
+    GraphQLModels.AiTrendByRestIdOperationResponse.AiTrendByRestId ? ai_trend_by_rest_id;
 }
 
 @end

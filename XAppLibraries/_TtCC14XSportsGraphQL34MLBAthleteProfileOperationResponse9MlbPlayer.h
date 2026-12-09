@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.MLBAthleteProfileOperationResponse.MlbPlayer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.MLBAthleteProfileOperationResponse.MlbPlayer.CareerStats careerStats;
+    Swift.Array -> XSportsGraphQL.MLBAthleteProfileOperationResponse.MlbPlayer.CareerStats career_stats;
     Swift.String id;
     XSportsGraphQL.MLBAthleteProfileOperationResponse.MlbPlayer.Info ? info;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

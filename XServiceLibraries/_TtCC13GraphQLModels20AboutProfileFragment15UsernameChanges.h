@@ -8,7 +8,7 @@
 @interface GraphQLModels.AboutProfileFragment.UsernameChanges : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLScalars.NumericString ? count;
-    GraphQLScalars.NumericString ? lastChangedAtMsec;
+    GraphQLScalars.NumericString ? last_changed_at_msec;
 }
 
 @end

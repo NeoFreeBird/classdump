@@ -7,16 +7,16 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment.Details.AdindexDetails ? adindexDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.AiTrendDetails ? aiTrendDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.ArticleDetails ? articleDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.CommerceDetails ? commerceDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.ConversationDetails ? conversationDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails ? guideDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.LiveEventDetails ? liveEventDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.MomentsDetails ? momentsDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.NotificationDetails ? notificationDetails;
-    GraphQLModels.TimelineClientEventInfoFragment.Details.TimelinesDetails ? timelinesDetails;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.AdindexDetails ? adindex_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.AiTrendDetails ? ai_trend_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.ArticleDetails ? article_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.CommerceDetails ? commerce_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.ConversationDetails ? conversation_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails ? guide_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.LiveEventDetails ? live_event_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.MomentsDetails ? moments_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.NotificationDetails ? notification_details;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.TimelinesDetails ? timelines_details;
 }
 
 @end

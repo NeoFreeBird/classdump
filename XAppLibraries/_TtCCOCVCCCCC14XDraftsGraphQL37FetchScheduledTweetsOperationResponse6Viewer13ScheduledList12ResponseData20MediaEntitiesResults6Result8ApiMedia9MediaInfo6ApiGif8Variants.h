@@ -7,8 +7,8 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.Variants : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? bitRate;
-    Swift.String contentType;
+    nominal type descriptor for Swift.Int32 ? bit_rate;
+    Swift.String content_type;
     Swift.String url;
 }
 

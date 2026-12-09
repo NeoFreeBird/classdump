@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NHLLeadersOperationResponse.NhlLeaders : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.NHLLeaderCategoryFragment categories;
-    nominal type descriptor for Swift.Int32 seasonYear;
+    nominal type descriptor for Swift.Int32 season_year;
 }
 
 @end

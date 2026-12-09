@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.TranslateTweetResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String destinationLanguage;
+    Swift.String destination_language;
     GraphQLModels.EntitySetFragment entities;
-    Swift.String? localizedSourceLanguage;
-    Swift.String? sourceLanguage;
+    Swift.String? localized_source_language;
+    Swift.String? source_language;
     Swift.String translation;
-    Swift.String? translationSource;
-    Swift.String translationState;
+    Swift.String? translation_source;
+    Swift.String translation_state;
 }
 
 @end

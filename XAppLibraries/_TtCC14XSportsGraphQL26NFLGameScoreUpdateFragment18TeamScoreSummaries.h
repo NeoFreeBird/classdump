@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NFLGameScoreUpdateFragment.TeamScoreSummaries : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NFLGameScoreUpdateFragment.TeamScoreSummaries.AwayTeam awayTeam;
-    XSportsGraphQL.NFLGameScoreUpdateFragment.TeamScoreSummaries.HomeTeam homeTeam;
+    XSportsGraphQL.NFLGameScoreUpdateFragment.TeamScoreSummaries.AwayTeam away_team;
+    XSportsGraphQL.NFLGameScoreUpdateFragment.TeamScoreSummaries.HomeTeam home_team;
 }
 
 @end

@@ -8,10 +8,10 @@
 @interface XElectionsGraphQL.ElectionRaceReportingUnitsOperationResponse.ElectionRaces.Races.ReportingUnits.Units : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XElectionsGraphQL.ElectionRaceReportingUnitsOperationResponse.ElectionRaces.Races.ReportingUnits.Units.Candidates ? candidates;
-    Swift.Double? expectedPctMid;
-    nominal type descriptor for Swift.Int64 ? expectedVotesMid;
+    Swift.Double? expected_pct_mid;
+    nominal type descriptor for Swift.Int64 ? expected_votes_mid;
     XElectionsGraphQL.ElectionRaceReportingUnitsOperationResponse.ElectionRaces.Races.ReportingUnits.Units.Geography ? geography;
-    nominal type descriptor for Swift.Int64 ? totalVotes;
+    nominal type descriptor for Swift.Int64 ? total_votes;
 }
 
 @end

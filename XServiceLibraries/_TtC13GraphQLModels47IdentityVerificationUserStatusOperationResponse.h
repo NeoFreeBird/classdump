@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.IdentityVerificationUserStatusOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2 ? viewerV2;
+    GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

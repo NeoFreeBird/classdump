@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionRaceFieldsFragment.ToplinePoll : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? lastPollDate;
+    Swift.String? last_poll_date;
 }
 
 @end

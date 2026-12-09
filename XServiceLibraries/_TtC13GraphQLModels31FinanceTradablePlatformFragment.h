@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.FinanceTradablePlatformFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? deeplinkUrl;
-    Swift.String? logoUrl;
+    Swift.String? deeplink_url;
+    Swift.String? logo_url;
     Swift.String name;
-    Swift.Bool? preferDeeplink;
+    Swift.Bool? prefer_deeplink;
     Swift.String url;
 }
 

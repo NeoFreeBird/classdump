@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PageFragment.PageBody.SegmentedTimelines : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PageFragment.PageBody.SegmentedTimelines.InitialTimeline initialTimeline;
+    GraphQLModels.PageFragment.PageBody.SegmentedTimelines.InitialTimeline initial_timeline;
     Swift.Array -> GraphQLModels.PageFragment.PageBody.SegmentedTimelines.Timelines timelines;
 }
 

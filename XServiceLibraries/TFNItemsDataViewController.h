@@ -20,6 +20,8 @@
     NSMapTable *_visibleDataViewItemsByCell;
     NSHashTable *_enqueuedCellLayoutOperations;
     _Bool _cellLayoutsCanceledForScroll;
+    _Bool _cellLayoutsHeldBehindScreen;
+    _Bool _isBehindScreen;
     _Bool _rowHeightRefinementAskedForReload;
     _Bool _cellLayoutOperationsFollowRowHeightRefinementReload;
     _Bool _rowCheckAskedForReload;
@@ -27,6 +29,10 @@
     unsigned long long _reloadStormReloadCount;
     unsigned long long _reloadStormRowCheckAskCount;
     double _reloadStormStartTime;
+    _Bool _reloadStormSlowed;
+    unsigned long long _reloadStormSlowedReloadCount;
+    double _reloadStormSlowedStartTime;
+    double _reloadStormSlowedLastReloadTime;
     _Bool _isDiffableDataSourcesEnabled;
     NSDictionary *_previousInconsistentCellLayoutObjectIdentifierCounts;
     TFNDataViewCellLayout *_lastCellRequestCellLayout;
@@ -46,6 +52,7 @@
     id <NSCopying> _keptCellHeldWorkKeyBeingBuilt;
     NSMutableDictionary *_heldWorkOfDroppedBuilds;
     NSMutableArray *_heldWorkOfDroppedBuildKeys;
+    NSIndexPath *_firstIndexPathWithUpdatedHeight;
 }
 
 @property (readonly, nonatomic) id <TFNItemsDataViewBackingStore> backingStore;
@@ -55,6 +62,7 @@
 @property (copy, nonatomic) id /* block */ nextRowCellBuildWrapper;
 @property (copy, nonatomic) id /* block */ nextRowCellHeldWorkSender;
 @property (nonatomic) double nextRowCellBuildMaximumScrollSpeed;
+@property (nonatomic) _Bool skipsRowHeightRefinementReloadBelowVisibleRows;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -63,10 +71,14 @@
 /* class methods */
 + (_Bool)isSingleCellLayoutValidationEnabled;
 + (void)setSingleCellLayoutValidationEnabled:(_Bool)enabled;
++ (_Bool)isCellLayoutOperationsHeldBehindScreenEnabled;
++ (void)setCellLayoutOperationsHeldBehindScreenEnabled:(_Bool)enabled;
 + (_Bool)isRowHeightRefinementReloadAskedOncePerListUpdateEnabled;
 + (void)setRowHeightRefinementReloadAskedOncePerListUpdateEnabled:(_Bool)enabled;
 + (_Bool)isReloadStormCountEnabled;
 + (void)setReloadStormCountEnabled:(_Bool)enabled;
++ (_Bool)isReloadStormSlowedEnabled;
++ (void)setReloadStormSlowedEnabled:(_Bool)enabled;
 + (id /* block */)reloadStormHandler;
 + (void)setReloadStormHandler:(id /* block */)handler;
 + (_Bool)isInvalidatedRowHeightEstimateEnabled;
@@ -108,6 +120,7 @@
 - (void)moveItemAtIndexPath:(id)path toIndexPath:(id)path;
 - (_Bool)dataViewWillUpdate:(long long)update;
 - (void)dataViewDidUpdate:(long long)update animated:(_Bool)animated;
+- (double)tfn_asyncUpdatesWait;
 - (void)dataViewDidDisplay;
 - (void)dataViewDidEndDisplaying;
 - (void)viewDidDisappear:(_Bool)disappear;
@@ -132,6 +145,8 @@
 - (void)performBatchUpdates:(id /* block */)updates completion:(id /* block */)completion;
 - (void)viewDidLoad;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
+- (void)_tfn_dynamic_applicationDidEnterBackground:(id)background;
+- (void)_tfn_dynamic_applicationWillEnterForeground:(id)foreground;
 - (void)_tfn_dynamic_fontSizeDidChange:(id)change;
 - (long long)numberOfSectionsInTableView:(id)view;
 - (long long)numberOfSectionsInCollectionView:(id)view;

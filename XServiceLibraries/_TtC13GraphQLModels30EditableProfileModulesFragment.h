@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.EditableProfileModulesFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserBusinessEditableModulesFragment ? editableProfilemodules;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.UserBusinessEditableModulesFragment ? editable_profilemodules;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

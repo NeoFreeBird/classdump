@@ -35,12 +35,16 @@
 + (_Bool)isTuneRedirectURL:(id)url;
 + (_Bool)isPeriscopeBroadcastURL:(id)url;
 + (_Bool)isXAIGrokDeeplinkURL:(id)url;
++ (_Bool)_isValidCallBookingLinkID:(id)id;
++ (id)callBookingLinkIDForURL:(id)url;
 + (_Bool)isCallBookingPageURL:(id)url;
-+ (_Bool)_tfn_hasDotPathSegment:(id)segment;
++ (id)callBookingPageURLForLinkID:(id)id;
 + (id)embeddedURLFromRedirectURL:(id)url;
 + (id)embeddedURLWithRefSrcFromRedirectURL:(id)url;
 + (id)embeddedURLFromRedirectURL:(id)url key:(id)key;
 + (id)parseTwitterApplicationURL:(id)url;
++ (id)_tfn_callBookingActionForURL:(id)url;
++ (id)_tfn_parseCallBookingLinkWithSourceURL:(id)url;
 + (id)_tfn_parseCallLinkWithSourceURL:(id)url;
 + (id)_tfn_parseStringMatchingHomeTimelineWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parseStringMatchingImmersiveTimelineWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
@@ -65,6 +69,7 @@
 + (id)_tfn_parsePatternMatchingOnboardingFlowWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingGrokShareURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingGrokVoiceModeURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
++ (id)_tfn_parsePatternMatchingGrokCreditsURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingGrokPlaidOAuthURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingGrokConnectorOAuthCallbackURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingGrok:(id)grok path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;

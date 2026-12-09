@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1CircuitFragment.PreviousEdition.Pole.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? lastName;
+    Swift.String? last_name;
 }
 
 @end

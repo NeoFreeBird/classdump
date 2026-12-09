@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineTileFragment.Content.TimelineTileContentBroadcast : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineBadgeFragment ? badge;
-    GraphQLModels.UserResultsFragment userResults;
+    GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

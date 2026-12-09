@@ -8,7 +8,7 @@
 @interface GraphQLModels.CommunityViewerRelationshipFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Union GraphQLModels.CommunityUserModerationStateFragment moderationState;
+    GraphQLModels.Union GraphQLModels.CommunityUserModerationStateFragment moderation_state;
     GraphQLModels.Enumeration GraphQLScalars.CommunityRole role;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserLookupResultsFragment.Result.User.VerifiedProgramCreatorFeatures : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? emailSharingFromSubscribersEnabled;
+    Swift.Bool? email_sharing_from_subscribers_enabled;
 }
 
 @end

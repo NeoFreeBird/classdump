@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PremiumHubConfigOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig ? premiumHubConfig;
+    GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig ? premium_hub_config;
 }
 
 @end

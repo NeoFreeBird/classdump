@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserProfileTranslationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TranslatorType ? translatorTypeEnum;
+    GraphQLModels.Enumeration GraphQLScalars.TranslatorType ? translator_type_enum;
 }
 
 @end

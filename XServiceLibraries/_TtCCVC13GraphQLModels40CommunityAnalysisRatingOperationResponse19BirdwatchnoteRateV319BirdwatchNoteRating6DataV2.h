@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityAnalysisRatingOperationResponse.BirdwatchnoteRateV3.BirdwatchNoteRating.DataV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.BirdwatchNoteRatingHelpfulnessLevel ? helpfulnessLevel;
+    GraphQLModels.Enumeration GraphQLScalars.BirdwatchNoteRatingHelpfulnessLevel ? helpfulness_level;
 }
 
 @end

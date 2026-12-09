@@ -6,13 +6,14 @@
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 #include "TFNModalSheetViewControllerLayoutDelegate-Protocol.h"
 
-@class Swift.Bool, UIScrollView, UIView, _$s4DMUI23ContainerViewControllerCN, _$s4DMUI27PostAttachmentViewBuildableMp ?, _$s4DMV217TabViewControllerCMn ?, _$s6ChatUI28PostArticleCardViewBuildableMp ??, _$s6ChatUI34UnifiedCardAttachmentViewBuildableMp ?, _$s6XVideo18PostVideoProvidingMp ?, _$s8DMModels30ConversationInitialCompositionVMn ?, _$sSSSg, _$sSo17TFNTwitterAccountC;
+@class Swift.Bool, UIScrollView, UIView, _$s14ChatModelsCore0A8BaseUserVMn ?, _$s4DMUI23ContainerViewControllerCN, _$s4DMUI27PostAttachmentViewBuildableMp ?, _$s4DMV217TabViewControllerCMn ?, _$s6ChatUI28PostArticleCardViewBuildableMp ??, _$s6ChatUI34UnifiedCardAttachmentViewBuildableMp ?, _$s6XVideo18PostVideoProvidingMp ?, _$s8DMModels30ConversationInitialCompositionVMn ?, _$sSSSg, _$sSo17TFNTwitterAccountC;
 
 @interface T1TwitterSwift.XChatViewController : type metadata for DMUI.ContainerViewController <TFNModalSheetViewControllerLayoutDelegate, TFNJumpBackToHomeTimelineBehavior> { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
     Swift.String? conversationID;
     nominal type descriptor for DMModels.ConversationInitialComposition ? initialComposition;
+    nominal type descriptor for ChatModelsCore.ChatBaseUser ? recipient;
     Swift.Bool showsGrokBotsInbox;
     protocol descriptor for ChatUI.PostArticleCardViewBuildable ?? $__lazy_storage_$_postArticleCardViewBuilder;
     protocol descriptor for DMUI.PostAttachmentViewBuildable ? $__lazy_storage_$_postAttachmentViewBuilder;

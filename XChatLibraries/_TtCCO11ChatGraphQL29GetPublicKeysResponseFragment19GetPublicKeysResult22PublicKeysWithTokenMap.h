@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap.PublicKeyWithMetadata publicKeyWithMetadata;
-    ChatGraphQL.TokenMapFragment ? targetTokenMap;
-    ChatGraphQL.TokenMapFragment ? tokenMap;
+    ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap.PublicKeyWithMetadata public_key_with_metadata;
+    ChatGraphQL.TokenMapFragment ? target_token_map;
+    ChatGraphQL.TokenMapFragment ? token_map;
 }
 
 @end

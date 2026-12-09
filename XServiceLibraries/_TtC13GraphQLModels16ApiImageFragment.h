@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.ApiImageFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? altText;
-    GraphQLModels.MediaColorInfoFragment ? colorInfo;
-    nominal type descriptor for Swift.Int64 originalImgHeight;
-    Swift.String originalImgUrl;
-    nominal type descriptor for Swift.Int64 originalImgWidth;
-    GraphQLModels.ApiMediaRectFragment ? salientRect;
+    Swift.String? alt_text;
+    GraphQLModels.MediaColorInfoFragment ? color_info;
+    nominal type descriptor for Swift.Int64 original_img_height;
+    Swift.String original_img_url;
+    nominal type descriptor for Swift.Int64 original_img_width;
+    GraphQLModels.ApiMediaRectFragment ? salient_rect;
 }
 
 @end

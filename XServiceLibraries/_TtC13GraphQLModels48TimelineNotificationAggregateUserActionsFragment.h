@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.TimelineNotificationAggregateUserActionsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.TimelineNotificationAggregateUserActionsFragment.AdditionalContext ? additionalContext;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions ? displayOptions;
-    Swift.Array -> GraphQLModels.Union GraphQLModels.TimelineNotificationAggregateUserActionsFragment.FromUsers _$sGGSg -> fromUsers;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback ? inlineFeedback;
-    Swift.String? showAllLinkText;
-    Swift.Array -> GraphQLModels.Union GraphQLModels.TimelineNotificationAggregateUserActionsFragment.TargetObjects _$sGGSg -> targetObjects;
-    Swift.String? unifiedCardStr;
+    GraphQLModels.Union GraphQLModels.TimelineNotificationAggregateUserActionsFragment.AdditionalContext ? additional_context;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.DisplayOptions ? display_options;
+    Swift.Array -> GraphQLModels.Union GraphQLModels.TimelineNotificationAggregateUserActionsFragment.FromUsers _$sGGSg -> from_users;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback ? inline_feedback;
+    Swift.String? show_all_link_text;
+    Swift.Array -> GraphQLModels.Union GraphQLModels.TimelineNotificationAggregateUserActionsFragment.TargetObjects _$sGGSg -> target_objects;
+    Swift.String? unified_card_str;
 }
 
 @end

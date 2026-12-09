@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastCohostInviteOperationResponse.BroadcastCohostInviteGql : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool onAir;
+    Swift.Bool on_air;
     GraphQLModels.Enumeration GraphQLScalars.BroadcastCohostInviteStateGql state;
 }
 

@@ -7,18 +7,18 @@
 
 @interface ExpandedBioGraphQL.WorkExperienceBlockDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? activeRole;
-    Swift.String? companyProfileName;
-    ExpandedBioGraphQL.WorkExperienceBlockDataFragment.CompanyProfileResults ? companyProfileResults;
+    Swift.Bool? active_role;
+    Swift.String? company_profile_name;
+    ExpandedBioGraphQL.WorkExperienceBlockDataFragment.CompanyProfileResults ? company_profile_results;
     Swift.String? description;
-    Swift.String? employmentType;
-    nominal type descriptor for Swift.Int32 ? endMonth;
-    nominal type descriptor for Swift.Int32 ? endYear;
-    Swift.String? locationText;
-    Swift.String? locationType;
-    nominal type descriptor for Swift.Int32 ? startMonth;
-    nominal type descriptor for Swift.Int32 ? startYear;
-    ExpandedBioGraphQL.WorkExperienceBlockDataFragment.StructuredLocation ? structuredLocation;
+    Swift.String? employment_type;
+    nominal type descriptor for Swift.Int32 ? end_month;
+    nominal type descriptor for Swift.Int32 ? end_year;
+    Swift.String? location_text;
+    Swift.String? location_type;
+    nominal type descriptor for Swift.Int32 ? start_month;
+    nominal type descriptor for Swift.Int32 ? start_year;
+    ExpandedBioGraphQL.WorkExperienceBlockDataFragment.StructuredLocation ? structured_location;
     Swift.String? title;
 }
 

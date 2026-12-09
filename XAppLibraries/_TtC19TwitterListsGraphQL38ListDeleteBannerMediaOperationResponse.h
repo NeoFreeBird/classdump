@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListDeleteBannerMediaOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.ListFragment ? listDeleteBannerMediaV2;
+    nominal type descriptor for GraphQLModels.ListFragment ? list_delete_banner_media_v2;
 }
 
 @end

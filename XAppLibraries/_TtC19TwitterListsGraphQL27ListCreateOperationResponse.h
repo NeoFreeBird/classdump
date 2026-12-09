@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListCreateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.ListFragment ? listCreateV2;
+    nominal type descriptor for GraphQLModels.ListFragment ? list_create_v2;
 }
 
 @end

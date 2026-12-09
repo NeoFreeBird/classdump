@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityModerationTweetCaseReportsSliceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityModerationTweetCaseReportsSliceOperationResponse.CommunityModerationTweetCase ? communityModerationTweetCase;
+    TwitterCommunitiesGraphQL.CommunityModerationTweetCaseReportsSliceOperationResponse.CommunityModerationTweetCase ? community_moderation_tweet_case;
 }
 
 @end

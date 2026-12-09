@@ -7,14 +7,14 @@
 
 @interface ChatGraphQL.BookingLinkTimesOperationResponse.CalendarBookingTimes : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 durationMin;
-    nominal type descriptor for Swift.Int32 horizonDays;
+    nominal type descriptor for Swift.Int32 duration_min;
+    nominal type descriptor for Swift.Int32 horizon_days;
     ChatGraphQL.BookingLinkOwnerFragment ? owner;
-    Swift.Array -> ChatGraphQL.BookingLinkTimesOperationResponse.CalendarBookingTimes.OwnerBookings ownerBookings;
-    Swift.Bool pinRequired;
-    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString startMins;
+    Swift.Array -> ChatGraphQL.BookingLinkTimesOperationResponse.CalendarBookingTimes.OwnerBookings owner_bookings;
+    Swift.Bool pin_required;
+    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString start_mins;
     Swift.String title;
-    ChatGraphQL.BookingLinkTimesOperationResponse.CalendarBookingTimes.ViewerBooking ? viewerBooking;
+    ChatGraphQL.BookingLinkTimesOperationResponse.CalendarBookingTimes.ViewerBooking ? viewer_booking;
 }
 
 @end

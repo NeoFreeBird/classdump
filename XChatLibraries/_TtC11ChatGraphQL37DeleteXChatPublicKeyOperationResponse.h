@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DeleteXChatPublicKeyOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DeleteXChatPublicKeyOperationResponse.UserDeletePublicKey ? userDeletePublicKey;
+    ChatGraphQL.DeleteXChatPublicKeyOperationResponse.UserDeletePublicKey ? user_delete_public_key;
 }
 
 @end

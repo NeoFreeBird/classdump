@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.SportsProductTeamDepthChartOperationResponse.SportsProductTeamDepthChart.Positions.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 depth;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
-    nominal type descriptor for GraphQLScalars.NumericString ? playerId;
+    nominal type descriptor for GraphQLScalars.NumericString ? player_id;
     Swift.String? position;
 }
 

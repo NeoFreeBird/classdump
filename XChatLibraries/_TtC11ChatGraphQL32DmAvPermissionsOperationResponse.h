@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DmAvPermissionsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DmAvPermissionsOperationResponse.GetAvPermissions ? getAvPermissions;
+    ChatGraphQL.DmAvPermissionsOperationResponse.GetAvPermissions ? get_av_permissions;
 }
 
 @end

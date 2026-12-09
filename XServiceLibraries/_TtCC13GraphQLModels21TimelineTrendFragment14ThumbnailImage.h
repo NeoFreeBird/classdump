@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTrendFragment.ThumbnailImage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 originalImgHeight;
-    Swift.String originalImgUrl;
-    nominal type descriptor for Swift.Int64 originalImgWidth;
+    nominal type descriptor for Swift.Int64 original_img_height;
+    Swift.String original_img_url;
+    nominal type descriptor for Swift.Int64 original_img_width;
 }
 
 @end

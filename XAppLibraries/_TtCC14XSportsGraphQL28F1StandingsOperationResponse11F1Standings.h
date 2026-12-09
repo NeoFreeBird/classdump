@@ -9,8 +9,8 @@
     /* instance variables */
     Swift.Array -> XSportsGraphQL.F1ConstructorStandingEntryFragment constructors;
     Swift.Array -> XSportsGraphQL.F1DriverStandingEntryFragment drivers;
-    nominal type descriptor for Swift.Int32 ? seasonYear;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for Swift.Int32 ? season_year;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
 }
 
 @end

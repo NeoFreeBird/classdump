@@ -7,15 +7,15 @@
 
 @interface GraphQLModels.PostCtaGrokDownloadFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment ? actionText;
-    GraphQLModels.TimelineRichTextFragment ? actionTextAlreadyInstalled;
-    Swift.String actionUrl;
-    Swift.String? actionUrlAlreadyInstalled;
-    Swift.String backgroundColor;
-    Swift.Bool showChevron;
-    Swift.String strokeColor;
-    GraphQLModels.TimelineRichTextFragment titleText;
-    GraphQLModels.TimelineRichTextFragment ? titleTextAlreadyInstalled;
+    GraphQLModels.TimelineRichTextFragment ? action_text;
+    GraphQLModels.TimelineRichTextFragment ? action_text_already_installed;
+    Swift.String action_url;
+    Swift.String? action_url_already_installed;
+    Swift.String background_color;
+    Swift.Bool show_chevron;
+    Swift.String stroke_color;
+    GraphQLModels.TimelineRichTextFragment title_text;
+    GraphQLModels.TimelineRichTextFragment ? title_text_already_installed;
 }
 
 @end

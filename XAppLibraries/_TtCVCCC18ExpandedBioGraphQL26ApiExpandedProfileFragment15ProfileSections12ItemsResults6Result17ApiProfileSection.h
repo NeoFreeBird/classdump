@@ -9,7 +9,7 @@
     /* instance variables */
     ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.Core ? core;
     Swift.String id;
-    ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.ProfileBlocks ? profileBlocks;
+    ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.ProfileBlocks ? profile_blocks;
 }
 
 @end

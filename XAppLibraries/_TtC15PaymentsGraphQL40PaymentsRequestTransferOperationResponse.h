@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsRequestTransferOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsRequestTransferOperationResponse.RequestTransfer ? requestTransfer;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsRequestTransferOperationResponse.RequestTransfer ? request_transfer;
 }
 
 @end

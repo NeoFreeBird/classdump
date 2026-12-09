@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.CreatorSubscriptionsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.CreatorSubscriptionsTimelineOperationResponse.CreatorSubscriptionsTimeline ? creatorSubscriptionsTimeline;
+    XAppTimelinesGraphQL.CreatorSubscriptionsTimelineOperationResponse.CreatorSubscriptionsTimeline ? creator_subscriptions_timeline;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineFeedbackInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment ? clientEventInfo;
-    GraphQLModels.TimelineFeedbackInfoFragment.DisplayContext ? displayContext;
-    [Swift.String] feedbackKeys;
-    Swift.String? feedbackMetadata;
+    GraphQLModels.TimelineClientEventInfoFragment ? client_event_info;
+    GraphQLModels.TimelineFeedbackInfoFragment.DisplayContext ? display_context;
+    [Swift.String] feedback_keys;
+    Swift.String? feedback_metadata;
 }
 
 @end

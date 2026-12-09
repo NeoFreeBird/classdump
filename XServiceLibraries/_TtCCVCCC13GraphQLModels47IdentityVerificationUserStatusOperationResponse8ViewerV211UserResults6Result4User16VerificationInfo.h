@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2.UserResults.Result.User.VerificationInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2.UserResults.Result.User.VerificationInfo.IdentityVerificationProcessInfo ? identityVerificationProcessInfo;
-    GraphQLModels.Enumeration GraphQLScalars.IdentityVerificationUserStatus ? identityVerificationStatus;
-    Swift.Bool? isIdentityVerifiedLabelHidden;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2.UserResults.Result.User.VerificationInfo.IdentityVerificationProcessInfo ? identity_verification_process_info;
+    GraphQLModels.Enumeration GraphQLScalars.IdentityVerificationUserStatus ? identity_verification_status;
+    Swift.Bool? is_identity_verified_label_hidden;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

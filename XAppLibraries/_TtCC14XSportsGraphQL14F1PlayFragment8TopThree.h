@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.F1PlayFragment.TopThree : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? gapToLeaderMs;
-    Swift.String? leaderLastName;
+    nominal type descriptor for GraphQLScalars.NumericString ? gap_to_leader_ms;
+    Swift.String? leader_last_name;
 }
 
 @end

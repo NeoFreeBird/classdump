@@ -3,11 +3,12 @@
 #define _TtC14T1TwitterSwift21FleetLineGameItemView_h
 @import Foundation;
 
-@class T1TwitterSwift.FleetLineSportsGame ?, UIView, _$s13XDesignSystem4BlurCMn ?, _$s13XDesignSystem5GlassCMn ?, _$sSaySo22TIPImageFetchOperationCG, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC;
+@class Swift.Bool, T1TwitterSwift.FleetLineSportsGame ?, UIView, _$s13XDesignSystem4BlurCMn ?, _$s13XDesignSystem5GlassCMn ?, _$sSaySo22TIPImageFetchOperationCG, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sSo7UILabelC;
 
 @interface T1TwitterSwift.FleetLineGameItemView : UIView { // (Swift)
     /* instance variables */
     __C.TIPImagePipeline? imagePipeline;
+    Swift.Bool limitsAnimationFrameRate;
     nominal type descriptor for XDesignSystem.Glass ? pillGlass;
     nominal type descriptor for XDesignSystem.Blur ? pillFrost;
     __C.UIView? backgroundPill;

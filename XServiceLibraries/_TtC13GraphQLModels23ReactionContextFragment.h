@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ReactionContextFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ReactionContextFragment.ReactedToPostResults ? reactedToPostResults;
-    GraphQLModels.ReactionContextFragment.ReactedToUserResults ? reactedToUserResults;
+    GraphQLModels.ReactionContextFragment.ReactedToPostResults ? reacted_to_post_results;
+    GraphQLModels.ReactionContextFragment.ReactedToUserResults ? reacted_to_user_results;
 }
 
 @end

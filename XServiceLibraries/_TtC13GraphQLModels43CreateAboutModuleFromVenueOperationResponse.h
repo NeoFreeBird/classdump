@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateAboutModuleFromVenueOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userCreateAboutModuleFromVenue;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_create_about_module_from_venue;
 }
 
 @end

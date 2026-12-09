@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.RemoveFromGroupOperationResponse.XchatRemoveGroupMembers : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? conversationKeyChangeSequenceId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
+    nominal type descriptor for GraphQLScalars.NumericString ? conversation_key_change_sequence_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
 }
 
 @end

@@ -10,7 +10,7 @@
     nominal type descriptor for Swift.Int16 attempts;
     nominal type descriptor for Swift.Int16 completions;
     nominal type descriptor for Swift.Int16 interceptions;
-    nominal type descriptor for Swift.Int16 ? netYards;
+    nominal type descriptor for Swift.Int16 ? net_yards;
     nominal type descriptor for Swift.Int16 yards;
 }
 

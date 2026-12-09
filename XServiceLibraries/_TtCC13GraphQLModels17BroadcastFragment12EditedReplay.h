@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.BroadcastFragment.EditedReplay : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? startTime;
-    Swift.Double? thumbnailTime;
-    Swift.Bool? titleEdited;
-    Swift.Bool? titleEditingDisabled;
+    nominal type descriptor for Swift.Int64 ? start_time;
+    Swift.Double? thumbnail_time;
+    Swift.Bool? title_edited;
+    Swift.Bool? title_editing_disabled;
 }
 
 @end

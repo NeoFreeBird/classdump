@@ -7,9 +7,9 @@
 
 @interface CallGraphQL.XChatJoinCallOperationResponse.XchatJoinCall.Call.Participants : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isHost;
-    nominal type descriptor for GraphQLScalars.NumericString joinedAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString userId;
+    Swift.Bool is_host;
+    nominal type descriptor for GraphQLScalars.NumericString joined_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString user_id;
 }
 
 @end

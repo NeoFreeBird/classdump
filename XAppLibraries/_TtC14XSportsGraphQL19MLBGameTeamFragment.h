@@ -8,17 +8,17 @@
 @interface XSportsGraphQL.MLBGameTeamFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? abbreviation;
-    XSportsGraphQL.MLBPitcherLineFragment ? currentPitcher;
+    XSportsGraphQL.MLBPitcherLineFragment ? current_pitcher;
     nominal type descriptor for Swift.Int32 ? errors;
     nominal type descriptor for Swift.Int32 ? hits;
     Swift.String name;
-    XSportsGraphQL.MLBPitcherLineFragment ? probablePitcher;
-    nominal type descriptor for Swift.Int32 ? recordLosses;
-    nominal type descriptor for Swift.Int32 ? recordWins;
+    XSportsGraphQL.MLBPitcherLineFragment ? probable_pitcher;
+    nominal type descriptor for Swift.Int32 ? record_losses;
+    nominal type descriptor for Swift.Int32 ? record_wins;
     Swift.String? result;
     nominal type descriptor for Swift.Int32 ? runs;
     nominal type descriptor for Swift.Int32 ? seed;
-    XSportsGraphQL.MLBPitcherLineFragment ? startingPitcher;
+    XSportsGraphQL.MLBPitcherLineFragment ? starting_pitcher;
     XSportsGraphQL.MLBTeamFragment team;
 }
 

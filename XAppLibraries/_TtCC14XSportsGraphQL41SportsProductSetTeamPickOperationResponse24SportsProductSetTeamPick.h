@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsProductSetTeamPickOperationResponse.SportsProductSetTeamPick : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool dismissed;
-    nominal type descriptor for GraphQLScalars.NumericString ? myTeamRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? my_team_rest_id;
 }
 
 @end

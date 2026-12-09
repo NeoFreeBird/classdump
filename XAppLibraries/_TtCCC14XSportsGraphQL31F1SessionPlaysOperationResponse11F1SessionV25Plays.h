@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.F1SessionPlaysOperationResponse.F1SessionV2.Plays : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.F1SessionPlaysOperationResponse.F1SessionV2.Plays.Laps laps;
-    nominal type descriptor for GraphQLScalars.NumericString ? latestSequence;
+    nominal type descriptor for GraphQLScalars.NumericString ? latest_sequence;
     Swift.Array -> XSportsGraphQL.F1PlayFragment plays;
 }
 

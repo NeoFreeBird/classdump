@@ -5,15 +5,15 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSObject, XVideoEditor.PreviewSwipe _$scSg ->, XVideoEditor.PreviewSwipe way_ __C.CGPoint starttSg, XVideoEditor.TouchDownPanGestureRecognizer, _$sSbSo7UITouchCc;
+@class NSObject, XVideoEditor.PreviewSwipeGesture.Tracking _$scSg ->, XVideoEditor.TouchDownPanGestureRecognizer, _$sSbSo7UITouchCc, __C.CGPoint ?;
 
 @interface XVideoEditor.PreviewSwipeGesture : NSObject <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
-    XVideoEditor.PreviewSwipe _$scSg -> onSwipe;
+    XVideoEditor.PreviewSwipeGesture.Tracking _$scSg -> onTrack;
     Swift.Bool XVideoEditor.PreviewSwipe function type (escaping) mayBegin;
     (__C.UITouch) -> Swift.Bool mayReceive;
     XVideoEditor.TouchDownPanGestureRecognizer _pan;
-    XVideoEditor.PreviewSwipe way_ __C.CGPoint starttSg _swipe;
+    __C.CGPoint ? _start;
 }
 
 /* instance methods */

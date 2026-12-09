@@ -8,7 +8,7 @@
 @interface XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XVideoEditorGraphQL.AudioCategoriesOperationResponse.GetAudioCategories.Categories categories;
-    Swift.String? nextCursor;
+    Swift.String? next_cursor;
 }
 
 @end

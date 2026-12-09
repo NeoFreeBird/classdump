@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineMessageActionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment ? clientEventInfo;
-    Swift.Bool dismissOnClick;
-    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? onClickCallbacks;
+    GraphQLModels.TimelineClientEventInfoFragment ? client_event_info;
+    Swift.Bool dismiss_on_click;
+    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? on_click_callbacks;
     Swift.String? url;
 }
 

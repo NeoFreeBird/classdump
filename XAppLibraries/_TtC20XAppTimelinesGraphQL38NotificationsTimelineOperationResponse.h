@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.NotificationsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.NotificationsTimelineOperationResponse.UserResultByRestId userResultByRestId;
+    XAppTimelinesGraphQL.NotificationsTimelineOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

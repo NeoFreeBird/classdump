@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.RepliedTweetResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.RepliedTweetResults.Result ? result;
 }
 

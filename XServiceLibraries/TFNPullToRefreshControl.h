@@ -27,6 +27,8 @@
 @property (nonatomic) _Bool shouldTriggerHapticFeedback;
 @property (nonatomic) _Bool hidesIndicator;
 @property (nonatomic) _Bool refreshesOnRelease;
+@property (nonatomic) _Bool reportsPullsWhileRefreshing;
+@property (readonly, nonatomic) _Bool holdsScrollViewContentInset;
 @property (weak, nonatomic) id <TFNPullToRefreshControlObserver> observer;
 @property (nonatomic) _Bool loading;
 @property (nonatomic) _Bool managesScrollViewContentInset;

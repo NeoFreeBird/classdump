@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation22MessageListItemsWorker_h
 @import Foundation;
 
-@class ChatConversation.ConversationMessageListItemStream, ChatConversation.KMPMessageListItemBuilder, ChatConversation.MessageBookingLinkSelectionStream, ChatConversation.MessageListItemBuilder, ChatConversation.MessageListWorkerPluginContext, ChatModels.ConversationMetadataStream, ChatModels.ConversationPinnedMessagesStream, ChatModels.ConversationQuickReplyStream, ChatModelsCore.SequenceNumber ?, ChatSyncState.ChatContentProviding, ChatSyncState.ChatConversationProviding, DispatchQueue, _$s11XFoundation13CombineWorkerCN;
+@class ChatConversation.ConversationMessageListItemStream, ChatConversation.KMPMessageListItemBuilder, ChatConversation.MessageBookingLinkSelectionStream, ChatConversation.MessageListItemBuilder, ChatConversation.MessageListWorkerPluginContext, ChatModels.ConversationMetadataStream, ChatModels.ConversationPinnedMessagesStream, ChatModelsCore.SequenceNumber ?, ChatSyncState.ChatContentProviding, ChatSyncState.ChatConversationProviding, DispatchQueue, _$s11XFoundation13CombineWorkerCN;
 
 @interface ChatConversation.MessageListItemsWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
@@ -13,7 +13,6 @@
     ChatModels.ConversationMetadataStream conversationMetadataStream;
     ChatModels.ConversationPinnedMessagesStream conversationPinnedMessagesStream;
     ChatSyncState.ChatConversationProviding conversationProvider;
-    ChatModels.ConversationQuickReplyStream conversationQuickReplyStream;
     ChatModelsCore.SequenceNumber ? lastSeenSequenceNumber;
     ChatConversation.KMPMessageListItemBuilder messageListItemBuilder;
     ChatConversation.ConversationMessageListItemStream messageListItemStream;

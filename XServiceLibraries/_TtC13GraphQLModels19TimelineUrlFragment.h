@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineUrlFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? expandedUrl;
+    Swift.String? expanded_url;
     Swift.String url;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineUrlType urlType;
-    GraphQLModels.TimelineUrlFragment.UrtEndpointOptions ? urtEndpointOptions;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineUrlType url_type;
+    GraphQLModels.TimelineUrlFragment.UrtEndpointOptions ? urt_endpoint_options;
 }
 
 @end

@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.BasicData ? basicData;
-    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail ? gameDetail;
+    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.BasicData ? basic_data;
+    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail ? game_detail;
     Swift.String id;
     XSportsGraphQL.NCAAFBGameLineupFragment ? lineups;
-    Swift.Array -> XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.PlayByPlay ? playByPlay;
-    XSportsGraphQL.NCAAFBGamePollRankingsFragment ? pollRankings;
-    XSportsGraphQL.NCAAFBGamePlayFragment ? recentPlay;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    Swift.Array -> XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.PlayByPlay ? play_by_play;
+    XSportsGraphQL.NCAAFBGamePollRankingsFragment ? poll_rankings;
+    XSportsGraphQL.NCAAFBGamePlayFragment ? recent_play;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.NCAAFBGameScoreInfoFragment ? score;
     XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.Stats ? stats;
 }

@@ -5,7 +5,7 @@
 
 #include "_TtC12XVideoEditor27MusicListTrayViewController.h"
 
-@class XVideoEditor.MusicChipStripView, XVideoEditor.MusicPickerModel, _$s13XDesignSystem5InputCMn, _$s7Combine14AnyCancellableCMn ?, _$syXlSgXw;
+@class XVideoEditor.MusicChipStripView, XVideoEditor.MusicPickerModel, _$s13XDesignSystem5InputCMn, _$s7Combine14AnyCancellableCMn ?;
 
 @interface XVideoEditor.MusicPickerTrayViewController : XVideoEditor.MusicListTrayViewController { // (Swift)
     /* instance variables */
@@ -13,7 +13,6 @@
     nominal type descriptor for XDesignSystem.Input _searchInput;
     XVideoEditor.MusicChipStripView _chips;
     nominal type descriptor for Combine.AnyCancellable ? _modelSubscription;
-    weak Swift.AnyObject? _shownPager;
 }
 
 /* instance methods */

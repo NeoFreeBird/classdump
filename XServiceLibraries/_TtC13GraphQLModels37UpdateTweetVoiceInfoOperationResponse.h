@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateTweetVoiceInfoOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? updateTweetVoiceInfo;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? update_tweet_voice_info;
 }
 
 @end

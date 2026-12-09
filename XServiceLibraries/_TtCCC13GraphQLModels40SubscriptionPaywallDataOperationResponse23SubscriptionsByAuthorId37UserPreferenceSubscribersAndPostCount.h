@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.UserPreferenceSubscribersAndPostCount : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? subscriberCount;
-    GraphQLScalars.NumericString ? subscriberOnlyPostCount;
+    GraphQLScalars.NumericString ? subscriber_count;
+    GraphQLScalars.NumericString ? subscriber_only_post_count;
 }
 
 @end

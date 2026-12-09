@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.UltimateFixtureTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.UltimateFixtureTimelineOperationResponse.Viewer.UrtFixture ? urtFixture;
+    XAppTimelinesGraphQL.UltimateFixtureTimelineOperationResponse.Viewer.UrtFixture ? urt_fixture;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateAltTextPromptPreferenceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? authenticatedUserAltTextPromptPreferencePut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? authenticated_user_alt_text_prompt_preference_put;
 }
 
 @end

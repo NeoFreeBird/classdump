@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.FinanceWidget.PriceChartData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.FinanceWidget.PriceChartData.PriceChartDataPoints ? priceChartDataPoints;
-    Swift.Double? pricePercentageChange;
-    Swift.String? timeRangeLabel;
+    Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.FinanceWidget.PriceChartData.PriceChartDataPoints ? price_chart_data_points;
+    Swift.Double? price_percentage_change;
+    Swift.String? time_range_label;
 }
 
 @end

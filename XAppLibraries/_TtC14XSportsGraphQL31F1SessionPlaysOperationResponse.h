@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1SessionPlaysOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1SessionPlaysOperationResponse.F1SessionV2 ? f1SessionV2;
+    XSportsGraphQL.F1SessionPlaysOperationResponse.F1SessionV2 ? f1_session_v2;
 }
 
 @end

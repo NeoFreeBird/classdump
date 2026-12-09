@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.RPSChargeInterval ? chargeInterval;
-    Swift.String externalProductId;
+    GraphQLModels.Enumeration GraphQLScalars.RPSChargeInterval ? charge_interval;
+    Swift.String external_product_id;
     Swift.Array -> GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata.Promotions ? promotions;
 }
 

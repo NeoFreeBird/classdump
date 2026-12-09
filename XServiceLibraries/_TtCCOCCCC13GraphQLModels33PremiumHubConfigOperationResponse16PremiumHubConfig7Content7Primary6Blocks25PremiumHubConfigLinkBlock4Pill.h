@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigLinkBlock.Pill : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.PremiumHubConfigPillType pillType;
+    GraphQLModels.Enumeration GraphQLScalars.PremiumHubConfigPillType pill_type;
     Swift.String text;
 }
 

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.RemoveConversationTTLOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.RemoveConversationTTLOperationResponse.XchatRemoveConversationMessageDuration ? xchatRemoveConversationMessageDuration;
+    ChatGraphQL.RemoveConversationTTLOperationResponse.XchatRemoveConversationMessageDuration ? xchat_remove_conversation_message_duration;
 }
 
 @end

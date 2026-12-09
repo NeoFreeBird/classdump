@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLModels.TimelineTweetFacepileFragment.UsersResults.Result.User.Avatar ? avatar;
     GraphQLModels.TimelineTweetFacepileFragment.UsersResults.Result.User.Core ? core;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsVerifyPhoneOperationResponse.VerifyPaymentsPhone.XPaymentsPhoneVerificationError : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsPhoneVerificationErrorCode errorCode;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsPhoneVerificationErrorCode error_code;
 }
 
 @end

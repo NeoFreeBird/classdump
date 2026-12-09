@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.AboutThisAccountUserPreferencesFragment.BusinessCountryCodePreferences : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? countryCode;
-    Swift.String? countryName;
-    Swift.String? regionName;
+    Swift.String? country_code;
+    Swift.String? country_name;
+    Swift.String? region_name;
 }
 
 @end

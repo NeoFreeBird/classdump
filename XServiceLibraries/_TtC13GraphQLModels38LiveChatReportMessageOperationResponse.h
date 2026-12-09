@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LiveChatReportMessageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.LiveChatReportMessageOperationResponse.LiveChatReportMessageGql liveChatReportMessageGql;
+    GraphQLModels.LiveChatReportMessageOperationResponse.LiveChatReportMessageGql live_chat_report_message_gql;
 }
 
 @end

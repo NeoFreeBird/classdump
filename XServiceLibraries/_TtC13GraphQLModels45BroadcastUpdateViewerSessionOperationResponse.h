@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastUpdateViewerSessionOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastUpdateViewerSessionOperationResponse.BroadcastUpdateViewerSession broadcastUpdateViewerSession;
+    GraphQLModels.BroadcastUpdateViewerSessionOperationResponse.BroadcastUpdateViewerSession broadcast_update_viewer_session;
 }
 
 @end

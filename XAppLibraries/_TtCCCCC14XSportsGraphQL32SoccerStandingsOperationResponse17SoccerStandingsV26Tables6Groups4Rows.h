@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.SoccerStandingsOperationResponse.SoccerStandingsV2.Tables.Groups.Rows : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 draw;
-    nominal type descriptor for Swift.Int32 goalsAgainst;
-    nominal type descriptor for Swift.Int32 goalsDiff;
-    nominal type descriptor for Swift.Int32 goalsFor;
+    nominal type descriptor for Swift.Int32 goals_against;
+    nominal type descriptor for Swift.Int32 goals_diff;
+    nominal type descriptor for Swift.Int32 goals_for;
     nominal type descriptor for Swift.Int32 loss;
     nominal type descriptor for Swift.Int32 played;
     nominal type descriptor for Swift.Int32 points;

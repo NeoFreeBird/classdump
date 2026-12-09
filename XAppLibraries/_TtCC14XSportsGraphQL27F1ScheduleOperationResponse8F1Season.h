@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String id;
     XSportsGraphQL.F1ScheduleOperationResponse.F1Season.Info ? info;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

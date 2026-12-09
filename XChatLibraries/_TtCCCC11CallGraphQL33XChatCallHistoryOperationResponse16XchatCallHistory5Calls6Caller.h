@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Caller : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.Union CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Caller.Result ? result;
 }
 

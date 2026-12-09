@@ -6,7 +6,7 @@
 #include "UIApplicationDelegate-Protocol.h"
 #include "UNUserNotificationCenterDelegate-Protocol.h"
 
-@class NSObject, Swift.Bool, T1TwitterSwift.EventLimiter ??, TwitterNotifications25NotificationScribeHandler_p, _$s20TwitterNotifications0B7HandlerCMn, _$s20TwitterNotifications10AppBadgingCMn, _$s7Combine14AnyCancellableCMn ?, _$sSo17TFNTwitterAccountCSg, _$sSo22T1AppLaunchOptionsInfoC, _$sSo24T1PushNotificationRouterC;
+@class NSObject, Swift.Bool, T1TwitterSwift.EventLimiter ??, TwitterNotifications25NotificationScribeHandler_p, _$s20TwitterNotifications0B7HandlerCMn, _$s20TwitterNotifications10AppBadgingCMn, _$s7Combine14AnyCancellableCMn ?, _$sSo17TFNTwitterAccountCSg, _$sSo22T1AppLaunchOptionsInfoC, _$sSo24T1PushNotificationRouterC, _$syycSg;
 
 @interface T1TwitterSwift.T1NotificationHandler : NSObject <UIApplicationDelegate, UNUserNotificationCenterDelegate> { // (Swift)
     /* instance variables */
@@ -22,6 +22,7 @@
 
 @property (nonatomic) _Bool hasReceivedRemoteNotification;
 @property (nonatomic) _Bool hasReceivedRemoteNotificationResponse;
+@property (nonatomic, copy) id /* block */ onNotificationResponse;
 
 /* instance methods */
 - (void)userNotificationCenter:(id)center willPresentNotification:(id)notification withCompletionHandler:(id /* block */)handler;

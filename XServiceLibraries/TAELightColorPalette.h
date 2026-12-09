@@ -14,7 +14,6 @@
 }
 
 @property (nonatomic) long long primaryColorOption;
-@property (readonly, nonatomic) UIColor *primaryColor;
 @property (readonly, nonatomic) UIColor *primaryColorOptionBlueColor;
 @property (readonly, nonatomic) UIColor *primaryColorOptionYellowColor;
 @property (readonly, nonatomic) UIColor *primaryColorOptionRedColor;
@@ -167,11 +166,6 @@
 @property (readonly, nonatomic) UIColor *messagingBackgroundColor;
 @property (readonly, nonatomic) UIColor *businessVerifiedColor;
 @property (readonly, nonatomic) UIColor *govVerifiedColor;
-@property (readonly, nonatomic) UIColor *pilledFavoriteButtonBackgroundColor;
-@property (readonly, nonatomic) UIColor *pilledFavoriteButtonFontColor;
-@property (readonly, nonatomic) UIColor *pilledFavoriteButtonSelectedBackgroundColor;
-@property (readonly, nonatomic) UIColor *pilledFavoriteButtonSelectedBorderColor;
-@property (readonly, nonatomic) UIColor *pilledFavoriteButtonSelectedFontColor;
 @property (readonly, nonatomic) UIColor *highlightedStatusBackgroundColor;
 @property (readonly, nonatomic) UIColor *voicePrimaryColor;
 @property (readonly, nonatomic) UIColor *voiceTextOverGradientColor;
@@ -332,6 +326,7 @@
 @property (readonly, nonatomic) UIColor *rankBadgeDefaultTextColor;
 @property (readonly, nonatomic) UIColor *articlesFloatingBarBorderColor;
 @property (readonly, nonatomic) UIColor *audioPlayerBorderColor;
+@property (readonly, nonatomic) UIColor *primaryColor;
 @property (readonly, nonatomic) UIColor *backgroundOverlayColor;
 @property (readonly, nonatomic) UIColor *highlightOverlayColor;
 @property (readonly, nonatomic) UIColor *elevatedBackgroundShadowColor;
@@ -716,16 +711,6 @@
 - (void)_tae_resetColor_govVerifiedColor;
 - (id)_affiliateBadgeBorderColor;
 - (void)_tae_resetColor_affiliateBadgeBorderColor;
-- (id)_pilledFavoriteButtonBackgroundColor;
-- (void)_tae_resetColor_pilledFavoriteButtonBackgroundColor;
-- (id)_pilledFavoriteButtonFontColor;
-- (void)_tae_resetColor_pilledFavoriteButtonFontColor;
-- (id)_pilledFavoriteButtonSelectedBackgroundColor;
-- (void)_tae_resetColor_pilledFavoriteButtonSelectedBackgroundColor;
-- (id)_pilledFavoriteButtonSelectedBorderColor;
-- (void)_tae_resetColor_pilledFavoriteButtonSelectedBorderColor;
-- (id)_pilledFavoriteButtonSelectedFontColor;
-- (void)_tae_resetColor_pilledFavoriteButtonSelectedFontColor;
 - (id)_highlightedStatusBackgroundColor;
 - (void)_tae_resetColor_highlightedStatusBackgroundColor;
 - (id)_voicePrimaryColor;

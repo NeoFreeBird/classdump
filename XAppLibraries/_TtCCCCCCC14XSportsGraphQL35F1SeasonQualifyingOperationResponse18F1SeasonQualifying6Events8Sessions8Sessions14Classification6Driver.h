@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.F1SeasonQualifyingOperationResponse.F1SeasonQualifying.Events.Sessions.Sessions.Classification.Driver : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SetToxicReplyFilterSettingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userToxicReplyFilterSettingPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? user_toxic_reply_filter_setting_put;
 }
 
 @end

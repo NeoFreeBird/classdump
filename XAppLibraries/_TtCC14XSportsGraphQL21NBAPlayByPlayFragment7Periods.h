@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NBAPlayByPlayFragment.Periods : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 period;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType periodType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType period_type;
     Swift.Array -> XSportsGraphQL.NBAPlayFragment plays;
 }
 

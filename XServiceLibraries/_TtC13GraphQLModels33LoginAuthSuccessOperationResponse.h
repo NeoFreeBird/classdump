@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LoginAuthSuccessOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess ? loginAuthSuccess;
+    GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess ? login_auth_success;
 }
 
 @end

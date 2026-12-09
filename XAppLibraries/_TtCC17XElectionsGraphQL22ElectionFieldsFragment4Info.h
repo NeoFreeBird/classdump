@@ -9,12 +9,12 @@
     /* instance variables */
     Swift.Array -> XElectionsGraphQL.ElectionFieldsFragment.Info.Chambers ? chambers;
     Swift.String? date;
-    nominal type descriptor for GraphQLScalars.NumericString ? firstPollCloseMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? first_poll_close_ms;
     Swift.String? key;
-    nominal type descriptor for GraphQLScalars.NumericString ? lastPollCloseMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? last_poll_close_ms;
     Swift.String? logo;
     Swift.String? name;
-    Swift.String? shortName;
+    Swift.String? short_name;
     Swift.String? status;
 }
 

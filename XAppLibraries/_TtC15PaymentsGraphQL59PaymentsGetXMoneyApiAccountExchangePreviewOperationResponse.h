@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsGetXMoneyApiAccountExchangePreviewOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsGetXMoneyApiAccountExchangePreviewOperationResponse.GetXMoneyApiAccountExchangePreview ? getXMoneyApiAccountExchangePreview;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsGetXMoneyApiAccountExchangePreviewOperationResponse.GetXMoneyApiAccountExchangePreview ? get_x_money_api_account_exchange_preview;
 }
 
 @end

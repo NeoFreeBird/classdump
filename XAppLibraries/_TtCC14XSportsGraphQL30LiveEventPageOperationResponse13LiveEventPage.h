@@ -7,17 +7,17 @@
 
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.ChildEvents ? childEvents;
-    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.DeltaPatch ? deltaPatch;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LivePageEmptyReason ? emptyReason;
+    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.ChildEvents ? child_events;
+    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.DeltaPatch ? delta_patch;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LivePageEmptyReason ? empty_reason;
     Swift.Array -> XSportsGraphQL.LiveEntityFragment entities;
     XSportsGraphQL.LiveEventHeaderFragment ? header;
     XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Meta meta;
     Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment modules;
-    Swift.Bool notModified;
-    Swift.Array -> XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.ParticipantStatLines participantStatLines;
-    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.PlaylistAdPolicy ? playlistAdPolicy;
-    Swift.Bool requiresHydrate;
+    Swift.Bool not_modified;
+    Swift.Array -> XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.ParticipantStatLines participant_stat_lines;
+    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.PlaylistAdPolicy ? playlist_ad_policy;
+    Swift.Bool requires_hydrate;
     XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Tabs ? tabs;
 }
 

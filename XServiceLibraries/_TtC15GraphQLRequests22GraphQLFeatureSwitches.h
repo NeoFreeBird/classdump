@@ -21,6 +21,7 @@
 + (id)grokTranslationsPostAutoTranslationIsEnabled;
 + (id)iosButtonLayoutFixUseGrokAnnotations;
 + (id)iosHomeTimelineExternalStatusInjectionsFetchTweetFacepileEnabled;
++ (id)iosProfileDarkImagesFetchEnabled;
 + (id)iosProfileRedirectEnabled;
 + (id)iosTweetDetailAlwaysLoadIsTranslatable;
 + (id)iosUiNestedQuoteTweetPreviewEnabled;

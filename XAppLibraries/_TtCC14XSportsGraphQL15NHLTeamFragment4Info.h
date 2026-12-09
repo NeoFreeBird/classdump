@@ -15,9 +15,9 @@
     XSportsGraphQL.SportsDataImageFragment ? logo;
     Swift.String? market;
     Swift.String name;
-    Swift.String? shortName;
-    Swift.String? sportradarId;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserId;
+    Swift.String? short_name;
+    Swift.String? sportradar_id;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_id;
 }
 
 @end

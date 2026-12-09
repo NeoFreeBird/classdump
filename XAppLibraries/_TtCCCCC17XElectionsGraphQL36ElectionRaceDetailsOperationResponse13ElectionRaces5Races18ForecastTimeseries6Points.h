@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String? date;
     XElectionsGraphQL.ElectionRaceDetailsOperationResponse.ElectionRaces.Races.ForecastTimeseries.Points.Party ? party;
-    Swift.Double? winProbability;
+    Swift.Double? win_probability;
 }
 
 @end

@@ -9,8 +9,8 @@
     /* instance variables */
     nominal type descriptor for GraphQLModels.UserAvatarFragment ? avatar;
     nominal type descriptor for GraphQLModels.UserCoreFragment ? core;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profileImageShape;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profile_image_shape;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.UserVerificationFragment ? verification;
 }
 

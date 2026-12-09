@@ -8,11 +8,11 @@
 @interface GraphQLModels.SportsGameSummaryTeamFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String abbreviation;
-    Swift.String? darkLogoUrl;
-    Swift.String? logoUrl;
+    Swift.String? dark_logo_url;
+    Swift.String? logo_url;
     Swift.String name;
     nominal type descriptor for Swift.Int32 ? score;
-    GraphQLScalars.NumericString teamId;
+    GraphQLScalars.NumericString team_id;
 }
 
 @end

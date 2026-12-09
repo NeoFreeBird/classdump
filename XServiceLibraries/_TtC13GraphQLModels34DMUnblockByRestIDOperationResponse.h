@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DMUnblockByRestIDOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.DMUnblockByRestIDOperationResponse.DmUnblockByRestId ? dmUnblockByRestId;
+    GraphQLModels.Union GraphQLModels.DMUnblockByRestIDOperationResponse.DmUnblockByRestId ? dm_unblock_by_rest_id;
 }
 
 @end

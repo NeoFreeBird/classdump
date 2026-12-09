@@ -8,7 +8,7 @@
 @interface GraphQLModels.GetFaceLivenessSessionResultsOperationResponse.GetFaceLivenessSessionResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Double? confidence;
-    Swift.Bool isLive;
+    Swift.Bool is_live;
     GraphQLModels.Enumeration GraphQLScalars.FaceLivenessSessionStatus status;
 }
 

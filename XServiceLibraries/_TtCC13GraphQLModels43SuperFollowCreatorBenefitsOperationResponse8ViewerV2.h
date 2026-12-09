@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.ViewerV2.InAppPurchaseProductsSlice ? inAppPurchaseProductsSlice;
+    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.ViewerV2.InAppPurchaseProductsSlice ? in_app_purchase_products_slice;
 }
 
 @end

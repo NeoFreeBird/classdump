@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityContentFragment.Metadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? firstPublishedAtSecs;
+    nominal type descriptor for Swift.Int64 ? first_published_at_secs;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails.TimelineSemanticCoreInterest : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String domainId;
-    Swift.String entityId;
+    Swift.String domain_id;
+    Swift.String entity_id;
 }
 
 @end

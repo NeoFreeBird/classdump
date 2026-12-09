@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarSetEventMetadataOperationResponse.CalendarSetEventMetadata.Event.Occurrences : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? viewerMetadata;
+    Swift.String? viewer_metadata;
 }
 
 @end

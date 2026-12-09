@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.GetCardPreviewOrJetfuelFromUrlOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CardFragment cardByCardUri;
-    nominal type descriptor for GraphQLModels.JetfuelDataFragment ? jetfuelAttachmentComposer;
+    nominal type descriptor for GraphQLModels.CardFragment card_by_card_uri;
+    nominal type descriptor for GraphQLModels.JetfuelDataFragment ? jetfuel_attachment_composer;
 }
 
 @end

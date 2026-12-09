@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineUrlFragment.UrtEndpointOptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? cacheId;
-    Swift.Array -> GraphQLModels.TimelineUrlFragment.UrtEndpointOptions.RequestParams ? requestParams;
+    Swift.String? cache_id;
+    Swift.Array -> GraphQLModels.TimelineUrlFragment.UrtEndpointOptions.RequestParams ? request_params;
     Swift.String? subtitle;
     GraphQLModels.TimelineUrlFragment.UrtEndpointOptions.Timeline ? timeline;
     Swift.String? title;

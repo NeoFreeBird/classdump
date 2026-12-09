@@ -10,10 +10,10 @@
     GraphQLModels.HighlightedLabelFragment.Label.AuxiliaryUserLabels.Badge ? badge;
     Swift.String description;
     GraphQLModels.HighlightedLabelFragment.Label.AuxiliaryUserLabels.Icon ? icon;
-    GraphQLModels.TimelineRichTextLiteFragment ? longDescription;
+    GraphQLModels.TimelineRichTextLiteFragment ? long_description;
     GraphQLModels.TimelineUrlFragment ? url;
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelDisplayType ? userLabelDisplayType;
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelType ? userLabelType;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelDisplayType ? user_label_display_type;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelType ? user_label_type;
 }
 
 @end

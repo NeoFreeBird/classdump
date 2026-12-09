@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.LiveOddsLineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayFallback;
+    Swift.String display_fallback;
     Swift.Double? line;
     Swift.String price;
-    Swift.Double? priceDecimal;
+    Swift.Double? price_decimal;
 }
 
 @end

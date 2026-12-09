@@ -7,17 +7,17 @@
 
 @interface GraphQLModels.AboutProfileFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? accountBasedIn;
-    Swift.String? affiliateUrl;
-    Swift.String? affiliateUsername;
-    Swift.String? createdCountry;
-    Swift.Bool? createdCountryAccurate;
-    Swift.String? learnMoreUrl;
-    Swift.Bool? locationAccurate;
-    Swift.String? reportProblemUrl;
+    Swift.String? account_based_in;
+    Swift.String? affiliate_url;
+    Swift.String? affiliate_username;
+    Swift.String? created_country;
+    Swift.Bool? created_country_accurate;
+    Swift.String? learn_more_url;
+    Swift.Bool? location_accurate;
+    Swift.String? report_problem_url;
     Swift.String? source;
-    GraphQLModels.AboutProfileFragment.UsernameChanges ? usernameChanges;
-    GraphQLScalars.NumericString ? verifiedSinceMsec;
+    GraphQLModels.AboutProfileFragment.UsernameChanges ? username_changes;
+    GraphQLScalars.NumericString ? verified_since_msec;
 }
 
 @end

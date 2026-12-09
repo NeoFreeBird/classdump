@@ -8,10 +8,10 @@
 @interface ChatGraphQL.ChatThemeVariantFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> ChatGraphQL.ChatThemeVariantFragment.Images ? images;
-    Swift.String? infoItemTextColor;
-    Swift.String? receivedBubbleColor;
-    Swift.String? sentBubbleColor;
-    Swift.String? tintColor;
+    Swift.String? info_item_text_color;
+    Swift.String? received_bubble_color;
+    Swift.String? sent_bubble_color;
+    Swift.String? tint_color;
 }
 
 @end

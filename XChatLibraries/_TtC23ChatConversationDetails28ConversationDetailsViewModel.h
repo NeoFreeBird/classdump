@@ -14,7 +14,6 @@
     ChatModelsCore.ConversationID conversationID;
     ChatConversationDetails.ConversationDetailsHeaderActionPluginPoint headerActionPluginPoint;
     ChatConversationDetails.ConversationDetailsActionSending actionSender;
-    Swift.Bool isAttachmentTabsEnabled;
     Swift.Bool isChatThemesEnabled;
     ChatModelsCore.UserID owner;
     weak __C.UIViewController? presenter;

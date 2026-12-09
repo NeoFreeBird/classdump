@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NHLScheduleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NHLScheduleOperationResponse.NhlSchedule nhlSchedule;
+    XSportsGraphQL.NHLScheduleOperationResponse.NhlSchedule nhl_schedule;
 }
 
 @end

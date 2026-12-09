@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GenerateAppStoreSignatureOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.GenerateAppStoreSignatureOperationResponse.GenerateAppStoreSignature ? generateAppStoreSignature;
+    GraphQLModels.Union GraphQLModels.GenerateAppStoreSignatureOperationResponse.GenerateAppStoreSignature ? generate_app_store_signature;
 }
 
 @end

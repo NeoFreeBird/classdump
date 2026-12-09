@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Park.Venue : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Park.Venue.Distances ? distances;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

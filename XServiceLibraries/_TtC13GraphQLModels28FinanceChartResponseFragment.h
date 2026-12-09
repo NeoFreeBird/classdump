@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinanceChartResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.FinanceDataPointFragment dataPoints;
+    Swift.Array -> GraphQLModels.FinanceDataPointFragment data_points;
     Swift.Array -> GraphQLModels.FinanceChartGapFragment gaps;
     Swift.Array -> GraphQLModels.FinanceSessionFragment sessions;
 }

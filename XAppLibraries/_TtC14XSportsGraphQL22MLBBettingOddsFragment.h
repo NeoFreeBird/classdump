@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.MLBBettingOddsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBBettingOddsFragment.AwayTeamOdds ? awayTeamOdds;
+    XSportsGraphQL.MLBBettingOddsFragment.AwayTeamOdds ? away_team_odds;
     XSportsGraphQL.SportsDataBettingOddsBrandingFragment ? branding;
-    XSportsGraphQL.MLBBettingOddsFragment.HomeTeamOdds ? homeTeamOdds;
+    XSportsGraphQL.MLBBettingOddsFragment.HomeTeamOdds ? home_team_odds;
     Swift.String url;
 }
 

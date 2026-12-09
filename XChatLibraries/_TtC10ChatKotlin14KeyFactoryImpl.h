@@ -19,8 +19,8 @@
 - (id)generateConversationKey;
 - (id)getKeyPairFromPrivateKeyBytesPrivateKeyBytes:(id)bytes;
 - (id)getValidPrivateKeyBytesFromRandomBytesSeed:(id)seed;
-- (id)encryptBytesWithPublicKeyPublicKey:(id)key bytes:(id)bytes;
-- (id)decryptBytesWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes;
+- (id)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes;
+- (id)decryptBytesWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes;
 - (id)reconstructConversationKeyFromBytesBytes:(id)bytes;
 - (id)reconstructPublicKeyFromBytesBytes:(id)bytes purpose:(id)purpose;
 - (id)reconstructPrivateKeyFromBytesPrivateKeyBytes:(id)bytes publicKeyBytes:(id)bytes purpose:(id)purpose;

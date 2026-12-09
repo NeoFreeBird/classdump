@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.RefreshListDetailsRecommendedUserOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.RefreshListDetailsRecommendedUserOperationResponse.ListMemberAddV3 ? listMemberAddV3;
+    TwitterListsGraphQL.RefreshListDetailsRecommendedUserOperationResponse.ListMemberAddV3 ? list_member_add_v3;
 }
 
 @end

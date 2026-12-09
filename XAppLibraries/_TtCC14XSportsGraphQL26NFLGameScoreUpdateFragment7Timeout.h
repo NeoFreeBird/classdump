@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLGameScoreUpdateFragment.Timeout : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballTimeoutType timeoutType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballTimeoutType timeout_type;
 }
 
 @end

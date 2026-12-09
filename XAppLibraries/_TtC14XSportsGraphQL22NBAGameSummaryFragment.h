@@ -10,12 +10,12 @@
     XSportsGraphQL.NBAGameTeamFragment away;
     Swift.String? clock;
     XSportsGraphQL.NBAGameTeamFragment home;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType ? periodType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType ? period_type;
     nominal type descriptor for Swift.Int32 ? quarter;
-    nominal type descriptor for GraphQLScalars.NumericString scheduledMs;
+    nominal type descriptor for GraphQLScalars.NumericString scheduled_ms;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAGameStatus status;
     XSportsGraphQL.SportsDataVenueFragment ? venue;
-    Swift.Bool wentToOvertime;
+    Swift.Bool went_to_overtime;
 }
 
 @end

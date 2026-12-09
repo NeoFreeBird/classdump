@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LiveChatSendChatOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.LiveChatSendChatOperationResponse.LiveChatSendChatGql liveChatSendChatGql;
+    GraphQLModels.LiveChatSendChatOperationResponse.LiveChatSendChatGql live_chat_send_chat_gql;
 }
 
 @end

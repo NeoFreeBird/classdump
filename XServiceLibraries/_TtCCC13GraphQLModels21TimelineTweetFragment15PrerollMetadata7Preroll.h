@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineDynamicPrerollType ? dynamicPrerollType;
-    GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo ? mediaInfo;
-    Swift.String? prerollId;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineDynamicPrerollType ? dynamic_preroll_type;
+    GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo ? media_info;
+    Swift.String? preroll_id;
 }
 
 @end

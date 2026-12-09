@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.EditControlEditFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.EditControlInitialFragment ? editControlInitial;
+    GraphQLModels.EditControlInitialFragment ? edit_control_initial;
 }
 
 @end

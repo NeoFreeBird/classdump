@@ -8,7 +8,10 @@
 
 @class NSObject, NSString;
 
-@interface TFSTwitterGetBroadcastResponse : NSObject <NSCoding> // (Swift)
+@interface TFSTwitterGetBroadcastResponse : NSObject <NSCoding> { // (Swift)
+    /* instance variables */
+    B24@0:8@"NSString"16 cohostInvite;
+}
 
 @property (nonatomic, readonly) TFSTwitterBroadcast *broadcast;
 @property (nonatomic, readonly) NSString *unavailableBroadcastID;

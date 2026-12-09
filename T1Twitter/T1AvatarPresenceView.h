@@ -41,6 +41,7 @@
     NSNumber"16@0:8 *community;
     NSNumber"16@0:8 *accessoryView;
     NSNumber"16@0:8 *talkingIndicatorView;
+    NSNumber"16@0:8 *limitsAnimationFrameRate;
     NSNumber"16@0:8 *needsTalkingIndicator;
     NSNumber"16@0:8 *marqueeLabel;
     NSNumber"16@0:8 *marqueeLabelText;

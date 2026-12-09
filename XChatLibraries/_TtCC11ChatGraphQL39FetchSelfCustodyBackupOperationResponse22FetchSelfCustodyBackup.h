@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.FetchSelfCustodyBackupOperationResponse.FetchSelfCustodyBackup : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String ciphertextBase64;
+    Swift.String ciphertext_base64;
 }
 
 @end

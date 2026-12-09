@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.SportsProductSportsHubOperationResponse.SportsProductSportsHub.Leagues : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.SportsProductSportsHubOperationResponse.SportsProductSportsHub.Leagues.ActiveGames activeGames;
+    Swift.Array -> XSportsGraphQL.SportsProductSportsHubOperationResponse.SportsProductSportsHub.Leagues.ActiveGames active_games;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductLeague league;
-    Swift.String? leagueLogoUrl;
-    Swift.String leagueName;
-    Swift.Array -> XSportsGraphQL.SportsProductSportsHubOperationResponse.SportsProductSportsHub.Leagues.ScheduledGamesForWeek scheduledGamesForWeek;
+    Swift.String? league_logo_url;
+    Swift.String league_name;
+    Swift.Array -> XSportsGraphQL.SportsProductSportsHubOperationResponse.SportsProductSportsHub.Leagues.ScheduledGamesForWeek scheduled_games_for_week;
 }
 
 @end

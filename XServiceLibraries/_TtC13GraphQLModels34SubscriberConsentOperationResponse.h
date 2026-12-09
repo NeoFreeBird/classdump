@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriberConsentOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SubscriberConsentOperationResponse.SubscriberConsent ? subscriberConsent;
+    GraphQLModels.SubscriberConsentOperationResponse.SubscriberConsent ? subscriber_consent;
 }
 
 @end

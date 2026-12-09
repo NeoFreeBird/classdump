@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AutoTranslateLanguageEnabledOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AutoTranslateLanguageEnabledOperationResponse.ViewerV2 ? viewerV2;
+    GraphQLModels.AutoTranslateLanguageEnabledOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

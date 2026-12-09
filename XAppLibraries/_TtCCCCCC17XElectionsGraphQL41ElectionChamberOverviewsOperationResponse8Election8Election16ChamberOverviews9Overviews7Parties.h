@@ -7,12 +7,12 @@
 
 @interface XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews.Overviews.Parties : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? controlProbability;
+    Swift.Double? control_probability;
     nominal type descriptor for Swift.Int32 ? flips;
     nominal type descriptor for Swift.Int32 ? net;
     XElectionsGraphQL.ElectionPartyFieldsFragment ? party;
-    Swift.Double? projectedSeats;
-    nominal type descriptor for Swift.Int32 ? seatsWon;
+    Swift.Double? projected_seats;
+    nominal type descriptor for Swift.Int32 ? seats_won;
 }
 
 @end

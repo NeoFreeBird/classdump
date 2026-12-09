@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DeleteMessageRequestInboxOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DeleteMessageRequestInboxOperationResponse.XchatDeleteMessageRequestInbox ? xchatDeleteMessageRequestInbox;
+    ChatGraphQL.DeleteMessageRequestInboxOperationResponse.XchatDeleteMessageRequestInbox ? xchat_delete_message_request_inbox;
 }
 
 @end

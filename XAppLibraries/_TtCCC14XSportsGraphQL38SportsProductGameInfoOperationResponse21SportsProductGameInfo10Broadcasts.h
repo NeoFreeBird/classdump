@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsProductGameInfoOperationResponse.SportsProductGameInfo.Broadcasts : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? channel;
-    Swift.String? countryCode;
+    Swift.String? country_code;
     Swift.String kind;
     Swift.String? locale;
     Swift.String network;

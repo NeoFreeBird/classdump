@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriberAssociatedGroupChatOperationResponse.SubscriberAssociatedGroupChat : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? conversationId;
+    Swift.String? conversation_id;
     GraphQLModels.Enumeration GraphQLScalars.SubscriberAssociatedGroupChatStatus status;
 }
 

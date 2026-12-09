@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.DmAvPermissionsOperationResponse.GetAvPermissions.Result : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? canDm;
-    Swift.Bool? canXCall;
-    Swift.Bool? canXCallP2p;
-    nominal type descriptor for GraphQLScalars.NumericString ? errorCode;
+    Swift.Bool? can_dm;
+    Swift.Bool? can_x_call;
+    Swift.Bool? can_x_call_p2p;
+    nominal type descriptor for GraphQLScalars.NumericString ? error_code;
 }
 
 @end

@@ -8,11 +8,11 @@
 @interface PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment.Presentation : Swift._SwiftObject { // (Swift)
     /* instance variables */
     PaymentsGraphQL.XPaymentsAmountFragment amount;
-    Swift.String? amountDescription;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsTransactionPresentationCompletionStatus ? completionStatus;
-    Swift.String? completionSubtitle;
-    Swift.String? completionTitle;
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment.Presentation.EntityResults ? entityResults;
+    Swift.String? amount_description;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsTransactionPresentationCompletionStatus ? completion_status;
+    Swift.String? completion_subtitle;
+    Swift.String? completion_title;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment.Presentation.EntityResults ? entity_results;
     Swift.String? subtitle;
 }
 

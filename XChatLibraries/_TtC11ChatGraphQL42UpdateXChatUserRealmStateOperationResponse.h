@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UpdateXChatUserRealmStateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UpdateXChatUserRealmStateOperationResponse.XchatUpdateUserKeyVersionRealmState ? xchatUpdateUserKeyVersionRealmState;
+    ChatGraphQL.UpdateXChatUserRealmStateOperationResponse.XchatUpdateUserKeyVersionRealmState ? xchat_update_user_key_version_realm_state;
 }
 
 @end

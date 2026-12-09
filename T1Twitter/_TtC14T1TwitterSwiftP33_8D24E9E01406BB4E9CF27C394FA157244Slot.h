@@ -15,6 +15,7 @@
     NSNumber"16@0:8 *path;
     NSNumber"16@0:8 *storeKind;
     NSNumber"16@0:8 *eligibility;
+    NSNumber"16@0:8 *appTransactionReader;
     NSNumber"16@0:8 *listening;
     NSNumber"16@0:8 *storefrontCountry;
     NSNumber"16@0:8 *reusableUntil;

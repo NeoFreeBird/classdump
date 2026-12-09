@@ -8,10 +8,10 @@
 @interface XSportsGraphQL.NFLGamePlayerStatLineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.NFLDefenseStatsFragment ? defense;
-    XSportsGraphQL.NFLGamePlayerStatLineFragment.ExtraPoints ? extraPoints;
-    XSportsGraphQL.NFLFieldGoalStatsFragment ? fieldGoals;
+    XSportsGraphQL.NFLGamePlayerStatLineFragment.ExtraPoints ? extra_points;
+    XSportsGraphQL.NFLFieldGoalStatsFragment ? field_goals;
     XSportsGraphQL.NFLFumbleStatsFragment ? fumbles;
-    XSportsGraphQL.NFLReturnStatsFragment ? kickReturns;
+    XSportsGraphQL.NFLReturnStatsFragment ? kick_returns;
     XSportsGraphQL.NFLPassingStatsFragment ? passing;
     XSportsGraphQL.NFLPlayerFragment player;
     XSportsGraphQL.NFLPuntStatsFragment ? punts;

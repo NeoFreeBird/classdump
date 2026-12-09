@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriptionCheckoutUrlWithEligibilityOperationResponse.SubscriptioncheckoutsessionCreateForBlue : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String sessionUrl;
+    Swift.String session_url;
 }
 
 @end

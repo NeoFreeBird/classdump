@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsProductTeamTransactionsOperationResponse.SportsProductTeamTransactions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String league;
-    nominal type descriptor for GraphQLScalars.NumericString teamId;
+    nominal type descriptor for GraphQLScalars.NumericString team_id;
     Swift.Array -> XSportsGraphQL.SportsProductTeamTransactionsOperationResponse.SportsProductTeamTransactions.Transactions transactions;
 }
 

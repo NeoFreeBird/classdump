@@ -7,11 +7,11 @@
 
 @interface ChatGraphQL.VerificationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isBlueVerified;
-    Swift.Bool? isVerifiedOrganization;
-    Swift.Bool? isVerifiedOrganizationAffiliate;
+    Swift.Bool? is_blue_verified;
+    Swift.Bool? is_verified_organization;
+    Swift.Bool? is_verified_organization_affiliate;
     Swift.Bool? verified;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verifiedType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verified_type;
 }
 
 @end

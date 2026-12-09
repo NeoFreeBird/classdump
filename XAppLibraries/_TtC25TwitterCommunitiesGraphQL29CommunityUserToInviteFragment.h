@@ -9,7 +9,7 @@
     /* instance variables */
     TwitterCommunitiesGraphQL.UserCommunityRelationshipInviteActionsFragment actions;
     Swift.String id;
-    nominal type descriptor for GraphQLModels.UserResultsFragment userResults;
+    nominal type descriptor for GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

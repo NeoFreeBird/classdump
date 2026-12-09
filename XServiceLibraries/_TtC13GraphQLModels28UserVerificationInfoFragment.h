@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.UserVerificationInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isIdentityVerified;
+    Swift.Bool? is_identity_verified;
     GraphQLModels.UserVerificationInfoFragment.Reason ? reason;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

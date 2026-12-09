@@ -9,7 +9,7 @@
     /* instance variables */
     nominal type descriptor for Swift.Int16 losses;
     nominal type descriptor for Swift.Int16 ties;
-    Swift.Double winPct;
+    Swift.Double win_pct;
     nominal type descriptor for Swift.Int16 wins;
 }
 

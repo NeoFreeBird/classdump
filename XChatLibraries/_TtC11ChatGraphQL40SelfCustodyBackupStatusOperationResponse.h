@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SelfCustodyBackupStatusOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.SelfCustodyBackupStatusOperationResponse.FetchSelfCustodyBackup ? fetchSelfCustodyBackup;
+    ChatGraphQL.SelfCustodyBackupStatusOperationResponse.FetchSelfCustodyBackup ? fetch_self_custody_backup;
 }
 
 @end

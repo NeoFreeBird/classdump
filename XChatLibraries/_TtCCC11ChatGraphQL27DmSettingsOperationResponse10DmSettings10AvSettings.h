@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.DmSettingsOperationResponse.DmSettings.AvSettings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DmSettingsOperationResponse.DmSettings.AvSettings.AvCallPermissions ? avCallPermissions;
-    Swift.Bool? hasAvCallsEnabled;
-    Swift.Bool? hasEnhancedCallPrivacyEnabled;
+    ChatGraphQL.DmSettingsOperationResponse.DmSettings.AvSettings.AvCallPermissions ? av_call_permissions;
+    Swift.Bool? has_av_calls_enabled;
+    Swift.Bool? has_enhanced_call_privacy_enabled;
 }
 
 @end

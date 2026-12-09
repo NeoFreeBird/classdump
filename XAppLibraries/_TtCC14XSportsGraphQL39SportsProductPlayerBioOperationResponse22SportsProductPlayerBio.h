@@ -7,21 +7,21 @@
 
 @interface XSportsGraphQL.SportsProductPlayerBioOperationResponse.SportsProductPlayerBio : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? birthDate;
-    Swift.String? birthPlace;
+    Swift.String? birth_date;
+    Swift.String? birth_place;
     Swift.String? college;
     XSportsGraphQL.SportsProductPlayerBioOperationResponse.SportsProductPlayerBio.Draft ? draft;
-    nominal type descriptor for Swift.Int32 ? experienceYears;
-    Swift.String fullName;
-    nominal type descriptor for Swift.Int32 ? heightIn;
-    Swift.String? highSchool;
-    Swift.String? jerseyNumber;
+    nominal type descriptor for Swift.Int32 ? experience_years;
+    Swift.String full_name;
+    nominal type descriptor for Swift.Int32 ? height_in;
+    Swift.String? high_school;
+    Swift.String? jersey_number;
     Swift.String league;
     Swift.String? nationality;
-    nominal type descriptor for GraphQLScalars.NumericString playerId;
+    nominal type descriptor for GraphQLScalars.NumericString player_id;
     Swift.String? position;
-    nominal type descriptor for Swift.Int32 ? rookieYear;
-    nominal type descriptor for Swift.Int32 ? weightLb;
+    nominal type descriptor for Swift.Int32 ? rookie_year;
+    nominal type descriptor for Swift.Int32 ? weight_lb;
 }
 
 @end

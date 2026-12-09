@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokMediaHistoryOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokMediaHistoryOperationResponse.GrokMediaHistory ? grokMediaHistory;
+    GraphQLModels.GrokMediaHistoryOperationResponse.GrokMediaHistory ? grok_media_history;
 }
 
 @end

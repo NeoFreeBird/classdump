@@ -62,6 +62,9 @@
 + (id)onMediaBackgroundColorForColor:(id)color;
 + (struct CGSize { double x0; double x1; })sizeForButtonWithTitle:(id)title hasImage:(_Bool)image sizeClass:(long long)_class isFontScalingEnabled:(_Bool)enabled;
 + (struct CGSize { double x0; double x1; })sizeForButtonWithTitle:(id)title font:(id)font imageSize:(struct CGSize { double x0; double x1; })size contentEdgeInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
++ (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })miniPillContentEdgeInsets;
++ (id)miniPillFont;
++ (struct CGSize { double x0; double x1; })sizeForMiniPillWithTitle:(id)title;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })contentEdgeInsetsForSizeClass:(long long)_class layout:(long long)layout imageToTitlePadding:(double)padding isFontScalingEnabled:(_Bool)enabled;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })contentEdgeInsetsForSizeClass:(long long)_class layout:(long long)layout isFontScalingEnabled:(_Bool)enabled;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })titleEdgeInsetsForLayout:(long long)layout effectiveUserInterfaceLayoutDirection:(long long)direction imageToTitlePadding:(double)padding;
@@ -127,6 +130,7 @@
 - (void)_tfn_dynamicColorsWillReload:(id)reload;
 - (void)_tfn_dynamicColorsDidReload:(id)reload;
 - (_Bool)_tfn_isAffectedByDynamicColorsReload:(id)reload;
+- (void)applyMiniPillMetrics;
 - (void)_t1_prepareImpactFeedback:(id)feedback;
 - (void)_t1_performImpactFeedback:(id)feedback;
 - (void)prepareHapticFeedback:(unsigned long long)feedback;

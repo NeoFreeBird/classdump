@@ -7,10 +7,12 @@
 
 @required
 
-@property (readonly, nonatomic) long long cacheCodecIdentifier;
+@property (nonatomic, readonly) long long cacheCodecIdentifier;
 
 /* required instance methods */
 - (id)cacheableFromData:(id)data;
+- (id)cacheableFromData:(id)data;
+- (id)dataFromCacheable:(id)cacheable;
 - (id)dataFromCacheable:(id)cacheable;
 
 @optional

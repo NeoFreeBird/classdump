@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteAudienceEstimationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.QuickPromoteAudienceEstimationOperationResponse.QuickPromoteAudienceEstimationV3 ? quickPromoteAudienceEstimationV3;
+    GraphQLModels.QuickPromoteAudienceEstimationOperationResponse.QuickPromoteAudienceEstimationV3 ? quick_promote_audience_estimation_v3;
 }
 
 @end

@@ -7,12 +7,12 @@
 
 @interface JobsGraphQL.JobResultFragment.ApiJob : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    JobsGraphQL.JobResultFragment.ApiJob.CompanyProfileResults ? companyProfileResults;
+    JobsGraphQL.JobResultFragment.ApiJob.CompanyProfileResults ? company_profile_results;
     JobsGraphQL.JobCoreFragment ? core;
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    JobsGraphQL.JobResultFragment.ApiJob.UserResults ? userResults;
-    Swift.String? userSentiment;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    JobsGraphQL.JobResultFragment.ApiJob.UserResults ? user_results;
+    Swift.String? user_sentiment;
 }
 
 @end

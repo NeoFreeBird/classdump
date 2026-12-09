@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineSspMetadataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? adTagUrl;
-    Swift.Bool? isPrerollMonetizable;
+    Swift.String? ad_tag_url;
+    Swift.Bool? is_preroll_monetizable;
 }
 
 @end

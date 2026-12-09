@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.MentionSettingsOperationResponse.Viewer.UserResults.Result.User.MentionSettingsInfo.Settings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool allowMentions;
+    Swift.Bool allow_mentions;
     GraphQLModels.Enumeration GraphQLScalars.MentionAllowOption option;
 }
 

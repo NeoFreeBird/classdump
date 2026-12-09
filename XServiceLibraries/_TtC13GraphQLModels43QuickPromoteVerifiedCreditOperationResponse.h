@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteVerifiedCreditOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit ? quickPromoteVerifiedCredit;
+    GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit ? quick_promote_verified_credit;
 }
 
 @end

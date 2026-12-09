@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.PCFLabelSettingsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? disabledDurationMsec;
-    Swift.Bool? isLabelUpdateDisabled;
-    GraphQLModels.Enumeration GraphQLScalars.PCFLabel ? parodyCommentaryFanLabel;
-    Swift.String? updateDisabledReason;
+    nominal type descriptor for Swift.Int64 ? disabled_duration_msec;
+    Swift.Bool? is_label_update_disabled;
+    GraphQLModels.Enumeration GraphQLScalars.PCFLabel ? parody_commentary_fan_label;
+    Swift.String? update_disabled_reason;
 }
 
 @end

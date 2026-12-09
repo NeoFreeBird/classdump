@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.PostCtaProductAdFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment ? actionText;
-    Swift.String backgroundColor;
-    Swift.String? iconUrl;
-    Swift.String? productAdsActionUrl;
-    Swift.Bool showChevron;
-    Swift.String strokeColor;
-    GraphQLModels.TimelineRichTextFragment titleText;
+    GraphQLModels.TimelineRichTextFragment ? action_text;
+    Swift.String background_color;
+    Swift.String? icon_url;
+    Swift.String? product_ads_action_url;
+    Swift.Bool show_chevron;
+    Swift.String stroke_color;
+    GraphQLModels.TimelineRichTextFragment title_text;
 }
 
 @end

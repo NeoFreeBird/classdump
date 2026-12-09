@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokCreateFeedbackOperationResponse.CreateGrokConversationFeedback : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokCreateFeedbackOperationResponse.CreateGrokConversationFeedback.GrokFeedbackError ? grokFeedbackError;
+    GraphQLModels.GrokCreateFeedbackOperationResponse.CreateGrokConversationFeedback.GrokFeedbackError ? grok_feedback_error;
 }
 
 @end

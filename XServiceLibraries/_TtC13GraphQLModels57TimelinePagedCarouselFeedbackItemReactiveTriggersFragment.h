@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelinePagedCarouselFeedbackItemReactiveTriggersFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineTimelineReactionFragment ? onShowMore;
+    GraphQLModels.TimelineTimelineReactionFragment ? on_show_more;
 }
 
 @end

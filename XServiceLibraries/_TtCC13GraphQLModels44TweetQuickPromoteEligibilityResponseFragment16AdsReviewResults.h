@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetQuickPromoteEligibilityResponseFragment.AdsReviewResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isSoftBlocker;
+    Swift.Bool is_soft_blocker;
     GraphQLModels.TimelineRichTextLiteFragment ? reason;
 }
 

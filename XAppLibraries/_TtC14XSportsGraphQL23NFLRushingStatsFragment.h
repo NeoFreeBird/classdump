@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NFLRushingStatsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int16 attempts;
-    Swift.Double avgYards;
+    Swift.Double avg_yards;
     nominal type descriptor for Swift.Int16 longest;
     nominal type descriptor for Swift.Int16 touchdowns;
     nominal type descriptor for Swift.Int16 yards;

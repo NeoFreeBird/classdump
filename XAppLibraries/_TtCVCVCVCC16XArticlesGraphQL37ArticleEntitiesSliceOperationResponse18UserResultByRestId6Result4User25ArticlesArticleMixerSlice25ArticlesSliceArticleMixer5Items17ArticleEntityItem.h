@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer.Items.ArticleEntityItem : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer.Items.ArticleEntityItem.ArticleEntityResults articleEntityResults;
+    XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer.Items.ArticleEntityItem.ArticleEntityResults article_entity_results;
 }
 
 @end

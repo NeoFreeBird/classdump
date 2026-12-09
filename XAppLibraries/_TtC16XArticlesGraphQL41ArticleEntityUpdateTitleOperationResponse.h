@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityUpdateTitleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleComposerSummaryFragment ? articleentityUpdateTitle;
+    XArticlesGraphQL.ArticleComposerSummaryFragment ? articleentity_update_title;
 }
 
 @end

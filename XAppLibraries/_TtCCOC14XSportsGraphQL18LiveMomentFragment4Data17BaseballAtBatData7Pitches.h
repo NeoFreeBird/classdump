@@ -8,19 +8,19 @@
 @interface XSportsGraphQL.LiveMomentFragment.Data.BaseballAtBatData.Pitches : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? balls;
-    Swift.Double? exitVelocityMph;
-    Swift.Double? hitDistanceFt;
-    Swift.Double? launchAngleDeg;
+    Swift.Double? exit_velocity_mph;
+    Swift.Double? hit_distance_ft;
+    Swift.Double? launch_angle_deg;
     Swift.String? outcome;
-    Swift.String pitchId;
-    Swift.String? pitchName;
-    Swift.String? pitchType;
-    Swift.Double? plateX;
-    Swift.Double? plateY;
+    Swift.String pitch_id;
+    Swift.String? pitch_name;
+    Swift.String? pitch_type;
+    Swift.Double? plate_x;
+    Swift.Double? plate_y;
     nominal type descriptor for GraphQLScalars.NumericString sequence;
-    Swift.Double? speedMph;
-    Swift.Double? strikeZoneBottom;
-    Swift.Double? strikeZoneTop;
+    Swift.Double? speed_mph;
+    Swift.Double? strike_zone_bottom;
+    Swift.Double? strike_zone_top;
     nominal type descriptor for Swift.Int32 ? strikes;
 }
 

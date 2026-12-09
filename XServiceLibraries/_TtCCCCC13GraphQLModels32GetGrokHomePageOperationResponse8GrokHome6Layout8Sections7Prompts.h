@@ -8,13 +8,13 @@
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Prompts : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? action;
-    Swift.String? displayBody;
-    Swift.String displayLabel;
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokFilterKey ? filterKey;
-    Swift.String? iconName;
-    Swift.String? imageUrl;
+    Swift.String? display_body;
+    Swift.String display_label;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokFilterKey ? filter_key;
+    Swift.String? icon_name;
+    Swift.String? image_url;
     Swift.String prompt;
-    Swift.String promptId;
+    Swift.String prompt_id;
 }
 
 @end

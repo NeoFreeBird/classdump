@@ -8,14 +8,14 @@
 @interface XSportsGraphQL.LiveEventHeaderFragment.Situation.LiveFootballSituation : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? down;
-    nominal type descriptor for Swift.Int32 ? leadingTimeouts;
-    nominal type descriptor for GraphQLScalars.NumericString ? possessionEntityRestId;
-    nominal type descriptor for Swift.Int32 timeoutsPerHalf;
-    nominal type descriptor for Swift.Int32 ? trailingTimeouts;
+    nominal type descriptor for Swift.Int32 ? leading_timeouts;
+    nominal type descriptor for GraphQLScalars.NumericString ? possession_entity_rest_id;
+    nominal type descriptor for Swift.Int32 timeouts_per_half;
+    nominal type descriptor for Swift.Int32 ? trailing_timeouts;
     nominal type descriptor for Swift.Int32 ? yardline;
-    nominal type descriptor for GraphQLScalars.NumericString ? yardlineEntityRestId;
-    nominal type descriptor for Swift.Int32 ? yardsToEndzone;
-    nominal type descriptor for Swift.Int32 ? yardsToGo;
+    nominal type descriptor for GraphQLScalars.NumericString ? yardline_entity_rest_id;
+    nominal type descriptor for Swift.Int32 ? yards_to_endzone;
+    nominal type descriptor for Swift.Int32 ? yards_to_go;
 }
 
 @end

@@ -8,11 +8,11 @@
 @interface XVideoEditorGraphQL.AudioFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XVideoEditorGraphQL.AudioFragment.Artists artists;
-    XVideoEditorGraphQL.AudioFragment.CoverArt ? coverArt;
-    nominal type descriptor for Swift.Int64 durationMs;
+    XVideoEditorGraphQL.AudioFragment.CoverArt ? cover_art;
+    nominal type descriptor for Swift.Int64 duration_ms;
     nominal type descriptor for GraphQLScalars.NumericString id;
-    Swift.Bool? isBookmarked;
-    nominal type descriptor for Swift.Int64 ? postCount;
+    Swift.Bool? is_bookmarked;
+    nominal type descriptor for Swift.Int64 ? post_count;
     Swift.String title;
 }
 

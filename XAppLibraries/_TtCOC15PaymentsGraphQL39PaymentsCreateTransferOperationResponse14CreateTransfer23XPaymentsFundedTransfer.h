@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsCreateTransferOperationResponse.CreateTransfer.XPaymentsFundedTransfer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment fundingTransaction;
+    PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment funding_transaction;
     PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment transaction;
 }
 

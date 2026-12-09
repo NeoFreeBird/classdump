@@ -7,17 +7,17 @@
 
 @interface GraphQLModels.FinanceAssetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String assetId;
-    Swift.String? backgroundUrl;
+    Swift.String asset_id;
+    Swift.String? background_url;
     GraphQLModels.FinanceCryptoAssetFragment ? crypto;
-    Swift.String? logoUrl;
+    Swift.String? logo_url;
     Swift.String name;
     GraphQLModels.FinanceQuoteFragment ? quote;
-    Swift.String smartTag;
+    Swift.String smart_tag;
     GraphQLModels.FinanceStockAssetFragment ? stock;
     Swift.String ticker;
-    Swift.String? tradeDisclaimer;
-    Swift.String? tradeSponsoredLabel;
+    Swift.String? trade_disclaimer;
+    Swift.String? trade_sponsored_label;
     Swift.Bool verified;
 }
 

@@ -9,8 +9,8 @@
     /* instance variables */
     XSportsGraphQL.SportsRosterXAccountFragment.Result.User.Avatar ? avatar;
     XSportsGraphQL.SportsRosterXAccountFragment.Result.User.Core ? core;
-    Swift.Bool? isFollowing;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    Swift.Bool? is_following;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.SportsRosterXAccountFragment.Result.User.Verification ? verification;
 }
 

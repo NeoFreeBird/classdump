@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.StoriesByTopicForYouOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic ? storyTopic;
+    GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic ? story_topic;
 }
 
 @end

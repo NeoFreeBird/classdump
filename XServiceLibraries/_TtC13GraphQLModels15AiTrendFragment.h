@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.AiTrendFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AiTrendFragment.HeaderBanner ? headerBanner;
+    GraphQLModels.AiTrendFragment.HeaderBanner ? header_banner;
     GraphQLModels.AiTrendFragment.Page ? page;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

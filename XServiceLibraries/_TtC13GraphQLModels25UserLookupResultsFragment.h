@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserLookupResultsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.UserLookupResultsFragment.Result ? result;
 }
 

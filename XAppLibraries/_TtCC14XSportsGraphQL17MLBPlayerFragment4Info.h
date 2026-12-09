@@ -8,32 +8,32 @@
 @interface XSportsGraphQL.MLBPlayerFragment.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? age;
-    Swift.String? batsHand;
-    Swift.String? birthDate;
-    Swift.String? birthPlace;
+    Swift.String? bats_hand;
+    Swift.String? birth_date;
+    Swift.String? birth_place;
     Swift.String? college;
-    Swift.String? firstName;
-    Swift.String fullName;
+    Swift.String? first_name;
+    Swift.String full_name;
     XSportsGraphQL.SportsDataImageFragment ? headshot;
-    nominal type descriptor for Swift.Int32 ? heightIn;
+    nominal type descriptor for Swift.Int32 ? height_in;
     Swift.Array -> XSportsGraphQL.SportsDataImageFragment images;
-    Swift.Bool isActive;
-    Swift.String? jerseyNumber;
-    Swift.String? lastName;
-    Swift.String? mlbamId;
+    Swift.Bool is_active;
+    Swift.String? jersey_number;
+    Swift.String? last_name;
+    Swift.String? mlbam_id;
     Swift.String? position;
-    Swift.String? preferredName;
-    Swift.String? primaryPosition;
-    Swift.String? proDebut;
-    nominal type descriptor for Swift.Int32 ? rookieYear;
-    Swift.String? sportradarId;
+    Swift.String? preferred_name;
+    Swift.String? primary_position;
+    Swift.String? pro_debut;
+    nominal type descriptor for Swift.Int32 ? rookie_year;
+    Swift.String? sportradar_id;
     Swift.String? status;
-    Swift.String? statusCode;
+    Swift.String? status_code;
     XSportsGraphQL.MLBPlayerFragment.Info.Team ? team;
-    Swift.String? teamName;
-    Swift.String? throwsHand;
-    nominal type descriptor for Swift.Int32 ? weightLb;
-    XSportsGraphQL.MLBPlayerFragment.Info.XAccount ? xAccount;
+    Swift.String? team_name;
+    Swift.String? throws_hand;
+    nominal type descriptor for Swift.Int32 ? weight_lb;
+    XSportsGraphQL.MLBPlayerFragment.Info.XAccount ? x_account;
 }
 
 @end

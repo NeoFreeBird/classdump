@@ -8,7 +8,7 @@
 @interface GraphQLModels.ApiGrokTranslateResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ApiGrokTranslateDataFragment ? data;
-    Swift.Bool isAvailable;
+    Swift.Bool is_available;
 }
 
 @end

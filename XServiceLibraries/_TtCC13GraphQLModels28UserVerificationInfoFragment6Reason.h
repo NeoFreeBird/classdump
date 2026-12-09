@@ -8,8 +8,8 @@
 @interface GraphQLModels.UserVerificationInfoFragment.Reason : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineRichTextLiteFragment ? description;
-    nominal type descriptor for Swift.Int32 ? overrideVerifiedYear;
-    GraphQLScalars.NumericString ? verifiedSinceMsec;
+    nominal type descriptor for Swift.Int32 ? override_verified_year;
+    GraphQLScalars.NumericString ? verified_since_msec;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcherSeason.Player : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcherSeason.Player.SeasonStats ? seasonStats;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XSportsGraphQL.MLBProbablePitcherFragment.ProbablePitcherSeason.Player.SeasonStats ? season_stats;
 }
 
 @end

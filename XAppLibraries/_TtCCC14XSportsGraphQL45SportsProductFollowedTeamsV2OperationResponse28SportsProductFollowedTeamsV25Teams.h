@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductFollowedTeamsV2OperationResponse.SportsProductFollowedTeamsV2.Teams : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString semanticCoreId;
+    nominal type descriptor for GraphQLScalars.NumericString semantic_core_id;
 }
 
 @end

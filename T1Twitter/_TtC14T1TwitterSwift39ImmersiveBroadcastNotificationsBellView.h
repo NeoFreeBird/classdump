@@ -3,13 +3,14 @@
 #define _TtC14T1TwitterSwift39ImmersiveBroadcastNotificationsBellView_h
 @import Foundation;
 
-@class UIView, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterCanonicalUser_pSg, _$sSo23TFSTwitterScribeContextCSg, _$sSo9TFNButtonC;
+@class T1TwitterSwift.BroadcastNotificationPrompt.Offer ?, UIView, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterCanonicalUser_pSg, _$sSo23TFSTwitterScribeContextCSg, _$sSo9TFNButtonC;
 
 @interface T1TwitterSwift.ImmersiveBroadcastNotificationsBellView : UIView { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
     __C.TFNButton button;
     __C.TFSTwitterCanonicalUser? user;
+    T1TwitterSwift.BroadcastNotificationPrompt.Offer ? offer;
     __C.TFSTwitterScribeContext? scribeContext;
 }
 

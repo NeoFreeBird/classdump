@@ -9,7 +9,7 @@
     /* instance variables */
     __C.UILabel summaryLabel;
     __C.UIView barView;
-    __C.UIView remainderView;
+    __C.UIView trackView;
     [Swift.String : __C.UIView] segmentViews;
     Swift.Dictionary empty-list Swift.String XSettings.StorageOverviewView.LegendItem legendItems;
     XSettings.StorageOverviewView.Configuration configuration;

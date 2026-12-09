@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTweetFragment.PrerollMetadata.PromotedContent : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String disclosureType;
-    Swift.String impressionId;
+    Swift.String disclosure_type;
+    Swift.String impression_id;
 }
 
 @end

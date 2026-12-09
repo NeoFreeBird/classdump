@@ -7,7 +7,7 @@
 
 @interface WorkExperienceGraphQL.CreateWorkExperienceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    WorkExperienceGraphQL.CreateWorkExperienceOperationResponse.CreateWorkExperience createWorkExperience;
+    WorkExperienceGraphQL.CreateWorkExperienceOperationResponse.CreateWorkExperience create_work_experience;
 }
 
 @end

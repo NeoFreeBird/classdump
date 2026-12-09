@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.MessageRequestsInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? hiddenCount;
-    nominal type descriptor for Swift.Int32 ? priorityCount;
-    Swift.Array -> ChatGraphQL.MessageRequestsInfoFragment.RelevantUsersResults ? relevantUsersResults;
-    nominal type descriptor for Swift.Int32 ? unseenCount;
+    nominal type descriptor for Swift.Int32 ? hidden_count;
+    nominal type descriptor for Swift.Int32 ? priority_count;
+    Swift.Array -> ChatGraphQL.MessageRequestsInfoFragment.RelevantUsersResults ? relevant_users_results;
+    nominal type descriptor for Swift.Int32 ? unseen_count;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.LiveMomentFragment.Data.BaseballAtBatData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String atBatId;
+    Swift.String at_bat_id;
     Swift.String? half;
-    Swift.String? hitLocation;
-    Swift.String? hitType;
+    Swift.String? hit_location;
+    Swift.String? hit_type;
     Swift.String? outcome;
     Swift.Array -> XSportsGraphQL.LiveMomentFragment.Data.BaseballAtBatData.Pitches pitches;
 }

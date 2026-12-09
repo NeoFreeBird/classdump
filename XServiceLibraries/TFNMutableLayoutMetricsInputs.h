@@ -11,6 +11,7 @@
 - (void)setCanvasWidth:(double)width;
 - (void)setWindow:(id)window;
 - (void)setVisibleWindowHeight:(double)height;
+- (void)setWindowHorizontalSafeAreaInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
 - (void)setTraitCollection:(id)collection;
 - (void)setMetricsFont:(id)font;
 - (void)setCustomInsetDisplayAreaForLineLength:(id)length;

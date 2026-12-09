@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AudioSpaceSearchOperationResponse.Audiofeed : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AudioSpacesSearchResultFragment ? audioSpacesGroupedBySection;
-    Swift.String restId;
+    GraphQLModels.AudioSpacesSearchResultFragment ? audio_spaces_grouped_by_section;
+    Swift.String rest_id;
 }
 
 @end

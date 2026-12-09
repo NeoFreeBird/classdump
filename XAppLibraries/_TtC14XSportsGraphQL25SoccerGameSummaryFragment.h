@@ -10,10 +10,10 @@
     XSportsGraphQL.SoccerGameTeamLineFragment ? away;
     XSportsGraphQL.SoccerGameTeamLineFragment ? home;
     Swift.String? league;
-    Swift.String? matchStatus;
-    nominal type descriptor for GraphQLScalars.NumericString scheduledMs;
+    Swift.String? match_status;
+    nominal type descriptor for GraphQLScalars.NumericString scheduled_ms;
     Swift.String status;
-    Swift.String? venueName;
+    Swift.String? venue_name;
 }
 
 @end

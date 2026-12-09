@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.Cursor.XChatGetGroupJoinRequestsPageEndCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? listExhausted;
+    Swift.Bool? list_exhausted;
 }
 
 @end

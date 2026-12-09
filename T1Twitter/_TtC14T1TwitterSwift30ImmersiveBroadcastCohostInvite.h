@@ -23,7 +23,7 @@
     () -> Swift.Double uptime;
     nominal type descriptor for XLiveCohosts.LiveCohostInviteFlow flow;
     T1TwitterSwift.ImmersiveBroadcastCohostInvite.BroadcastPhase phase;
-    Swift.Bool isReadDueAtStart;
+    Swift.Bool isReadDue;
     Swift.Bool isWatched;
     Swift.Bool hasAttemptedLoad;
     Swift.Bool hasLoaded;
@@ -32,6 +32,8 @@
     Swift.Bool isSwitchedOff;
     Swift.Int answerCount;
     Swift.Double lastReadEndedUptime;
+    Swift.Double lastOwnReadEndedUptime;
+    Swift.Double knownAsOfUptime;
     __C.NSTimer? refreshTimer;
     __C.NSTimer? promptTimer;
     nominal type descriptor for XDesignSystem.TrayManagerViewController ? joinTray;

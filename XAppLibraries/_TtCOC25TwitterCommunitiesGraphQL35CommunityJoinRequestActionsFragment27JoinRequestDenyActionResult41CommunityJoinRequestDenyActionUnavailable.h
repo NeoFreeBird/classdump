@@ -8,7 +8,7 @@
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestActionsFragment.JoinRequestDenyActionResult.CommunityJoinRequestDenyActionUnavailable : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityJoinRequestDenyActionUnavailableReason unavailableReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityJoinRequestDenyActionUnavailableReason unavailable_reason;
 }
 
 @end

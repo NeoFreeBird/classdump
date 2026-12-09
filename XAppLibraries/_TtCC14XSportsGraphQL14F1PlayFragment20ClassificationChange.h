@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.F1PlayFragment.ClassificationChange : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? classifiedPosition;
-    nominal type descriptor for Swift.Int32 finishedPosition;
-    nominal type descriptor for Swift.Int32 ? positionsChanged;
+    nominal type descriptor for Swift.Int32 ? classified_position;
+    nominal type descriptor for Swift.Int32 finished_position;
+    nominal type descriptor for Swift.Int32 ? positions_changed;
 }
 
 @end

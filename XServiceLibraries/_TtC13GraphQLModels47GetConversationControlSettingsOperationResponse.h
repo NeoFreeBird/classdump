@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetConversationControlSettingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetConversationControlSettingsOperationResponse.GetConversationControlSettings getConversationControlSettings;
+    GraphQLModels.GetConversationControlSettingsOperationResponse.GetConversationControlSettings get_conversation_control_settings;
 }
 
 @end

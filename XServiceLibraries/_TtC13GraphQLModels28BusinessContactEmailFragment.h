@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BusinessContactEmailFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String emailAddress;
+    Swift.String email_address;
 }
 
 @end

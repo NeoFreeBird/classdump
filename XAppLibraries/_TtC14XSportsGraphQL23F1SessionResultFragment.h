@@ -7,26 +7,26 @@
 
 @interface XSportsGraphQL.F1SessionResultFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1CarStatus ? carStatus;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1CarStatus ? car_status;
     XSportsGraphQL.F1DriverFragment driver;
-    Swift.String? driverAbbreviation;
-    Swift.String driverName;
-    nominal type descriptor for GraphQLScalars.NumericString ? fastestLapMs;
-    Swift.String? fastestLapTime;
-    Swift.String? gapToLeader;
+    Swift.String? driver_abbreviation;
+    Swift.String driver_name;
+    nominal type descriptor for GraphQLScalars.NumericString ? fastest_lap_ms;
+    Swift.String? fastest_lap_time;
+    Swift.String? gap_to_leader;
     nominal type descriptor for Swift.Int32 ? grid;
-    Swift.String? intervalToPositionAhead;
-    nominal type descriptor for Swift.Int32 ? knockedOutIn;
+    Swift.String? interval_to_position_ahead;
+    nominal type descriptor for Swift.Int32 ? knocked_out_in;
     nominal type descriptor for Swift.Int32 ? laps;
-    nominal type descriptor for Swift.Int32 ? lapsLed;
+    nominal type descriptor for Swift.Int32 ? laps_led;
     nominal type descriptor for Swift.Int32 ? pitstops;
     Swift.Double? points;
     nominal type descriptor for Swift.Int32 ? position;
-    nominal type descriptor for Swift.Int32 ? positionsGained;
+    nominal type descriptor for Swift.Int32 ? positions_gained;
     Swift.String? result;
     Swift.String? status;
     XSportsGraphQL.F1ConstructorFragment ? team;
-    Swift.String? teamName;
+    Swift.String? team_name;
     Swift.String? time;
 }
 

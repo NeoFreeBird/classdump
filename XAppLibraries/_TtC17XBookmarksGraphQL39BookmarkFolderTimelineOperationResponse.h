@@ -7,7 +7,7 @@
 
 @interface XBookmarksGraphQL.BookmarkFolderTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XBookmarksGraphQL.BookmarkFolderTimelineOperationResponse.BookmarkCollectionTimeline ? bookmarkCollectionTimeline;
+    XBookmarksGraphQL.BookmarkFolderTimelineOperationResponse.BookmarkCollectionTimeline ? bookmark_collection_timeline;
 }
 
 @end

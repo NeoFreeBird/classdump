@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.SendMessageEventOperationResponse.XchatSendMessageEvent : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? encodedMessageEvent;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
+    Swift.String? encoded_message_event;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
 }
 
 @end

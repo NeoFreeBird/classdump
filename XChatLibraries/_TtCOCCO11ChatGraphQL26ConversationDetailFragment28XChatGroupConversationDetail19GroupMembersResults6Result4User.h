@@ -7,21 +7,21 @@
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.AboutProfile ? aboutProfile;
+    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.AboutProfile ? about_profile;
     ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.Avatar ? avatar;
-    Swift.Bool? canPay;
-    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.ChatPermissions ? chatPermissions;
+    Swift.Bool? can_pay;
+    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.ChatPermissions ? chat_permissions;
     ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.Core ? core;
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? getPublicKeys;
-    Swift.Bool? hasWelcomeMessage;
-    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.IdentityProfileLabelsHighlightedLabel ? identityProfileLabelsHighlightedLabel;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? get_public_keys;
+    Swift.Bool? has_welcome_message;
+    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.IdentityProfileLabelsHighlightedLabel ? identity_profile_labels_highlighted_label;
     ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.Privacy ? privacy;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profileImageShape;
-    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.RelationshipCounts ? relationshipCounts;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.Bool? superFollowedBy;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profile_image_shape;
+    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.RelationshipCounts ? relationship_counts;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.Bool? super_followed_by;
     ChatGraphQL.VerificationFragment ? verification;
-    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.XNumberCopy ? xNumberCopy;
+    ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMembersResults.Result.User.XNumberCopy ? x_number_copy;
 }
 
 @end

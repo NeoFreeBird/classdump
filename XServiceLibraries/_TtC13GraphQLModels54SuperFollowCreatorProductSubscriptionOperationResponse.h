@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SuperFollowCreatorProductSubscriptionOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SuperFollowCreatorProductSubscriptionOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.SuperFollowCreatorProductSubscriptionOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

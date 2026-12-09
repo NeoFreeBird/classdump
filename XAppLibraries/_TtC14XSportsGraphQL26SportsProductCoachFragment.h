@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductCoachFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? coachId;
+    nominal type descriptor for GraphQLScalars.NumericString ? coach_id;
     Swift.String? experience;
     Swift.String name;
     Swift.String? position;

@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListMembersTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.ListMembersTimelineOperationResponse.ListByRestId listByRestId;
+    TwitterListsGraphQL.ListMembersTimelineOperationResponse.ListByRestId list_by_rest_id;
 }
 
 @end

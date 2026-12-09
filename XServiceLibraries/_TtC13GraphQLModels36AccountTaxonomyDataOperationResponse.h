@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AccountTaxonomyDataOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AccountTaxonomyDataOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.AccountTaxonomyDataOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

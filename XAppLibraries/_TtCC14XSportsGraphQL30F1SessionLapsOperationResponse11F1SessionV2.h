@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.F1SessionLapsOperationResponse.F1SessionV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    XSportsGraphQL.F1SessionLapsOperationResponse.F1SessionV2.LapChart ? lapChart;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XSportsGraphQL.F1SessionLapsOperationResponse.F1SessionV2.LapChart ? lap_chart;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

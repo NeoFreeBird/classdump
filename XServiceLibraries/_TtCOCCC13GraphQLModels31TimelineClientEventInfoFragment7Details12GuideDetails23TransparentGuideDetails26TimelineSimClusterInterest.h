@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails.TimelineSimClusterInterest : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String simClusterId;
+    Swift.String sim_cluster_id;
 }
 
 @end

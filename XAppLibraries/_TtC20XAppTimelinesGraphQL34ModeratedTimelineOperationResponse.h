@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ModeratedTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.ModeratedTimelineOperationResponse.TweetResultByRestId tweetResultByRestId;
+    XAppTimelinesGraphQL.ModeratedTimelineOperationResponse.TweetResultByRestId tweet_result_by_rest_id;
 }
 
 @end

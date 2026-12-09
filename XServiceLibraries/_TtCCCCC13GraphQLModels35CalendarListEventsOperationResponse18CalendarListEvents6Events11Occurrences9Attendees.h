@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Attendees : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.CalendarRsvpStatus ? rsvpStatus;
-    GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Attendees.UserResults userResults;
+    GraphQLModels.Enumeration GraphQLScalars.CalendarRsvpStatus ? rsvp_status;
+    GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Attendees.UserResults user_results;
 }
 
 @end

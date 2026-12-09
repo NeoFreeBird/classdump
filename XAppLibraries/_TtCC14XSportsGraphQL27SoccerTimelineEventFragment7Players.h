@@ -10,7 +10,7 @@
     Swift.String name;
     XSportsGraphQL.SoccerTimelineEventFragment.Players.Player ? player;
     Swift.String? role;
-    Swift.String sportradarId;
+    Swift.String sportradar_id;
 }
 
 @end

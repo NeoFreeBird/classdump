@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.ProductCatalogItemFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? appleAppStoreId;
-    Swift.String? checkoutProductId;
+    Swift.String? apple_app_store_id;
+    Swift.String? checkout_product_id;
     Swift.String description;
     Swift.String id;
-    GraphQLModels.ProductCatalogItemFragment.ManagedPlatformProduct ? managedPlatformProduct;
+    GraphQLModels.ProductCatalogItemFragment.ManagedPlatformProduct ? managed_platform_product;
     GraphQLModels.Union GraphQLModels.ProductCatalogItemFragment.Metadata ? metadata;
     Swift.String name;
 }

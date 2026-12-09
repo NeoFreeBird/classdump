@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineBroadcastFragment.Broadcast : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? broadcastId;
-    Swift.String restId;
+    Swift.String? broadcast_id;
+    Swift.String rest_id;
 }
 
 @end

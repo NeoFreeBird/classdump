@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ProductResourceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

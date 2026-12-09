@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ProfileUserRepostsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.ProfileUserRepostsTimelineOperationResponse.UserResultByRestId userResultByRestId;
+    XAppTimelinesGraphQL.ProfileUserRepostsTimelineOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

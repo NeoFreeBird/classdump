@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.SportsProductTeamNotificationSettingFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool gameNotifications;
-    Swift.Bool newsNotifications;
+    Swift.Bool game_notifications;
+    Swift.Bool news_notifications;
     XSportsGraphQL.NFLTeamFragment team;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetFaceLivenessSessionResultsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetFaceLivenessSessionResultsOperationResponse.GetFaceLivenessSessionResults getFaceLivenessSessionResults;
+    GraphQLModels.GetFaceLivenessSessionResultsOperationResponse.GetFaceLivenessSessionResults get_face_liveness_session_results;
 }
 
 @end

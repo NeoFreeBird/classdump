@@ -7,12 +7,12 @@
 
 @interface XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isActive;
-    Swift.String? lastPollDate;
-    Swift.String? pollType;
+    Swift.Bool? is_active;
+    Swift.String? last_poll_date;
+    Swift.String? poll_type;
     Swift.Array -> XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages.Info.Series ? series;
     Swift.String? title;
-    nominal type descriptor for Swift.Int32 ? totalPolls;
+    nominal type descriptor for Swift.Int32 ? total_polls;
 }
 
 @end

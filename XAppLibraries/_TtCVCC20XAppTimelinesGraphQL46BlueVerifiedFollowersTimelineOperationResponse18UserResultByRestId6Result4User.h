@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.BlueVerifiedFollowersTimelineOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.BlueVerifiedFollowersTimelineOperationResponse.UserResultByRestId.Result.User.BlueVerifiedFollowersTimeline ? blueVerifiedFollowersTimeline;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XAppTimelinesGraphQL.BlueVerifiedFollowersTimelineOperationResponse.UserResultByRestId.Result.User.BlueVerifiedFollowersTimeline ? blue_verified_followers_timeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

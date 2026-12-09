@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ImmersiveViewerExploreMixerTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.ImmersiveViewerExploreMixerTimelineOperationResponse.ImmersiveViewerExploreMixerTimeline ? immersiveViewerExploreMixerTimeline;
+    XAppTimelinesGraphQL.ImmersiveViewerExploreMixerTimelineOperationResponse.ImmersiveViewerExploreMixerTimeline ? immersive_viewer_explore_mixer_timeline;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ConversationControlChangeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweetConversationControlPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweet_conversation_control_put;
 }
 
 @end

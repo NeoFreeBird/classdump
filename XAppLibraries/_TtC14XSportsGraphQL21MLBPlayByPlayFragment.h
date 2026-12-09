@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.MLBPlayByPlayFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.MLBPlayByPlayFragment.Innings innings;
-    nominal type descriptor for GraphQLScalars.NumericString ? latestSequence;
-    nominal type descriptor for Swift.Int32 totalPitches;
-    nominal type descriptor for Swift.Int32 totalPlays;
+    nominal type descriptor for GraphQLScalars.NumericString ? latest_sequence;
+    nominal type descriptor for Swift.Int32 total_pitches;
+    nominal type descriptor for Swift.Int32 total_plays;
 }
 
 @end

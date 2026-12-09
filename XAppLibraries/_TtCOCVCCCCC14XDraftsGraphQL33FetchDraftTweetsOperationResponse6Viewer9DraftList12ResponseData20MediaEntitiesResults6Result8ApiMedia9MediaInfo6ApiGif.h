@@ -7,8 +7,8 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? altText;
-    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.PreviewImage ? previewImage;
+    Swift.String? alt_text;
+    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.PreviewImage ? preview_image;
     Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiGif.Variants variants;
 }
 

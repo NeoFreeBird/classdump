@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.ApiJobFragment.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? externalUrl;
-    Swift.String? formattedSalary;
+    Swift.String? external_url;
+    Swift.String? formatted_salary;
     Swift.String? location;
-    nominal type descriptor for Swift.Int16 ? salaryInterval;
+    nominal type descriptor for Swift.Int16 ? salary_interval;
     Swift.String? title;
 }
 

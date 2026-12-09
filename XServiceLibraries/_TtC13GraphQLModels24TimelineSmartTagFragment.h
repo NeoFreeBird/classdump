@@ -8,10 +8,10 @@
 @interface GraphQLModels.TimelineSmartTagFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool? active;
-    Swift.String restId;
-    Swift.Bool? supportsOhlc;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineSmartTagThemeOverride ? themeOverride;
-    Swift.Array -> GraphQLModels.TimelineSmartTagFragment.TradablePlatforms ? tradablePlatforms;
+    Swift.String rest_id;
+    Swift.Bool? supports_ohlc;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineSmartTagThemeOverride ? theme_override;
+    Swift.Array -> GraphQLModels.TimelineSmartTagFragment.TradablePlatforms ? tradable_platforms;
 }
 
 @end

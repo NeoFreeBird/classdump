@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineCoverFragment.TimelineOcfFullCover : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineDismissInfoFragment ? dismissInfo;
-    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? impressionCallbacks;
-    GraphQLModels.TimelineOcfPromptFragment ocfPrompt;
+    GraphQLModels.TimelineDismissInfoFragment ? dismiss_info;
+    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? impression_callbacks;
+    GraphQLModels.TimelineOcfPromptFragment ocf_prompt;
 }
 
 @end

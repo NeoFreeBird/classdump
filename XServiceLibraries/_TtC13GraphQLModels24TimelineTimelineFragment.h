@@ -10,7 +10,7 @@
     Swift.String id;
     Swift.Array -> GraphQLModels.Union GraphQLModels.TimelineTimelineInstructionsFragment ? instructions;
     GraphQLModels.TimelineTimelineMetadataFragment ? metadata;
-    GraphQLModels.TimelineResponseObjectsFragment ? responseObjects;
+    GraphQLModels.TimelineResponseObjectsFragment ? response_objects;
 }
 
 @end

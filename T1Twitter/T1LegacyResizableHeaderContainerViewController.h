@@ -23,7 +23,6 @@
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
-@property (readonly, copy, nonatomic) NSString *accountID;
 @property (readonly, nonatomic) id <TFSTwitterLegacyScribeLogMethods> scribe;
 @property (retain, nonatomic) UIPanGestureRecognizer *panGestureRecognizer;
 @property (retain, nonatomic) UIPanGestureRecognizer *collapsedBannerStripPanGestureRecognizer;
@@ -58,6 +57,7 @@
 @property (nonatomic) unsigned long long topInsetBehavior;
 @property (readonly, nonatomic) _Bool prefersSystemNavigationBar;
 @property (readonly, nonatomic) _Bool usesSystemNavigationBar;
+@property (readonly, nonatomic) _Bool passesSystemNavigationBarBackgroundTouchesToContent;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -73,7 +73,6 @@
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidLayoutSubviews;
-- (void)dealloc;
 - (double)_t1_headerTopInset;
 - (_Bool)_t1_shouldObeyTopSafeAreaInset;
 - (void)viewDidAppear:(_Bool)appear;
@@ -155,7 +154,6 @@
 - (void)resizableHeaderViewControllerDidUpdateCurrentHeaderHeight:(id)height;
 - (void)resizableHeaderViewControllerDidRequestRefresh:(id)refresh;
 - (_Bool)accessibilityPerformEscape;
-- (void)_t1_accountUserDefaultsDidUpdate:(id)update;
 - (_Bool)isCollapsedHeaderLocked;
 - (_Bool)isAutocollapsingOrAutoexpanding;
 

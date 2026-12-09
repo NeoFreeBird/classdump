@@ -8,10 +8,10 @@
 @interface XSportsGraphQL.NFLGamePlayFragment.Details.Penalty : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String description;
-    Swift.String? enforcementSpot;
-    Swift.String? nextDown;
+    Swift.String? enforcement_spot;
+    Swift.String? next_down;
     Swift.String result;
-    XSportsGraphQL.NFLTeamFragment teamScId;
+    XSportsGraphQL.NFLTeamFragment team_sc_id;
     nominal type descriptor for Swift.Int16 yards;
 }
 

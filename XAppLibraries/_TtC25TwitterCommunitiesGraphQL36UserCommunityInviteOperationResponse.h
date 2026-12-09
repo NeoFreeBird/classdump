@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.UserCommunityInviteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.UserCommunityInviteMutationResultFragment ? userCommunityInvite;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.UserCommunityInviteMutationResultFragment ? user_community_invite;
 }
 
 @end

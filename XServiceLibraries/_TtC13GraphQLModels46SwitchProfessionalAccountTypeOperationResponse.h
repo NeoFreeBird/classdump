@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SwitchProfessionalAccountTypeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SwitchProfessionalAccountTypeOperationResponse.UserChangeProfessionalAccountTypeV2 ? userChangeProfessionalAccountTypeV2;
+    GraphQLModels.SwitchProfessionalAccountTypeOperationResponse.UserChangeProfessionalAccountTypeV2 ? user_change_professional_account_type_v2;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BirdwatchHomePageOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PageFragment ? birdwatchHomePage;
+    GraphQLModels.PageFragment ? birdwatch_home_page;
 }
 
 @end

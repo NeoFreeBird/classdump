@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityMembershipSettingsPutErrorFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityMembershipSettingsPutErrorReason errorReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityMembershipSettingsPutErrorReason error_reason;
     Swift.String? message;
 }
 

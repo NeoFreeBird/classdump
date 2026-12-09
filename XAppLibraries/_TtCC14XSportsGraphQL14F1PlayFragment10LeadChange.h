@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.F1PlayFragment.LeadChange : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? previousLeaderLastName;
-    nominal type descriptor for Swift.Int32 ? previousLeaderPittedOnLap;
+    Swift.String? previous_leader_last_name;
+    nominal type descriptor for Swift.Int32 ? previous_leader_pitted_on_lap;
 }
 
 @end

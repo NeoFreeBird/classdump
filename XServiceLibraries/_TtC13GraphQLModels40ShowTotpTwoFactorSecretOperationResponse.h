@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ShowTotpTwoFactorSecretOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ShowTotpTwoFactorSecretOperationResponse.ShowTotpTwoFactorSecret ? showTotpTwoFactorSecret;
+    GraphQLModels.ShowTotpTwoFactorSecretOperationResponse.ShowTotpTwoFactorSecret ? show_totp_two_factor_secret;
 }
 
 @end

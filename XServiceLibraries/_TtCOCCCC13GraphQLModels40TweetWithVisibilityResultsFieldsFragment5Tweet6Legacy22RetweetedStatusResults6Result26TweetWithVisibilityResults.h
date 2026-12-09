@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TweetWithVisibilityResultsFieldsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.LimitedActionResultsFragment ? limitedActionResults;
+    GraphQLModels.LimitedActionResultsFragment ? limited_action_results;
     GraphQLModels.TweetWithVisibilityResultsFieldsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults.Tweet tweet;
-    GraphQLModels.TweetVisibilityNudgeFragment ? tweetVisibilityNudge;
+    GraphQLModels.TweetVisibilityNudgeFragment ? tweet_visibility_nudge;
 }
 
 @end

@@ -8,10 +8,10 @@
 @interface XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerHeadshots ? playerHeadshots;
-    XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerInformation ? playerInformation;
-    XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerMetadata ? playerMetadata;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerHeadshots ? player_headshots;
+    XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerInformation ? player_information;
+    XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerMetadata ? player_metadata;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.NFLTeamFragment ? team;
 }
 

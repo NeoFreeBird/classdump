@@ -8,20 +8,20 @@
 @interface GraphQLModels.ListFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.ListAccessibility ? accessibility;
-    GraphQLModels.ApiMediaFragment ? customBannerMedia;
-    GraphQLModels.ApiMediaFragment ? defaultBannerMedia;
+    GraphQLModels.ApiMediaFragment ? custom_banner_media;
+    GraphQLModels.ApiMediaFragment ? default_banner_media;
     Swift.String? description;
-    [Swift.String]? facepileUrls;
-    Swift.String? followersContext;
+    [Swift.String]? facepile_urls;
+    Swift.String? followers_context;
     Swift.Bool? following;
-    nominal type descriptor for Swift.Int64 ? memberCount;
-    Swift.String? membersContext;
+    nominal type descriptor for Swift.Int64 ? member_count;
+    Swift.String? members_context;
     Swift.Bool? muting;
     Swift.String? name;
-    GraphQLModels.UserResultsFragment ? ownerResults;
+    GraphQLModels.UserResultsFragment ? owner_results;
     Swift.Bool? pinning;
-    GraphQLScalars.NumericString restId;
-    nominal type descriptor for Swift.Int64 ? subscriberCount;
+    GraphQLScalars.NumericString rest_id;
+    nominal type descriptor for Swift.Int64 ? subscriber_count;
 }
 
 @end

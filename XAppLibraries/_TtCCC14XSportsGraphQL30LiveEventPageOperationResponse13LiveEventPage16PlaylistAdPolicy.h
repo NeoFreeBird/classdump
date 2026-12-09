@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.PlaylistAdPolicy : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.LiveSpotlightAdFragment ads;
-    nominal type descriptor for Swift.Int32 firstInsertAfterClip;
-    nominal type descriptor for Swift.Int32 insertEveryNClips;
+    nominal type descriptor for Swift.Int32 first_insert_after_clip;
+    nominal type descriptor for Swift.Int32 insert_every_n_clips;
 }
 
 @end

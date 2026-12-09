@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineConversationAnnotationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineConversationType conversationAnnotationType;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineConversationType conversation_annotation_type;
     GraphQLModels.TimelineRichTextFragment ? description;
     GraphQLModels.TimelineRichTextFragment ? header;
 }

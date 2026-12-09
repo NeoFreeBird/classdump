@@ -7,7 +7,7 @@
 
 @interface JobsGraphQL.JobSearchSliceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> JobsGraphQL.JobSearchSliceFragment.ItemsResults itemsResults;
+    Swift.Array -> JobsGraphQL.JobSearchSliceFragment.ItemsResults items_results;
 }
 
 @end

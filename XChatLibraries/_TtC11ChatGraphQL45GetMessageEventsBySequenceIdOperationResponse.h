@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetMessageEventsBySequenceIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetMessageEventsBySequenceIdOperationResponse.GetMessageEventsBySequenceId ? getMessageEventsBySequenceId;
+    ChatGraphQL.GetMessageEventsBySequenceIdOperationResponse.GetMessageEventsBySequenceId ? get_message_events_by_sequence_id;
 }
 
 @end

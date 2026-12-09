@@ -5,7 +5,7 @@
 
 #include "NSCopying-Protocol.h"
 
-@class AVPlayerItemErrorLog, NSArray, NSDate, NSDictionary, NSError, NSObject;
+@class AVPlayerItem, AVPlayerItemErrorLog, NSArray, NSDate, NSDictionary, NSError, NSObject;
 
 @interface TAVFoundationAVPlayerItemSnapshot : NSObject <NSCopying>
 
@@ -21,6 +21,7 @@
 @property (readonly, nonatomic) _Bool avPlayerItemEnabledTrackHasAudio;
 @property (readonly, nonatomic) double effectiveRate;
 @property (readonly, copy, nonatomic) NSDictionary *mediaSelectionGroups;
+@property (weak, nonatomic) AVPlayerItem *mediaSelectionGroupsItem;
 @property (readonly, nonatomic) _Bool didEncounterVariantSwitch;
 
 /* instance methods */

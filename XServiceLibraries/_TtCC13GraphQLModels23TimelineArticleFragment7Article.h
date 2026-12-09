@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineArticleFragment.Article : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineArticleFragment.Article.Metadata ? metadata;
-    nominal type descriptor for Swift.Int32 restId;
+    nominal type descriptor for Swift.Int32 rest_id;
 }
 
 @end

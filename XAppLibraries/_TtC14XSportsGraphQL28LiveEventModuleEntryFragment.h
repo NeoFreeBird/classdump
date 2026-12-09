@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveEventModuleEntryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.LiveEventModuleEntryFragment.Content ? content;
-    Swift.String moduleId;
+    Swift.String module_id;
 }
 
 @end

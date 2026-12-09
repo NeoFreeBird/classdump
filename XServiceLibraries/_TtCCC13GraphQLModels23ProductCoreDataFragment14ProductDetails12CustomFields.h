@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ProductCoreDataFragment.ProductDetails.CustomFields : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? customField0;
+    Swift.String? custom_field0;
 }
 
 @end

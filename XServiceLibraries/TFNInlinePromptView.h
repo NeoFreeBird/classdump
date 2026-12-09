@@ -73,6 +73,7 @@
 - (id)private_imageItem;
 - (id)private_contentViewItem;
 - (id)private_textItemWithAlignment:(long long)alignment textView:(id)view;
+- (_Bool)private_usesLeftAlignedLargeStyle;
 - (id)private_dismissButtonItem;
 - (id)private_dismissBackgroundItem;
 - (long long)private_textAlignmentForTextSpec:(id)spec defaultValue:(long long)value;

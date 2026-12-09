@@ -8,7 +8,7 @@
 @interface ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.RestId restId;
+    ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.RestId rest_id;
     nominal type descriptor for GraphQLModels.Union ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result ? result;
 }
 

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DisableGroupInviteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DisableGroupInviteOperationResponse.XchatDisableGroupInvite ? xchatDisableGroupInvite;
+    ChatGraphQL.DisableGroupInviteOperationResponse.XchatDisableGroupInvite ? xchat_disable_group_invite;
 }
 
 @end

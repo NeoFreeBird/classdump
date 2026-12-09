@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionsHubOperationResponse.ElectionsHub : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XElectionsGraphQL.ElectionFieldsFragment ? featuredElections;
+    Swift.Array -> XElectionsGraphQL.ElectionFieldsFragment ? featured_elections;
     Swift.Array -> XElectionsGraphQL.ElectionsHubOperationResponse.ElectionsHub.Sections ? sections;
 }
 

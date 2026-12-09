@@ -8,7 +8,7 @@
 @interface GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.SocialProof : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLScalars.NumericString id;
-    Swift.String imgUrl;
+    Swift.String img_url;
 }
 
 @end

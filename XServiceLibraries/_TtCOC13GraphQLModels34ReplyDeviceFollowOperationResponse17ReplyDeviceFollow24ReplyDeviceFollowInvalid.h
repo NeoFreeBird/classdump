@@ -8,7 +8,7 @@
 @interface GraphQLModels.ReplyDeviceFollowOperationResponse.ReplyDeviceFollow.ReplyDeviceFollowInvalid : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    GraphQLModels.Enumeration GraphQLScalars.ReplyDeviceFollowInvalidReason replyDeviceFollowInvalidReason;
+    GraphQLModels.Enumeration GraphQLScalars.ReplyDeviceFollowInvalidReason reply_device_follow_invalid_reason;
 }
 
 @end

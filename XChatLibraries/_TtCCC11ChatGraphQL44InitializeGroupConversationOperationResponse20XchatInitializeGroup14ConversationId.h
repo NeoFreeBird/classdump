@@ -8,7 +8,7 @@
 @interface ChatGraphQL.InitializeGroupConversationOperationResponse.XchatInitializeGroup.ConversationId : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

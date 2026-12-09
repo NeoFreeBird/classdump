@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.ApiProfileBlockFragment.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileBlockType blockType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileBlockType block_type;
 }
 
 @end

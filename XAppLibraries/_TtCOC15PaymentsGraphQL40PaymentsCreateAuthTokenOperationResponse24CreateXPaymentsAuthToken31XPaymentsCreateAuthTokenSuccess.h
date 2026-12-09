@@ -7,13 +7,13 @@
 
 @interface PaymentsGraphQL.PaymentsCreateAuthTokenOperationResponse.CreateXPaymentsAuthToken.XPaymentsCreateAuthTokenSuccess : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsAuthSessionStatus ? authStatus;
-    Swift.String authToken;
-    Swift.String? challengeId;
-    Swift.String customerId;
-    nominal type descriptor for GraphQLScalars.NumericString expiryTimeMillis;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsAuthSessionStatus ? auth_status;
+    Swift.String auth_token;
+    Swift.String? challenge_id;
+    Swift.String customer_id;
+    nominal type descriptor for GraphQLScalars.NumericString expiry_time_millis;
     Swift.String? region;
-    nominal type descriptor for GraphQLScalars.NumericString sessionExpiryTimeMillis;
+    nominal type descriptor for GraphQLScalars.NumericString session_expiry_time_millis;
 }
 
 @end

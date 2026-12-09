@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AiTrendFragment.Page.MediaCarousel : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString mediaId;
-    GraphQLModels.TweetResultsFragment tweetResults;
+    GraphQLScalars.NumericString media_id;
+    GraphQLModels.TweetResultsFragment tweet_results;
 }
 
 @end

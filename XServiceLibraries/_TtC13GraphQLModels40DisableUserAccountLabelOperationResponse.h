@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DisableUserAccountLabelOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? disableUserAccountLabel;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? disable_user_account_label;
 }
 
 @end

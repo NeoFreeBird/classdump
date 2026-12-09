@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.SportsDataTeamLeadersFragment.Groups.Categories.Leader.Player : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? headshotUrl;
-    Swift.String? jerseyNumber;
+    Swift.String? headshot_url;
+    Swift.String? jersey_number;
     Swift.String name;
     Swift.String? position;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XSportsGraphQL.SportsAthleteXAccountFragment ? xAccount;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XSportsGraphQL.SportsAthleteXAccountFragment ? x_account;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_id;
 }
 
 @end

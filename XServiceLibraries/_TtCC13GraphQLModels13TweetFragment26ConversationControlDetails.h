@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetFragment.ConversationControlDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? allowedCountryCodes;
+    [Swift.String]? allowed_country_codes;
     GraphQLModels.Enumeration GraphQLScalars.ConversationControlMode mode;
     Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.ConversationControlMode _$sGGSg -> modes;
 }

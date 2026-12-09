@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UnarchiveConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UnarchiveConversationOperationResponse.XchatUnarchiveConversation ? xchatUnarchiveConversation;
+    ChatGraphQL.UnarchiveConversationOperationResponse.XchatUnarchiveConversation ? xchat_unarchive_conversation;
 }
 
 @end

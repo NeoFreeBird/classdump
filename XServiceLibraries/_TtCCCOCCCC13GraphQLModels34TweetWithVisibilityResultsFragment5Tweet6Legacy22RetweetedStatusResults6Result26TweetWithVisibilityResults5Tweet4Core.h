@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.RetweetedStatusResults.Result.TweetWithVisibilityResults.Tweet.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultsFragment userResults;
+    GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

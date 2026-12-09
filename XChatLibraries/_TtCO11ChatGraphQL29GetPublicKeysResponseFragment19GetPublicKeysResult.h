@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isManagedPinUser;
-    Swift.Array -> ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap publicKeysWithTokenMap;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatRegistrationMethod ? registrationMethod;
+    Swift.Bool? is_managed_pin_user;
+    Swift.Array -> ChatGraphQL.GetPublicKeysResponseFragment.GetPublicKeysResult.PublicKeysWithTokenMap public_keys_with_token_map;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatRegistrationMethod ? registration_method;
 }
 
 @end

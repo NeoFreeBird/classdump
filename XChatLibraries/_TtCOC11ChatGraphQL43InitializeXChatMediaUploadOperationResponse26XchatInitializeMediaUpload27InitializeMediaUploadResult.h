@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.InitializeXChatMediaUploadOperationResponse.XchatInitializeMediaUpload.InitializeMediaUploadResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String mediaHashKey;
-    nominal type descriptor for GraphQLScalars.NumericString resumeId;
-    Swift.String resumeUploadUrl;
+    Swift.String media_hash_key;
+    nominal type descriptor for GraphQLScalars.NumericString resume_id;
+    Swift.String resume_upload_url;
 }
 
 @end

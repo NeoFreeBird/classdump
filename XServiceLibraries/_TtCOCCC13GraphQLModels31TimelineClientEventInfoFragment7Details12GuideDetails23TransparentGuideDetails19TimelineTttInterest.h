@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails.TimelineTttInterest : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? tttGroupId;
-    Swift.String? tttStreamId;
+    Swift.String? ttt_group_id;
+    Swift.String? ttt_stream_id;
 }
 
 @end

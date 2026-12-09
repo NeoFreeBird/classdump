@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionRaceMapOperationResponse.ElectionRaces.Races : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XElectionsGraphQL.ElectionRaceMapOperationResponse.ElectionRaces.Races.Map ? map;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

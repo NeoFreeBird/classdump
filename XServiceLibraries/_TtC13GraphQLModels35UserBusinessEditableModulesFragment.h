@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserBusinessEditableModulesFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.UserBusinessConfigurableModuleV1Fragment ? configurableModulesV1;
-    Swift.Array -> GraphQLModels.ModuleForDisplayFragment ? modulesForDisplay;
+    Swift.Array -> GraphQLModels.UserBusinessConfigurableModuleV1Fragment ? configurable_modules_v1;
+    Swift.Array -> GraphQLModels.ModuleForDisplayFragment ? modules_for_display;
 }
 
 @end

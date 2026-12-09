@@ -7,11 +7,11 @@
 
 @interface ChatGraphQL.AddWelcomeMessageToConversationOperationResponse.AddApiWelcomeMessageToConversation.AddWelcomeMessageToConversationFailure : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationValidationFailureType ? conversationValidationFailureType;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DMValidationFailureType ? dmValidationFailureType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationValidationFailureType ? conversation_validation_failure_type;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DMValidationFailureType ? dm_validation_failure_type;
     Swift.String? message;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.AddWelcomeMessageToConversationFailureReason reason;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserValidationFailureType ? userValidationFailureType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.UserValidationFailureType ? user_validation_failure_type;
 }
 
 @end

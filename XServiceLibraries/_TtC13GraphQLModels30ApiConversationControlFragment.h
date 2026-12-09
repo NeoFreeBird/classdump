@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiConversationControlFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiConversationControlFragment.ConversationOwnerResults conversationOwnerResults;
+    GraphQLModels.ApiConversationControlFragment.ConversationOwnerResults conversation_owner_results;
     Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.ApiConversationPolicy _$sGGSg -> policies;
     GraphQLModels.Enumeration GraphQLScalars.ApiConversationPolicy policy;
 }

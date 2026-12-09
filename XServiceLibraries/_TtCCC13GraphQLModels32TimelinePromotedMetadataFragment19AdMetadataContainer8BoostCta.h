@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.BoostCta : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.BoostCtaText ? actionText;
-    Swift.String actionUrl;
-    GraphQLModels.UserResultsFragment promotedByUserResults;
+    GraphQLModels.Enumeration GraphQLScalars.BoostCtaText ? action_text;
+    Swift.String action_url;
+    GraphQLModels.UserResultsFragment promoted_by_user_results;
 }
 
 @end

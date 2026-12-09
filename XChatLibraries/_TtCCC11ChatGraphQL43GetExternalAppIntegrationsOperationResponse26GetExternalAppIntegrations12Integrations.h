@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.GetExternalAppIntegrationsOperationResponse.GetExternalAppIntegrations.Integrations : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? clientApplicationId;
-    Swift.String? iconUrl;
-    Swift.Bool? isDormant;
-    nominal type descriptor for GraphQLScalars.NumericString ? lastUsedAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? client_application_id;
+    Swift.String? icon_url;
+    Swift.Bool? is_dormant;
+    nominal type descriptor for GraphQLScalars.NumericString ? last_used_at_ms;
     Swift.String? name;
 }
 

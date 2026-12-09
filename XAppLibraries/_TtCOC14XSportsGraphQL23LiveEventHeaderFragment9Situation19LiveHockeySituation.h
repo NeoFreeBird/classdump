@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.LiveEventHeaderFragment.Situation.LiveHockeySituation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? leadingSog;
-    Swift.String? leadingStrength;
-    nominal type descriptor for GraphQLScalars.NumericString ? powerPlayEntityRestId;
-    nominal type descriptor for Swift.Int32 ? trailingSog;
-    Swift.String? trailingStrength;
+    nominal type descriptor for Swift.Int32 ? leading_sog;
+    Swift.String? leading_strength;
+    nominal type descriptor for GraphQLScalars.NumericString ? power_play_entity_rest_id;
+    nominal type descriptor for Swift.Int32 ? trailing_sog;
+    Swift.String? trailing_strength;
 }
 
 @end

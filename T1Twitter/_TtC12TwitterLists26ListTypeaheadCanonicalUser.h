@@ -20,6 +20,7 @@
 @property (nonatomic, readonly) NSString *fullName;
 @property (nonatomic, readonly) NSString *displayFullName;
 @property (nonatomic, readonly) TFSTwitterEntityMedia *profileImageMediaEntity;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileImageMediaEntity;
 @property (nonatomic, readonly) _Bool protectedUser;
 @property (nonatomic, readonly) _Bool verified;
 @property (nonatomic, readonly) NSNumber *isBlueVerified;

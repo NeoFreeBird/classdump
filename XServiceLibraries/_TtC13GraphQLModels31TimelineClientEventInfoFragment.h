@@ -11,7 +11,7 @@
     Swift.String? component;
     GraphQLModels.TimelineClientEventInfoFragment.Details ? details;
     Swift.String? element;
-    Swift.String? entityToken;
+    Swift.String? entity_token;
 }
 
 @end

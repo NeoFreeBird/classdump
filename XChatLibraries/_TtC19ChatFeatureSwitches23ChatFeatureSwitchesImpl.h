@@ -16,6 +16,7 @@
 - (_Bool)askGrokEnabled;
 - (_Bool)attachmentViewerEnabled;
 - (_Bool)autoEnrollManagedEnabled;
+- (_Bool)autoRotateOnRecipientKeyChanged;
 - (_Bool)bookingLinkCardPinEnabled;
 - (_Bool)bookingLinkShareEnabled;
 - (_Bool)inboxChecksumScribingEnabled;
@@ -45,8 +46,6 @@
 - (_Bool)earlyAttachmentProcessingEnabled;
 - (_Bool)emptyChatWaveEnabled;
 - (_Bool)enableDebugLoggingByDefault;
-- (_Bool)enableDefaultDisappearingMessagesSetting;
-- (_Bool)enableDefaultScreenshotBlockingSetting;
 - (_Bool)enableMediaHashEnforcement;
 - (_Bool)enableNumbers;
 - (_Bool)enableNumbersCompose;
@@ -83,6 +82,7 @@
 - (int)latestMessageNotificationIntervalMinutes;
 - (_Bool)latestMessagesNotificationEnabled;
 - (_Bool)linkWarningEnabled;
+- (id)linkWarningTrustedDomains;
 - (_Bool)liquidGlassConvoHeaderEnabled;
 - (int)localPaginationPageSize;
 - (_Bool)managedDeviceTransferEnabled;
@@ -111,6 +111,7 @@
 - (_Bool)passcodeOptionsEnabled;
 - (_Bool)passcodeSingleFieldInputEnabled;
 - (int)peekColdInboxSuggestionsMaxConvos;
+- (_Bool)phoneInviteEnabled;
 - (_Bool)pinnedMessagesEnabled;
 - (_Bool)invokeGrokBotEnabled;
 - (_Bool)plaintextGrokEnabled;
@@ -130,6 +131,8 @@
 - (_Bool)shareSheetBackendRankingEnabled;
 - (long long)signatureRequiredAfterSeqNum;
 - (_Bool)shouldSendAdditionalReplyPreviewValidation;
+- (_Bool)thirdPartyAppEnforceBindingSignature;
+- (_Bool)thirdPartyAppKeysEnabled;
 - (_Bool)unifiedTypeaheadEnabled;
 - (_Bool)useServerXChatBadgeCount;
 - (int)userEventLimit;

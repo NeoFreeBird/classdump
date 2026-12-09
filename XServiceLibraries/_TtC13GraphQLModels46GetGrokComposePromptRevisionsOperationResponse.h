@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetGrokComposePromptRevisionsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig ? grokConfig;
+    GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig ? grok_config;
 }
 
 @end

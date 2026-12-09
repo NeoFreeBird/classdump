@@ -8,8 +8,8 @@
 @interface CallGraphQL.XChatStartCallOperationResponse.XchatStartCall : Swift._SwiftObject { // (Swift)
     /* instance variables */
     CallGraphQL.XChatStartCallOperationResponse.XchatStartCall.Call call;
-    CallGraphQL.XChatStartCallOperationResponse.XchatStartCall.MediaCredentials mediaCredentials;
-    Swift.String? mediaSessionId;
+    CallGraphQL.XChatStartCallOperationResponse.XchatStartCall.MediaCredentials media_credentials;
+    Swift.String? media_session_id;
 }
 
 @end

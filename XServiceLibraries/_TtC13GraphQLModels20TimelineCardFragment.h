@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineCardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.CardFragment card;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineCardDisplayType ? cardDisplayType;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineCardDisplayType ? card_display_type;
     Swift.String? subtext;
     Swift.String? text;
     GraphQLModels.TimelineUrlFragment ? url;

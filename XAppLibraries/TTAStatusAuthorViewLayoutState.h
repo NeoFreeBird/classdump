@@ -39,6 +39,7 @@
 @property (nonatomic) _Bool shouldShowCustomScreenshotPlaceholder;
 @property (nonatomic) _Bool shouldShowParodyLabel;
 @property (nonatomic) _Bool shouldShowGrokAnalyzeButton;
+@property (nonatomic) _Bool showsPinnedPill;
 @property (copy, nonatomic) NSString *parodyLabel;
 @property (copy, nonatomic) NSString *truncatedFullName;
 @property (copy, nonatomic) NSString *truncatedUsername;
@@ -56,6 +57,7 @@
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } caretFrame;
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } notInterestedButtonFrame;
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } grokAnalyzeFrame;
+@property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } pinnedPillFrame;
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } viewCountSeparatorFrame;
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } viewCountTextFrame;
 @property (nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } viewCountBackgroundFrame;

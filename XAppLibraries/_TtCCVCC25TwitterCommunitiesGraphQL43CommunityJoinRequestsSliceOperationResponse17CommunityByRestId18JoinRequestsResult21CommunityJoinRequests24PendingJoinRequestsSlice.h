@@ -8,7 +8,7 @@
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestsSliceOperationResponse.CommunityByRestId.JoinRequestsResult.CommunityJoinRequests.PendingJoinRequestsSlice : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> TwitterCommunitiesGraphQL.CommunityJoinRequestFragment items;
-    nominal type descriptor for GraphQLModels.SliceInfoFragment sliceInfo;
+    nominal type descriptor for GraphQLModels.SliceInfoFragment slice_info;
 }
 
 @end

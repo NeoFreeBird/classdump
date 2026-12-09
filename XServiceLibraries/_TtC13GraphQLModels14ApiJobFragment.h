@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLModels.ApiJobFragment.Core ? core;
     Swift.String id;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

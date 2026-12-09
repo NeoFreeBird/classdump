@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.MintSensitiveSettingsTokenOperationResponse.MintSensitiveSettingsToken : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? settingsUrl;
+    Swift.String? settings_url;
 }
 
 @end

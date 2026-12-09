@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Park.Venue.Distances : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? centerField;
-    nominal type descriptor for Swift.Int32 ? leftField;
-    nominal type descriptor for Swift.Int32 ? rightField;
+    nominal type descriptor for Swift.Int32 ? center_field;
+    nominal type descriptor for Swift.Int32 ? left_field;
+    nominal type descriptor for Swift.Int32 ? right_field;
 }
 
 @end

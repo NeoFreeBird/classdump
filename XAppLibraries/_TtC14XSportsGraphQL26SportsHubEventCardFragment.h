@@ -8,13 +8,13 @@
 @interface XSportsGraphQL.SportsHubEventCardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.SportsHubCompetitorFragment competitors;
-    nominal type descriptor for GraphQLScalars.NumericString eventRestId;
+    nominal type descriptor for GraphQLScalars.NumericString event_rest_id;
     Swift.String league;
-    Swift.String? logoDarkUrl;
-    Swift.String? logoLightUrl;
-    nominal type descriptor for GraphQLScalars.NumericString startsAtMs;
+    Swift.String? logo_dark_url;
+    Swift.String? logo_light_url;
+    nominal type descriptor for GraphQLScalars.NumericString starts_at_ms;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsHubGameState state;
-    Swift.String? statusText;
+    Swift.String? status_text;
     Swift.String? title;
     Swift.String url;
 }

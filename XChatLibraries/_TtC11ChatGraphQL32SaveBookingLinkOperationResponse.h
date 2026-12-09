@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SaveBookingLinkOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.CalendarBookingLinkFragment calendarSaveBookingLink;
+    ChatGraphQL.CalendarBookingLinkFragment calendar_save_booking_link;
 }
 
 @end

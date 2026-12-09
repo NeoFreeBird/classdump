@@ -8,7 +8,7 @@
 @interface GraphQLModels.SupportedLanguagesOperationResponse.SupportedLanguages.SupportedLanguages : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String code;
-    Swift.String localName;
+    Swift.String local_name;
     Swift.String name;
 }
 

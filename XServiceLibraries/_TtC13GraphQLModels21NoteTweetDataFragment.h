@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.NoteTweetDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isExpandable;
-    GraphQLModels.NoteTweetDataFragment.NoteTweetResults noteTweetResults;
+    Swift.Bool? is_expandable;
+    GraphQLModels.NoteTweetDataFragment.NoteTweetResults note_tweet_results;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.NotificationsEmailNotificationsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.NotificationsEmailNotificationsOperationResponse.UserResultByRestId.Result.User.NotificationsEmailNotifications ? notificationsEmailNotifications;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.NotificationsEmailNotificationsOperationResponse.UserResultByRestId.Result.User.NotificationsEmailNotifications ? notifications_email_notifications;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BeginLoginPasskeyOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BeginLoginPasskeyOperationResponse.BeginLogin ? beginLogin;
+    GraphQLModels.BeginLoginPasskeyOperationResponse.BeginLogin ? begin_login;
 }
 
 @end

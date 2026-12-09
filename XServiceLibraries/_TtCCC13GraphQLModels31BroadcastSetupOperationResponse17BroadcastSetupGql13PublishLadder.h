@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.BroadcastSetupOperationResponse.BroadcastSetupGql.PublishLadder : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 audioBitrate;
-    nominal type descriptor for Swift.Int64 bandwidthLimit;
+    nominal type descriptor for Swift.Int64 audio_bitrate;
+    nominal type descriptor for Swift.Int64 bandwidth_limit;
     nominal type descriptor for Swift.Int64 framerate;
-    nominal type descriptor for Swift.Int64 gopLengthInFrames;
+    nominal type descriptor for Swift.Int64 gop_length_in_frames;
     nominal type descriptor for Swift.Int64 height;
-    nominal type descriptor for Swift.Int64 maxVideoBitrate;
-    nominal type descriptor for Swift.Int64 minVideoBitrate;
-    Swift.Double videoBitrateRatio;
+    nominal type descriptor for Swift.Int64 max_video_bitrate;
+    nominal type descriptor for Swift.Int64 min_video_bitrate;
+    Swift.Double video_bitrate_ratio;
     nominal type descriptor for Swift.Int64 width;
 }
 

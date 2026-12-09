@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.StartIdentityVerificationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.StartIdentityVerificationOperationResponse.StartIdentityVerification ? startIdentityVerification;
+    GraphQLModels.Union GraphQLModels.StartIdentityVerificationOperationResponse.StartIdentityVerification ? start_identity_verification;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserBannerFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? imageUrl;
+    Swift.String? image_url;
 }
 
 @end

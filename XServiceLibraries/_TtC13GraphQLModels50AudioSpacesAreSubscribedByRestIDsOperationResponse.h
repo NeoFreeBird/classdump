@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AudioSpacesAreSubscribedByRestIDsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.AudioSpacesAreSubscribedByRestIDsOperationResponse.AudioSpacesByRestIds ? audioSpacesByRestIds;
+    Swift.Array -> GraphQLModels.AudioSpacesAreSubscribedByRestIDsOperationResponse.AudioSpacesByRestIds ? audio_spaces_by_rest_ids;
 }
 
 @end

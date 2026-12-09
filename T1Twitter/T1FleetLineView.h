@@ -20,12 +20,14 @@
     NSNumber"16@0:8 *contentView;
     NSNumber"16@0:8 *account;
     NSNumber"16@0:8 *viewModel;
+    NSNumber"16@0:8 *displayStateObservation;
     NSNumber"16@0:8 *isFeatureHighlightDispalyed;
     NSNumber"16@0:8 *hasLiveContent;
     NSNumber"16@0:8 *didAddEmptyThread;
     NSNumber"16@0:8 *timelinePollTimer;
     NSNumber"16@0:8 *dataStore;
     NSNumber"16@0:8 *laidOutHorizontalSafeArea;
+    NSNumber"16@0:8 *bottomPadding;
     NSNumber"16@0:8 *fleetlineAccessibilityElement;
 }
 

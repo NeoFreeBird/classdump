@@ -3,7 +3,7 @@
 #define _TtC20ChatConversationList31ConversationListItemContentView_h
 @import Foundation;
 
-@class ChatConversationList.ConversationListItemViewModel ?, ChatConversationList.ConversationListSubtitleRowView, ChatConversationList.ConversationListTitleRowView, ChatUI.ConversationAvatarView, UIView, _$sSSSg, _$sSo6UIViewCSg, _$sSo9UIControlCSg;
+@class ChatConversationList.ConversationListItemViewModel ?, ChatConversationList.ConversationListSubtitleRowView, ChatConversationList.ConversationListTitleRowView, ChatUI.ConversationAvatarView, UIView, _$sSSSg, _$sSa -> ChatConversationList.ConversationListTrailingButtonView, _$sSo6UIViewCSg, _$sSo9UIControlCSg;
 
 @interface ChatConversationList.ConversationListItemContentView : UIView { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     ChatConversationList.ConversationListTitleRowView titleRowView;
     ChatConversationList.ConversationListSubtitleRowView subtitleRowView;
     __C.UIControl? accessoryButton;
+    Swift.Array -> ChatConversationList.ConversationListTrailingButtonView trailingButtonViews;
     __C.UIView? customAvatarView;
     Swift.String? customAvatarViewID;
     ChatConversationList.ConversationListItemViewModel ? viewModel;

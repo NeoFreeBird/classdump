@@ -22,6 +22,7 @@
 @property (nonatomic, readonly) long long identityType;
 @property (nonatomic, readonly) _Bool protectedUser;
 @property (nonatomic, readonly) TFSTwitterEntityMedia *profileImageMediaEntity;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileImageMediaEntity;
 @property (nonatomic, readonly) TFSTwitterUserDesignatorInfo *highlightedDesignatorInfo;
 @property (nonatomic, readonly) _Bool canReceiveEncryptedDM;
 @property (nonatomic, readonly) _Bool canMediaTag;
@@ -39,6 +40,7 @@
 
 /* instance methods */
 - (id)initWithUserID:(long long)id username:(id)username fullName:(id)name verified:(_Bool)verified isBlueVerified:(id)verified profileImageShape:(long long)shape identityType:(long long)type protectedUser:(_Bool)user profileImageMediaEntity:(id)entity highlightedDesignatorInfo:(id)info canReceiveEncryptedDM:(_Bool)dm canMediaTag:(_Bool)tag canPay:(_Bool)pay socialContext:(id)context resultContext:(id)context score:(long long)score tokens:(id)tokens;
+- (id)initWithUserID:(long long)id username:(id)username fullName:(id)name verified:(_Bool)verified isBlueVerified:(id)verified profileImageShape:(long long)shape identityType:(long long)type protectedUser:(_Bool)user profileImageMediaEntity:(id)entity darkProfileImageMediaEntity:(id)entity highlightedDesignatorInfo:(id)info canReceiveEncryptedDM:(_Bool)dm canMediaTag:(_Bool)tag canPay:(_Bool)pay socialContext:(id)context resultContext:(id)context score:(long long)score tokens:(id)tokens;
 - (id)initWithCanonicalUser:(id)user;
 - (_Bool)isEqual:(id)equal;
 - (id)init;

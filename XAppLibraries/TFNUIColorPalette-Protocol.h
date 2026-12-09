@@ -11,6 +11,8 @@
 
 @required
 
+@property (nonatomic, readonly) UIColor *primaryColor;
+@property (nonatomic, readonly) UIColor *primaryColor;
 @property (nonatomic, readonly) UIColor *backgroundOverlayColor;
 @property (nonatomic, readonly) UIColor *backgroundOverlayColor;
 @property (nonatomic, readonly) UIColor *highlightOverlayColor;

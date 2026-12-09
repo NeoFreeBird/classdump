@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserProfileAboutOperationResponse.UserResultByRestId.Result.User.VerificationInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isIdentityVerified;
-    GraphQLScalars.NumericString restId;
+    Swift.Bool? is_identity_verified;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

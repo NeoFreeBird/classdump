@@ -9,13 +9,13 @@
     /* instance variables */
     Swift.Array -> GraphQLModels.SportsPostContextFragment.Athletes ? athletes;
     Swift.Array -> GraphQLModels.SportsPostContextFragment.Competitors competitors;
-    GraphQLModels.SportsPostContextFragment.GameId gameId;
+    GraphQLModels.SportsPostContextFragment.GameId game_id;
     GraphQLModels.Enumeration GraphQLScalars.SportsPostContextKind ? kind;
     Swift.String league;
     GraphQLModels.SportsPostContextFragment.Play ? play;
-    GraphQLScalars.NumericString ? scheduledAtMs;
+    GraphQLScalars.NumericString ? scheduled_at_ms;
     GraphQLModels.Enumeration GraphQLScalars.SportsPostContextState state;
-    Swift.String statusText;
+    Swift.String status_text;
     Swift.String title;
     Swift.String url;
 }

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.NoteTweetDataFragment.NoteTweetResults.Result.NoteTweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.EntitySetFragment ? entitySet;
+    GraphQLModels.EntitySetFragment ? entity_set;
     GraphQLModels.NoteTweetMediaOptionsFragment ? media;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.NoteTweetDataFragment.NoteTweetResults.Result.NoteTweet.Richtext ? richtext;
     Swift.String? text;
 }

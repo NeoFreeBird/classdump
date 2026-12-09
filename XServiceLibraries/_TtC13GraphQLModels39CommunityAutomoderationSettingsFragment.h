@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.CommunityAutomoderationSettingsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool autoSpamDetectorEnabled;
-    [Swift.String]? bannedKeywords;
-    Swift.Bool? hideUntilReviewEnabled;
+    Swift.Bool auto_spam_detector_enabled;
+    [Swift.String]? banned_keywords;
+    Swift.Bool? hide_until_review_enabled;
 }
 
 @end

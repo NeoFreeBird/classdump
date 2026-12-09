@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CommunityMembershipFragment.Actions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.CommunityMembershipFragment.Actions.JoinActionResult joinActionResult;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.Union GraphQLModels.CommunityMembershipFragment.Actions.JoinActionResult join_action_result;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.GroupInviteDetailsOperationResponse.ChatByConversationId.Conversation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GroupInviteDetailsFragment ? getGroupInviteDetails;
-    Swift.String restId;
+    ChatGraphQL.GroupInviteDetailsFragment ? get_group_invite_details;
+    Swift.String rest_id;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.XChatListGrokBotsOperationResponse.XchatListGrokBots.Bots : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? avatarColor;
-    Swift.String? avatarShape;
+    Swift.String? avatar_color;
+    Swift.String? avatar_shape;
     Swift.String id;
     Swift.String name;
     Swift.String status;

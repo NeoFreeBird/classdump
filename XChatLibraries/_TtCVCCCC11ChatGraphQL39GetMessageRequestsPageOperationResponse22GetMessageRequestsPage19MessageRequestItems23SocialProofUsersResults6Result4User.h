@@ -9,7 +9,7 @@
     /* instance variables */
     ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Avatar ? avatar;
     ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

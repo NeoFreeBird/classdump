@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarSetEventReminderOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarSetEventReminderOperationResponse.CalendarSetEventReminder calendarSetEventReminder;
+    GraphQLModels.CalendarSetEventReminderOperationResponse.CalendarSetEventReminder calendar_set_event_reminder;
 }
 
 @end

@@ -10,7 +10,7 @@
     nominal type descriptor for GraphQLModels.Union ExpandedBioGraphQL.ApiProfileBlockFragment.Content ? content;
     ExpandedBioGraphQL.ApiProfileBlockFragment.Core ? core;
     Swift.String id;
-    ExpandedBioGraphQL.ApiProfileBlockFragment.RestId restId;
+    ExpandedBioGraphQL.ApiProfileBlockFragment.RestId rest_id;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface GraphQLModels.ApiMangaTranslateFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ApiMangaTranslateDataFragment ? data;
-    Swift.Bool isAvailable;
+    Swift.Bool is_available;
 }
 
 @end

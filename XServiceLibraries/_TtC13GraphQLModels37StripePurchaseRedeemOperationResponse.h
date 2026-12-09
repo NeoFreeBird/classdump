@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.StripePurchaseRedeemOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.StripePurchaseRedeemOperationResponse.RedeemPurchase ? redeemPurchase;
+    GraphQLModels.Union GraphQLModels.StripePurchaseRedeemOperationResponse.RedeemPurchase ? redeem_purchase;
 }
 
 @end

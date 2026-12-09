@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.SportWidget : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokWidgetDisplayType ? displayType;
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokSportGameStatus ? gameStatus;
-    Swift.String? mainLabel;
-    Swift.String? secondaryLabel;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokWidgetDisplayType ? display_type;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokSportGameStatus ? game_status;
+    Swift.String? main_label;
+    Swift.String? secondary_label;
     Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.SportWidget.Teams ? teams;
 }
 

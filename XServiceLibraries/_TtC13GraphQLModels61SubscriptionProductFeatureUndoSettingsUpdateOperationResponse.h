@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriptionProductFeatureUndoSettingsUpdateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? subscriptionproductfeatureUndoTweetFeatureSettingsPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? subscriptionproductfeature_undo_tweet_feature_settings_put;
 }
 
 @end

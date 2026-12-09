@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsTypeaheadOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> PaymentsGraphQL.PaymentsTypeaheadOperationResponse.PaymentsTypeahead ? paymentsTypeahead;
+    Swift.Array -> PaymentsGraphQL.PaymentsTypeaheadOperationResponse.PaymentsTypeahead ? payments_typeahead;
 }
 
 @end

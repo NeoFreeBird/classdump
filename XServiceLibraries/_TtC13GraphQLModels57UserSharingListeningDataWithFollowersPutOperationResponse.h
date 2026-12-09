@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserSharingListeningDataWithFollowersPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userSharingListeningDataWithFollowersPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? user_sharing_listening_data_with_followers_put;
 }
 
 @end

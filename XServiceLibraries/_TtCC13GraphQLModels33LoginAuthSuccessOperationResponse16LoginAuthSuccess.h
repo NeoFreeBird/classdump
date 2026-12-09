@@ -8,9 +8,9 @@
 @interface GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess.Errors ? errors;
-    Swift.Array -> GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess.LoginableUsers loginableUsers;
-    Swift.String nextComponent;
-    Swift.String? redirectVariant;
+    Swift.Array -> GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess.LoginableUsers loginable_users;
+    Swift.String next_component;
+    Swift.String? redirect_variant;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XBookmarksGraphQL.BookmarkAllDeleteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? bookmarkAllDelete;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? bookmark_all_delete;
 }
 
 @end

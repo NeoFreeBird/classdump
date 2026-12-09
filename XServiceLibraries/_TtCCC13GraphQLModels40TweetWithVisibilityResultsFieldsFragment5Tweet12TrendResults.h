@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetWithVisibilityResultsFieldsFragment.Tweet.TrendResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

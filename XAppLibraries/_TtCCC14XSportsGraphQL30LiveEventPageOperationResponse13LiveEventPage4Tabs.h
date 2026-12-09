@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Tabs : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Tabs.Chat ? chat;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveEventTabKind defaultTab;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveEventTabKind default_tab;
     XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Tabs.Feed feed;
     XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Tabs.Primary primary;
 }

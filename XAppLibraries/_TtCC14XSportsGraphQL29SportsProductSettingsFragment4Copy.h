@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.SportsProductSettingsFragment.Copy : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String gameAlerts;
-    Swift.String teamsEmpty;
-    Swift.String teamsHeader;
-    Swift.String trendAlerts;
+    Swift.String game_alerts;
+    Swift.String teams_empty;
+    Swift.String teams_header;
+    Swift.String trend_alerts;
 }
 
 @end

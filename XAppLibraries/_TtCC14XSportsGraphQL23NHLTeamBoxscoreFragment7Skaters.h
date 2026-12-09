@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NHLTeamBoxscoreFragment.Skaters : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
     Swift.Bool played;
     XSportsGraphQL.NHLTeamBoxscoreFragment.Skaters.Player player;

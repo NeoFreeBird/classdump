@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerInformation.UserResults.Result.User.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? createdAt;
+    Swift.String? created_at;
     Swift.String? name;
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

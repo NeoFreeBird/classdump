@@ -10,14 +10,14 @@
     XSportsGraphQL.NHLGameHydrateOperationResponse.NhlGame.Boxscore ? boxscore;
     Swift.Array -> XSportsGraphQL.SportsDataBroadcastFragment broadcasts;
     Swift.String id;
-    XSportsGraphQL.NHLLineScoreFragment ? lineScore;
+    XSportsGraphQL.NHLLineScoreFragment ? line_score;
     XSportsGraphQL.NHLGameHydrateOperationResponse.NhlGame.Lineups ? lineups;
     XSportsGraphQL.NHLLiveStateFragment ? live;
     XSportsGraphQL.NHLPlayByPlayFragment ? plays;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.String? sideRink;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.String? side_rink;
     XSportsGraphQL.NHLGameSummaryFragment ? summary;
-    Swift.String? topRink;
+    Swift.String? top_rink;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineCommunityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunityResultsFragment communityResults;
+    GraphQLModels.CommunityResultsFragment community_results;
 }
 
 @end

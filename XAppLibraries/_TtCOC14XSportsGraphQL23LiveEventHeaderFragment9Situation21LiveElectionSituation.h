@@ -8,15 +8,15 @@
 @interface XSportsGraphQL.LiveEventHeaderFragment.Situation.LiveElectionSituation : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool called;
-    nominal type descriptor for GraphQLScalars.NumericString ? calledAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString ? calledEntityRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? called_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString ? called_entity_rest_id;
     Swift.String? caller;
-    Swift.Double? expectedVotePct;
-    Swift.Bool? pollsClosed;
-    nominal type descriptor for Swift.Int32 ? precinctsReporting;
-    nominal type descriptor for Swift.Int32 ? precinctsTotal;
-    Swift.Double? reportingPct;
-    XSportsGraphQL.LiveStatValueFragment ? totalVotes;
+    Swift.Double? expected_vote_pct;
+    Swift.Bool? polls_closed;
+    nominal type descriptor for Swift.Int32 ? precincts_reporting;
+    nominal type descriptor for Swift.Int32 ? precincts_total;
+    Swift.Double? reporting_pct;
+    XSportsGraphQL.LiveStatValueFragment ? total_votes;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1UnfollowDriverOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1FavoriteIDsFragment sportsProductUnfollowF1Driver;
+    XSportsGraphQL.F1FavoriteIDsFragment sports_product_unfollow_f1_driver;
 }
 
 @end

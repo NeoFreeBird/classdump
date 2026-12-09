@@ -8,7 +8,7 @@
 @interface GraphQLModels.SubscriptionProductFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.SubscriptionProductResourceFragment ? resources;
-    Swift.String restId;
+    Swift.String rest_id;
     Swift.String? title;
 }
 

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatTypeaheadOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead xchatTypeahead;
+    Swift.Array -> ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead xchat_typeahead;
 }
 
 @end

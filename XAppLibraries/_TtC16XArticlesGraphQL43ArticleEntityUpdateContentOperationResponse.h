@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityUpdateContentOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleComposerSummaryFragment ? articleentityUpdateContentState;
+    XArticlesGraphQL.ArticleComposerSummaryFragment ? articleentity_update_content_state;
 }
 
 @end

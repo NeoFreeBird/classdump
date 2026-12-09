@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineNotificatioInlineAnswer ? inlineDislike;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineDislikeUrl inlineDislikeUrl;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineNotificatioInlineAnswer ? inlineLike;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineLikeUrl inlineLikeUrl;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineRevertedDislikeUrl inlineRevertedDislikeUrl;
-    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineRevertedLikeUrl inlineRevertedLikeUrl;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineNotificatioInlineAnswer ? inline_dislike;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineDislikeUrl inline_dislike_url;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineNotificatioInlineAnswer ? inline_like;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineLikeUrl inline_like_url;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineRevertedDislikeUrl inline_reverted_dislike_url;
+    GraphQLModels.TimelineNotificationAggregateUserActionsFragment.InlineFeedback.InlineRevertedLikeUrl inline_reverted_like_url;
 }
 
 @end

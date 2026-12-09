@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.JobsModuleConfigFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? showMoreJobs;
+    Swift.Bool? show_more_jobs;
 }
 
 @end

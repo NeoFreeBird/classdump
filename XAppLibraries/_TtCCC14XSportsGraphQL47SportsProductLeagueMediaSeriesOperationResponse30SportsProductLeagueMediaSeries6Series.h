@@ -10,10 +10,10 @@
     Swift.String description;
     Swift.Array -> XSportsGraphQL.SportsProductLeagueMediaSeriesOperationResponse.SportsProductLeagueMediaSeries.Series.Fields fields;
     Swift.String name;
-    Swift.String? nextPostsCursor;
+    Swift.String? next_posts_cursor;
     nominal type descriptor for Swift.Int32 position;
     Swift.Array -> XSportsGraphQL.SportsProductLeagueMediaSeriesOperationResponse.SportsProductLeagueMediaSeries.Series.Posts posts;
-    Swift.String seriesKey;
+    Swift.String series_key;
 }
 
 @end

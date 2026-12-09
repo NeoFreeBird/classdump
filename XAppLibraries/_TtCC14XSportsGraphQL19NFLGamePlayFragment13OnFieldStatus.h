@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.NFLGamePlayFragment.OnFieldStatus : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? calledBack;
+    Swift.Bool? called_back;
     Swift.Bool confirmed;
-    Swift.Bool penaltyOnField;
+    Swift.Bool penalty_on_field;
     Swift.Bool timeout;
-    Swift.Bool underReview;
+    Swift.Bool under_review;
 }
 
 @end

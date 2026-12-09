@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerInformation.UserResults.Result.User.SuperfollowPlatformAvailability : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool appleAppStore;
+    Swift.Bool apple_app_store;
 }
 
 @end

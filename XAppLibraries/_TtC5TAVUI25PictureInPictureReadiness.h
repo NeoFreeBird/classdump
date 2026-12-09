@@ -16,6 +16,9 @@
     Swift.Array -> nominal type descriptor for Foundation.NSKeyValueObservation inputObservations;
     [__C.NSObject] audioSessionObservers;
     Swift.Bool isPlaybackCategory;
+    Swift.Bool readsCategoryOffMainThread;
+    Swift.Bool isReadingCategory;
+    Swift.Bool needsCategoryRead;
 }
 
 @end

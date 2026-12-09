@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.XChatTypeaheadOperationResponse.XchatTypeahead.Result.XChatTypeaheadGrokBot.GrokBot.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? avatarColor;
-    Swift.String? avatarShape;
-    Swift.String? avatarUrl;
-    Swift.Bool? isMain;
+    Swift.String? avatar_color;
+    Swift.String? avatar_shape;
+    Swift.String? avatar_url;
+    Swift.Bool? is_main;
     Swift.String name;
 }
 

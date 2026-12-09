@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1EventHydrateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1EventHydrateOperationResponse.F1Event ? f1Event;
+    XSportsGraphQL.F1EventHydrateOperationResponse.F1Event ? f1_event;
 }
 
 @end

@@ -21,6 +21,7 @@
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
+- (void)textSizeDidChange;
 
 @end
 

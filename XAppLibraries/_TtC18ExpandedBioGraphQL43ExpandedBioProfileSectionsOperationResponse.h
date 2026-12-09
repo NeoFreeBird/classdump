@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.ExpandedBioProfileSectionsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ExpandedBioGraphQL.ExpandedBioProfileSectionsOperationResponse.UserResultByRestId userResultByRestId;
+    ExpandedBioGraphQL.ExpandedBioProfileSectionsOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

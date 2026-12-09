@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.SuperFollowersTimelineOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.SuperFollowersTimelineOperationResponse.ViewerV2.SuperFollowersTimeline ? superFollowersTimeline;
+    XAppTimelinesGraphQL.SuperFollowersTimelineOperationResponse.ViewerV2.SuperFollowersTimeline ? super_followers_timeline;
 }
 
 @end

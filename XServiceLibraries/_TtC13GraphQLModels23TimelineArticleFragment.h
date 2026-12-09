@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineArticleFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineArticleFragment.Article article;
-    GraphQLModels.Enumeration GraphQLScalars.ArticleSeedType ? articleSeedType;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
+    GraphQLModels.Enumeration GraphQLScalars.ArticleSeedType ? article_seed_type;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
 }
 
 @end

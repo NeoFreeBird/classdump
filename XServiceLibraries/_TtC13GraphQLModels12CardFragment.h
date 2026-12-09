@@ -8,7 +8,7 @@
 @interface GraphQLModels.CardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.LegacyCardFragment ? legacy;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

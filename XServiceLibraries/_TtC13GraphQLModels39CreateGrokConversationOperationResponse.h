@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateGrokConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.CreateGrokConversationOperationResponse.CreateGrokConversation ? createGrokConversation;
+    GraphQLModels.Union GraphQLModels.CreateGrokConversationOperationResponse.CreateGrokConversation ? create_grok_conversation;
 }
 
 @end

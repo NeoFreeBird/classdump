@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GoogleVerificationDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? staticMapImageUrl;
+    Swift.String? static_map_image_url;
 }
 
 @end

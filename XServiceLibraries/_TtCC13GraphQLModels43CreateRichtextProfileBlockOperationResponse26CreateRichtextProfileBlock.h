@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateRichtextProfileBlockOperationResponse.CreateRichtextProfileBlock : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString blockId;
+    GraphQLScalars.NumericString block_id;
 }
 
 @end

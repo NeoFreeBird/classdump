@@ -8,7 +8,7 @@
 @interface GraphQLModels.CommunityDeleteActionUnavailableFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    GraphQLModels.Enumeration GraphQLScalars.CommunityDeleteActionUnavailableReason unavailableReason;
+    GraphQLModels.Enumeration GraphQLScalars.CommunityDeleteActionUnavailableReason unavailable_reason;
 }
 
 @end

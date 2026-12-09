@@ -8,7 +8,7 @@
 @interface GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.CustomBannerMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.CustomBannerMedia.MediaInfo ? mediaInfo;
+    GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.CustomBannerMedia.MediaInfo ? media_info;
 }
 
 @end

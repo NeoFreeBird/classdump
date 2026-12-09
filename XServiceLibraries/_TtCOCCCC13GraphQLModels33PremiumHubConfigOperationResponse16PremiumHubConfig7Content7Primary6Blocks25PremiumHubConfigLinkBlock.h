@@ -11,7 +11,7 @@
     Swift.String heading;
     GraphQLModels.Enumeration GraphQLScalars.TimelineHorizonIcon ? icon;
     Swift.String key;
-    GraphQLModels.Enumeration GraphQLScalars.PremiumHubConfigLinkBlockType linkBlockType;
+    GraphQLModels.Enumeration GraphQLScalars.PremiumHubConfigLinkBlockType link_block_type;
     GraphQLModels.PremiumHubConfigOperationResponse.PremiumHubConfig.Content.Primary.Blocks.PremiumHubConfigLinkBlock.Pill ? pill;
     Swift.String? subtext;
     Swift.String url;

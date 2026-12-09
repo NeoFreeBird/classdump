@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String label;
     XSportsGraphQL.LiveStatValueFragment leading;
-    Swift.String statKey;
+    Swift.String stat_key;
     XSportsGraphQL.LiveStatValueFragment trailing;
 }
 

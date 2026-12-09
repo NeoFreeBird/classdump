@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1FavoritesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1FavoriteIDsFragment sportsProductF1Favorites;
+    XSportsGraphQL.F1FavoriteIDsFragment sports_product_f1_favorites;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTimelineCursorFragment.DisplayTreatment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? actionText;
-    Swift.String? labelText;
+    Swift.String? action_text;
+    Swift.String? label_text;
 }
 
 @end

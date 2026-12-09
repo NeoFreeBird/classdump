@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineResponseObjectsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions _$sSgGSg feedbackActions;
-    Swift.Array -> GraphQLModels.ImmediateReactionsEntryFragment _$sSgGSg immediateReactions;
+    Swift.Array -> GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions _$sSgGSg feedback_actions;
+    Swift.Array -> GraphQLModels.ImmediateReactionsEntryFragment _$sSgGSg immediate_reactions;
 }
 
 @end

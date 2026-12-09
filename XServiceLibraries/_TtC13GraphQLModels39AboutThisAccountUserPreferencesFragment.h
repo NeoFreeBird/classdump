@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AboutThisAccountUserPreferencesFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.AboutThisAccountUserPreferencesFragment.BusinessCountryCodePreferences ? businessCountryCodePreferences;
-    Swift.String? selectedBusinessCountryCode;
+    Swift.Array -> GraphQLModels.AboutThisAccountUserPreferencesFragment.BusinessCountryCodePreferences ? business_country_code_preferences;
+    Swift.String? selected_business_country_code;
 }
 
 @end

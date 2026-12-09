@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail.PlayClock : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? clock;
-    Swift.String? observedAt;
+    Swift.String? observed_at;
     Swift.Bool? running;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AppModuleFragment.Data : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AppModuleFragment.Data.AppMetadataByStore appMetadataByStore;
+    GraphQLModels.AppModuleFragment.Data.AppMetadataByStore app_metadata_by_store;
 }
 
 @end

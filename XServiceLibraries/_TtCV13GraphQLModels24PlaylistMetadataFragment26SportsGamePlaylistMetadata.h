@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PlaylistMetadataFragment.SportsGamePlaylistMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString gameId;
+    GraphQLScalars.NumericString game_id;
     Swift.String league;
     GraphQLModels.PlaylistMetadataFragment.SportsGamePlaylistMetadata.Summary ? summary;
 }

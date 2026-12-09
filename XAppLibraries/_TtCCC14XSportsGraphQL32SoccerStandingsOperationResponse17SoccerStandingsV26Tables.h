@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SoccerStandingsOperationResponse.SoccerStandingsV2.Tables : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.SoccerStandingsOperationResponse.SoccerStandingsV2.Tables.Groups groups;
-    Swift.String standingType;
+    Swift.String standing_type;
 }
 
 @end

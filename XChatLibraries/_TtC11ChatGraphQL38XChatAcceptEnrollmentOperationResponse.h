@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatAcceptEnrollmentOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatAcceptEnrollmentOperationResponse.XchatAcceptEnrollment ? xchatAcceptEnrollment;
+    ChatGraphQL.XChatAcceptEnrollmentOperationResponse.XchatAcceptEnrollment ? xchat_accept_enrollment;
 }
 
 @end

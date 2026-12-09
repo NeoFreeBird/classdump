@@ -7,8 +7,8 @@
 
 @interface XBookmarksGraphQL.BookmarksSearchTimelineOperationResponse.SearchByRawQuery : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XBookmarksGraphQL.BookmarksSearchTimelineOperationResponse.SearchByRawQuery.BookmarksSearchTimeline ? bookmarksSearchTimeline;
-    Swift.String restId;
+    XBookmarksGraphQL.BookmarksSearchTimelineOperationResponse.SearchByRawQuery.BookmarksSearchTimeline ? bookmarks_search_timeline;
+    Swift.String rest_id;
 }
 
 @end

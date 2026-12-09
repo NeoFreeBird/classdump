@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.NBALineScoreFragment.Periods : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayPoints;
-    nominal type descriptor for Swift.Int32 ? homePoints;
+    nominal type descriptor for Swift.Int32 ? away_points;
+    nominal type descriptor for Swift.Int32 ? home_points;
     nominal type descriptor for Swift.Int32 period;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType periodType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NBAPeriodType period_type;
 }
 
 @end

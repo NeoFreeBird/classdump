@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.CommerceDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? dropId;
-    GraphQLScalars.NumericString ? merchantId;
-    nominal type descriptor for Swift.Int32 ? productIndex;
-    GraphQLScalars.NumericString ? productKey;
-    GraphQLScalars.NumericString ? shopV2Id;
+    GraphQLScalars.NumericString ? drop_id;
+    GraphQLScalars.NumericString ? merchant_id;
+    nominal type descriptor for Swift.Int32 ? product_index;
+    GraphQLScalars.NumericString ? product_key;
+    GraphQLScalars.NumericString ? shop_v2_id;
 }
 
 @end

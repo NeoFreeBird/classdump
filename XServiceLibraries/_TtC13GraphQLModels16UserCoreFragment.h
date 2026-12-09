@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.UserCoreFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? createdAt;
+    Swift.String? created_at;
     Swift.String? name;
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

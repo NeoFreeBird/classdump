@@ -8,10 +8,10 @@
 @interface GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.ToolUsageCardResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    Swift.String? rolloutId;
-    Swift.String toolUsageCardId;
-    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.ToolUsageCardResults.WebResults ? webResults;
-    [Swift.String]? xPostIds;
+    Swift.String? rollout_id;
+    Swift.String tool_usage_card_id;
+    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.ToolUsageCardResults.WebResults ? web_results;
+    [Swift.String]? x_post_ids;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLGamePlayerPropsFragment.Categories : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayName;
+    Swift.String display_name;
     Swift.String key;
     Swift.Array -> XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players players;
     nominal type descriptor for Swift.Int32 rank;

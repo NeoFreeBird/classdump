@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserPromotableTweetsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserPromotableTweetsOperationResponse.UserResultByRestId.Result.User.PromotableTweetsTimeline ? promotableTweetsTimeline;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.UserPromotableTweetsOperationResponse.UserResultByRestId.Result.User.PromotableTweetsTimeline ? promotable_tweets_timeline;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.Union TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults.Result ? result;
 }
 

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CommunityJoinRequestsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 pendingJoinRequestCount;
-    GraphQLScalars.NumericString restId;
+    nominal type descriptor for Swift.Int32 pending_join_request_count;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

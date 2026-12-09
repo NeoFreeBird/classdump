@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String name;
     Swift.Array -> XSportsGraphQL.NCAAFBGameTeamLineupFragment.Players players;
-    XSportsGraphQL.NCAAFBTeamFragment teamId;
+    XSportsGraphQL.NCAAFBTeamFragment team_id;
 }
 
 @end

@@ -10,20 +10,20 @@
     Swift.String clock;
     Swift.String? description;
     Swift.Array -> XSportsGraphQL.NCAAFBGamePlayFragment.Details details;
-    XSportsGraphQL.NCAAFBGamePlayFragment.EndSituation ? endSituation;
+    XSportsGraphQL.NCAAFBGamePlayFragment.EndSituation ? end_situation;
     Swift.String id;
-    XSportsGraphQL.NCAAFBGamePlayFragment.OnFieldStatus ? onFieldStatus;
-    Swift.String? playDirection;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballPlayType playType;
-    Swift.String? postHandle;
-    nominal type descriptor for GraphQLScalars.NumericString ? postId;
+    XSportsGraphQL.NCAAFBGamePlayFragment.OnFieldStatus ? on_field_status;
+    Swift.String? play_direction;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballPlayType play_type;
+    Swift.String? post_handle;
+    nominal type descriptor for GraphQLScalars.NumericString ? post_id;
     XSportsGraphQL.NCAAFBGamePlayFragment.Score ? score;
-    Swift.Bool? scoringPlay;
+    Swift.Bool? scoring_play;
     nominal type descriptor for GraphQLScalars.NumericString sequence;
-    XSportsGraphQL.NCAAFBGamePlayFragment.StartSituation ? startSituation;
-    nominal type descriptor for GraphQLScalars.NumericString ? videoPostId;
-    nominal type descriptor for GraphQLScalars.NumericString ? videoReplyPostId;
-    Swift.String? wallClock;
+    XSportsGraphQL.NCAAFBGamePlayFragment.StartSituation ? start_situation;
+    nominal type descriptor for GraphQLScalars.NumericString ? video_post_id;
+    nominal type descriptor for GraphQLScalars.NumericString ? video_reply_post_id;
+    Swift.String? wall_clock;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface PaymentsGraphQL.XPaymentsTwoFactorLoginVerificationRequestFragment.TwoFactorAuthMethod : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLScalars.NumericString id;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsTwoFactorAuthType twoFactorType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsTwoFactorAuthType two_factor_type;
 }
 
 @end

@@ -10,7 +10,7 @@
     GraphQLModels.Enumeration GraphQLScalars.AudioSpacesSearchFilter ? destination;
     Swift.Array -> GraphQLModels.AudioSpacesSearchResultFragment.Sections.Items ? items;
     Swift.String? name;
-    GraphQLModels.AudioSpacesSearchResultFragment.Sections.SocialProof ? socialProof;
+    GraphQLModels.AudioSpacesSearchResultFragment.Sections.SocialProof ? social_proof;
 }
 
 @end

@@ -7,11 +7,11 @@
 
 @interface ChatGraphQL.DmSettingsOperationResponse.DmSettings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? allowDmsFrom;
-    Swift.Bool? alwaysAllowDmsFromSubscribers;
-    ChatGraphQL.DmSettingsOperationResponse.DmSettings.AvSettings ? avSettings;
-    Swift.String? dmQualityFilter;
-    Swift.String? dmReceiptSettings;
+    Swift.String? allow_dms_from;
+    Swift.Bool? always_allow_dms_from_subscribers;
+    ChatGraphQL.DmSettingsOperationResponse.DmSettings.AvSettings ? av_settings;
+    Swift.String? dm_quality_filter;
+    Swift.String? dm_receipt_settings;
 }
 
 @end

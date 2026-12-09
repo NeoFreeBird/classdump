@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarSearchPeopleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery ? searchByRawQuery;
+    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery ? search_by_raw_query;
 }
 
 @end

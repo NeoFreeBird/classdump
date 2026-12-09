@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityRulesReorderOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityRulesReorder;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_rules_reorder;
 }
 
 @end

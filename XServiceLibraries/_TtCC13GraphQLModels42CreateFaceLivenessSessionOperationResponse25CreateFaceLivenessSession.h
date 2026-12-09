@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateFaceLivenessSessionOperationResponse.CreateFaceLivenessSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String sessionId;
+    Swift.String session_id;
 }
 
 @end

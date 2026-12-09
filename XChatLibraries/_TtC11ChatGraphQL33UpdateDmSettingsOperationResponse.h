@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UpdateDmSettingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UpdateDmSettingsOperationResponse.XchatUpdateDmSettings ? xchatUpdateDmSettings;
+    ChatGraphQL.UpdateDmSettingsOperationResponse.XchatUpdateDmSettings ? xchat_update_dm_settings;
 }
 
 @end

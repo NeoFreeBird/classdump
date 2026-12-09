@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.EditDraftTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? drafttweetPut;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? drafttweet_put;
 }
 
 @end

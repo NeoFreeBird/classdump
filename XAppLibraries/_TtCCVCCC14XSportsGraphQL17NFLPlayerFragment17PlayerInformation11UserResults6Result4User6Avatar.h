@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLPlayerFragment.PlayerInformation.UserResults.Result.User.Avatar : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? imageUrl;
+    Swift.String? image_url;
 }
 
 @end

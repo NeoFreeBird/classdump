@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2.UserResults.Result.User.VerificationInfo ? verificationInfo;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.IdentityVerificationUserStatusOperationResponse.ViewerV2.UserResults.Result.User.VerificationInfo ? verification_info;
 }
 
 @end

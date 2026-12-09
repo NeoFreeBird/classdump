@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsCreateAuthTokenOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsCreateAuthTokenOperationResponse.CreateXPaymentsAuthToken ? createXPaymentsAuthToken;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsCreateAuthTokenOperationResponse.CreateXPaymentsAuthToken ? create_x_payments_auth_token;
 }
 
 @end

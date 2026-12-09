@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.DeleteDraftTweetsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? draftTweetsBatchDelete;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? draft_tweets_batch_delete;
 }
 
 @end

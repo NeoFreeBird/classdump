@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBBettingOddsFragment.HomeTeamOdds : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBBettingOddsFragment.HomeTeamOdds.MoneyLine ? moneyLine;
+    XSportsGraphQL.NCAAFBBettingOddsFragment.HomeTeamOdds.MoneyLine ? money_line;
     XSportsGraphQL.NCAAFBBettingOddsFragment.HomeTeamOdds.Spread ? spread;
     XSportsGraphQL.NCAAFBBettingOddsFragment.HomeTeamOdds.Total ? total;
 }

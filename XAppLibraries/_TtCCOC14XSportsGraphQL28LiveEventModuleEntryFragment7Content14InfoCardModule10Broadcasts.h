@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.InfoCardModule.Broadcasts : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? countryCode;
+    Swift.String? country_code;
     Swift.String? kind;
     Swift.String network;
     Swift.String? url;

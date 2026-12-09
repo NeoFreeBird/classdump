@@ -7,7 +7,7 @@
 
 @interface XVideoEditorGraphQL.SetAudioBookmarkOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XVideoEditorGraphQL.SetAudioBookmarkOperationResponse.SetAudioBookmark setAudioBookmark;
+    XVideoEditorGraphQL.SetAudioBookmarkOperationResponse.SetAudioBookmark set_audio_bookmark;
 }
 
 @end

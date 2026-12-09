@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DeleteLinkModuleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userDeleteLinkModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_delete_link_module;
 }
 
 @end

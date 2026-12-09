@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String restId;
-    Swift.Array -> GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead ? xChatUsersTypeahead;
+    Swift.String rest_id;
+    Swift.Array -> GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead ? x_chat_users_typeahead;
 }
 
 @end

@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.SportsDataPlayerPropsFragment.Categories.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? alternatePrice;
-    Swift.Bool isOpenForBetting;
+    Swift.String? alternate_price;
+    Swift.Bool is_open_for_betting;
     Swift.Double? line;
-    Swift.String playerName;
-    nominal type descriptor for GraphQLScalars.NumericString playerRestId;
+    Swift.String player_name;
+    nominal type descriptor for GraphQLScalars.NumericString player_rest_id;
     Swift.String price;
     nominal type descriptor for Swift.Int32 rank;
-    nominal type descriptor for GraphQLScalars.NumericString ? teamRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? team_rest_id;
 }
 
 @end

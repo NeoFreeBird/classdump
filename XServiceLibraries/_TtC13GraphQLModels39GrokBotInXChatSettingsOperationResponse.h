@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokBotInXChatSettingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokBotInXChatSettingsOperationResponse.GrokBotInXChatSettings ? grokBotInXChatSettings;
+    GraphQLModels.GrokBotInXChatSettingsOperationResponse.GrokBotInXChatSettings ? grok_bot_in_x_chat_settings;
 }
 
 @end

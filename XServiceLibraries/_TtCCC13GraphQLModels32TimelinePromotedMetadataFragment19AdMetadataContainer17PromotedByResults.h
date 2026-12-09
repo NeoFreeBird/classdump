@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.PromotedByResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer.PromotedByResults.Result ? result;
 }
 

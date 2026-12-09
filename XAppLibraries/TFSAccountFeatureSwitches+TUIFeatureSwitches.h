@@ -90,6 +90,7 @@
 - (id)lonelyBirdsFirstLikeAnimationUrl;
 - (_Bool)isLonelyBirdsFirstLikeAnimationEnabled;
 - (_Bool)isLikeAnimationHeartFlipEnabled;
+- (_Bool)isEngagementCountRollEnabled;
 - (_Bool)isPrivateAccountRetweetEducationEnabled;
 - (_Bool)isShareLongPressEnabled;
 - (_Bool)isBookmarksSearchEnabled;
@@ -241,6 +242,7 @@
 - (_Bool)isStartBitrateCapImmersiveEnabled;
 - (_Bool)isStartBitrateCapInlineEnabled;
 - (_Bool)isAnyStartBitrateCapEnabledNoImpression;
+- (unsigned long long)recentlyPlayedPlayerLimit;
 - (_Bool)pausesVideoAfterInteractivePop;
 - (_Bool)videoFeaturesUpsellEnabled;
 - (double)videoFeaturesUpsellDuration;

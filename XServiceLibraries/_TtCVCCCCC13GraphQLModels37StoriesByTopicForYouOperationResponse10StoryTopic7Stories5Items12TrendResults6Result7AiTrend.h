@@ -9,9 +9,9 @@
     /* instance variables */
     GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.Core ? core;
     Swift.String id;
-    GraphQLScalars.NumericString ? postCount;
-    GraphQLScalars.NumericString restId;
-    Swift.Array -> GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.SocialProof ? socialProof;
+    GraphQLScalars.NumericString ? post_count;
+    GraphQLScalars.NumericString rest_id;
+    Swift.Array -> GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.SocialProof ? social_proof;
     GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.Thumbnail ? thumbnail;
 }
 

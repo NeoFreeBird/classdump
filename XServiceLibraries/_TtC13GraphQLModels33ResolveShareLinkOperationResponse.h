@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ResolveShareLinkOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink ? resolveShareLink;
+    GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink ? resolve_share_link;
 }
 
 @end

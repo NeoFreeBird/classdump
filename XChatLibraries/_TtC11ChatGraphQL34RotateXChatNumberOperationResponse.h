@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.RotateXChatNumberOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.RotateXChatNumberOperationResponse.XchatRotateXNumber xchatRotateXNumber;
+    ChatGraphQL.RotateXChatNumberOperationResponse.XchatRotateXNumber xchat_rotate_x_number;
 }
 
 @end

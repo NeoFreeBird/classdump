@@ -10,6 +10,7 @@
     nominal type descriptor for Combine.CurrentValueSubject ChatSyncState.ChatNumberRecord ? nominal type descriptor for Swift.Never numberSubject;
     nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never isLoadFailedSubject;
     nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never isIntroSeenSubject;
+    nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never isIntroRequestedSubject;
 }
 
 @end

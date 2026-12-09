@@ -7,19 +7,19 @@
 
 @interface ChatGraphQL.InboxPageFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? enabledGrokBotInXChat;
-    ChatGraphQL.GrokBotPromptFragment ? grokBotPrompt;
+    Swift.Bool? enabled_grok_bot_in_x_chat;
+    ChatGraphQL.GrokBotPromptFragment ? grok_bot_prompt;
     nominal type descriptor for GraphQLModels.Union ChatGraphQL.InboxPageFragment.InboxCursor inboxCursor;
     Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment items;
-    Swift.String? latestUserMetadataMessageEvent;
-    nominal type descriptor for GraphQLScalars.NumericString ? maxUserSequenceId;
-    nominal type descriptor for Swift.Int32 ? messagePullVersion;
-    nominal type descriptor for Swift.Int32 ? messageRequestsCount;
-    ChatGraphQL.MessageRequestsInfoFragment ? messageRequestsInfo;
-    ChatGraphQL.InboxPageFragment.UserMetadataSnapshot ? userMetadataSnapshot;
-    Swift.String? usernameChangeWarningBody;
-    Swift.String? usernameChangeWarningHeader;
-    Swift.String? usernameChangeWarningText;
+    Swift.String? latest_user_metadata_message_event;
+    nominal type descriptor for GraphQLScalars.NumericString ? max_user_sequence_id;
+    nominal type descriptor for Swift.Int32 ? message_pull_version;
+    nominal type descriptor for Swift.Int32 ? message_requests_count;
+    ChatGraphQL.MessageRequestsInfoFragment ? message_requests_info;
+    ChatGraphQL.InboxPageFragment.UserMetadataSnapshot ? user_metadata_snapshot;
+    Swift.String? username_change_warning_body;
+    Swift.String? username_change_warning_header;
+    Swift.String? username_change_warning_text;
 }
 
 @end

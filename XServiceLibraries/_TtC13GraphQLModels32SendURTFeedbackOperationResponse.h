@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SendURTFeedbackOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? timelinesFeedback;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? timelines_feedback;
 }
 
 @end

@@ -9,7 +9,7 @@
     /* instance variables */
     ChatGraphQL.ChatThemeVariantFragment ? dark;
     ChatGraphQL.ChatThemeVariantFragment ? light;
-    Swift.String? themeId;
+    Swift.String? theme_id;
 }
 
 @end

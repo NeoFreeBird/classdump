@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListCreateRecommendedUsersOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.ListCreateRecommendedUsersOperationResponse.ListByRestId listByRestId;
+    TwitterListsGraphQL.ListCreateRecommendedUsersOperationResponse.ListByRestId list_by_rest_id;
 }
 
 @end

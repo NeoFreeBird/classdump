@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubScheduleGroupsModule : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String activeGroupKey;
+    Swift.String active_group_key;
     Swift.Array -> XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubScheduleGroupsModule.Groups groups;
 }
 

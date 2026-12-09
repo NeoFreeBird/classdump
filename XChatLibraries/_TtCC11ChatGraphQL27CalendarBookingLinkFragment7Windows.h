@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.CalendarBookingLinkFragment.Windows : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 endMin;
-    nominal type descriptor for Swift.Int32 startMin;
+    nominal type descriptor for Swift.Int32 end_min;
+    nominal type descriptor for Swift.Int32 start_min;
     nominal type descriptor for Swift.Int32 weekday;
 }
 

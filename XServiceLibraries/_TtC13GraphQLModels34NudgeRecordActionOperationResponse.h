@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.NudgeRecordActionOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? recordNudgeEvent;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? record_nudge_event;
 }
 
 @end

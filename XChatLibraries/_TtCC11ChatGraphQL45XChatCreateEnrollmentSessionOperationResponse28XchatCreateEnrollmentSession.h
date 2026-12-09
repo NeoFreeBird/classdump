@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.XChatCreateEnrollmentSessionOperationResponse.XchatCreateEnrollmentSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? enrollmentId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DeviceEnrollmentError ? errorCode;
+    Swift.String? enrollment_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DeviceEnrollmentError ? error_code;
 }
 
 @end

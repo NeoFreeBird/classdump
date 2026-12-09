@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.BatterArtwork.Away : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? leftBatterArtworkUrl;
-    Swift.String? rightBatterArtworkUrl;
+    Swift.String? left_batter_artwork_url;
+    Swift.String? right_batter_artwork_url;
 }
 
 @end

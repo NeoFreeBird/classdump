@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SearchPlaceNameOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SearchPlaceNameOperationResponse.PlaceNameSearch ? placeNameSearch;
+    GraphQLModels.SearchPlaceNameOperationResponse.PlaceNameSearch ? place_name_search;
 }
 
 @end

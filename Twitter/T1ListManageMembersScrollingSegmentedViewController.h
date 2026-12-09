@@ -17,6 +17,7 @@
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 acceptCachedRepresentation;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 initiallySelectedTabIndex;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 viewModel;
+    v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listLoading;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listHeaderDataFetcher;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 viewControllers;
     v24@?0@"TTMAssetRenderingResult"8@"NSError"16 listRecommendedUsersViewController;
@@ -39,6 +40,7 @@
 - (void)segmentedViewController:(id)controller willSelectViewController:(id)controller atIndex:(long long)index indexChanged:(_Bool)changed;
 - (id)initWithAccount:(id)account listID:(long long)id acceptCachedRepresentation:(_Bool)representation initiallySelectedTabIndex:(long long)index;
 - (id)initWithCoder:(id)coder;
+- (void)dealloc;
 - (void)viewDidLoad;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 

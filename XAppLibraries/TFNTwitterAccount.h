@@ -41,6 +41,7 @@
 #include "TFSTwitterPromotableTrend-Protocol.h"
 #include "TPSFeatureSwitchesAccess-Protocol.h"
 #include "TSAContext-Protocol.h"
+#include "TTACoreAnatomyFeatureSnapshot.h"
 #include "TTMUploadConfigurationDataSource-Protocol.h"
 #include "TTSTypeaheadStore.h"
 #include "TwitterSubscriptionsProvider-Protocol.h"
@@ -405,6 +406,7 @@
 @property (readonly, nonatomic) _Bool isDontMentionMeAPIEnabled;
 @property (readonly, nonatomic) _Bool isArticleRestAPIEnabled;
 @property (readonly, nonatomic) _Bool isArticlePreviewEnabled;
+@property (readonly, nonatomic) TTACoreAnatomyFeatureSnapshot *anatomyFeatureSnapshot;
 @property (nonatomic) _Bool processingBlockedIDs;
 @property (retain, nonatomic) NSDate *lastBlockedIDsCheckDate;
 @property (retain, nonatomic) NSDate *premiumClaimPendingSinceDate;
@@ -550,6 +552,7 @@
 
 /* instance methods */
 - (_Bool)canViewTweetAnalyticsForViewModel:(id)model;
+- (void)captureAnatomyFeatureSnapshot;
 - (_Bool)shouldDisplayUserMuteConfirmationAlert;
 - (void)updateTimesShownUserMuteConfirmationAlert;
 - (id)userDataSourceForUserReference:(id)reference;
@@ -750,6 +753,8 @@
 - (_Bool)isRepostParentAttributionEnabled;
 - (_Bool)isStatusAssimilationComparesNotePivotByValueEnabled;
 - (_Bool)isAvatarNetworkImageFadeEnabled;
+- (_Bool)isNotificationsFacepileAnimationEnabled;
+- (_Bool)isNotificationsPushRepermissionPromptEnabled;
 - (_Bool)isConversationControlChangeTooltipEnabled;
 - (_Bool)isConversationControlPersistenceEnabled;
 - (_Bool)isConversationControlMySubscribersEnabled;
@@ -758,6 +763,8 @@
 - (_Bool)isConversationControlEmptyRegionApplyDisabledEnabled;
 - (_Bool)isDMConvoUpdateNameUsingGraphQLEnabled;
 - (_Bool)isGraphQLFollowUserMutationEnabled;
+- (_Bool)isGraphQLBlockUserMutationEnabled;
+- (_Bool)isGraphQLMuteUserMutationEnabled;
 - (_Bool)_isVITModeEnabled;
 - (_Bool)isLivePipelineEventsScribeEnabled;
 - (long long)_delayBackstopPromptBucketTypeFor:(id)_for;

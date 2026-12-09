@@ -8,7 +8,7 @@
 @interface GraphQLModels.FinanceGetSmartTagInfoResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.FinanceSmartTagInfoFragment ? info;
-    Swift.String? requestId;
+    Swift.String? request_id;
 }
 
 @end

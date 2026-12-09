@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.InitializeXChatMediaUploadOperationResponse.XchatInitializeMediaUpload.InitializeMediaUploadError : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MediaUploadError uploadError;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MediaUploadError upload_error;
 }
 
 @end

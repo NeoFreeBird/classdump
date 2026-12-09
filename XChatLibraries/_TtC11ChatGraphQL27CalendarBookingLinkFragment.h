@@ -7,13 +7,13 @@
 
 @interface ChatGraphQL.CalendarBookingLinkFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 durationMin;
-    nominal type descriptor for Swift.Int32 ? horizonDays;
+    nominal type descriptor for Swift.Int32 duration_min;
+    nominal type descriptor for Swift.Int32 ? horizon_days;
     Swift.String id;
-    nominal type descriptor for Swift.Int32 ? noticeMin;
+    nominal type descriptor for Swift.Int32 ? notice_min;
     Swift.String? pin;
     Swift.String title;
-    Swift.Bool trustedOnly;
+    Swift.Bool trusted_only;
     Swift.String tz;
     Swift.Array -> ChatGraphQL.CalendarBookingLinkFragment.Windows windows;
 }

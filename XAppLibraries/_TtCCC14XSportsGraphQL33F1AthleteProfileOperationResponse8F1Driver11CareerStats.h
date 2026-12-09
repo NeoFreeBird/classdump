@@ -9,10 +9,10 @@
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? podiums;
     Swift.Double? points;
-    nominal type descriptor for Swift.Int32 ? polePositions;
+    nominal type descriptor for Swift.Int32 ? pole_positions;
     nominal type descriptor for Swift.Int32 ? position;
     nominal type descriptor for Swift.Int32 ? races;
-    nominal type descriptor for Swift.Int32 ? seasonYear;
+    nominal type descriptor for Swift.Int32 ? season_year;
     nominal type descriptor for Swift.Int32 ? victories;
 }
 

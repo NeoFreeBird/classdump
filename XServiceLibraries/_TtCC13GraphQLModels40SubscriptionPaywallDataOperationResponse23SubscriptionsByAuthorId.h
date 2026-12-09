@@ -8,11 +8,11 @@
 @interface GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.RelevantOtherSubscribers ? relevantOtherSubscribers;
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.SubscriptionPerks ? subscriptionPerks;
-    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.UserPreferenceSubscribersAndPostCount ? userPreferenceSubscribersAndPostCount;
-    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.WelcomeNote ? welcomeNote;
+    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.RelevantOtherSubscribers ? relevant_other_subscribers;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.SubscriptionPerks ? subscription_perks;
+    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.UserPreferenceSubscribersAndPostCount ? user_preference_subscribers_and_post_count;
+    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.WelcomeNote ? welcome_note;
 }
 
 @end

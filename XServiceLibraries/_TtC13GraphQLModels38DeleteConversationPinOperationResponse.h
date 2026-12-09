@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DeleteConversationPinOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.DeleteConversationPinOperationResponse.DeleteConversationPinnedTweet ? deleteConversationPinnedTweet;
+    GraphQLModels.DeleteConversationPinOperationResponse.DeleteConversationPinnedTweet ? delete_conversation_pinned_tweet;
 }
 
 @end

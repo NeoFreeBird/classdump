@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatCompleteEnrollmentOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatCompleteEnrollmentOperationResponse.XchatCompleteEnrollment ? xchatCompleteEnrollment;
+    ChatGraphQL.XChatCompleteEnrollmentOperationResponse.XchatCompleteEnrollment ? xchat_complete_enrollment;
 }
 
 @end

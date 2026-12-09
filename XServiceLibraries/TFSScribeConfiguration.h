@@ -20,6 +20,7 @@
 @property (readonly, weak, nonatomic) id <TFSScribeErrorDelegate> errorDelegate;
 @property (readonly, weak, nonatomic) id <TFSScribeDataDeletionDelegate> deletionDelegate;
 @property (readonly, nonatomic) id <TFSLogger> debugLogger;
+@property (nonatomic) double enqueueCoalescingInterval;
 
 /* class methods */
 + (id)inMemoryConfigurationWithCompactPersistence:(_Bool)persistence flushesAllPersistence:(_Bool)persistence errorDelegate:(id)delegate debugLogger:(id)logger;

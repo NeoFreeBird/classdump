@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsCheckTransfersEligibilityOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    PaymentsGraphQL.PaymentsCheckTransfersEligibilityOperationResponse.CheckTransfersEligibility ? checkTransfersEligibility;
+    PaymentsGraphQL.PaymentsCheckTransfersEligibilityOperationResponse.CheckTransfersEligibility ? check_transfers_eligibility;
 }
 
 @end

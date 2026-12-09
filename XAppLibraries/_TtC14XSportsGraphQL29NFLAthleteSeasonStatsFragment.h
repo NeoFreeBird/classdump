@@ -8,13 +8,13 @@
 @interface XSportsGraphQL.NFLAthleteSeasonStatsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.NFLAthleteSeasonStatsFragment.Defense ? defense;
-    nominal type descriptor for Swift.Int32 ? gamesPlayed;
+    nominal type descriptor for Swift.Int32 ? games_played;
     XSportsGraphQL.NFLAthleteSeasonStatsFragment.Kicking ? kicking;
     XSportsGraphQL.NFLAthleteSeasonStatsFragment.Passing ? passing;
     XSportsGraphQL.NFLAthleteSeasonStatsFragment.Receiving ? receiving;
     XSportsGraphQL.NFLAthleteSeasonStatsFragment.Rushing ? rushing;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NflSeasonType seasonType;
-    nominal type descriptor for Swift.Int16 seasonYear;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NflSeasonType season_type;
+    nominal type descriptor for Swift.Int16 season_year;
 }
 
 @end

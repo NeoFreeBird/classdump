@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriptionPaywallDataOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId ? subscriptionsByAuthorId;
+    GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId ? subscriptions_by_author_id;
 }
 
 @end

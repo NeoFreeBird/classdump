@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AudioSpaceSharingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AudioSpaceSharingsOperationResponse.AudioSpaceByRestId ? audioSpaceByRestId;
+    GraphQLModels.AudioSpaceSharingsOperationResponse.AudioSpaceByRestId ? audio_space_by_rest_id;
 }
 
 @end

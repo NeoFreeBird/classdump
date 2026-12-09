@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteValidationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.QuickPromoteValidationOperationResponse.QuickPromotePromoteValidation ? quickPromotePromoteValidation;
+    GraphQLModels.Union GraphQLModels.QuickPromoteValidationOperationResponse.QuickPromotePromoteValidation ? quick_promote_promote_validation;
 }
 
 @end

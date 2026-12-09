@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DeleteSelfCustodyBackupOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DeleteSelfCustodyBackupOperationResponse.UserDeleteSelfCustodyBackup ? userDeleteSelfCustodyBackup;
+    ChatGraphQL.DeleteSelfCustodyBackupOperationResponse.UserDeleteSelfCustodyBackup ? user_delete_self_custody_backup;
 }
 
 @end

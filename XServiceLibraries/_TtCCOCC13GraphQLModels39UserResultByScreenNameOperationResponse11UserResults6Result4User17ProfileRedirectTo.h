@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserResultByScreenNameOperationResponse.UserResults.Result.User.ProfileRedirectTo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String screenName;
+    Swift.String screen_name;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.ProfileFavoritesByTimeTimelineOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.ProfileFavoritesByTimeTimelineOperationResponse.UserResultByRestId.Result.User.FavoritesByTimeTimelineV2 ? favoritesByTimeTimelineV2;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XAppTimelinesGraphQL.ProfileFavoritesByTimeTimelineOperationResponse.UserResultByRestId.Result.User.FavoritesByTimeTimelineV2 ? favorites_by_time_timeline_v2;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

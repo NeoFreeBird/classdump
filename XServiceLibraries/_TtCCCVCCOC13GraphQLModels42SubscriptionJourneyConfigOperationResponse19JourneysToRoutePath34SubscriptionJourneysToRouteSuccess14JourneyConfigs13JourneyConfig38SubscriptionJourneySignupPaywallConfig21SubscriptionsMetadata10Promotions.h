@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata.Promotions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? endsAtMsec;
-    Swift.String externalPromotionId;
+    GraphQLScalars.NumericString ? ends_at_msec;
+    Swift.String external_promotion_id;
     GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata.Promotions.Metadata metadata;
-    Swift.String programId;
-    GraphQLModels.Enumeration GraphQLScalars.SubscriptionPromotionAppliedToType ? promotionAppliedToType;
-    GraphQLModels.Enumeration GraphQLScalars.SubscriptionJourneyPromotionType promotionType;
-    GraphQLScalars.NumericString ? startsAtMsec;
+    Swift.String program_id;
+    GraphQLModels.Enumeration GraphQLScalars.SubscriptionPromotionAppliedToType ? promotion_applied_to_type;
+    GraphQLModels.Enumeration GraphQLScalars.SubscriptionJourneyPromotionType promotion_type;
+    GraphQLScalars.NumericString ? starts_at_msec;
 }
 
 @end

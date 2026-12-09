@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.MLBPlayByPlayFragment.Innings.Halves : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.MLBAtBatFragment atBats;
-    XSportsGraphQL.MLBPlayByPlayFragment.Innings.Halves.BattingTeam ? battingTeam;
+    Swift.Array -> XSportsGraphQL.MLBAtBatFragment at_bats;
+    XSportsGraphQL.MLBPlayByPlayFragment.Innings.Halves.BattingTeam ? batting_team;
     Swift.Array -> XSportsGraphQL.MLBPlayFragment events;
-    XSportsGraphQL.MLBPlayByPlayFragment.Innings.Halves.FieldingTeam ? fieldingTeam;
+    XSportsGraphQL.MLBPlayByPlayFragment.Innings.Halves.FieldingTeam ? fielding_team;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBInningHalf half;
     nominal type descriptor for Swift.Int32 inning;
     nominal type descriptor for Swift.Int32 runs;

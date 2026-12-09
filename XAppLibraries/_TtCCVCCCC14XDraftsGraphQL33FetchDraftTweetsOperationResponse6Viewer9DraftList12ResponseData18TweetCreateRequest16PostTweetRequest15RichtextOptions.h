@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.RichtextOptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.RichtextOptions.RichtextTags richtextTags;
+    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.RichtextOptions.RichtextTags richtext_tags;
 }
 
 @end

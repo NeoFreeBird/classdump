@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AutoTranslateLanguageEnabledOperationResponse.ViewerV2.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    Swift.Bool? userAutoTranslateLanguageEnabled;
+    GraphQLScalars.NumericString rest_id;
+    Swift.Bool? user_auto_translate_language_enabled;
 }
 
 @end

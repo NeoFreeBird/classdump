@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveEventPageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage ? liveEventPage;
+    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage ? live_event_page;
 }
 
 @end

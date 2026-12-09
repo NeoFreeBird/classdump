@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinanceLatestQuoteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.FinanceLatestQuoteResponseFragment ? financeLatestQuote;
+    GraphQLModels.FinanceLatestQuoteResponseFragment ? finance_latest_quote;
 }
 
 @end

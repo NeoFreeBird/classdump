@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1LeadersOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1LeadersOperationResponse.F1Leaders ? f1Leaders;
+    XSportsGraphQL.F1LeadersOperationResponse.F1Leaders ? f1_leaders;
 }
 
 @end

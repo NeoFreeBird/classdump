@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SensitiveMediaSettingsOperationResponse.Viewer.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.UserSensitiveMediaSettingsFragment ? sensitiveMediaSettings;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.UserSensitiveMediaSettingsFragment ? sensitive_media_settings;
 }
 
 @end

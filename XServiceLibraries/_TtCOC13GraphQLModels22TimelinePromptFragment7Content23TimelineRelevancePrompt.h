@@ -8,16 +8,16 @@
 @interface GraphQLModels.TimelinePromptFragment.Content.TimelineRelevancePrompt : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String confirmation;
-    GraphQLModels.Enumeration GraphQLScalars.RelevancePromptDisplayType displayType;
-    GraphQLModels.TimelineCallbackFragment isRelevantCallback;
-    GraphQLModels.Union GraphQLModels.TimelineRelevancePromptFollowUpFeedbackTypeFragment ? isRelevantFollowUp;
-    Swift.String isRelevantText;
-    GraphQLModels.TimelineCallbackFragment ? neutralCallback;
-    Swift.String? neutralText;
-    GraphQLModels.TimelineCallbackFragment notRelevantCallback;
-    GraphQLModels.Union GraphQLModels.TimelineRelevancePromptFollowUpFeedbackTypeFragment ? notRelevantFollowUp;
-    Swift.String notRelevantText;
-    Swift.String relevancePromptTitle;
+    GraphQLModels.Enumeration GraphQLScalars.RelevancePromptDisplayType display_type;
+    GraphQLModels.TimelineCallbackFragment is_relevant_callback;
+    GraphQLModels.Union GraphQLModels.TimelineRelevancePromptFollowUpFeedbackTypeFragment ? is_relevant_follow_up;
+    Swift.String is_relevant_text;
+    GraphQLModels.TimelineCallbackFragment ? neutral_callback;
+    Swift.String? neutral_text;
+    GraphQLModels.TimelineCallbackFragment not_relevant_callback;
+    GraphQLModels.Union GraphQLModels.TimelineRelevancePromptFollowUpFeedbackTypeFragment ? not_relevant_follow_up;
+    Swift.String not_relevant_text;
+    Swift.String relevance_prompt_title;
     Swift.String? subtitle;
 }
 

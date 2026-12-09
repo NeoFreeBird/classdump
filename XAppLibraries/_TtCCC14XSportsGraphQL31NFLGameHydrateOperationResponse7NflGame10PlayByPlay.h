@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.Array -> XSportsGraphQL.NFLGameHydrateOperationResponse.NflGame.PlayByPlay.Drives drives;
     Swift.String id;
-    nominal type descriptor for Swift.Int16 quarterNumber;
+    nominal type descriptor for Swift.Int16 quarter_number;
     nominal type descriptor for Swift.Int16 sequence;
 }
 

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineBadgeFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineRosettaColor ? backgroundColorName;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineRosettaColor ? background_color_name;
     Swift.String? text;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineRosettaColor ? textColorName;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineRosettaColor ? text_color_name;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetPinnedMessagesPageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetPinnedMessagesPageOperationResponse.GetPinnedMessagesPage ? getPinnedMessagesPage;
+    ChatGraphQL.GetPinnedMessagesPageOperationResponse.GetPinnedMessagesPage ? get_pinned_messages_page;
 }
 
 @end

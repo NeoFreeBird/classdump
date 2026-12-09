@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.NBADepthChartPositionFragment.Players.Player.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String fullName;
+    Swift.String full_name;
     XSportsGraphQL.SportsDataImageFragment ? headshot;
-    Swift.String? jerseyNumber;
-    XSportsGraphQL.NBADepthChartPositionFragment.Players.Player.Info.XAccount ? xAccount;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserId;
+    Swift.String? jersey_number;
+    XSportsGraphQL.NBADepthChartPositionFragment.Players.Player.Info.XAccount ? x_account;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_id;
 }
 
 @end

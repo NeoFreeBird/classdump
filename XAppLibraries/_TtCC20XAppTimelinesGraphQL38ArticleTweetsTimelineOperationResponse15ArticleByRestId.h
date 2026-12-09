@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.ArticleTweetsTimelineOperationResponse.ArticleByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 restId;
-    XAppTimelinesGraphQL.ArticleTweetsTimelineOperationResponse.ArticleByRestId.TweetsTimeline ? tweetsTimeline;
+    nominal type descriptor for Swift.Int32 rest_id;
+    XAppTimelinesGraphQL.ArticleTweetsTimelineOperationResponse.ArticleByRestId.TweetsTimeline ? tweets_timeline;
 }
 
 @end

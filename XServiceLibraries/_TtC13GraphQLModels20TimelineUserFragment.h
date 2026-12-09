@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.TimelineUserFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineUserDisplayType displayType;
-    Swift.Bool? enableReactiveBlending;
-    GraphQLModels.TimelinePromotedMetadataFragment ? promotedMetadata;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
-    GraphQLModels.TimelineUserReactiveTriggersFragment ? userReactiveTriggers;
-    GraphQLModels.UserResultsFragment userResults;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineUserDisplayType display_type;
+    Swift.Bool? enable_reactive_blending;
+    GraphQLModels.TimelinePromotedMetadataFragment ? promoted_metadata;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
+    GraphQLModels.TimelineUserReactiveTriggersFragment ? user_reactive_triggers;
+    GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

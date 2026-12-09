@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.PostCtaResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.CtaDisplayLocation displayLocations;
-    GraphQLModels.Union GraphQLModels.PostCtaResponseFragment.PostCta postCta;
-    Swift.String scribeId;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.CtaDisplayLocation display_locations;
+    GraphQLModels.Union GraphQLModels.PostCtaResponseFragment.PostCta post_cta;
+    Swift.String scribe_id;
 }
 
 @end

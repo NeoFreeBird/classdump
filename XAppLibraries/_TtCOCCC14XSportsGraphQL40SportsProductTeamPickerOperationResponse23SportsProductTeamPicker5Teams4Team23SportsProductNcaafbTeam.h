@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductTeamPickerOperationResponse.SportsProductTeamPicker.Teams.Team.SportsProductNcaafbTeam : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBTeamFragment ncaafbTeam;
+    XSportsGraphQL.NCAAFBTeamFragment ncaafb_team;
 }
 
 @end

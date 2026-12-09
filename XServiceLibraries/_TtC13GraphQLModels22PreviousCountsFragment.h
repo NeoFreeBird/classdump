@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.PreviousCountsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? bookmarkCount;
-    nominal type descriptor for Swift.Int64 ? favoriteCount;
-    nominal type descriptor for Swift.Int64 ? quoteCount;
-    nominal type descriptor for Swift.Int64 ? replyCount;
-    nominal type descriptor for Swift.Int64 ? retweetCount;
+    nominal type descriptor for Swift.Int64 ? bookmark_count;
+    nominal type descriptor for Swift.Int64 ? favorite_count;
+    nominal type descriptor for Swift.Int64 ? quote_count;
+    nominal type descriptor for Swift.Int64 ? reply_count;
+    nominal type descriptor for Swift.Int64 ? retweet_count;
 }
 
 @end

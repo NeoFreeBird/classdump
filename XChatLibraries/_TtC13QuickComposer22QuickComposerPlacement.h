@@ -3,7 +3,7 @@
 #define _TtC13QuickComposer22QuickComposerPlacement_h
 @import Foundation;
 
-@class QuickComposer.HostedResting ?, QuickComposer.QuickComposerChromeDimView, QuickComposer.QuickComposerKeyboardTiming ?, QuickComposer.QuickComposerKeyboardTrackerView, QuickComposer.QuickComposerMetrics, QuickComposer.QuickComposerPlacement.PageDim ?, QuickComposer.QuickComposerView, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSaySo18NSLayoutConstraintCG, _$sSaySo8NSObject_pG, _$sSd6endsAt_ __C.AnimationOptions optionstSg, _$sSi, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo6UIViewCSgXw, _$sySbcSg, _$syycSg, _TtCs12_SwiftObject, __C.CGRect, __C.CGRect _$scSg ->;
+@class QuickComposer.HostedResting ?, QuickComposer.QuickComposerChromeDimView, QuickComposer.QuickComposerKeyboardTiming ?, QuickComposer.QuickComposerKeyboardTrackerView, QuickComposer.QuickComposerMetrics, QuickComposer.QuickComposerPlacement.PageDim ?, QuickComposer.QuickComposerView, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSaySo18NSLayoutConstraintCG, _$sSd6endsAt_ __C.AnimationOptions optionstSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo6UIViewCSgXw, _$sySbcSg, _$syycSg, _TtCs12_SwiftObject, __C.CGRect, __C.CGRect _$scSg ->;
 
 @interface QuickComposer.QuickComposerPlacement : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -34,7 +34,7 @@
     __C.CGRect lastReportedFrame;
     nominal type descriptor for CoreGraphics.CGFloat fullKeyboardExposure;
     nominal type descriptor for CoreGraphics.CGFloat ? lastKeyboardTopInWindow;
-    [__C.NSObject] observers;
+    Swift.Set -> nominal type descriptor for Combine.AnyCancellable observers;
     QuickComposer.QuickComposerKeyboardTiming ? pendingReleaseTiming;
     Swift.Bool hasResolvedInitialKeyboardState;
     [__C.NSLayoutConstraint] restingConstraints;

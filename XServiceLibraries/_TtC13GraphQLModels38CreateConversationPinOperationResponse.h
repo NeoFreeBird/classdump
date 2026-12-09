@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateConversationPinOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CreateConversationPinOperationResponse.CreateConversationPinnedTweet ? createConversationPinnedTweet;
+    GraphQLModels.CreateConversationPinOperationResponse.CreateConversationPinnedTweet ? create_conversation_pinned_tweet;
 }
 
 @end

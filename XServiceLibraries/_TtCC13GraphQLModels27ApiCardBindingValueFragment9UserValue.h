@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiCardBindingValueFragment.UserValue : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? idStr;
+    Swift.String? id_str;
     [Swift.String]? path;
 }
 

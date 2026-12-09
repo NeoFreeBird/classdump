@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.F1PlayFragment.Finish.Podium : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.F1PlayFragment.Finish.Podium.Driver ? driver;
-    Swift.String? gapToWinner;
-    nominal type descriptor for Swift.Int32 ? lapsBehind;
+    Swift.String? gap_to_winner;
+    nominal type descriptor for Swift.Int32 ? laps_behind;
     nominal type descriptor for Swift.Int32 position;
     Swift.String? time;
 }

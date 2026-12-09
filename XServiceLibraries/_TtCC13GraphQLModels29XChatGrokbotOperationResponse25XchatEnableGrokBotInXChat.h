@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.XChatGrokbotOperationResponse.XchatEnableGrokBotInXChat : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? enabledGrokBotInXChat;
-    GraphQLModels.Enumeration GraphQLScalars.ConversationError ? errorCode;
+    Swift.Bool? enabled_grok_bot_in_x_chat;
+    GraphQLModels.Enumeration GraphQLScalars.ConversationError ? error_code;
 }
 
 @end

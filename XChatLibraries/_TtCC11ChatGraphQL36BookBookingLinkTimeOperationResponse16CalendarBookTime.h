@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.BookBookingLinkTimeOperationResponse.CalendarBookTime : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 durationMin;
-    Swift.String joinUrl;
-    nominal type descriptor for GraphQLScalars.NumericString startMin;
+    nominal type descriptor for Swift.Int32 duration_min;
+    Swift.String join_url;
+    nominal type descriptor for GraphQLScalars.NumericString start_min;
     Swift.String title;
 }
 

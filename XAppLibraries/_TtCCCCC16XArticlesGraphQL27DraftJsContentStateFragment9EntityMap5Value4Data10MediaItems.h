@@ -7,9 +7,9 @@
 
 @interface XArticlesGraphQL.DraftJsContentStateFragment.EntityMap.Value.Data.MediaItems : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? localMediaId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ArticleMediaCategory mediaCategory;
-    nominal type descriptor for GraphQLScalars.NumericString mediaId;
+    nominal type descriptor for GraphQLScalars.NumericString ? local_media_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ArticleMediaCategory media_category;
+    nominal type descriptor for GraphQLScalars.NumericString media_id;
 }
 
 @end

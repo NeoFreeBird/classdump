@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.CommunitiesModuleFragment.Data : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunityBannerImageFragment ? bannerImage;
+    GraphQLModels.CommunityBannerImageFragment ? banner_image;
     Swift.String? description;
-    GraphQLScalars.NumericString ? memberCount;
-    Swift.Array -> GraphQLModels.UserResultsFragment ? memberFacepileResults;
+    GraphQLScalars.NumericString ? member_count;
+    Swift.Array -> GraphQLModels.UserResultsFragment ? member_facepile_results;
     Swift.String? name;
 }
 

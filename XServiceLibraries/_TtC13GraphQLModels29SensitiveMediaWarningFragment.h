@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SensitiveMediaWarningFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? adultContent;
-    Swift.Bool? graphicViolence;
+    Swift.Bool? adult_content;
+    Swift.Bool? graphic_violence;
     Swift.Bool? other;
 }
 

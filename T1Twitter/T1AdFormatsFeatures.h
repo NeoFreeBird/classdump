@@ -34,6 +34,7 @@
 @property (readonly, nonatomic) _Bool isBrandedLikePreviewEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveAppCardEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveWebCardCTAEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveCTACardClickFlowEnabled;
 @property (readonly, nonatomic) _Bool isAvoidShouldSkipDetailsEnabled;
 @property (readonly, nonatomic) _Bool isTrimZeroWidthCharactersEnabled;
 @property (readonly, nonatomic) _Bool shouldAlwaysSkipDetailsForPromotedContent;

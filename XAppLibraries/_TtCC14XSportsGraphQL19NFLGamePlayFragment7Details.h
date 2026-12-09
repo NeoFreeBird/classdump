@@ -9,15 +9,15 @@
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballDetailCategory category;
     Swift.String description;
-    nominal type descriptor for Swift.Int16 endLocation;
-    XSportsGraphQL.NFLGamePlayFragment.Details.EndYardline ? endYardline;
+    nominal type descriptor for Swift.Int16 end_location;
+    XSportsGraphQL.NFLGamePlayFragment.Details.EndYardline ? end_yardline;
     Swift.Bool? nullified;
     XSportsGraphQL.NFLGamePlayFragment.Details.Penalty ? penalty;
     Swift.Array -> XSportsGraphQL.NFLGamePlayFragment.Details.Players players;
     Swift.String? result;
     nominal type descriptor for Swift.Int16 sequence;
-    nominal type descriptor for Swift.Int16 startLocation;
-    Swift.String? teamSide;
+    nominal type descriptor for Swift.Int16 start_location;
+    Swift.String? team_side;
     nominal type descriptor for Swift.Int16 ? yards;
 }
 

@@ -8,11 +8,11 @@
 @interface XElectionsGraphQL.ElectionGeographyFieldsFragment.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? abbreviation;
-    Swift.String? districtLabel;
+    Swift.String? district_label;
     Swift.String? fips;
-    Swift.String? geographyType;
+    Swift.String? geography_type;
     Swift.String? name;
-    Swift.String? shortName;
+    Swift.String? short_name;
 }
 
 @end

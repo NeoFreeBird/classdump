@@ -7,18 +7,18 @@
 
 @interface GraphQLModels.PlaylistOperationResponse.Playlist.Chapters.Metadata.SportsPlayChapterMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 awayScore;
+    nominal type descriptor for Swift.Int32 away_score;
     Swift.String clock;
     Swift.String description;
-    GraphQLScalars.NumericString gameId;
-    nominal type descriptor for Swift.Int32 homeScore;
+    GraphQLScalars.NumericString game_id;
+    nominal type descriptor for Swift.Int32 home_score;
     Swift.String kind;
     Swift.String league;
     nominal type descriptor for Swift.Int32 period;
-    Swift.String playId;
+    Swift.String play_id;
     GraphQLScalars.NumericString sequence;
-    GraphQLScalars.NumericString ? teamId;
-    GraphQLScalars.NumericString ? wallClockMs;
+    GraphQLScalars.NumericString ? team_id;
+    GraphQLScalars.NumericString ? wall_clock_ms;
 }
 
 @end

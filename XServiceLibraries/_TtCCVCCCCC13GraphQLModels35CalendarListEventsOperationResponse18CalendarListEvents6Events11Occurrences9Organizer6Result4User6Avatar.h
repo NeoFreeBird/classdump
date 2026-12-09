@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer.Result.User.Avatar : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? imageUrl;
+    Swift.String? image_url;
 }
 
 @end

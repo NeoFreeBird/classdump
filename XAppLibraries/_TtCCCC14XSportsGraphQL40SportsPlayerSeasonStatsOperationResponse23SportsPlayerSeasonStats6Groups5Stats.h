@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsPlayerSeasonStatsOperationResponse.SportsPlayerSeasonStats.Groups.Stats : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String abbreviation;
-    Swift.String displayValue;
+    Swift.String display_value;
     Swift.String key;
     Swift.String name;
     nominal type descriptor for Swift.Int32 ? rank;

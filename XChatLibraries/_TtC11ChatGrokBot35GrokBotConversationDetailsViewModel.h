@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot35GrokBotConversationDetailsViewModel_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotConversationDetailsHeaderActionPluginListener ?, ChatGrokBot.GrokBotConversationDetailsHeaderActionPluginPoint, ChatGrokBot.GrokBotScribing, GrokBotRelay.GrokBotRepository, Swift.Bool, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConversationDetailsPrimaryBot, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConversationDetailsTemplateSharing, _$s7Combine9PublishedVMn GrokBotRelay.SandAgentSummary, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSbSg, _$s7Combine9PublishedVMn _$sSo7UIImageCSg, _$s7Combine9PublishedVMn _$sySa -> GrokBotRelay.SandAgentSummary, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _TtCs12_SwiftObject;
+@class ChatGrokBot.GrokBotConversationDetailsHeaderActionPluginListener ?, ChatGrokBot.GrokBotConversationDetailsHeaderActionPluginPoint, ChatGrokBot.GrokBotScribing, GrokBotRelay.GrokBotRepository, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConversationDetailsPrimaryBot, _$s7Combine9PublishedVMn ChatGrokBot.GrokBotConversationDetailsTemplateSharing, _$s7Combine9PublishedVMn GrokBotRelay.SandAgentSummary, _$s7Combine9PublishedVMn Swift.Bool, _$s7Combine9PublishedVMn _$sSbSg, _$s7Combine9PublishedVMn _$sSo7UIImageCSg, _$s7Combine9PublishedVMn _$sySa -> GrokBotRelay.SandAgentSummary, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSgXw, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotConversationDetailsViewModel : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -20,7 +20,6 @@
     nominal type descriptor for Combine.Published ChatGrokBot.GrokBotConversationDetailsTemplateSharing _templateSharing;
     ChatGrokBot.GrokBotConversationDetailsHeaderActionPluginListener ? listener;
     weak __C.UIViewController? presenter;
-    Swift.Bool isAttachmentTabsEnabled;
     ChatGrokBot.GrokBotConversationDetailsHeaderActionPluginPoint headerActionPluginPoint;
     GrokBotRelay.GrokBotRepository repository;
     ChatGrokBot.GrokBotScribing scriber;

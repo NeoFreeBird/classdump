@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTagCloudFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? numRows;
-    GraphQLModels.TimelineUrlFragment ? seeMoreUrl;
+    nominal type descriptor for Swift.Int64 ? num_rows;
+    GraphQLModels.TimelineUrlFragment ? see_more_url;
     Swift.Array -> GraphQLModels.TimelineTagCloudTagFragment tags;
 }
 

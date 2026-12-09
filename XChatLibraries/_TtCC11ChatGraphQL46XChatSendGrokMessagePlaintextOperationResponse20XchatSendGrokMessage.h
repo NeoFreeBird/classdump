@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.XChatSendGrokMessagePlaintextOperationResponse.XchatSendGrokMessage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
-    Swift.String? responseText;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
+    Swift.String? response_text;
 }
 
 @end

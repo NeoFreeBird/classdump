@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTombstoneInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment ? richRevealText;
-    GraphQLModels.TimelineRichTextFragment ? richText;
+    GraphQLModels.TimelineRichTextFragment ? rich_reveal_text;
+    GraphQLModels.TimelineRichTextFragment ? rich_text;
 }
 
 @end

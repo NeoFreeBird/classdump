@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.BlockingTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.BlockingTimelineOperationResponse.ViewerV2 ? viewerV2;
+    XAppTimelinesGraphQL.BlockingTimelineOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

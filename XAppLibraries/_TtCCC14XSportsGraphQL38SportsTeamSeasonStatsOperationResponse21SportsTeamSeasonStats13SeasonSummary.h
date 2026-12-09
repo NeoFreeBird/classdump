@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats.SeasonSummary : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayValue;
+    Swift.String display_value;
     Swift.String key;
     Swift.String label;
     Swift.String name;

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SendMessageCreateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.SendMessageCreateOperationResponse.XchatSendCreateMessageEvent ? xchatSendCreateMessageEvent;
+    ChatGraphQL.SendMessageCreateOperationResponse.XchatSendCreateMessageEvent ? xchat_send_create_message_event;
 }
 
 @end

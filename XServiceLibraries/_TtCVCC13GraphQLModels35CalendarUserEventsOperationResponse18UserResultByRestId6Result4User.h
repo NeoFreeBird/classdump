@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CalendarUserEventsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarUserEventsOperationResponse.UserResultByRestId.Result.User.CalendarEvents ? calendarEvents;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.CalendarUserEventsOperationResponse.UserResultByRestId.Result.User.CalendarEvents ? calendar_events;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface XArticlesGraphQL.TweetArticleContentOperationResponse.TweetResultByRestId.Result.TweetWithVisibilityResults.Tweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XArticlesGraphQL.ArticleEntityDataContentFragment ? article;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

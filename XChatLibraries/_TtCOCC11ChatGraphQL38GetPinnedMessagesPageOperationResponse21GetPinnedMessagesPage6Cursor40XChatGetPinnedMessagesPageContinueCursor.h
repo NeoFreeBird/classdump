@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetPinnedMessagesPageOperationResponse.GetPinnedMessagesPage.Cursor.XChatGetPinnedMessagesPageContinueCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? maxMessageSequenceId;
+    nominal type descriptor for GraphQLScalars.NumericString ? max_message_sequence_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetParodyLabelSettingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PCFLabelSettingsFragment ? getParodyLabelSettings;
+    GraphQLModels.PCFLabelSettingsFragment ? get_parody_label_settings;
 }
 
 @end

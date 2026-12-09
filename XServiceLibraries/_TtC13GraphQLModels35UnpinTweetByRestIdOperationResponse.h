@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnpinTweetByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UnpinTweetByRestIdOperationResponse.UnpinTweet ? unpinTweet;
+    GraphQLModels.UnpinTweetByRestIdOperationResponse.UnpinTweet ? unpin_tweet;
 }
 
 @end

@@ -21,6 +21,7 @@
 + (void)_updateDerivativeValuesInOutputs:(id)outputs isBodyBelowAvatar:(_Bool)avatar extendedUsernamePadding:(double)padding;
 + (_Bool)_adjustOutputs:(id)outputs forCanvasWidthWithInputs:(id)inputs;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_computeHorizontalSafeAreaInsetsForCanvasWidth:(double)width window:(id)window traitCollection:(id)collection;
++ (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })horizontalInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets swappedForLayoutDirectionOfTraitCollection:(id)collection;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_computeBarItemInsetsForHorizontalSafeAreaInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets window:(id)window;
 + (double)_floorValue:(double)value displayScale:(double)scale minValue:(double)value;
 + (double)_ceilValue:(double)value displayScale:(double)scale;
@@ -32,6 +33,7 @@
 - (_Bool)_applyCustomDisplayAreaInsetForLineLength;
 - (_Bool)_applyCustomDisplayAreaEdgeInsets;
 - (_Bool)_applyCustomHorizontalSafeAreaAndContentEdgeInsets;
+- (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_horizontalSafeAreaInsetsOutsideDisplayArea;
 - (_Bool)_applyCustomAvatarSize;
 - (_Bool)_applyCustomAccessoryWidth;
 - (_Bool)_applyCustomBodyBelowAvatar;

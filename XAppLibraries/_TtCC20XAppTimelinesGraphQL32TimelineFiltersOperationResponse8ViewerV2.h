@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.TimelineFiltersOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XAppTimelinesGraphQL.TimelineFiltersOperationResponse.ViewerV2.TimelineFilters ? timelineFilters;
+    Swift.Array -> XAppTimelinesGraphQL.TimelineFiltersOperationResponse.ViewerV2.TimelineFilters ? timeline_filters;
 }
 
 @end

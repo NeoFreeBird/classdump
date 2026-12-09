@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTweetFragment.PreviewMetadata.TimelineDraftTweetMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineTweetFragment.PreviewMetadata.TimelineDraftTweetMetadata.DraftTweet draftTweet;
+    GraphQLModels.TimelineTweetFragment.PreviewMetadata.TimelineDraftTweetMetadata.DraftTweet draft_tweet;
 }
 
 @end

@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.CommunityActionsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.CommunitySpotlightSetupActionResultFragment communitySpotlightSetupActionResult;
-    GraphQLModels.Union GraphQLModels.CommunityDeleteActionResultFragment deleteActionResult;
-    GraphQLModels.Union GraphQLModels.CommunityActionsFragment.JoinActionResult joinActionResult;
-    GraphQLModels.Union GraphQLModels.CommunityActionsFragment.LeaveActionResult leaveActionResult;
-    GraphQLModels.Union GraphQLModels.CommunityTweetPinActionResultFragment pinActionResult;
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.Union GraphQLModels.CommunitySpaceCreateActionResultFragment spaceCreateActionResult;
+    GraphQLModels.Union GraphQLModels.CommunitySpotlightSetupActionResultFragment community_spotlight_setup_action_result;
+    GraphQLModels.Union GraphQLModels.CommunityDeleteActionResultFragment delete_action_result;
+    GraphQLModels.Union GraphQLModels.CommunityActionsFragment.JoinActionResult join_action_result;
+    GraphQLModels.Union GraphQLModels.CommunityActionsFragment.LeaveActionResult leave_action_result;
+    GraphQLModels.Union GraphQLModels.CommunityTweetPinActionResultFragment pin_action_result;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.Union GraphQLModels.CommunitySpaceCreateActionResultFragment space_create_action_result;
 }
 
 @end

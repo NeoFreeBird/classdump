@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SelfCustodyBackupStatusOperationResponse.FetchSelfCustodyBackup : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString updatedAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString updated_at_ms;
 }
 
 @end

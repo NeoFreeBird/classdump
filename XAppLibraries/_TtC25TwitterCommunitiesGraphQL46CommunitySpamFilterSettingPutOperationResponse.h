@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunitySpamFilterSettingPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communitySpamFilterSettingPut;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_spam_filter_setting_put;
 }
 
 @end

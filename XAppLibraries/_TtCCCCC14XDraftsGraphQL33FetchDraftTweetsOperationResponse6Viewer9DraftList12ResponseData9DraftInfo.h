@@ -7,8 +7,8 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.DraftInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? createdAt;
-    nominal type descriptor for Swift.Int64 ? updatedAt;
+    nominal type descriptor for Swift.Int64 ? created_at;
+    nominal type descriptor for Swift.Int64 ? updated_at;
 }
 
 @end

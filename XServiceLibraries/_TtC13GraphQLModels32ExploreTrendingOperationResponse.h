@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExploreTrendingOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ExploreTrendingOperationResponse.TrendingExploreMixerTimeline ? trendingExploreMixerTimeline;
+    GraphQLModels.ExploreTrendingOperationResponse.TrendingExploreMixerTimeline ? trending_explore_mixer_timeline;
 }
 
 @end

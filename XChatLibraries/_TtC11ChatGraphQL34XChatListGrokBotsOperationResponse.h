@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatListGrokBotsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatListGrokBotsOperationResponse.XchatListGrokBots xchatListGrokBots;
+    ChatGraphQL.XChatListGrokBotsOperationResponse.XchatListGrokBots xchat_list_grok_bots;
 }
 
 @end

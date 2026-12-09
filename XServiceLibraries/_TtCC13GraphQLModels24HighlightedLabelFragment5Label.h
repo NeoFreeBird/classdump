@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.HighlightedLabelFragment.Label : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.HighlightedLabelFragment.Label.AuxiliaryUserLabels ? auxiliaryUserLabels;
+    Swift.Array -> GraphQLModels.HighlightedLabelFragment.Label.AuxiliaryUserLabels ? auxiliary_user_labels;
     GraphQLModels.HighlightedLabelFragment.Label.Badge ? badge;
     Swift.String description;
     GraphQLModels.HighlightedLabelFragment.Label.Icon ? icon;
-    GraphQLModels.TimelineRichTextLiteFragment ? longDescription;
+    GraphQLModels.TimelineRichTextLiteFragment ? long_description;
     GraphQLModels.TimelineUrlFragment ? url;
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelDisplayType ? userLabelDisplayType;
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelType ? userLabelType;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelDisplayType ? user_label_display_type;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelType ? user_label_type;
 }
 
 @end

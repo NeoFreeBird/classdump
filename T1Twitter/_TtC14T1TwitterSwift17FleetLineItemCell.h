@@ -16,6 +16,7 @@
     T1TwitterSwift.FleetLineGameItemView ? gameItemView;
     __C.TFNLongPressGestureRecognizer? longPressRecognizer;
     __C.TIPImagePipeline? imagePipeline;
+    Swift.Bool limitsAnimationFrameRate;
     T1TwitterSwift.FleetLineItemCellDelegate ? delegate;
     T1TwitterSwift.AvatarPresenceViewLoadingState state;
     Swift.Array -> T1TwitterSwift.FleetLineItemCell.SpaceSecondaryInfoType spaceSecondaryInfoDisplayOrder;

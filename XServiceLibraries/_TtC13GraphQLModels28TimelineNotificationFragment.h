@@ -8,12 +8,12 @@
 @interface GraphQLModels.TimelineNotificationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    Swift.String? notificationIcon;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? notificationSocialContext;
-    GraphQLModels.TimelineUrlFragment notificationUrl;
-    GraphQLModels.TimelineRichTextFragment ? richMessage;
+    Swift.String? notification_icon;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? notification_social_context;
+    GraphQLModels.TimelineUrlFragment notification_url;
+    GraphQLModels.TimelineRichTextFragment ? rich_message;
     GraphQLModels.Union GraphQLModels.TimelineNotificationFragment.Template ? template;
-    GraphQLScalars.DateTime ? timestampMs;
+    GraphQLScalars.DateTime ? timestamp_ms;
 }
 
 @end

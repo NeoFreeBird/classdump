@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnfavoriteTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? unfavoriteTweet;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? unfavorite_tweet;
 }
 
 @end

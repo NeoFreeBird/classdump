@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateMentionSettingsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? updateMentionSettings;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? update_mention_settings;
 }
 
 @end

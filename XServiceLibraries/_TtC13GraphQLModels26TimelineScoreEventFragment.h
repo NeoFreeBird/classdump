@@ -8,17 +8,17 @@
 @interface GraphQLModels.TimelineScoreEventFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? category;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineEventState ? eventState;
-    Swift.String? gameClock;
-    Swift.String? gameClockPeriod;
-    Swift.String? gameState;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineEventState ? event_state;
+    Swift.String? game_clock;
+    Swift.String? game_clock_period;
+    Swift.String? game_state;
     Swift.String id;
     Swift.Array -> GraphQLModels.TimelineScoreEventParticipantFragment ? participants;
-    GraphQLModels.TimelineUrlFragment ? scoreEventUrl;
-    Swift.String? scoreFormat;
-    nominal type descriptor for Swift.Int64 ? startTimeMillis;
+    GraphQLModels.TimelineUrlFragment ? score_event_url;
+    Swift.String? score_format;
+    nominal type descriptor for Swift.Int64 ? start_time_millis;
     Swift.String? summary;
-    Swift.String? winnerId;
+    Swift.String? winner_id;
 }
 
 @end

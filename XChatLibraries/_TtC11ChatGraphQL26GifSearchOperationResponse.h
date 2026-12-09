@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GifSearchOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GifSearchOperationResponse.GifSearchSlice ? gifSearchSlice;
+    ChatGraphQL.GifSearchOperationResponse.GifSearchSlice ? gif_search_slice;
 }
 
 @end

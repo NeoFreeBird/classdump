@@ -8,9 +8,9 @@
 @interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.Cursor cursor;
-    Swift.Array -> ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof ? socialProof;
-    nominal type descriptor for Swift.Int32 ? totalCount;
-    Swift.Array -> ChatGraphQL.XChatUserResultsFragment userIdsResults;
+    Swift.Array -> ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof ? social_proof;
+    nominal type descriptor for Swift.Int32 ? total_count;
+    Swift.Array -> ChatGraphQL.XChatUserResultsFragment user_ids_results;
 }
 
 @end

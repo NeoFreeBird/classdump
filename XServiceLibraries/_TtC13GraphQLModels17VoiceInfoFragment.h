@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.VoiceInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? audioSpaceId;
-    Swift.String? audioSpaceTitle;
-    Swift.Array -> nominal type descriptor for Swift.Int16 ? audiowaveValues;
-    nominal type descriptor for Swift.Int16 ? clipIndex;
-    nominal type descriptor for Swift.Int16 ? numberOfClips;
-    nominal type descriptor for Swift.Int32 ? totalDurationMillis;
+    Swift.String? audio_space_id;
+    Swift.String? audio_space_title;
+    Swift.Array -> nominal type descriptor for Swift.Int16 ? audiowave_values;
+    nominal type descriptor for Swift.Int16 ? clip_index;
+    nominal type descriptor for Swift.Int16 ? number_of_clips;
+    nominal type descriptor for Swift.Int32 ? total_duration_millis;
 }
 
 @end

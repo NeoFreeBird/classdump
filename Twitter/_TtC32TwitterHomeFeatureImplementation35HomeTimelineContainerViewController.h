@@ -91,7 +91,6 @@
 - (void)twitterDidFinishStarting:(id)starting;
 - (void)accountDidUpdate:(id)update;
 - (void)featureSwitchesDidUpdate:(id)update;
-- (void)accountUserDefaultsDidUpdate:(id)update;
 - (void)quickFreeTrialDidActivate:(id)activate;
 - (void)timelineDidUpdate:(id)update;
 - (_Bool)becomeFirstResponder;

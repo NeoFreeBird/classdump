@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTweetFragment.PrerollMetadata.Preroll.MediaInfo.CallToAction : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? callToActionType;
+    Swift.String? call_to_action_type;
     Swift.String? url;
 }
 

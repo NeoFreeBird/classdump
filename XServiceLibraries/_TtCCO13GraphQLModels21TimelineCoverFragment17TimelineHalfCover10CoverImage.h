@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineCoverFragment.TimelineHalfCover.CoverImage : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineImageVariantFragment image;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineImageAnimationType ? imageAnimationType;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineImageDisplayType imageDisplayType;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineImageAnimationType ? image_animation_type;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineImageDisplayType image_display_type;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.GetMessageReadTimestampsOperationResponse.GetMessageReadTimestamps.MessageReadTimestamps : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? seenAtTimestampMsec;
-    ChatGraphQL.GetMessageReadTimestampsOperationResponse.GetMessageReadTimestamps.MessageReadTimestamps.ViewingUserResults viewingUserResults;
+    nominal type descriptor for GraphQLScalars.NumericString ? seen_at_timestamp_msec;
+    ChatGraphQL.GetMessageReadTimestampsOperationResponse.GetMessageReadTimestamps.MessageReadTimestamps.ViewingUserResults viewing_user_results;
 }
 
 @end

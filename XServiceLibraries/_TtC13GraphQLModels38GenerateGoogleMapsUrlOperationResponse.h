@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GenerateGoogleMapsUrlOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? generateGMapsUrlFromAddress;
+    Swift.String? generate_g_maps_url_from_address;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia.GrokImageAnnotation : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String prompt;
-    Swift.String? upsampledPrompt;
+    Swift.String? upsampled_prompt;
 }
 
 @end

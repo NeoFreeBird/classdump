@@ -14,6 +14,10 @@
 + (_Bool)isQuickComposerEnabledWithFeatureSwitches:(id)switches;
 + (_Bool)isQuickComposerEnabledNoImpressionWithFeatureSwitches:(id)switches;
 + (_Bool)isPostZoomEnabledWithFeatureSwitches:(id)switches;
++ (id)tabBarHighlightsDidChangeNotification;
++ (_Bool)isTabBarHighlightsSettingOn;
++ (void)setIsTabBarHighlightsSettingOn:(_Bool)on;
++ (_Bool)isTabBarHighlightsSettingAvailableWithFeatureSwitches:(id)switches;
 
 /* instance methods */
 - (id)initWithFeatureSwitches:(id)switches isSecondFactorSatisfied:(_Bool)satisfied;

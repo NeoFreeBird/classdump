@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.NFLGameScoreUpdateFragment.Situation : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int16 ? down;
-    XSportsGraphQL.NFLGameScoreUpdateFragment.Situation.PossessionTeam ? possessionTeam;
+    XSportsGraphQL.NFLGameScoreUpdateFragment.Situation.PossessionTeam ? possession_team;
     nominal type descriptor for Swift.Int16 ? yardline;
-    XSportsGraphQL.NFLGameScoreUpdateFragment.Situation.YardlineTeam ? yardlineTeam;
+    XSportsGraphQL.NFLGameScoreUpdateFragment.Situation.YardlineTeam ? yardline_team;
     nominal type descriptor for Swift.Int16 ? yfd;
 }
 

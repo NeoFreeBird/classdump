@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TargetingCriterionFragment.Metadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? countryCode;
-    GraphQLModels.Enumeration GraphQLScalars.LocationType ? locationType;
+    Swift.String? country_code;
+    GraphQLModels.Enumeration GraphQLScalars.LocationType ? location_type;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UnlockXChatNumberOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UnlockXChatNumberOperationResponse.XchatUnlockXNumber xchatUnlockXNumber;
+    ChatGraphQL.UnlockXChatNumberOperationResponse.XchatUnlockXNumber xchat_unlock_x_number;
 }
 
 @end

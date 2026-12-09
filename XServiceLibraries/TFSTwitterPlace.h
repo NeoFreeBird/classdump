@@ -36,7 +36,6 @@
 
 /* class methods */
 + (_Bool)supportsSecureCoding;
-+ (void)setSupportsSecureCoding:(_Bool)coding;
 
 /* instance methods */
 - (id)initWithPlaceID:(id)id fullName:(id)name name:(id)name streetAddress:(id)address username:(id)username placeType:(long long)type boundingBox:(id)box centroid:(id)centroid vendorInfo:(id)info searchRequestID:(id)id;

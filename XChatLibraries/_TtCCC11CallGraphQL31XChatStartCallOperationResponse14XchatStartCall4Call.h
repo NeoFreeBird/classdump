@@ -7,11 +7,11 @@
 
 @interface CallGraphQL.XChatStartCallOperationResponse.XchatStartCall.Call : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool audioOnly;
-    Swift.String callId;
-    Swift.String? conversationId;
-    nominal type descriptor for GraphQLScalars.NumericString createdAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString hostUserId;
+    Swift.Bool audio_only;
+    Swift.String call_id;
+    Swift.String? conversation_id;
+    nominal type descriptor for GraphQLScalars.NumericString created_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString host_user_id;
     Swift.Bool p2p;
     Swift.Array -> CallGraphQL.XChatStartCallOperationResponse.XchatStartCall.Call.Participants participants;
 }

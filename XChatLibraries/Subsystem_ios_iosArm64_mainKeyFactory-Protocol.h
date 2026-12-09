@@ -10,14 +10,14 @@
 /* required instance methods */
 - (void)computeSharedSecretPublicKey:(id)key privateKey:(id)key completionHandler:(id /* block */)handler;
 - (void)computeSharedSecretPublicKey:(id)key privateKey:(id)key completionHandler:(id /* block */)handler;
-- (void)decryptBytesWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
-- (void)decryptBytesWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
-- (void)decryptWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
-- (void)decryptWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
-- (void)encryptBytesWithPublicKeyPublicKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
-- (void)encryptBytesWithPublicKeyPublicKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
-- (void)encryptWithPublicKeyPublicKey:(id)key convKey:(id)key completionHandler:(id /* block */)handler;
-- (void)encryptWithPublicKeyPublicKey:(id)key convKey:(id)key completionHandler:(id /* block */)handler;
+- (void)decryptBytesWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes completionHandler:(id /* block */)handler;
+- (void)decryptBytesWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes completionHandler:(id /* block */)handler;
+- (void)decryptWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes completionHandler:(id /* block */)handler;
+- (void)decryptWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes completionHandler:(id /* block */)handler;
+- (void)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
+- (void)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes completionHandler:(id /* block */)handler;
+- (void)encryptWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key convKey:(id)key completionHandler:(id /* block */)handler;
+- (void)encryptWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key convKey:(id)key completionHandler:(id /* block */)handler;
 - (void)generateConversationKeyWithCompletionHandler:(id /* block */)handler;
 - (void)generateConversationKeyWithCompletionHandler:(id /* block */)handler;
 - (void)generateKeyPairPurpose:(id)purpose completionHandler:(id /* block */)handler;

@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityLeaveOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityLeave;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_leave;
 }
 
 @end

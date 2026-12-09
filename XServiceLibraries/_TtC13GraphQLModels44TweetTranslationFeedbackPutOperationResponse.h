@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetTranslationFeedbackPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweetTranslationFeedbackPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? tweet_translation_feedback_put;
 }
 
 @end

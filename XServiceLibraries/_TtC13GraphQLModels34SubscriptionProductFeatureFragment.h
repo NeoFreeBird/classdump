@@ -8,8 +8,8 @@
 @interface GraphQLModels.SubscriptionProductFeatureFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.SubscriptionProductFeatureConfigFragment ? config;
-    Swift.String restId;
-    GraphQLModels.UndoTweetSettingsFragment ? undoTweetSettings;
+    Swift.String rest_id;
+    GraphQLModels.UndoTweetSettingsFragment ? undo_tweet_settings;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.ProfileSeasonScheduleOperationResponse.UserResults.Result.User.SportsProfile.SeasonSchedule.Games.Game.SportsProfileNbaGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NBAScheduleGameFragment nbaGame;
+    XSportsGraphQL.NBAScheduleGameFragment nba_game;
 }
 
 @end

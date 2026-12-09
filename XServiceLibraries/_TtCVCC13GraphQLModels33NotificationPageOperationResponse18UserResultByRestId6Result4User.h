@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.NotificationPageOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PageFragment ? notificationPage;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.PageFragment ? notification_page;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

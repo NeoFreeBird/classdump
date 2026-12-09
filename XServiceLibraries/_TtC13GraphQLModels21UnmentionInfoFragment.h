@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnmentionInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.UnmentionInfoFragment.UnmentionedUsersResults ? unmentionedUsersResults;
+    Swift.Array -> GraphQLModels.UnmentionInfoFragment.UnmentionedUsersResults ? unmentioned_users_results;
 }
 
 @end

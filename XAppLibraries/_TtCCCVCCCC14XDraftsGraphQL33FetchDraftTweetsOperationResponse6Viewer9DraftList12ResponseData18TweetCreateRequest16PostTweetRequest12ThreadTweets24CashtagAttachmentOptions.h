@@ -7,8 +7,8 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.CashtagAttachmentOptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String restId;
-    nominal type descriptor for Swift.Int32 ? sizeVariant;
+    Swift.String rest_id;
+    nominal type descriptor for Swift.Int32 ? size_variant;
 }
 
 @end

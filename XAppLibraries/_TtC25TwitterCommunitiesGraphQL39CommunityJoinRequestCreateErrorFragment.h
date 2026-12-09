@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestCreateErrorFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityJoinRequestCreateErrorReason errorReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityJoinRequestCreateErrorReason error_reason;
     Swift.String? message;
 }
 

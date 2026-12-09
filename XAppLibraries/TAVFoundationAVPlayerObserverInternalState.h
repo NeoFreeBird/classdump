@@ -29,6 +29,7 @@
 @property (nonatomic) double effectiveRate;
 @property (copy, nonatomic) NSArray *availableMediaCharacteristicsWithMediaSelectionOptions;
 @property (copy, nonatomic) NSDictionary *mediaSelectionGroups;
+@property (weak, nonatomic) AVPlayerItem *mediaSelectionGroupsItem;
 @property (copy, nonatomic) AVPlayerItemErrorLog *errorLog;
 @property (copy, nonatomic) id /* block */ synchronizeNotifyBlock;
 @property (nonatomic) struct { long long x0; int x1; unsigned int x2; long long x3; } duration;

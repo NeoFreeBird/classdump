@@ -7,8 +7,8 @@
 
 @interface XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer.UserResults.Result.User.BookmarkCollectionsSlice ? bookmarkCollectionsSlice;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer.UserResults.Result.User.BookmarkCollectionsSlice ? bookmark_collections_slice;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

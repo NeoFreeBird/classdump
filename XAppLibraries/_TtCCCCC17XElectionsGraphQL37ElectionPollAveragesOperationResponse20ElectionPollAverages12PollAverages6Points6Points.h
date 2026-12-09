@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionPollAveragesOperationResponse.ElectionPollAverages.PollAverages.Points.Points : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? date;
-    Swift.String? seriesKey;
+    Swift.String? series_key;
     Swift.Double? value;
 }
 

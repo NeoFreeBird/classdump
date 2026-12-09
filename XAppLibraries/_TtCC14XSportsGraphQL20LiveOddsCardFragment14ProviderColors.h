@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.LiveOddsCardFragment.ProviderColors : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String primaryHex;
-    Swift.String? secondaryHex;
+    Swift.String primary_hex;
+    Swift.String? secondary_hex;
 }
 
 @end

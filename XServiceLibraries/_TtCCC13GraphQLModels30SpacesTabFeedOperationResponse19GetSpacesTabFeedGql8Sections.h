@@ -8,7 +8,7 @@
 @interface GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql.Sections : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql.Sections.Items items;
-    GraphQLModels.Enumeration GraphQLScalars.SpacesTabSectionTypeGql sectionType;
+    GraphQLModels.Enumeration GraphQLScalars.SpacesTabSectionTypeGql section_type;
     Swift.String? subtitle;
     Swift.String title;
 }

@@ -8,8 +8,8 @@
 @interface GraphQLModels.ProfessionalFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.BusinessCategoryFragment ? category;
-    GraphQLModels.Enumeration GraphQLScalars.ProfessionalType ? professionalType;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.Enumeration GraphQLScalars.ProfessionalType ? professional_type;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

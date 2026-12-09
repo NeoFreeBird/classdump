@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.ChatPermissions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.CanDmReason ? canDmReason;
-    Swift.Bool? isTrusted;
+    GraphQLModels.Enumeration GraphQLScalars.CanDmReason ? can_dm_reason;
+    Swift.Bool? is_trusted;
 }
 
 @end

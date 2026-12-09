@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatGrokSearchPageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatGrokSearchPageOperationResponse.GetGrokSearchPage ? getGrokSearchPage;
+    ChatGraphQL.XChatGrokSearchPageOperationResponse.GetGrokSearchPage ? get_grok_search_page;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineSpellingFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? originalQuery;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineSpellingActionType ? spellingAction;
-    GraphQLModels.TimelineTextResultFragment spellingResult;
+    Swift.String? original_query;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineSpellingActionType ? spelling_action;
+    GraphQLModels.TimelineTextResultFragment spelling_result;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateNoteTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CreateNoteTweetOperationResponse.NotetweetCreate ? notetweetCreate;
+    GraphQLModels.CreateNoteTweetOperationResponse.NotetweetCreate ? notetweet_create;
 }
 
 @end

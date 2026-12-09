@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.SoccerLineupTeamFragment.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? jerseyNumber;
+    nominal type descriptor for Swift.Int32 ? jersey_number;
     Swift.String name;
     XSportsGraphQL.SoccerLineupTeamFragment.Players.Player ? player;
-    Swift.String sportradarId;
+    Swift.String sportradar_id;
     Swift.Bool starter;
     Swift.String? type;
 }

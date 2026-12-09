@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.SportsHubEventFragment.Branding.BackdropLight : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 angleDegrees;
+    nominal type descriptor for Swift.Int32 angle_degrees;
     [Swift.String] colors;
-    Swift.String? imageUrl;
+    Swift.String? image_url;
 }
 
 @end

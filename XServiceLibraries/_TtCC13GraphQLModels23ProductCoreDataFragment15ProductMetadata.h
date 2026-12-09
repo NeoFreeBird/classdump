@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ProductCoreDataFragment.ProductMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString productKey;
+    GraphQLScalars.NumericString product_key;
 }
 
 @end

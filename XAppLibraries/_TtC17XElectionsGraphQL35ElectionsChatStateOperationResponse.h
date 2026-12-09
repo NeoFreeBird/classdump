@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionsChatStateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionsChatStateOperationResponse.ElectionsChatState electionsChatState;
+    XElectionsGraphQL.ElectionsChatStateOperationResponse.ElectionsChatState elections_chat_state;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface PaymentsGraphQL.PaymentsLinkPayoutAccountOperationResponse.XpaymentsLinkPayoutAccount.XPaymentsLinkPayoutAccountFailure.Errors : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsLinkPayoutAccountErrorCode errorCode;
-    Swift.String errorMessage;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsLinkPayoutAccountErrorCode error_code;
+    Swift.String error_message;
 }
 
 @end

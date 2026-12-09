@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.DeleteProfileBlockOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ExpandedBioGraphQL.DeleteProfileBlockOperationResponse.DeleteProfileBlock ? deleteProfileBlock;
+    ExpandedBioGraphQL.DeleteProfileBlockOperationResponse.DeleteProfileBlock ? delete_profile_block;
 }
 
 @end

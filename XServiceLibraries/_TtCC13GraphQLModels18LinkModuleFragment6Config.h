@@ -8,7 +8,7 @@
 @interface GraphQLModels.LinkModuleFragment.Config : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.CallToAction ? cta;
-    Swift.String? rawUrl;
+    Swift.String? raw_url;
 }
 
 @end

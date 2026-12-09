@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String description;
     nominal type descriptor for Swift.Int16 length;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballStreakType streakType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballStreakType streak_type;
 }
 
 @end

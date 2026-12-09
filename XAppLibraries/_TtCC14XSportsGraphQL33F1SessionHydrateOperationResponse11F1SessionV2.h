@@ -10,9 +10,9 @@
     Swift.Array -> XSportsGraphQL.F1SessionResultFragment classification;
     Swift.String id;
     XSportsGraphQL.F1SessionHydrateOperationResponse.F1SessionV2.Info ? info;
-    XSportsGraphQL.F1SessionHydrateOperationResponse.F1SessionV2.LapChart ? lapChart;
+    XSportsGraphQL.F1SessionHydrateOperationResponse.F1SessionV2.LapChart ? lap_chart;
     Swift.Array -> XSportsGraphQL.F1SessionPartFragment parts;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLScalars.NumericString ? version;
 }
 

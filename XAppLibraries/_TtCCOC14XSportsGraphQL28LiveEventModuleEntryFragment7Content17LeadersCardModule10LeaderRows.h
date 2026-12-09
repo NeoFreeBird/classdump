@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.LeadersCardModule.LeaderRows : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String categoryKey;
+    Swift.String category_key;
     Swift.String label;
     XSportsGraphQL.LiveLeaderSideFragment ? leading;
     XSportsGraphQL.LiveLeaderSideFragment ? trailing;

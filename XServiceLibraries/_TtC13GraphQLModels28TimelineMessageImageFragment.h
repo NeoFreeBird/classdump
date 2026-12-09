@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineMessageImageFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? backgroundColor;
-    Swift.Array -> GraphQLModels.TimelineImageVariantFragment imageVariants;
+    Swift.String? background_color;
+    Swift.Array -> GraphQLModels.TimelineImageVariantFragment image_variants;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface ChatGraphQL.BookingLinkTimesOperationResponse.CalendarBookingTimes.OwnerBookings : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatGraphQL.BookingLinkOwnerFragment ? booker;
-    Swift.String? bookerEmail;
-    nominal type descriptor for GraphQLScalars.NumericString startMin;
+    Swift.String? booker_email;
+    nominal type descriptor for GraphQLScalars.NumericString start_min;
 }
 
 @end

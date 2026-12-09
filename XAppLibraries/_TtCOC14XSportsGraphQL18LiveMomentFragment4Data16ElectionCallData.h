@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.LiveMomentFragment.Data.ElectionCallData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String callType;
+    Swift.String call_type;
     Swift.String? caller;
-    Swift.Bool isRetracted;
+    Swift.Bool is_retracted;
     XSportsGraphQL.LiveStatValueFragment ? margin;
-    nominal type descriptor for GraphQLScalars.NumericString ? winnerEntityRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? winner_entity_rest_id;
 }
 
 @end

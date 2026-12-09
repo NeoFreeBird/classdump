@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.PasskeyAuthSettingsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.PasskeyAuthSettingsOperationResponse.UserResultByRestId.Result.User.PasskeyAuthSettingsWithView ? passkeyAuthSettingsWithView;
-    GraphQLScalars.NumericString restId;
+    Swift.Array -> GraphQLModels.PasskeyAuthSettingsOperationResponse.UserResultByRestId.Result.User.PasskeyAuthSettingsWithView ? passkey_auth_settings_with_view;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

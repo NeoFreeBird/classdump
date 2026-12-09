@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetUsersByIdsForXChatOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetUsersByIdsForXChatOperationResponse.GetMemberResults ? getMemberResults;
+    ChatGraphQL.GetUsersByIdsForXChatOperationResponse.GetMemberResults ? get_member_results;
 }
 
 @end

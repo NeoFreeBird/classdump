@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AudioSpaceDeleteSharingOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? audiospaceDeleteSharing;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? audiospace_delete_sharing;
 }
 
 @end

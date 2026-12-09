@@ -10,10 +10,10 @@
 /* required instance methods */
 - (id)computeSharedSecretPublicKey:(id)key privateKey:(id)key;
 - (id)computeSharedSecretPublicKey:(id)key privateKey:(id)key;
-- (id)decryptBytesWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes;
-- (id)decryptBytesWithPrivateKeyPrivateKey:(id)key bytes:(id)bytes;
-- (id)encryptBytesWithPublicKeyPublicKey:(id)key bytes:(id)bytes;
-- (id)encryptBytesWithPublicKeyPublicKey:(id)key bytes:(id)bytes;
+- (id)decryptBytesWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes;
+- (id)decryptBytesWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes;
+- (id)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes;
+- (id)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes;
 - (id)generateConversationKey;
 - (id)generateKeyPairPurpose:(id)purpose;
 - (id)generateKeyPairPurpose:(id)purpose;

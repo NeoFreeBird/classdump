@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts.Items.FundingSources.Slice.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? creditLimit;
+    nominal type descriptor for Swift.Int64 ? credit_limit;
     Swift.String? currency;
     Swift.String? description;
     Swift.String id;
-    Swift.Bool? isAbleToFund;
-    Swift.Bool? isInAppPurchase;
-    GraphQLScalars.NumericString ? restId;
+    Swift.Bool? is_able_to_fund;
+    Swift.Bool? is_in_app_purchase;
+    GraphQLScalars.NumericString ? rest_id;
     GraphQLModels.Enumeration GraphQLScalars.HubbleFundingSourceType ? type;
 }
 

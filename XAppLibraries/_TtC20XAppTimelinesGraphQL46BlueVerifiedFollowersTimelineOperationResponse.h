@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.BlueVerifiedFollowersTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.BlueVerifiedFollowersTimelineOperationResponse.UserResultByRestId userResultByRestId;
+    XAppTimelinesGraphQL.BlueVerifiedFollowersTimelineOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

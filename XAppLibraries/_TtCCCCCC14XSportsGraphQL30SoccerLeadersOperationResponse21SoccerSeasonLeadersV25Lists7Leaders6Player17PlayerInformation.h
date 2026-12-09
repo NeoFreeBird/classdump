@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.SoccerLeadersOperationResponse.SoccerSeasonLeadersV2.Lists.Leaders.Player.PlayerInformation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? headshotMedium;
-    XSportsGraphQL.SportsRosterXAccountFragment ? userResults;
+    Swift.String? headshot_medium;
+    XSportsGraphQL.SportsRosterXAccountFragment ? user_results;
 }
 
 @end

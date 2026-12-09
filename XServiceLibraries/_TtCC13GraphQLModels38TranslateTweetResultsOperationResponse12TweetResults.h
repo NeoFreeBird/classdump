@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TranslateTweetResultsOperationResponse.TweetResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.TranslateTweetResultsOperationResponse.TweetResults.Result ? result;
 }
 

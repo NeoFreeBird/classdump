@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ProfileUserLiveTimelineEntryIDsOperationResponse.UserResultByRestId.Result.User.ProfileUserLiveTimeline.Timeline.Instructions.TimelinePinEntry.Entry : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String entryId;
+    Swift.String entry_id;
 }
 
 @end

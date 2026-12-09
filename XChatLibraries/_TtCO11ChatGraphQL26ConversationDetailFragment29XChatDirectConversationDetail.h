@@ -7,14 +7,14 @@
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatDirectConversationDetail : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.ChatThemeChangeFragment ? chatTheme;
-    Swift.String? conversationId;
-    Swift.Bool? isArchived;
-    Swift.Bool? isGrokEnabled;
-    Swift.Bool? isMuted;
-    nominal type descriptor for GraphQLScalars.NumericString ? messageTtlMsec;
-    Swift.Array -> ChatGraphQL.XChatUserResultsFragment ? participantsResults;
-    Swift.Bool? screenCaptureBlockingEnabled;
+    ChatGraphQL.ChatThemeChangeFragment ? chat_theme;
+    Swift.String? conversation_id;
+    Swift.Bool? is_archived;
+    Swift.Bool? is_grok_enabled;
+    Swift.Bool? is_muted;
+    nominal type descriptor for GraphQLScalars.NumericString ? message_ttl_msec;
+    Swift.Array -> ChatGraphQL.XChatUserResultsFragment ? participants_results;
+    Swift.Bool? screen_capture_blocking_enabled;
 }
 
 @end

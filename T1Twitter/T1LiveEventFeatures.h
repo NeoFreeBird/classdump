@@ -31,6 +31,7 @@
 - (_Bool)isLiveEventSquishyHeaderMultiVideoCarouselPinningEnabled;
 - (_Bool)isLiveEventHeaderLockingEnabled;
 - (_Bool)isLiveEventSquishyHeaderShowTapToExpandLabelEnabled;
+- (_Bool)isLiveEventSquishyHeaderCollapsedTitleEnabled;
 - (double)liveEventMultiVideoAutoAdvanceTransitionDuration;
 - (_Bool)isLiveEventInterstitialSeenCacheEnabled;
 

@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia.GrokImageAnnotation ? grokImageAnnotation;
+    GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia.GrokImageAnnotation ? grok_image_annotation;
     Swift.String id;
-    GraphQLModels.ApiMangaTranslateFragment ? mangaTranslatedMediaWithAvailability;
-    Swift.String? mediaKey;
-    GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia.WatchInfo ? watchInfo;
+    GraphQLModels.ApiMangaTranslateFragment ? manga_translated_media_with_availability;
+    Swift.String? media_key;
+    GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia.WatchInfo ? watch_info;
 }
 
 @end

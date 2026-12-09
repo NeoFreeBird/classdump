@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarSetEventMetadataOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarSetEventMetadataOperationResponse.CalendarSetEventMetadata calendarSetEventMetadata;
+    GraphQLModels.CalendarSetEventMetadataOperationResponse.CalendarSetEventMetadata calendar_set_event_metadata;
 }
 
 @end

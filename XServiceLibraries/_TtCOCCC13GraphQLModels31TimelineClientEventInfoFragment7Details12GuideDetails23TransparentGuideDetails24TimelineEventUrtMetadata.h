@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails.TimelineEventUrtMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? categoryModule;
-    GraphQLScalars.NumericString ? eventId;
-    Swift.String? impressionId;
-    Swift.Bool? isHero;
+    Swift.String? category_module;
+    GraphQLScalars.NumericString ? event_id;
+    Swift.String? impression_id;
+    Swift.Bool? is_hero;
     nominal type descriptor for Swift.Int16 ? position;
-    Swift.String? sourceId;
-    Swift.String? sourceName;
+    Swift.String? source_id;
+    Swift.String? source_name;
 }
 
 @end

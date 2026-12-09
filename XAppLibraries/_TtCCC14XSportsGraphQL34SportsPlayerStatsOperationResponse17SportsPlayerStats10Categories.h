@@ -9,8 +9,8 @@
     /* instance variables */
     Swift.String abbreviation;
     Swift.Array -> XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Categories.Entries entries;
-    Swift.String groupKey;
-    Swift.String groupName;
+    Swift.String group_key;
+    Swift.String group_name;
     Swift.String key;
     Swift.String name;
 }

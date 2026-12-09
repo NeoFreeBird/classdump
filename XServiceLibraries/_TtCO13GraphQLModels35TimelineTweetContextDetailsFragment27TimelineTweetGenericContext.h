@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTweetContextDetailsFragment.TimelineTweetGenericContext : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String primaryText;
-    Swift.String? secondaryText;
+    Swift.String primary_text;
+    Swift.String? secondary_text;
     GraphQLModels.TimelineUrlFragment url;
 }
 

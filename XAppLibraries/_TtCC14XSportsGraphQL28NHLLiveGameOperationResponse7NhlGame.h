@@ -9,10 +9,10 @@
     /* instance variables */
     XSportsGraphQL.NHLLiveGameOperationResponse.NhlGame.Boxscore ? boxscore;
     Swift.String id;
-    XSportsGraphQL.NHLLineScoreFragment ? lineScore;
+    XSportsGraphQL.NHLLineScoreFragment ? line_score;
     XSportsGraphQL.NHLLiveStateFragment ? live;
     XSportsGraphQL.NHLPlayByPlayFragment ? plays;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.NHLLiveGameOperationResponse.NhlGame.Summary ? summary;
 }
 

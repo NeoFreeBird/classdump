@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastRespondToCohostInviteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastRespondToCohostInviteOperationResponse.BroadcastRespondToCohostInviteGql broadcastRespondToCohostInviteGql;
+    GraphQLModels.BroadcastRespondToCohostInviteOperationResponse.BroadcastRespondToCohostInviteGql broadcast_respond_to_cohost_invite_gql;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClearCacheFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? retainViewportItems;
+    Swift.Bool? retain_viewport_items;
 }
 
 @end

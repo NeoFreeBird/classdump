@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.FollowTeamRosterOperationResponse.FollowTeamRoster : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FollowSportsTeamRosterError ? error;
-    nominal type descriptor for Swift.Int32 followedCount;
+    nominal type descriptor for Swift.Int32 followed_count;
     Swift.Bool success;
 }
 

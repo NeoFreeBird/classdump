@@ -8,7 +8,7 @@
 @interface GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts.Items.Campaigns.Slice.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLScalars.NumericString ? restId;
+    GraphQLScalars.NumericString ? rest_id;
 }
 
 @end

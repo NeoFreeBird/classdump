@@ -7,27 +7,27 @@
 
 @interface XSportsGraphQL.MLBAtBatFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayScore;
+    nominal type descriptor for Swift.Int32 ? away_score;
     XSportsGraphQL.MLBAtBatFragment.Batter ? batter;
-    Swift.String? batterHand;
-    Swift.String? batterName;
+    Swift.String? batter_hand;
+    Swift.String? batter_name;
     Swift.String? description;
     Swift.Array -> XSportsGraphQL.MLBPlayFragment events;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBInningHalf half;
-    nominal type descriptor for Swift.Int32 ? homeScore;
+    nominal type descriptor for Swift.Int32 ? home_score;
     Swift.String id;
     nominal type descriptor for Swift.Int32 inning;
     Swift.String? outcome;
-    Swift.String? outcomeId;
-    nominal type descriptor for Swift.Int32 ? pitchCount;
+    Swift.String? outcome_id;
+    nominal type descriptor for Swift.Int32 ? pitch_count;
     XSportsGraphQL.MLBAtBatFragment.Pitcher ? pitcher;
-    Swift.String? pitcherHand;
-    Swift.String? pitcherName;
+    Swift.String? pitcher_hand;
+    Swift.String? pitcher_name;
     Swift.Array -> XSportsGraphQL.MLBPlayFragment pitches;
     nominal type descriptor for Swift.Int32 runs;
     Swift.Bool scoring;
     nominal type descriptor for GraphQLScalars.NumericString sequence;
-    nominal type descriptor for GraphQLScalars.NumericString ? videoPostId;
+    nominal type descriptor for GraphQLScalars.NumericString ? video_post_id;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ContentDisclosureFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ContentDisclosureFragment.AdvertisingDisclosure ? advertisingDisclosure;
-    GraphQLModels.ContentDisclosureFragment.AiGeneratedDisclosure ? aiGeneratedDisclosure;
+    GraphQLModels.ContentDisclosureFragment.AdvertisingDisclosure ? advertising_disclosure;
+    GraphQLModels.ContentDisclosureFragment.AiGeneratedDisclosure ? ai_generated_disclosure;
 }
 
 @end

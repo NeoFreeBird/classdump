@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults trendResults;
+    GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults trend_results;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionRaceReportingUnitsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionRaceReportingUnitsOperationResponse.ElectionRaces ? electionRaces;
+    XElectionsGraphQL.ElectionRaceReportingUnitsOperationResponse.ElectionRaces ? election_races;
 }
 
 @end

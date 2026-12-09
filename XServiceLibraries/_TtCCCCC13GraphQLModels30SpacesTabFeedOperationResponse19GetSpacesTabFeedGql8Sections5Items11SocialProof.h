@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql.Sections.Items.SocialProof : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString userId;
+    GraphQLScalars.NumericString user_id;
 }
 
 @end

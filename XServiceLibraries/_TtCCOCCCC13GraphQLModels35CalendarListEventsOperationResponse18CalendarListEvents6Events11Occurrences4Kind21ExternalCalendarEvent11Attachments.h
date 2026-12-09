@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Kind.ExternalCalendarEvent.Attachments : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String fileUrl;
+    Swift.String file_url;
     Swift.String title;
 }
 

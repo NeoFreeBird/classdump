@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTweetFacepileFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TweetFacepileDisplayType ? displayType;
-    Swift.Array -> GraphQLModels.TimelineTweetFacepileFragment.UsersResults usersResults;
+    GraphQLModels.Enumeration GraphQLScalars.TweetFacepileDisplayType ? display_type;
+    Swift.Array -> GraphQLModels.TimelineTweetFacepileFragment.UsersResults users_results;
 }
 
 @end

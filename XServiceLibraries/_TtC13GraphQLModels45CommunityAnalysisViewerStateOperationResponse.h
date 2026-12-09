@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityAnalysisViewerStateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunityAnalysisViewerStateOperationResponse.BirdwatchNoteByRestId ? birdwatchNoteByRestId;
+    GraphQLModels.CommunityAnalysisViewerStateOperationResponse.BirdwatchNoteByRestId ? birdwatch_note_by_rest_id;
 }
 
 @end

@@ -11,8 +11,6 @@
     ChatCreateConversation.GroupConversationCreating groupConversationCreator;
     Swift.Bool includesGrokBots;
     Swift.Bool isNativeRewrite;
-    Swift.Bool isNumbersComposeEnabled;
-    Swift.Bool isXNumberSearchResultsEnabled;
     ChatUtilities.ChatNumberProviding numberProvider;
     ChatKotlin.ObjectGraphProvider objectGraphProvider;
     ChatModelsCore.UserID owner;
@@ -21,7 +19,6 @@
     ChatCreateConversation.CreateConversationListener ? listener;
     nominal type descriptor for Combine.Published  empty-list Swift.Array -> ChatSyncState.ChatTypeaheadGrokBot _grokBots;
     nominal type descriptor for Combine.Published Swift.Bool _isLoading;
-    nominal type descriptor for Combine.Published Swift.Bool _isXNumberQuery;
     nominal type descriptor for Combine.Published Swift.Bool _isXNumberRejected;
     nominal type descriptor for Combine.Published ChatUtilities.ChatLabeledXNumber ? _queryXNumber;
     nominal type descriptor for Combine.Published  empty-list Swift.Array -> ChatCreateConversation.UserSuggestion _selectedSuggestions;

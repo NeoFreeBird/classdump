@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.Metadata.GridCarouselMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? numRows;
+    nominal type descriptor for Swift.Int32 ? num_rows;
 }
 
 @end

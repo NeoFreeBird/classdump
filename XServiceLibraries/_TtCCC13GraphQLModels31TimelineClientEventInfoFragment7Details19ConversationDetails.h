@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.ConversationDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineConversationSection ? conversationSection;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineConversationSection ? conversation_section;
 }
 
 @end

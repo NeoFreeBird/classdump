@@ -9,9 +9,9 @@
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.SportsProductGameReminderFragment.Game game;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductLeague league;
-    nominal type descriptor for GraphQLScalars.NumericString ? notifiedAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString ? snoozedAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? notified_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString ? snoozed_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString starts_at_ms;
 }
 
 @end

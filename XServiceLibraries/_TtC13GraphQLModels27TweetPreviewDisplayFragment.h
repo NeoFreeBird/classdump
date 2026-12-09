@@ -8,8 +8,8 @@
 @interface GraphQLModels.TweetPreviewDisplayFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TweetPreviewCtaFragment ? cta;
-    GraphQLModels.LimitedActionResultsFragment ? limitedActionResults;
-    GraphQLModels.TweetPreviewDisplayFragment.TweetPreview tweetPreview;
+    GraphQLModels.LimitedActionResultsFragment ? limited_action_results;
+    GraphQLModels.TweetPreviewDisplayFragment.TweetPreview tweet_preview;
 }
 
 @end

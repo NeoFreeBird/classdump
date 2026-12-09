@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineMediaFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineAspectRatioFragment ? aspectRatio;
-    Swift.Array -> GraphQLModels.TimelineRectFragment ? imagePossibleCropping;
-    GraphQLModels.Union GraphQLModels.TimelineMediaEntityFragment ? mediaEntity;
-    GraphQLModels.TimelineMediaFragment.MediaKey ? mediaKey;
+    GraphQLModels.TimelineAspectRatioFragment ? aspect_ratio;
+    Swift.Array -> GraphQLModels.TimelineRectFragment ? image_possible_cropping;
+    GraphQLModels.Union GraphQLModels.TimelineMediaEntityFragment ? media_entity;
+    GraphQLModels.TimelineMediaFragment.MediaKey ? media_key;
 }
 
 @end

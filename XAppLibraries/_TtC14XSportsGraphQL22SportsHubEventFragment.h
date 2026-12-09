@@ -8,18 +8,18 @@
 @interface XSportsGraphQL.SportsHubEventFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.SportsHubEventFragment.Branding branding;
-    Swift.String defaultTabKey;
-    nominal type descriptor for GraphQLScalars.NumericString endsAtMs;
-    nominal type descriptor for GraphQLScalars.NumericString eventRestId;
+    Swift.String default_tab_key;
+    nominal type descriptor for GraphQLScalars.NumericString ends_at_ms;
+    nominal type descriptor for GraphQLScalars.NumericString event_rest_id;
     Swift.Array -> XSportsGraphQL.SportsHubEventCardFragment featured;
     Swift.String league;
     Swift.String name;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsHubEventPhase phase;
-    nominal type descriptor for GraphQLScalars.NumericString refreshIntervalMs;
-    Swift.String? shortName;
-    nominal type descriptor for GraphQLScalars.NumericString startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString refresh_interval_ms;
+    Swift.String? short_name;
+    nominal type descriptor for GraphQLScalars.NumericString starts_at_ms;
     Swift.Array -> XSportsGraphQL.SportsHubEventFragment.Tabs tabs;
-    Swift.String takeoverKey;
+    Swift.String takeover_key;
 }
 
 @end

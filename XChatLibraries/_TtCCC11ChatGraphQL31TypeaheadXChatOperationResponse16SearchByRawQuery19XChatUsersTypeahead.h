@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser typeaheadUser;
+    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser typeahead_user;
 }
 
 @end

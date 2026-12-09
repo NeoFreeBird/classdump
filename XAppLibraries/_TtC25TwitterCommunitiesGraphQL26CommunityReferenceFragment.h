@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityReferenceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

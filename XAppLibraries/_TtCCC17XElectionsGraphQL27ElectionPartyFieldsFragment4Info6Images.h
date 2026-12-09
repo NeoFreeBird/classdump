@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionPartyFieldsFragment.Info.Images : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? colorScheme;
+    Swift.String? color_scheme;
     Swift.String? role;
     Swift.String? url;
 }

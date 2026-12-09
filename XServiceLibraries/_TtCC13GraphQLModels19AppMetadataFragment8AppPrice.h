@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AppMetadataFragment.AppPrice : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String currencyCode;
+    Swift.String currency_code;
     Swift.Double price;
 }
 

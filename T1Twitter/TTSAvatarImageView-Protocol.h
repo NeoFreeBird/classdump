@@ -14,7 +14,7 @@
 @property (retain, nonatomic) TIPImagePipeline *imagePipeline;
 
 /* required instance methods */
-- (void)updateViewModelWithName:(id)name mediaEntity:(id)entity identityType:(long long)type;
+- (void)updateViewModelWithName:(id)name mediaEntity:(id)entity darkMediaEntity:(id)entity identityType:(long long)type;
 - (void)nullifyViewModel;
 
 @optional

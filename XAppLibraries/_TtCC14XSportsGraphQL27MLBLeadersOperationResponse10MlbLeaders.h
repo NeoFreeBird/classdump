@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.Array -> XSportsGraphQL.MLBLeaderCategoryFragment categories;
     XSportsGraphQL.MLBLeadersOperationResponse.MlbLeaders.Season ? season;
-    nominal type descriptor for Swift.Int32 seasonYear;
+    nominal type descriptor for Swift.Int32 season_year;
 }
 
 @end

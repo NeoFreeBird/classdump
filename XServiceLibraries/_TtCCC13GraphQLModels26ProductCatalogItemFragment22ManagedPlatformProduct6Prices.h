@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.ProductCatalogItemFragment.ManagedPlatformProduct.Prices : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 amountLocalMicro;
-    GraphQLModels.Enumeration GraphQLScalars.ChargeInterval ? chargeInterval;
-    GraphQLModels.Enumeration GraphQLScalars.WebSubscriptionsCurrencyCode currencyCode;
-    Swift.String externalPriceId;
+    nominal type descriptor for Swift.Int64 amount_local_micro;
+    GraphQLModels.Enumeration GraphQLScalars.ChargeInterval ? charge_interval;
+    GraphQLModels.Enumeration GraphQLScalars.WebSubscriptionsCurrencyCode currency_code;
+    Swift.String external_price_id;
     GraphQLModels.ProductCatalogItemFragment.ManagedPlatformProduct.Prices.Metadata metadata;
-    GraphQLModels.Enumeration GraphQLScalars.PriceType priceType;
+    GraphQLModels.Enumeration GraphQLScalars.PriceType price_type;
 }
 
 @end

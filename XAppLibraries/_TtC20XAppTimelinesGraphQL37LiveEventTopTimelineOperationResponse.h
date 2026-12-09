@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.LiveEventTopTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.LiveEventTopTimelineOperationResponse.LiveEventByRestId ? liveEventByRestId;
+    XAppTimelinesGraphQL.LiveEventTopTimelineOperationResponse.LiveEventByRestId ? live_event_by_rest_id;
 }
 
 @end

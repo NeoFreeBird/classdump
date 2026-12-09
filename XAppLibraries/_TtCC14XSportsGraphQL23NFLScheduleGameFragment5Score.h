@@ -8,12 +8,12 @@
 @interface XSportsGraphQL.NFLScheduleGameFragment.Score : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? clock;
-    Swift.Bool? isHalftime;
-    Swift.Array -> XSportsGraphQL.NFLGamePeriodScoreFragment periodScoreSummaries;
+    Swift.Bool? is_halftime;
+    Swift.Array -> XSportsGraphQL.NFLGamePeriodScoreFragment period_score_summaries;
     nominal type descriptor for Swift.Int16 ? quarter;
     XSportsGraphQL.NFLScheduleGameFragment.Score.Situation ? situation;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.FootballGameStatus status;
-    XSportsGraphQL.NFLScheduleGameFragment.Score.TeamScoreSummaries teamScoreSummaries;
+    XSportsGraphQL.NFLScheduleGameFragment.Score.TeamScoreSummaries team_score_summaries;
     XSportsGraphQL.NFLScheduleGameFragment.Score.Timeout ? timeout;
 }
 

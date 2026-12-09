@@ -7,17 +7,17 @@
 
 @interface ChatGraphQL.InboxPageConversationDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.ConversationDetailFragment conversationDetail;
-    Swift.Bool? hasMore;
-    Swift.Bool? isDeletedByViewer;
-    [Swift.String]? latestConversationKeyChangeEvents;
-    [Swift.String] latestMessageEvents;
-    nominal type descriptor for GraphQLScalars.NumericString ? latestMessageSequenceId;
-    Swift.String? latestNonNotifiableMessageCreateEvent;
-    Swift.String? latestNotifiableMessageCreateEvent;
-    [Swift.String]? latestPinnedMessageEvents;
-    Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment.LatestReadEventsPerParticipant ? latestReadEventsPerParticipant;
-    Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment.PmkBundle ? pmkBundle;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.ConversationDetailFragment conversation_detail;
+    Swift.Bool? has_more;
+    Swift.Bool? is_deleted_by_viewer;
+    [Swift.String]? latest_conversation_key_change_events;
+    [Swift.String] latest_message_events;
+    nominal type descriptor for GraphQLScalars.NumericString ? latest_message_sequence_id;
+    Swift.String? latest_non_notifiable_message_create_event;
+    Swift.String? latest_notifiable_message_create_event;
+    [Swift.String]? latest_pinned_message_events;
+    Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment.LatestReadEventsPerParticipant ? latest_read_events_per_participant;
+    Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment.PmkBundle ? pmk_bundle;
 }
 
 @end

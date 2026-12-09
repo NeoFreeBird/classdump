@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.LiveTimelineModule.Filters : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isDefault;
+    Swift.Bool is_default;
     Swift.String key;
     Swift.String label;
     Swift.String? sublabel;

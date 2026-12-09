@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content.HubDirectoryModule.Items.Logo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String darkUrl;
-    Swift.String lightUrl;
+    Swift.String dark_url;
+    Swift.String light_url;
 }
 
 @end

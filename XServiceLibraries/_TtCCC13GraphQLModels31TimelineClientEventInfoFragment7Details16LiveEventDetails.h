@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.LiveEventDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? eventId;
+    GraphQLScalars.NumericString ? event_id;
 }
 
 @end

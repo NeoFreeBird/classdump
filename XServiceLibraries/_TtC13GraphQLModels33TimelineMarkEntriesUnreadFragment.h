@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineMarkEntriesUnreadFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String] entryIds;
+    [Swift.String] entry_ids;
 }
 
 @end

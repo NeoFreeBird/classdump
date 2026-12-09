@@ -7,16 +7,16 @@
 
 @interface GraphQLModels.AppMetadataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AppMetadataFragment.AppIcon ? appIcon;
-    Swift.String appId;
-    GraphQLModels.AppMetadataFragment.AppPrice ? appPrice;
-    Swift.Double? averageStars;
+    GraphQLModels.AppMetadataFragment.AppIcon ? app_icon;
+    Swift.String app_id;
+    GraphQLModels.AppMetadataFragment.AppPrice ? app_price;
+    Swift.Double? average_stars;
     Swift.String? description;
-    Swift.String? developerName;
+    Swift.String? developer_name;
     Swift.String? name;
-    Swift.String? originalAppIcon;
-    Swift.String? primaryCategoryName;
-    Swift.String? storeUrl;
+    Swift.String? original_app_icon;
+    Swift.String? primary_category_name;
+    Swift.String? store_url;
     Swift.String? subtitle;
 }
 

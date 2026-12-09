@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLScalars.NumericString id;
     Swift.Array -> GraphQLModels.CommunitySubtopicFragment ? subtopics;
-    Swift.String topicName;
+    Swift.String topic_name;
 }
 
 @end

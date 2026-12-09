@@ -7,13 +7,13 @@
 
 @interface XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? ballotName;
-    nominal type descriptor for Swift.Int32 ? ballotOrder;
+    Swift.String? ballot_name;
+    nominal type descriptor for Swift.Int32 ? ballot_order;
     XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info.Candidate ? candidate;
-    Swift.String? firstName;
-    Swift.Bool? isIncumbent;
-    Swift.Bool? isWriteIn;
-    Swift.String? lastName;
+    Swift.String? first_name;
+    Swift.Bool? is_incumbent;
+    Swift.Bool? is_write_in;
+    Swift.String? last_name;
     XElectionsGraphQL.ElectionPartyFieldsFragment ? party;
     Swift.String? status;
 }

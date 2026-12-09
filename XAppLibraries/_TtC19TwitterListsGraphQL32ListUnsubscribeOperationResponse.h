@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListUnsubscribeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.ListFragment ? listUnsubscribeV3;
+    nominal type descriptor for GraphQLModels.ListFragment ? list_unsubscribe_v3;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface XElectionsGraphQL.ElectionsDecisionDeskOperationResponse.DecisionDeskElectionData.HorizontalLogo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String darkModeUrl;
+    Swift.String dark_mode_url;
     nominal type descriptor for Swift.Int32 height;
-    Swift.String lightModeUrl;
+    Swift.String light_mode_url;
     nominal type descriptor for Swift.Int32 width;
 }
 

@@ -8,7 +8,7 @@
 @interface GraphQLModels.CommunityBannerMediaFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Union GraphQLModels.CommunityBannerMediaFragment.MediaInfo ? mediaInfo;
+    GraphQLModels.Union GraphQLModels.CommunityBannerMediaFragment.MediaInfo ? media_info;
 }
 
 @end

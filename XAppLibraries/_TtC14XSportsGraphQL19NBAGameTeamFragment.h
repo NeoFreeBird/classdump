@@ -10,8 +10,8 @@
     Swift.String? abbreviation;
     Swift.String name;
     nominal type descriptor for Swift.Int32 ? points;
-    nominal type descriptor for Swift.Int32 ? recordLosses;
-    nominal type descriptor for Swift.Int32 ? recordWins;
+    nominal type descriptor for Swift.Int32 ? record_losses;
+    nominal type descriptor for Swift.Int32 ? record_wins;
     XSportsGraphQL.NBATeamFragment team;
 }
 

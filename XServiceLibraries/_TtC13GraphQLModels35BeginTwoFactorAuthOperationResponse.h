@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BeginTwoFactorAuthOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BeginTwoFactorAuthOperationResponse.BeginTwoFactorAuth ? beginTwoFactorAuth;
+    GraphQLModels.BeginTwoFactorAuthOperationResponse.BeginTwoFactorAuth ? begin_two_factor_auth;
 }
 
 @end

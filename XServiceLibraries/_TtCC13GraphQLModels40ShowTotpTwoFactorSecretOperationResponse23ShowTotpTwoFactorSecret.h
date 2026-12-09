@@ -8,10 +8,10 @@
 @interface GraphQLModels.ShowTotpTwoFactorSecretOperationResponse.ShowTotpTwoFactorSecret : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.ShowTotpTwoFactorSecretOperationResponse.ShowTotpTwoFactorSecret.Errors ? errors;
-    Swift.String? lvrId;
-    Swift.String nextComponent;
-    Swift.String? otpauthUrl;
-    Swift.String? totpSecret;
+    Swift.String? lvr_id;
+    Swift.String next_component;
+    Swift.String? otpauth_url;
+    Swift.String? totp_secret;
 }
 
 @end

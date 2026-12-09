@@ -9,7 +9,7 @@
     /* instance variables */
     XSportsGraphQL.MLBTeamBoxscoreFragment away;
     XSportsGraphQL.MLBTeamBoxscoreFragment home;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
 }
 
 @end

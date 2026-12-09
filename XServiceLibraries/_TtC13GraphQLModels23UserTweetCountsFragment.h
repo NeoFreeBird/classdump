@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserTweetCountsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? mediaTweets;
+    nominal type descriptor for Swift.Int64 ? media_tweets;
     nominal type descriptor for Swift.Int64 ? tweets;
 }
 

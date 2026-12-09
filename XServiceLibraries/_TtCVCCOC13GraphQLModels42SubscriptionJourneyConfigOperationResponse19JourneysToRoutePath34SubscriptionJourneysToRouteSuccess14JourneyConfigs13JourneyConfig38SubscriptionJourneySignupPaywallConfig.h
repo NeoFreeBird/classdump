@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.SubscriptionJourneyDisplayType ? displayType;
-    Swift.Array -> GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata subscriptionsMetadata;
+    GraphQLModels.Enumeration GraphQLScalars.SubscriptionJourneyDisplayType ? display_type;
+    Swift.Array -> GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig.SubscriptionJourneySignupPaywallConfig.SubscriptionsMetadata subscriptions_metadata;
     Swift.String? variant;
 }
 

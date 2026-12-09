@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.ApiVideoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AspectRatioFragment aspectRatio;
-    nominal type descriptor for Swift.Int64 durationMillis;
+    GraphQLModels.AspectRatioFragment aspect_ratio;
+    nominal type descriptor for Swift.Int64 duration_millis;
     Swift.Bool? embeddable;
-    GraphQLModels.ApiImageFragment ? previewImage;
+    GraphQLModels.ApiImageFragment ? preview_image;
     Swift.Array -> GraphQLModels.VideoVariantFragment variants;
-    GraphQLScalars.NumericString ? viewCount;
+    GraphQLScalars.NumericString ? view_count;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews ? chamberOverviews;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.ChamberOverviews ? chamber_overviews;
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips ? seatFlips;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips ? seat_flips;
 }
 
 @end

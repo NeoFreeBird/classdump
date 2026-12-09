@@ -8,12 +8,12 @@
 @interface XVideoEditorGraphQL.AudiosOperationResponse.GetAudios.Audios : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XVideoEditorGraphQL.AudiosOperationResponse.GetAudios.Audios.Artists artists;
-    XVideoEditorGraphQL.AudiosOperationResponse.GetAudios.Audios.CoverArt ? coverArt;
+    XVideoEditorGraphQL.AudiosOperationResponse.GetAudios.Audios.CoverArt ? cover_art;
     XVideoEditorGraphQL.AudiosOperationResponse.GetAudios.Audios.Download ? download;
-    nominal type descriptor for Swift.Int64 durationMs;
+    nominal type descriptor for Swift.Int64 duration_ms;
     nominal type descriptor for GraphQLScalars.NumericString id;
-    Swift.Bool? isBookmarked;
-    nominal type descriptor for Swift.Int64 ? postCount;
+    Swift.Bool? is_bookmarked;
+    nominal type descriptor for Swift.Int64 ? post_count;
     Swift.String title;
 }
 

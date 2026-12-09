@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTimelineCursorFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineTimelineCursorFragment.CursorInfo ? cursorInfo;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineCursorType cursorType;
-    GraphQLModels.TimelineTimelineCursorFragment.DisplayTreatment ? displayTreatment;
+    GraphQLModels.TimelineTimelineCursorFragment.CursorInfo ? cursor_info;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineCursorType cursor_type;
+    GraphQLModels.TimelineTimelineCursorFragment.DisplayTreatment ? display_treatment;
     Swift.String value;
 }
 

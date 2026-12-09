@@ -7,12 +7,12 @@
 
 @interface ChatGraphQL.ConversationDetailFragment.XChatGroupConversationDetail.GroupMetadata.AdminSettings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? addMember;
-    Swift.Bool? blockScreenCapture;
-    Swift.Bool? editGroupInfo;
-    Swift.Bool? editMessageTtl;
-    Swift.Bool? sendMessage;
-    Swift.Bool? startCall;
+    Swift.Bool? add_member;
+    Swift.Bool? block_screen_capture;
+    Swift.Bool? edit_group_info;
+    Swift.Bool? edit_message_ttl;
+    Swift.Bool? send_message;
+    Swift.Bool? start_call;
 }
 
 @end

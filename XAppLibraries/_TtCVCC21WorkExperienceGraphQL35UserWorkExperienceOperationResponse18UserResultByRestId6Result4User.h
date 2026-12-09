@@ -7,8 +7,8 @@
 
 @interface WorkExperienceGraphQL.UserWorkExperienceOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    WorkExperienceGraphQL.UserWorkExperienceOperationResponse.UserResultByRestId.Result.User.WorkExperience ? workExperience;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    WorkExperienceGraphQL.UserWorkExperienceOperationResponse.UserResultByRestId.Result.User.WorkExperience ? work_experience;
 }
 
 @end

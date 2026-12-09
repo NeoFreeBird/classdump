@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SoccerLineupTeamFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? formation;
-    Swift.String? managerName;
+    Swift.String? manager_name;
     Swift.Array -> XSportsGraphQL.SoccerLineupTeamFragment.Players players;
 }
 

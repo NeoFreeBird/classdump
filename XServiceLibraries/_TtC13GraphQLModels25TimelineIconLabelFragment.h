@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineIconLabelFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.TimelineHorizonIcon ? icon;
-    GraphQLModels.TimelineRichTextFragment labelRichText;
+    GraphQLModels.TimelineRichTextFragment label_rich_text;
 }
 
 @end

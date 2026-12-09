@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AiTrendFragment.Page.Article : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment ? articleText;
+    GraphQLModels.TimelineRichTextFragment ? article_text;
     [Swift.String]? hashtags;
     Swift.String title;
 }

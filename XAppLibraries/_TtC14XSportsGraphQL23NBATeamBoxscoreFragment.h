@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NBATeamBoxscoreFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.NBATeamBoxscoreFragment.Players players;
-    XSportsGraphQL.NBATeamBoxscoreFragment.TeamStats ? teamStats;
+    XSportsGraphQL.NBATeamBoxscoreFragment.TeamStats ? team_stats;
 }
 
 @end

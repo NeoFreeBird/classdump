@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.NoteTweetDataFragment.NoteTweetResults.Result.NoteTweet.Richtext.RichtextTags : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 fromIndex;
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.NoteTweetRichtextType richtextTypes;
-    nominal type descriptor for Swift.Int64 toIndex;
+    nominal type descriptor for Swift.Int64 from_index;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.NoteTweetRichtextType richtext_types;
+    nominal type descriptor for Swift.Int64 to_index;
 }
 
 @end

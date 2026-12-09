@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Meta : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String canonicalUrl;
+    Swift.String canonical_url;
     Swift.String domain;
-    XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Meta.IpPolicy ipPolicy;
+    XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Meta.IpPolicy ip_policy;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveHubPageKind kind;
-    Swift.String? profileKey;
-    nominal type descriptor for GraphQLScalars.NumericString refreshIntervalMs;
+    Swift.String? profile_key;
+    nominal type descriptor for GraphQLScalars.NumericString refresh_interval_ms;
     Swift.String slug;
-    Swift.String? verticalSlug;
+    Swift.String? vertical_slug;
 }
 
 @end

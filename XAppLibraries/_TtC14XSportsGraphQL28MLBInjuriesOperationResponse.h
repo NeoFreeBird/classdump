@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.MLBInjuriesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBInjuriesOperationResponse.MlbInjuries mlbInjuries;
+    XSportsGraphQL.MLBInjuriesOperationResponse.MlbInjuries mlb_injuries;
 }
 
 @end

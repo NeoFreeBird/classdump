@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatSendEnrollmentPublicKeyOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatSendEnrollmentPublicKeyOperationResponse.XchatSendEnrollmentPublicKey ? xchatSendEnrollmentPublicKey;
+    ChatGraphQL.XChatSendEnrollmentPublicKeyOperationResponse.XchatSendEnrollmentPublicKey ? xchat_send_enrollment_public_key;
 }
 
 @end

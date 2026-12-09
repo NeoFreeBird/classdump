@@ -9,15 +9,15 @@
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? capacity;
     Swift.String? city;
-    Swift.String? countryCode;
+    Swift.String? country_code;
     Swift.Double? lat;
     Swift.Double? lng;
     Swift.String name;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     Swift.String? state;
     Swift.String? surface;
     Swift.String? timezone;
-    Swift.String? venueType;
+    Swift.String? venue_type;
 }
 
 @end

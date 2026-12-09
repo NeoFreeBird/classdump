@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Header : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? backdropImageUrl;
-    XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Header.BrandColors ? brandColors;
+    Swift.String? backdrop_image_url;
+    XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Header.BrandColors ? brand_colors;
     XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Header.Logo ? logo;
     Swift.String? subtitle;
-    Swift.String? takeoverKey;
+    Swift.String? takeover_key;
     Swift.String title;
 }
 

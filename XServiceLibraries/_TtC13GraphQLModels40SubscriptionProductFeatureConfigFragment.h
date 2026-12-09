@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.SubscriptionProductFeatureConfigFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String featureId;
-    [Swift.String]? featureSwitches;
+    Swift.String feature_id;
+    [Swift.String]? feature_switches;
     Swift.String? icon;
-    Swift.Bool? isLabsFeature;
+    Swift.Bool? is_labs_feature;
     Swift.String? summary;
     Swift.String? title;
 }

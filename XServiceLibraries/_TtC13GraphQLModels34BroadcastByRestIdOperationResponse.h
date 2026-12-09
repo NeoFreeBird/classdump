@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastByRestIdOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastFragment broadcastByRestId;
+    GraphQLModels.BroadcastFragment broadcast_by_rest_id;
 }
 
 @end

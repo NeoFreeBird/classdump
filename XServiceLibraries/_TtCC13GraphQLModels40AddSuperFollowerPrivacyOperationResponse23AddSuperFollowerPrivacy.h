@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AddSuperFollowerPrivacyOperationResponse.AddSuperFollowerPrivacy : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.AddSuperFollowerPrivacyResultCode resultCode;
+    GraphQLModels.Enumeration GraphQLScalars.AddSuperFollowerPrivacyResultCode result_code;
 }
 
 @end

@@ -41,7 +41,7 @@
 #include "_TtP20TwitterCommunitiesUI41UnableToTweetPromptViewControllerDelegate_-Protocol.h"
 #include "_TtP4Grok38GrokImaginePresentationManagerDelegate_-Protocol.h"
 
-@class NSArray, NSLayoutConstraint, NSMutableArray, NSNumber, NSString, TCMCommunityTweetInfoView, TCMCommunityTweetVisibilityPromptInteraction, TCRAudienceTweetInfoView, TCRAutocompleteController, TCRComposeUndoView, TCRComposerAddToThreadView, TCRComposerGlassHeader, TCRComposerGlassHeaderPost, TCRComposerHeaderAccessorySlot, TCRComposerInlineUpsellBannerView, TCRComposerKeyboardLayoutGuideFollower, TCRComposerSchedulePickerPresenter, TCRComposerScheduledBannerView, TCRComposerToolbarView, TCRCompositionState, TCRTweetComposeAutocompleteViewController, TCRTweetComposeTimerView, TCRTweetComposeTooltipper, TFNButton, TFNButtonBarView, TFNCircularCountProgressView, TFNDragDropIndicationView, TFNDualPhaseCircularProgressView, TFNInlineCalloutView, TFNTwitterAccount, TFNTwitterComposition, TFNTwitterStatus, TFNViewController, TSAQuickPromoteDraftRestrictions, TTDTweetDraftListViewController, TTMAsset, TUITweetAudienceSelectionModel, UIBarButtonItem, UIButton, UIScrollView, UIView, UIViewController, XDSButton, XNAVConfiguration, _TtC4Grok17GrokFeatureAccess, _TtC4Grok30GrokImaginePresentationManager, _TtC4Grok38GrokImagineLightboxPresentationManager;
+@class NSArray, NSLayoutConstraint, NSMutableArray, NSNumber, NSString, TCMCommunityTweetInfoView, TCMCommunityTweetVisibilityPromptInteraction, TCRAudienceTweetInfoView, TCRAutocompleteController, TCRComposeUndoView, TCRComposerAddToThreadView, TCRComposerGlassHeader, TCRComposerGlassHeaderPost, TCRComposerHeaderAccessorySlot, TCRComposerInlineUpsellBannerView, TCRComposerKeyboardLayoutGuideFollower, TCRComposerSchedulePickerPresenter, TCRComposerScheduledBannerView, TCRComposerToolbarView, TCRCompositionState, TCRTweetComposeAutocompleteViewController, TCRTweetComposeTimerView, TCRTweetComposeTooltipper, TFNButton, TFNButtonBarView, TFNCircularCountProgressView, TFNDragDropIndicationView, TFNDualPhaseCircularProgressView, TFNInlineCalloutView, TFNTwitterAccount, TFNTwitterComposition, TFNTwitterStatus, TFNViewController, TSAQuickPromoteDraftRestrictions, TTDScheduledPostSnapshot, TTDTweetDraftListViewController, TTMAsset, TUITweetAudienceSelectionModel, UIBarButtonItem, UIButton, UIScrollView, UIView, UIViewController, XDSButton, XNAVConfiguration, _TtC4Grok17GrokFeatureAccess, _TtC4Grok30GrokImaginePresentationManager, _TtC4Grok38GrokImagineLightboxPresentationManager;
 
 @interface T1TweetComposeViewController : TFNViewController <XNAVConfigurationProviding, T1AltTextViewControllerDelegate, TCRAutocompleteControllerDelegate, TCMCommunityTweetInfoViewDelegate, TUITweetAudienceSelectionModelObserver, T1CameraCaptureViewControllerDelegate, T1ComposeDropManagerDelegate, T1ComposerAttachmentDelegate, XPhotoEditorPhotoEditorViewControllerDelegate, TCRComposerGlassHeaderDelegate, MASMediaAttachmentSettingsViewControllerDelegate, T1SimpleQuickPromoteFlowPresenterDelegate, TCRTweetComposeAutocompleteViewControllerDelegate, T1TweetComposeScriberDelegate, TwitterComposer.TweetComposeTableViewControllerDelegate, TCRTweetComposerTimerViewDelegate, XVEVideoEditorHostDelegate, TCRComposeUndoViewDelegate, TCRComposerToolbarViewDelegate, TCRComposerAddToThreadViewDelegate, TUINativePhotoPickerDelegate, TwitterCommunitiesUI.UnableToTweetPromptViewControllerDelegate, TFNTwitterCompositionAttachmentsDelegate, TFNTooltipDelegate, TTDTweetDraftListViewControllerDelegate, Grok.GrokImaginePresentationManagerDelegate, T1AISignatureDetectionScribeSink, T1ComposeMorphDestination> {
     /* instance variables */
@@ -63,6 +63,7 @@
 @property (readonly, copy) NSString *debugDescription;
 @property (retain, nonatomic) TFNTwitterAccount *originalAccount;
 @property (retain, nonatomic) TFNTwitterComposition *originalComposition;
+@property (retain, nonatomic) TTDScheduledPostSnapshot *scheduledPostSnapshot;
 @property (nonatomic) _Bool originalCompositionHasMention;
 @property (nonatomic) _Bool didChangeHasAttachments;
 @property (nonatomic) _Bool updatingCurrentComposeState;
@@ -435,6 +436,9 @@
 - (void)_t1_scheduleButtonPressed:(id)pressed;
 - (void)_t1_presentSchedulePicker;
 - (void)_t1_clearSchedule;
+- (void)_t1_captureScheduledPostSnapshot;
+- (_Bool)_t1_hasUnsavedScheduledPostChanges;
+- (_Bool)_t1_needsPromptBeforeClosing;
 - (void)_t1_quotePostButtonPressed:(id)pressed;
 - (void)_t1_addTweetButtonPressed:(id)pressed;
 - (void)_t1_triggerTweetAllReachedLimitTooltip;

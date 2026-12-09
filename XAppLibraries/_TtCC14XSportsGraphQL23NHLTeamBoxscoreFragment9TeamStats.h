@@ -7,16 +7,16 @@
 
 @interface XSportsGraphQL.NHLTeamBoxscoreFragment.TeamStats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? blockedShots;
+    nominal type descriptor for Swift.Int32 ? blocked_shots;
     nominal type descriptor for Swift.Int32 ? faceoffs;
-    nominal type descriptor for Swift.Int32 ? faceoffsWon;
+    nominal type descriptor for Swift.Int32 ? faceoffs_won;
     nominal type descriptor for Swift.Int32 ? giveaways;
     nominal type descriptor for Swift.Int32 ? hits;
     nominal type descriptor for Swift.Int32 ? penalties;
-    nominal type descriptor for Swift.Int32 ? penaltyMinutes;
-    nominal type descriptor for Swift.Int32 ? powerplayGoals;
+    nominal type descriptor for Swift.Int32 ? penalty_minutes;
+    nominal type descriptor for Swift.Int32 ? powerplay_goals;
     nominal type descriptor for Swift.Int32 ? powerplays;
-    nominal type descriptor for Swift.Int32 ? shorthandedGoals;
+    nominal type descriptor for Swift.Int32 ? shorthanded_goals;
     nominal type descriptor for Swift.Int32 ? takeaways;
 }
 

@@ -8,14 +8,14 @@
 @interface GraphQLModels.TimelineCoverFragment.TimelineFullCover : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TimelineRichTextFragment ? details;
-    GraphQLModels.TimelineDismissInfoFragment ? dismissInfo;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineFullCoverDisplayType fullCoverDisplayType;
+    GraphQLModels.TimelineDismissInfoFragment ? dismiss_info;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineFullCoverDisplayType full_cover_display_type;
     GraphQLModels.TimelineImageVariantFragment ? image;
-    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? impressionCallbacks;
-    GraphQLModels.TimelineCoverCtaFragment primaryCoverCta;
-    GraphQLModels.TimelineRichTextFragment primaryText;
-    GraphQLModels.TimelineCoverCtaFragment ? secondaryCoverCta;
-    GraphQLModels.TimelineRichTextFragment ? secondaryText;
+    Swift.Array -> GraphQLModels.TimelineCallbackFragment ? impression_callbacks;
+    GraphQLModels.TimelineCoverCtaFragment primary_cover_cta;
+    GraphQLModels.TimelineRichTextFragment primary_text;
+    GraphQLModels.TimelineCoverCtaFragment ? secondary_cover_cta;
+    GraphQLModels.TimelineRichTextFragment ? secondary_text;
 }
 
 @end

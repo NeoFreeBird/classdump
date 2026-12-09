@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AudioSpaceUnsubscribeScheduleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? scheduledSpaceSubscriberDelete;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? scheduled_space_subscriber_delete;
 }
 
 @end

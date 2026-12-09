@@ -7,7 +7,7 @@
 #include "T1ProfileHeaderUserPresenceViewDelegate-Protocol.h"
 #include "T1ProfileSummaryViewDelegate-Protocol.h"
 
-@class NSArray, NSMutableDictionary, NSString, TFNAvatarHeaderView, TFNBadgesImageGeneratorToken, TFNButton, TFNLongPressGestureRecognizer, TFNTapGestureRecognizer, TFNTwitterAccount, TFNTwitterUserDataSource, TUIUserBadger, UIImage, UITapGestureRecognizer, UIView;
+@class NSArray, NSMutableDictionary, NSString, TFNAvatarHeaderView, TFNBadgesImageGeneratorToken, TFNButton, TFNLongPressGestureRecognizer, TFNTapGestureRecognizer, TFNTwitterAccount, TFNTwitterUserDataSource, TFSTwitterEntityMedia, TUIUserBadger, UIImage, UITapGestureRecognizer, UIView;
 
 @interface T1ProfileSummaryView : UIView <T1ProfileHeaderUserPresenceViewDelegate> {
     /* instance variables */
@@ -51,6 +51,8 @@
 @property (nonatomic) _Bool showAddAvatarOverlay;
 @property (readonly, nonatomic) UIImage *currentAvatarImage;
 @property (readonly, nonatomic) UIImage *currentUntemperedAvatarImage;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *displayedAvatarMediaEntity;
+@property (copy, nonatomic) id /* block */ displayedAvatarMediaEntityDidChange;
 @property (readonly, nonatomic) UIView *affiliateLabel;
 @property (nonatomic) double topLayoutGuide;
 @property (nonatomic) double fullLayoutGuidePosition;

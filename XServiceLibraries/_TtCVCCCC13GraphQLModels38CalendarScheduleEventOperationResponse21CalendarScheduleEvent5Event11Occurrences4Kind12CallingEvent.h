@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarScheduleEventOperationResponse.CalendarScheduleEvent.Event.Occurrences.Kind.CallingEvent : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? meetingUrl;
+    Swift.String? meeting_url;
 }
 
 @end

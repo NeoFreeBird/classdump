@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnfollowUserOperationResponse.UnfollowUser.UnfollowSuccessResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.UnfollowSuccessReason unfollowSuccessReason;
+    GraphQLModels.Enumeration GraphQLScalars.UnfollowSuccessReason unfollow_success_reason;
 }
 
 @end

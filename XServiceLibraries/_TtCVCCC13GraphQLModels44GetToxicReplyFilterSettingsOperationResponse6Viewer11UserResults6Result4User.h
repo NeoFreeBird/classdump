@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.GetToxicReplyFilterSettingsOperationResponse.Viewer.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.GetToxicReplyFilterSettingsOperationResponse.Viewer.UserResults.Result.User.ToxicReplyFilterSetting ? toxicReplyFilterSetting;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.GetToxicReplyFilterSettingsOperationResponse.Viewer.UserResults.Result.User.ToxicReplyFilterSetting ? toxic_reply_filter_setting;
 }
 
 @end

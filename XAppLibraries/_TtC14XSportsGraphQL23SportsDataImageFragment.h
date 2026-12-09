@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.SportsDataImageFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? colorScheme;
+    Swift.String? color_scheme;
     nominal type descriptor for Swift.Int32 ? height;
-    Swift.Bool isPrimary;
+    Swift.Bool is_primary;
     Swift.String role;
-    Swift.String? sizeVariant;
+    Swift.String? size_variant;
     Swift.String url;
     nominal type descriptor for Swift.Int32 ? width;
 }

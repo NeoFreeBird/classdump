@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.MLBPlayerFragment player;
-    XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer seasonPlayer;
+    XSportsGraphQL.MLBTeamSeasonStatsOperationResponse.MlbTeam.Roster.Players.SeasonPlayer season_player;
 }
 
 @end

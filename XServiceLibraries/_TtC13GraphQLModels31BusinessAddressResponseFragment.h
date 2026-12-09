@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.BusinessAddressResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? addressLine1;
-    Swift.String? administrativeArea;
+    Swift.String? address_line1;
+    Swift.String? administrative_area;
     Swift.String? city;
     Swift.String? country;
-    Swift.String? formattedAddress;
+    Swift.String? formatted_address;
     GraphQLModels.GeoPointFragment ? geo;
-    Swift.String? postalCode;
+    Swift.String? postal_code;
 }
 
 @end

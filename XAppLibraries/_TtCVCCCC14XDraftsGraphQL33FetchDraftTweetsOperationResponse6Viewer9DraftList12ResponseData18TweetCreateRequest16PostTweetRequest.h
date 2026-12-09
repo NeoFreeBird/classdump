@@ -7,17 +7,17 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? attachmentUrl;
-    Swift.Bool autoPopulateReplyMetadata;
-    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.CashtagAttachmentOptions ? cashtagAttachmentOptions;
-    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString ? excludeReplyUserIds;
-    nominal type descriptor for GraphQLScalars.NumericString ? inReplyToStatusId;
-    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString ? mediaIds;
-    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.MediaOptions ? mediaOptions;
-    Swift.Bool? possiblySensitive;
-    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.RichtextOptions ? richtextOptions;
+    Swift.String? attachment_url;
+    Swift.Bool auto_populate_reply_metadata;
+    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.CashtagAttachmentOptions ? cashtag_attachment_options;
+    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString ? exclude_reply_user_ids;
+    nominal type descriptor for GraphQLScalars.NumericString ? in_reply_to_status_id;
+    Swift.Array -> nominal type descriptor for GraphQLScalars.NumericString ? media_ids;
+    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.MediaOptions ? media_options;
+    Swift.Bool? possibly_sensitive;
+    XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.RichtextOptions ? richtext_options;
     Swift.String status;
-    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets ? threadTweets;
+    Swift.Array -> XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets ? thread_tweets;
 }
 
 @end

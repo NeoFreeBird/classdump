@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductChatStateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.SportsProductChatStateOperationResponse.SportsProductChatState sportsProductChatState;
+    XSportsGraphQL.SportsProductChatStateOperationResponse.SportsProductChatState sports_product_chat_state;
 }
 
 @end

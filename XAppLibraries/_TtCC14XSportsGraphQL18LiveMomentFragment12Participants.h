@@ -9,7 +9,7 @@
     /* instance variables */
     XSportsGraphQL.LiveEntityFragment entity;
     Swift.String role;
-    Swift.String? statLineKey;
+    Swift.String? stat_line_key;
 }
 
 @end

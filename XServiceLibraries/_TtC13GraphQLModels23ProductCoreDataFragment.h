@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.ProductCoreDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ProductCoreDataFragment.ProductDetails productDetails;
-    GraphQLModels.ProductIdentifiersFragment ? productIdentifiers;
-    GraphQLModels.ProductCoreDataFragment.ProductMetadata productMetadata;
+    GraphQLModels.ProductCoreDataFragment.ProductDetails product_details;
+    GraphQLModels.ProductIdentifiersFragment ? product_identifiers;
+    GraphQLModels.ProductCoreDataFragment.ProductMetadata product_metadata;
 }
 
 @end

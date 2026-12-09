@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.Header : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleHeaderDisplayType displayType;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleHeaderDisplayType display_type;
     GraphQLModels.Enumeration GraphQLScalars.TimelineHorizonIcon ? icon;
-    GraphQLModels.TimelineUrlFragment ? landingUrl;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
+    GraphQLModels.TimelineUrlFragment ? landing_url;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
     Swift.Bool? sticky;
     Swift.String text;
 }

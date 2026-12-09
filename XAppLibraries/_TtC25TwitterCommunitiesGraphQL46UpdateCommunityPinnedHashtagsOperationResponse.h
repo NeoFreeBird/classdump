@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.UpdateCommunityPinnedHashtagsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.UpdateCommunityPinnedHashtagsOperationResponse.UpdateCommunityHashtags ? updateCommunityHashtags;
+    TwitterCommunitiesGraphQL.UpdateCommunityPinnedHashtagsOperationResponse.UpdateCommunityHashtags ? update_community_hashtags;
 }
 
 @end

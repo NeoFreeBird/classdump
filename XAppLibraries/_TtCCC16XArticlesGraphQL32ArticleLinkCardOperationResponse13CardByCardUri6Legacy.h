@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri.Legacy : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri.Legacy.BindingValues ? bindingValues;
+    Swift.Array -> XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri.Legacy.BindingValues ? binding_values;
     Swift.String? name;
     Swift.String? url;
 }

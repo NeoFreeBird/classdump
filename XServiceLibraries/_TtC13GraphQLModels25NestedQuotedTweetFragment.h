@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.NestedQuotedTweetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.NestedQuotedTweetFragment.NestedQuotedTweetResults ? nestedQuotedTweetResults;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.NestedQuotedTweetFragment.NestedQuotedTweetResults ? nested_quoted_tweet_results;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

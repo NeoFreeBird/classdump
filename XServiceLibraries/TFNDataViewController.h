@@ -52,6 +52,7 @@
     id <TFSScrollPerformanceMetrics> _scrollPerformanceMetrics;
     NSNumber *_overridenContentBreakLength;
     NSDictionary *_savedScrollPositionForReload;
+    _Bool _asyncUpdatesHeldByWait;
     NSMutableSet *_indexPathsForCellSizeUpdate;
     TFNDataViewUpdateImageCache *_updateImageCache;
     TFNEstimatedRowHeightTableViewDelegateProxy *_estimatedRowHeightTableViewDelegateProxy;
@@ -98,6 +99,7 @@
 @property (retain, nonatomic) UIControl<TFNPullToLoadTopControl> *pullToLoadTopControl;
 @property (nonatomic) _Bool pullToLoadTopEnabled;
 @property (copy, nonatomic) id /* block */ loadTopCompletionHandler;
+@property (readonly, nonatomic) double tfn_asyncUpdatesWait;
 @property (readonly, nonatomic) _Bool isScrolling;
 @property (readonly, nonatomic) NSDictionary *currentScrollPosition;
 @property (nonatomic) long long restoreScrollPositionType;

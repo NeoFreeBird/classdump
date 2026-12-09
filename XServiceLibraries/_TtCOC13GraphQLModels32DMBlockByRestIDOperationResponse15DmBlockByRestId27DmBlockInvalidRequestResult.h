@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DMBlockByRestIDOperationResponse.DmBlockByRestId.DmBlockInvalidRequestResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DmBlockInvalidRequestReason dmBlockInvalidRequestReason;
+    GraphQLModels.Enumeration GraphQLScalars.DmBlockInvalidRequestReason dm_block_invalid_request_reason;
 }
 
 @end

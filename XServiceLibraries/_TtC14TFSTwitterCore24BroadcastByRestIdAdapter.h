@@ -8,7 +8,7 @@
 @interface TFSTwitterCore.BroadcastByRestIdAdapter : NSObject // (Swift)
 
 /* class methods */
-+ (id)fetchWithActionService:(id)service broadcastID:(id)id completion:(id /* block */)completion;
++ (id)fetchWithActionService:(id)service broadcastID:(id)id includesCohostInvite:(_Bool)invite completion:(id /* block */)completion;
 
 /* instance methods */
 - (id)init;

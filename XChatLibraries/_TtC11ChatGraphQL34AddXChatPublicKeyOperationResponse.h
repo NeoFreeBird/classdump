@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.AddXChatPublicKeyOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.AddXChatPublicKeyOperationResponse.UserAddPublicKey ? userAddPublicKey;
+    ChatGraphQL.AddXChatPublicKeyOperationResponse.UserAddPublicKey ? user_add_public_key;
 }
 
 @end

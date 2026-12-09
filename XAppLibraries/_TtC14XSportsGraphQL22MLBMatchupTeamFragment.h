@@ -9,9 +9,9 @@
     /* instance variables */
     Swift.String id;
     Swift.Array -> XSportsGraphQL.MLBInjuryFragment injuries;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.MLBMatchupTeamFragment.Schedule schedule;
-    XSportsGraphQL.SportsDataTeamLeadersFragment ? teamLeaders;
+    XSportsGraphQL.SportsDataTeamLeadersFragment ? team_leaders;
 }
 
 @end

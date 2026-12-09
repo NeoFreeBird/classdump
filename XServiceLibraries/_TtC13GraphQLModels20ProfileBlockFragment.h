@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ProfileBlockFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString blockId;
-    GraphQLModels.Enumeration GraphQLScalars.ProfileBlockType blockType;
+    GraphQLScalars.NumericString block_id;
+    GraphQLModels.Enumeration GraphQLScalars.ProfileBlockType block_type;
     GraphQLModels.Union GraphQLModels.ProfileBlockRichtextDataFragment ? data;
     GraphQLModels.Enumeration GraphQLScalars.ProfileBlockSurface surface;
 }

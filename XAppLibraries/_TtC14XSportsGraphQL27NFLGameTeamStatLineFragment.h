@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NFLGameTeamStatLineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.NFLGameTeamStatLineFragment.Efficiency ? efficiency;
-    XSportsGraphQL.NFLGameTeamStatLineFragment.FirstDowns ? firstDowns;
+    XSportsGraphQL.NFLGameTeamStatLineFragment.FirstDowns ? first_downs;
     XSportsGraphQL.NFLFumbleStatsFragment ? fumbles;
     XSportsGraphQL.NFLPassingStatsFragment ? passing;
     XSportsGraphQL.NFLPenaltyStatsFragment ? penalties;

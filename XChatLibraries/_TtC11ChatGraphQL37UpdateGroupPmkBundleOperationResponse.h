@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UpdateGroupPmkBundleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UpdateGroupPmkBundleOperationResponse.XchatUpdateGroupPmkBundle ? xchatUpdateGroupPmkBundle;
+    ChatGraphQL.UpdateGroupPmkBundleOperationResponse.XchatUpdateGroupPmkBundle ? xchat_update_group_pmk_bundle;
 }
 
 @end

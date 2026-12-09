@@ -9,11 +9,11 @@
     /* instance variables */
     Swift.Bool? confirmed;
     nominal type descriptor for Swift.Int16 ? down;
-    Swift.String? playType;
-    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail.NextPlay.TeamId ? teamId;
+    Swift.String? play_type;
+    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail.NextPlay.TeamId ? team_id;
     nominal type descriptor for Swift.Int16 ? yardline;
-    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail.NextPlay.YardlineTeamId ? yardlineTeamId;
-    nominal type descriptor for Swift.Int16 ? yardsToGo;
+    XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.GameDetail.NextPlay.YardlineTeamId ? yardline_team_id;
+    nominal type descriptor for Swift.Int16 ? yards_to_go;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SuperFollowsCreateStripeSubscriptionUrlOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SuperFollowsCreateStripeSubscriptionUrlOperationResponse.SubscriptioncheckoutsessionCreateV2 ? subscriptioncheckoutsessionCreateV2;
+    GraphQLModels.SuperFollowsCreateStripeSubscriptionUrlOperationResponse.SubscriptioncheckoutsessionCreateV2 ? subscriptioncheckoutsession_create_v2;
 }
 
 @end

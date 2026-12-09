@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions.AppInstall ? appInstall;
-    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions.VisitSite ? visitSite;
-    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions.WatchNow ? watchNow;
+    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions.AppInstall ? app_install;
+    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions.VisitSite ? visit_site;
+    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions.WatchNow ? watch_now;
 }
 
 @end

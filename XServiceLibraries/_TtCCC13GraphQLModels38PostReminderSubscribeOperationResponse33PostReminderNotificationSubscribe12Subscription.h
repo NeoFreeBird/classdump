@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.PostReminderSubscribeOperationResponse.PostReminderNotificationSubscribe.Subscription : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isNotificationEnabled;
-    Swift.Bool isNotificationSubscribed;
-    GraphQLScalars.DateTime ? notificationAt;
-    GraphQLScalars.NumericString ? notificationId;
-    GraphQLScalars.DateTime ? pushSentAt;
+    Swift.Bool is_notification_enabled;
+    Swift.Bool is_notification_subscribed;
+    GraphQLScalars.DateTime ? notification_at;
+    GraphQLScalars.NumericString ? notification_id;
+    GraphQLScalars.DateTime ? push_sent_at;
 }
 
 @end

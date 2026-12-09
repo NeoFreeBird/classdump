@@ -9,16 +9,16 @@
     /* instance variables */
     Swift.String? abbreviation;
     Swift.String? color;
-    nominal type descriptor for GraphQLScalars.NumericString ? competitorRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? competitor_rest_id;
     Swift.String? detail;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsHubCompetitorKind kind;
-    Swift.String? logoDarkUrl;
-    Swift.String? logoLightUrl;
+    Swift.String? logo_dark_url;
+    Swift.String? logo_light_url;
     Swift.String name;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsHubCompetitorResult result;
     Swift.String? score;
     Swift.String? seed;
-    Swift.String shortName;
+    Swift.String short_name;
     Swift.String? url;
 }
 

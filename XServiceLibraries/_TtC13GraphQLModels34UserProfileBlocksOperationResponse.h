@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserProfileBlocksOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserProfileBlocksOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.UserProfileBlocksOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

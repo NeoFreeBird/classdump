@@ -15,6 +15,7 @@
     ChatGrokBot.GrokBotShoppingDealChipView dealChipView;
     __C.UILabel dealConditionLabel;
     __C.UILabel detailsLabel;
+    __C.UILabel marketplaceSellerLabel;
     __C.UILabel priceLabel;
     ChatGrokBot.GrokBotConnectorIconTileView sellerIconView;
     __C.UILabel sellerLabel;

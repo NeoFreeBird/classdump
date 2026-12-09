@@ -8,7 +8,7 @@
 @interface GraphQLModels.ProductCatalogItemFragment.ManagedPlatformProduct : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.ProductCatalogItemFragment.ManagedPlatformProduct.Prices ? prices;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

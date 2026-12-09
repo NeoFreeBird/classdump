@@ -7,15 +7,15 @@
 
 @interface GraphQLModels.ProductCoreDataFragment.ProductDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.ApiMediaFragment ? additionalMedia;
+    Swift.Array -> GraphQLModels.ApiMediaFragment ? additional_media;
     GraphQLModels.Enumeration GraphQLScalars.ProductAvailability availability;
-    GraphQLModels.ApiMediaFragment coverMedia;
-    GraphQLModels.ProductCoreDataFragment.ProductDetails.CustomFields ? customFields;
+    GraphQLModels.ApiMediaFragment cover_media;
+    GraphQLModels.ProductCoreDataFragment.ProductDetails.CustomFields ? custom_fields;
     Swift.String? description;
-    GraphQLModels.ApiShortenedUrlFragment externalUrl;
-    GraphQLModels.ApiShortenedUrlFragment ? mobileUrl;
+    GraphQLModels.ApiShortenedUrlFragment external_url;
+    GraphQLModels.ApiShortenedUrlFragment ? mobile_url;
     GraphQLModels.PriceFragment price;
-    GraphQLModels.ProductCoreDataFragment.ProductDetails.ProductSale ? productSale;
+    GraphQLModels.ProductCoreDataFragment.ProductDetails.ProductSale ? product_sale;
     Swift.String title;
 }
 

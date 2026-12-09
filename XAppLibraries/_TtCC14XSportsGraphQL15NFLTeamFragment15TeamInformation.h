@@ -8,15 +8,15 @@
 @interface XSportsGraphQL.NFLTeamFragment.TeamInformation : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String abbreviation;
-    Swift.String? alternateId;
+    Swift.String? alternate_id;
     Swift.Array -> XSportsGraphQL.NFLTeamFragment.TeamInformation.Colors ? colors;
-    Swift.String? darkModeFlag;
+    Swift.String? dark_mode_flag;
     Swift.String? flag;
-    Swift.String? lightModeFlag;
+    Swift.String? light_mode_flag;
     Swift.String? location;
-    XSportsGraphQL.NFLTeamFragment.TeamInformation.PreferredTwitterUserResults ? preferredTwitterUserResults;
-    Swift.String? shortName;
-    Swift.String teamName;
+    XSportsGraphQL.NFLTeamFragment.TeamInformation.PreferredTwitterUserResults ? preferred_twitter_user_results;
+    Swift.String? short_name;
+    Swift.String team_name;
 }
 
 @end

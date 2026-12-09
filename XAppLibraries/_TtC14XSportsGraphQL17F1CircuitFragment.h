@@ -12,19 +12,19 @@
     Swift.String? city;
     Swift.Array -> XSportsGraphQL.F1CircuitFragment.Colors colors;
     Swift.String? country;
-    Swift.String? countryCode;
-    nominal type descriptor for Swift.Int32 ? curvesLeft;
-    nominal type descriptor for Swift.Int32 ? curvesRight;
-    nominal type descriptor for Swift.Int32 ? debutYear;
+    Swift.String? country_code;
+    nominal type descriptor for Swift.Int32 ? curves_left;
+    nominal type descriptor for Swift.Int32 ? curves_right;
+    nominal type descriptor for Swift.Int32 ? debut_year;
     nominal type descriptor for Swift.Int32 ? laps;
-    nominal type descriptor for Swift.Int32 ? lengthM;
+    nominal type descriptor for Swift.Int32 ? length_m;
     Swift.String name;
-    XSportsGraphQL.F1CircuitFragment.PreviousEdition ? previousEdition;
-    nominal type descriptor for Swift.Int32 ? raceDistanceM;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.String? shortName;
+    XSportsGraphQL.F1CircuitFragment.PreviousEdition ? previous_edition;
+    nominal type descriptor for Swift.Int32 ? race_distance_m;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.String? short_name;
     Swift.String? timezone;
-    Swift.String? trackOutlineImageUrl;
+    Swift.String? track_outline_image_url;
 }
 
 @end

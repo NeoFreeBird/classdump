@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateGrokConversationOperationResponse.CreateGrokConversation.CreateGrokConversationResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString conversationId;
+    GraphQLScalars.NumericString conversation_id;
 }
 
 @end

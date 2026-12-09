@@ -9,8 +9,10 @@
 
 @interface ChatGrokBot.GrokBotConnectorDetailTrayContentViewController : type metadata for XDesignSystem.StackTrayContentViewController <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
+    (() -> ())? onAllow;
     (() -> ())? onDisconnect;
     (() -> ())? onManageConnection;
+    (() -> ())? onOpenSettings;
     ChatGrokBot.GrokBotConnectAsk.Primary _$s_SDyS2SGtcSg -> onPrimary;
     ChatGrokBot.GrokBotConnectorDetail detail;
     nominal type descriptor for Combine.AnyPublisher ChatGrokBot.GrokBotConnectorDetail nominal type descriptor for Swift.Never detailPublisher;

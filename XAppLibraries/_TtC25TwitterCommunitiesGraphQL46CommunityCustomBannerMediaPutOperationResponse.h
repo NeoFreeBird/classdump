@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityCustomBannerMediaPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityCustomBannerMediaPut;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_custom_banner_media_put;
 }
 
 @end

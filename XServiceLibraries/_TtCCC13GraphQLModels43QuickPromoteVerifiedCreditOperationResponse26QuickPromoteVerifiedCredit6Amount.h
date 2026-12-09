@@ -8,8 +8,8 @@
 @interface GraphQLModels.QuickPromoteVerifiedCreditOperationResponse.QuickPromoteVerifiedCredit.Amount : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String currency;
-    GraphQLScalars.NumericString dailyLocalMicros;
-    GraphQLScalars.NumericString totalLocalMicros;
+    GraphQLScalars.NumericString daily_local_micros;
+    GraphQLScalars.NumericString total_local_micros;
 }
 
 @end

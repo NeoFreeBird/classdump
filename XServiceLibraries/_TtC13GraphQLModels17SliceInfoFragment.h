@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SliceInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? nextCursor;
-    Swift.String? previousCursor;
+    Swift.String? next_cursor;
+    Swift.String? previous_cursor;
 }
 
 @end

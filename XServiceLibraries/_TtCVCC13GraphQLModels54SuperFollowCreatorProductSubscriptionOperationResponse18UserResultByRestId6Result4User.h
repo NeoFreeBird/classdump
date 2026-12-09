@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SuperFollowCreatorProductSubscriptionOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.ProductSubscriptionFragment ? superFollowCreatorProductSubscription;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.ProductSubscriptionFragment ? super_follow_creator_product_subscription;
 }
 
 @end

@@ -8,10 +8,10 @@
 @interface GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.ListAccessibility ? accessibility;
-    GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.CustomBannerMedia ? customBannerMedia;
-    GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.DefaultBannerMedia ? defaultBannerMedia;
+    GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.CustomBannerMedia ? custom_banner_media;
+    GraphQLModels.TabManagementTimelineFragment.ListPinnedTimeline.List.DefaultBannerMedia ? default_banner_media;
     Swift.String? name;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsHubEventFragment.Tabs : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsHubEventTabKind kind;
-    Swift.String tabKey;
+    Swift.String tab_key;
     Swift.String title;
 }
 

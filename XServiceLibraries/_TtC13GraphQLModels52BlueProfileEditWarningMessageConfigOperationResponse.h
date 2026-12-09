@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BlueProfileEditWarningMessageConfigOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TwitterBlueProfileEditWarningMessageConfigFragment ? blueProfileEditWarningMessageConfig;
+    GraphQLModels.TwitterBlueProfileEditWarningMessageConfigFragment ? blue_profile_edit_warning_message_config;
 }
 
 @end

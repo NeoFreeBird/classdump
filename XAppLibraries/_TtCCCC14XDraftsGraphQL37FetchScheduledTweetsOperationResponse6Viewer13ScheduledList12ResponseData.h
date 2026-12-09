@@ -7,11 +7,11 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults ? mediaEntitiesResults;
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.RepliedTweetResults ? repliedTweetResults;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.SchedulingInfo ? schedulingInfo;
-    nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest ? tweetCreateRequest;
+    Swift.Array -> XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults ? media_entities_results;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.RepliedTweetResults ? replied_tweet_results;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.SchedulingInfo ? scheduling_info;
+    nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest ? tweet_create_request;
 }
 
 @end

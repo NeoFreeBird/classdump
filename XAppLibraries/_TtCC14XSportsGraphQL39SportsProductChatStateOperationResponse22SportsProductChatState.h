@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.SportsProductChatStateOperationResponse.SportsProductChatState : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool available;
-    Swift.String broadcastId;
-    XSportsGraphQL.SportsProductChatStateOperationResponse.SportsProductChatState.OpensIn ? opensIn;
+    Swift.String broadcast_id;
+    XSportsGraphQL.SportsProductChatStateOperationResponse.SportsProductChatState.OpensIn ? opens_in;
 }
 
 @end

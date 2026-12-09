@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsStartTwoFactorAuthChallengeOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    PaymentsGraphQL.PaymentsStartTwoFactorAuthChallengeOperationResponse.ViewerV2 ? viewerV2;
+    PaymentsGraphQL.PaymentsStartTwoFactorAuthChallengeOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

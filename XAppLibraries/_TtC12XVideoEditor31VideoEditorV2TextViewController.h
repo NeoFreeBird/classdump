@@ -6,7 +6,7 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
 
-@class Swift.Bool, UIViewController, XVideoEditor.VideoEditorSliderView, XVideoEditor.VideoEditorV2SizeSliderBinding, XVideoEditor.VideoEditorV2TextEditResult _$scSg ->, XVideoEditor.VideoEditorV2TextFaceViewModel, XVideoEditor.VideoEditorV2TextFaceViewModel.TrayFadeReason ?, XVideoEditor.VideoEditorV2TextPreviewPlacement, XVideoEditor.VideoEditorV2TextViewController.EditingState, XVideoEditor.VideoEditorV2TextViewController._Lifecycle, XVideoEditor.VideoEditorV2TextViewModel, _$s12XPhotoEditor28MediaStyleTrayViewControllerCMn, _$s7Combine18PassthroughSubjectCMn XVideoEditor.VideoEditorV2TextPreviewRequest _$ss5NeverOMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo20TFNCustomHitTestViewC, _$sSo22UITapGestureRecognizerC;
+@class Swift.Bool, UIViewController, XVideoEditor.VideoEditorLayoutAnimation _$scSg ->, XVideoEditor.VideoEditorSliderView, XVideoEditor.VideoEditorV2SizeSliderBinding, XVideoEditor.VideoEditorV2TextEditResult _$scSg ->, XVideoEditor.VideoEditorV2TextFaceViewModel, XVideoEditor.VideoEditorV2TextFaceViewModel.TrayFadeReason ?, XVideoEditor.VideoEditorV2TextPreviewPlacement, XVideoEditor.VideoEditorV2TextViewController.EditingState, XVideoEditor.VideoEditorV2TextViewController._Lifecycle, XVideoEditor.VideoEditorV2TextViewModel, XVideoEditor.VideoEditorV2ToolTrayTransition _$scSg ->, _$s12XPhotoEditor28MediaStyleTrayViewControllerCMn, _$s7Combine18PassthroughSubjectCMn XVideoEditor.VideoEditorV2TextPreviewRequest _$ss5NeverOMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo20TFNCustomHitTestViewC, _$sSo22UITapGestureRecognizerC, _$syycSg;
 
 @interface XVideoEditor.VideoEditorV2TextViewController : UIViewController <UITextViewDelegate, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -26,6 +26,9 @@
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable _cancellables;
     XVideoEditor.VideoEditorV2TextPreviewPlacement placement;
     XVideoEditor.VideoEditorV2TextEditResult _$scSg -> onFinish;
+    XVideoEditor.VideoEditorV2ToolTrayTransition _$scSg -> onTrayTransition;
+    XVideoEditor.VideoEditorLayoutAnimation _$scSg -> onColorToolsExit;
+    (() -> ())? onOutsideTap;
 }
 
 /* instance methods */

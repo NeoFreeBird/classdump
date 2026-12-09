@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.CommunitiesEligibleForProfileSpotlightSliceOperationResponse.ViewerV2.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.SpotlightableCommunitySliceFragment communitiesEligibleForProfileSpotlightSlice;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    TwitterCommunitiesGraphQL.SpotlightableCommunitySliceFragment communities_eligible_for_profile_spotlight_slice;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

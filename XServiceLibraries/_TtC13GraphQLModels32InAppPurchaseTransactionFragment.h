@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.InAppPurchaseTransactionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String externalTransactionId;
+    Swift.String external_transaction_id;
     GraphQLModels.Union GraphQLModels.InAppPurchaseTransactionFragment.Metadata ? metadata;
-    Swift.String paymentId;
+    Swift.String payment_id;
     GraphQLModels.Enumeration GraphQLScalars.InAppPurchasePaymentStatus status;
 }
 

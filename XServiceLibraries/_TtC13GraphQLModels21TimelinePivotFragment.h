@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.TimelinePivotFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String destinationUrl;
-    Swift.String? detailText;
-    GraphQLModels.TimelineImageVariantFragment ? detailTextImage;
+    Swift.String destination_url;
+    Swift.String? detail_text;
+    GraphQLModels.TimelineImageVariantFragment ? detail_text_image;
     GraphQLModels.TimelineImageVariantFragment ? image;
-    GraphQLModels.Enumeration GraphQLScalars.TimelinePivotDisplayType pivotDisplayType;
-    Swift.String titleText;
+    GraphQLModels.Enumeration GraphQLScalars.TimelinePivotDisplayType pivot_display_type;
+    Swift.String title_text;
 }
 
 @end

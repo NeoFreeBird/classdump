@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NFLSeasonIDGameFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NFLSeasonIDGameFragment.BasicData ? basicData;
+    XSportsGraphQL.NFLSeasonIDGameFragment.BasicData ? basic_data;
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.FetchPopularCommunitiesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.FetchPopularCommunitiesOperationResponse.FetchPopularCommunities fetchPopularCommunities;
+    TwitterCommunitiesGraphQL.FetchPopularCommunitiesOperationResponse.FetchPopularCommunities fetch_popular_communities;
 }
 
 @end

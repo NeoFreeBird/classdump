@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListMemberAddOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.ListFragment ? listMemberAddV3;
+    nominal type descriptor for GraphQLModels.ListFragment ? list_member_add_v3;
 }
 
 @end

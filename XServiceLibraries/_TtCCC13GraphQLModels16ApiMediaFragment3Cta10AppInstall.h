@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ApiMediaFragment.Cta.AppInstall : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? appStoreId;
-    Swift.String? ipadAppStoreId;
+    Swift.String? app_store_id;
+    Swift.String? ipad_app_store_id;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface JobsGraphQL.JobSearchOperationResponse.JobSearch : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> JobsGraphQL.JobSearchOperationResponse.JobSearch.ItemsResults itemsResults;
-    JobsGraphQL.JobSearchOperationResponse.JobSearch.SliceInfo sliceInfo;
+    Swift.Array -> JobsGraphQL.JobSearchOperationResponse.JobSearch.ItemsResults items_results;
+    JobsGraphQL.JobSearchOperationResponse.JobSearch.SliceInfo slice_info;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.LinkGrokAccountOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.LinkGrokAccountOperationResponse.LinkGrokAccount linkGrokAccount;
+    GraphQLModels.LinkGrokAccountOperationResponse.LinkGrokAccount link_grok_account;
 }
 
 @end

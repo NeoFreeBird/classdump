@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsCreateAuthTokenOperationResponse.CreateXPaymentsAuthToken.XPaymentsCreateAuthTokenFailure.Errors : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsCreateAuthTokenErrorCode errorCode;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsCreateAuthTokenErrorCode error_code;
 }
 
 @end

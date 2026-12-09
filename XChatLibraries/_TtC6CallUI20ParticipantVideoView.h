@@ -5,7 +5,7 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class CallMedia.CallVideoTileStream, CallModels.CallVideoSource, CallModels.FeedID, CallUI.CallPixelBufferVideoView, CallUI.CallVideoFraming, Swift.Bool, UIView, _$s10Foundation4DateVMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewC, _$sSo13RTCVideoTrackCSg, _$sSo16RTCVideoRenderer_pSg, _$sySbcSg, __C.CGSize;
+@class CallMedia.CallVideoTileStream, CallModels.CallVideoSource, CallModels.FeedID, CallUI.CallPixelBufferVideoView, CallUI.CallVideoFraming, Swift.Bool, UIView, _$s10Foundation4DateVMn ?, _$s10Foundation4UUIDVMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewC, _$sSo13RTCVideoTrackCSg, _$sSo16RTCVideoRenderer_pSg, _$sySbcSg, __C.CGSize;
 
 @interface CallUI.ParticipantVideoView : UIView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     CallModels.FeedID feedID;
     CallModels.CallVideoSource source;
     CallMedia.CallVideoTileStream tiles;
+    nominal type descriptor for Foundation.UUID viewID;
     __C.RTCVideoTrack? attachedTrack;
     __C.RTCVideoRenderer? frameSink;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;

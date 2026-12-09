@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.DelegationGroupFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultsFragment ? handleResults;
+    GraphQLModels.UserResultsFragment ? handle_results;
     Swift.String id;
     Swift.Array -> GraphQLModels.DelegationMembershipFragment ? members;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.MuteConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.MuteConversationOperationResponse.XchatMuteConversation ? xchatMuteConversation;
+    ChatGraphQL.MuteConversationOperationResponse.XchatMuteConversation ? xchat_mute_conversation;
 }
 
 @end

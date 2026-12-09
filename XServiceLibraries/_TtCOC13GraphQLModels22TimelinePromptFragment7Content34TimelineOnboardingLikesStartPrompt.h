@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelinePromptFragment.Content.TimelineOnboardingLikesStartPrompt : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineRichTextFragment ? bodyRichText;
-    Swift.String? headerIconUrl;
-    GraphQLModels.TimelineRichTextFragment ? headerRichText;
-    nominal type descriptor for Swift.Int32 likesNeededToCompleteOnboarding;
+    GraphQLModels.TimelineRichTextFragment ? body_rich_text;
+    Swift.String? header_icon_url;
+    GraphQLModels.TimelineRichTextFragment ? header_rich_text;
+    nominal type descriptor for Swift.Int32 likes_needed_to_complete_onboarding;
 }
 
 @end

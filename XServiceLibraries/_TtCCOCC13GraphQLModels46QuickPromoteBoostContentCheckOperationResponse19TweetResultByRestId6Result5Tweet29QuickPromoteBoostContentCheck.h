@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteBoostContentCheckOperationResponse.TweetResultByRestId.Result.Tweet.QuickPromoteBoostContentCheck : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isSoftBlocker;
+    Swift.Bool is_soft_blocker;
     GraphQLModels.TimelineRichTextLiteFragment ? reason;
 }
 

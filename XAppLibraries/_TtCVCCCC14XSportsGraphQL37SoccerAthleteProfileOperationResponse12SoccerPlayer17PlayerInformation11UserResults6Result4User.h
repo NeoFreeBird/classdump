@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.SoccerAthleteProfileOperationResponse.SoccerPlayer.PlayerInformation.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isFollowing;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    Swift.Bool? is_following;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

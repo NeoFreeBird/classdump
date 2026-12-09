@@ -9,10 +9,10 @@
     /* instance variables */
     Swift.String? color;
     Swift.Array -> XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubLeaders.Sections.Leaders leaders;
-    Swift.String? logoDarkUrl;
-    Swift.String? logoLightUrl;
+    Swift.String? logo_dark_url;
+    Swift.String? logo_light_url;
     Swift.String? subtitle;
-    nominal type descriptor for GraphQLScalars.NumericString ? teamRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? team_rest_id;
     Swift.String title;
 }
 

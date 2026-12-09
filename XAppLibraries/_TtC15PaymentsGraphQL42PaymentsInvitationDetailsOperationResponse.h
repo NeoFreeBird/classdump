@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsInvitationDetailsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsInvitationDetailsOperationResponse.GetPaymentsInvitationDetails ? getPaymentsInvitationDetails;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsInvitationDetailsOperationResponse.GetPaymentsInvitationDetails ? get_payments_invitation_details;
 }
 
 @end

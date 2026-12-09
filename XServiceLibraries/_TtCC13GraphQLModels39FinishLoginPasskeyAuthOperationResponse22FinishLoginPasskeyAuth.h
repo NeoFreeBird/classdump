@@ -8,7 +8,7 @@
 @interface GraphQLModels.FinishLoginPasskeyAuthOperationResponse.FinishLoginPasskeyAuth : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.FinishLoginPasskeyAuthOperationResponse.FinishLoginPasskeyAuth.Errors ? errors;
-    Swift.String nextComponent;
+    Swift.String next_component;
 }
 
 @end

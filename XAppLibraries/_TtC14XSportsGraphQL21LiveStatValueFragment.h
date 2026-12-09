@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.LiveStatValueFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Double? denominator;
-    Swift.String displayFallback;
+    Swift.String display_fallback;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.StatValueKind kind;
-    Swift.Double? numericValue;
+    Swift.Double? numeric_value;
 }
 
 @end

@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.MLBLineScoreFragment.Innings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayErrors;
-    nominal type descriptor for Swift.Int32 ? awayHits;
-    nominal type descriptor for Swift.Int32 ? awayRuns;
-    nominal type descriptor for Swift.Int32 ? homeErrors;
-    nominal type descriptor for Swift.Int32 ? homeHits;
-    nominal type descriptor for Swift.Int32 ? homeRuns;
+    nominal type descriptor for Swift.Int32 ? away_errors;
+    nominal type descriptor for Swift.Int32 ? away_hits;
+    nominal type descriptor for Swift.Int32 ? away_runs;
+    nominal type descriptor for Swift.Int32 ? home_errors;
+    nominal type descriptor for Swift.Int32 ? home_hits;
+    nominal type descriptor for Swift.Int32 ? home_runs;
     nominal type descriptor for Swift.Int32 inning;
 }
 

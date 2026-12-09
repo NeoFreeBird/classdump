@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.MLBTeamLineupFragment.SeasonBatting.Player.SeasonStats.Batting : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Double? avg;
-    nominal type descriptor for Swift.Int32 ? homeRuns;
+    nominal type descriptor for Swift.Int32 ? home_runs;
     nominal type descriptor for Swift.Int32 ? rbi;
 }
 

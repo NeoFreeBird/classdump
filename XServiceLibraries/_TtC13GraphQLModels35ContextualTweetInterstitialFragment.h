@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ContextualTweetInterstitialFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TweetInterstitialDisplayType displayType;
-    GraphQLModels.TimelineRichTextFragment revealText;
+    GraphQLModels.Enumeration GraphQLScalars.TweetInterstitialDisplayType display_type;
+    GraphQLModels.TimelineRichTextFragment reveal_text;
     GraphQLModels.TimelineRichTextFragment text;
 }
 

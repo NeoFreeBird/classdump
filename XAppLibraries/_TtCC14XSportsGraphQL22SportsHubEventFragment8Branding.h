@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.SportsHubEventFragment.Branding : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String] accentColors;
-    XSportsGraphQL.SportsHubEventFragment.Branding.BackdropDark backdropDark;
-    XSportsGraphQL.SportsHubEventFragment.Branding.BackdropLight backdropLight;
-    Swift.String? headerImageUrl;
-    [Swift.String] hiddenModules;
-    Swift.String logoDarkUrl;
-    Swift.String logoLightUrl;
-    Swift.String? mainLogoUrl;
+    [Swift.String] accent_colors;
+    XSportsGraphQL.SportsHubEventFragment.Branding.BackdropDark backdrop_dark;
+    XSportsGraphQL.SportsHubEventFragment.Branding.BackdropLight backdrop_light;
+    Swift.String? header_image_url;
+    [Swift.String] hidden_modules;
+    Swift.String logo_dark_url;
+    Swift.String logo_light_url;
+    Swift.String? main_logo_url;
 }
 
 @end

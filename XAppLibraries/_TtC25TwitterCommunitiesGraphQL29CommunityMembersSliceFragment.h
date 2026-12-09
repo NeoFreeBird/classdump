@@ -8,7 +8,7 @@
 @interface TwitterCommunitiesGraphQL.CommunityMembersSliceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> TwitterCommunitiesGraphQL.CommunityUserResultsFragment items;
-    nominal type descriptor for GraphQLModels.SliceInfoFragment sliceInfo;
+    nominal type descriptor for GraphQLModels.SliceInfoFragment slice_info;
 }
 
 @end

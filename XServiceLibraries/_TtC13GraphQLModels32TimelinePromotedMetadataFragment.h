@@ -7,19 +7,19 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer ? adMetadataContainer;
-    Swift.String? advertiserName;
-    GraphQLModels.UserResultsFragment advertiserResults;
-    GraphQLModels.TimelinePromotedMetadataFragment.ClickTrackingInfo ? clickTrackingInfo;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineDisclosureType ? disclosureType;
-    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.ExperimentValues ? experimentValues;
-    Swift.String? impressionId;
-    Swift.String? impressionString;
-    GraphQLModels.TimelinePromotedMetadataFragment.PromotedTrend ? promotedTrend;
-    Swift.String? promotedTrendDescription;
-    Swift.String? promotedTrendName;
-    Swift.String? promotedTrendQueryTerm;
-    GraphQLModels.TimelinePromotedMetadataFragment.RtbAdMetadata ? rtbAdMetadata;
+    GraphQLModels.TimelinePromotedMetadataFragment.AdMetadataContainer ? ad_metadata_container;
+    Swift.String? advertiser_name;
+    GraphQLModels.UserResultsFragment advertiser_results;
+    GraphQLModels.TimelinePromotedMetadataFragment.ClickTrackingInfo ? click_tracking_info;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineDisclosureType ? disclosure_type;
+    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.ExperimentValues ? experiment_values;
+    Swift.String? impression_id;
+    Swift.String? impression_string;
+    GraphQLModels.TimelinePromotedMetadataFragment.PromotedTrend ? promoted_trend;
+    Swift.String? promoted_trend_description;
+    Swift.String? promoted_trend_name;
+    Swift.String? promoted_trend_query_term;
+    GraphQLModels.TimelinePromotedMetadataFragment.RtbAdMetadata ? rtb_ad_metadata;
 }
 
 @end

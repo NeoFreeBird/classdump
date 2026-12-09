@@ -20,6 +20,7 @@
 @property (copy, nonatomic) NSString *profileSummaryUsername;
 @property (copy, nonatomic) NSString *promptMediaURL;
 @property (copy, nonatomic) NSString *searchText;
+@property (nonatomic) long long creditsView;
 @property (readonly, nonatomic) _Bool shouldPushOntoNavStack;
 @property (retain, nonatomic) ObjCGrokAnalyzeProperties *analyzeProperties;
 @property (retain, nonatomic) ObjCGrokSearchSummaryProperties *searchSummaryProperties;

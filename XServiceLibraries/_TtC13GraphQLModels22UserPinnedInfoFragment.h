@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserPinnedInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? tweetIdsStr;
+    [Swift.String]? tweet_ids_str;
 }
 
 @end

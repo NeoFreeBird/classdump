@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.EditGroupConversationOperationResponse.XchatEditGroup.EditGroupConversationResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? conversationKeyChangeSequenceId;
+    nominal type descriptor for GraphQLScalars.NumericString ? conversation_key_change_sequence_id;
 }
 
 @end

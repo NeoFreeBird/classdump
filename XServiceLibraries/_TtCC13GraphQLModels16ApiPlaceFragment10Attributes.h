@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiPlaceFragment.Attributes : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? streetAddress;
+    Swift.String? street_address;
     Swift.String? twitter;
 }
 

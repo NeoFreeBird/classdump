@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.SportsDataBettingOddsBrandingFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String gamblingDisclaimer;
+    Swift.String gambling_disclaimer;
     Swift.String logo;
-    Swift.String logoDark;
+    Swift.String logo_dark;
     Swift.String name;
 }
 

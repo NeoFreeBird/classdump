@@ -27,8 +27,9 @@
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
-- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame useCustomNavigationBar:(_Bool)bar isHeaderLockingEnabled:(_Bool)enabled isHeaderSubtitleBlue:(_Bool)blue isHeaderSubtitleTapToExpandShown:(_Bool)shown;
+- (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame useCustomNavigationBar:(_Bool)bar isHeaderLockingEnabled:(_Bool)enabled isHeaderSubtitleBlue:(_Bool)blue isHeaderSubtitleTapToExpandShown:(_Bool)shown isCollapsedTitleShown:(_Bool)shown;
 - (void)setContainerNavigationBarTitle:(id)title;
+- (void)setContainerNavigationBarTitleAlpha:(double)alpha;
 - (void)addSubview:(id)subview;
 - (double)preferredHeightForWidth:(double)width traitCollection:(id)collection;
 - (void)layoutSubviews;
@@ -37,6 +38,7 @@
 - (double)headerBannerHeightForWidth:(double)width bannerAspectRatio:(double)ratio;
 - (void)_t1_configureUI;
 - (void)_t1_configureNavigationBarTitleView;
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })_t1_navigationBarTitleFrame;
 - (void)didPullToLoadTop;
 - (double)_t1_pullToRefreshControlOffset;
 - (_Bool)isPreviewing;

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.JetfuelAttachmentComposerOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.JetfuelAttachmentComposerOperationResponse.JetfuelAttachmentComposer ? jetfuelAttachmentComposer;
+    GraphQLModels.JetfuelAttachmentComposerOperationResponse.JetfuelAttachmentComposer ? jetfuel_attachment_composer;
 }
 
 @end

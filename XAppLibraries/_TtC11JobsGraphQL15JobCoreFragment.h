@@ -7,18 +7,18 @@
 
 @interface JobsGraphQL.JobCoreFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? employmentType;
-    Swift.String? formattedSalary;
-    Swift.String? jobDescription;
-    Swift.String? jobFunction;
+    Swift.String? employment_type;
+    Swift.String? formatted_salary;
+    Swift.String? job_description;
+    Swift.String? job_function;
     Swift.String? location;
-    Swift.String? redirectUrl;
-    Swift.String? salaryCurrencyCode;
-    nominal type descriptor for Swift.Int16 ? salaryInterval;
-    nominal type descriptor for Swift.Int32 ? salaryMax;
-    nominal type descriptor for Swift.Int32 ? salaryMin;
-    Swift.String? seniorityLevel;
-    Swift.String? shortDescription;
+    Swift.String? redirect_url;
+    Swift.String? salary_currency_code;
+    nominal type descriptor for Swift.Int16 ? salary_interval;
+    nominal type descriptor for Swift.Int32 ? salary_max;
+    nominal type descriptor for Swift.Int32 ? salary_min;
+    Swift.String? seniority_level;
+    Swift.String? short_description;
     Swift.String? team;
     Swift.String? title;
 }

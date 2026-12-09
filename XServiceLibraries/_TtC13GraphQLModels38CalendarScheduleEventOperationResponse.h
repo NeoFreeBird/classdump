@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarScheduleEventOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarScheduleEventOperationResponse.CalendarScheduleEvent calendarScheduleEvent;
+    GraphQLModels.CalendarScheduleEventOperationResponse.CalendarScheduleEvent calendar_schedule_event;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.AudienceRewardsBenefitsDataFragment ? superFollowCreatorBenefits;
-    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId.Result.User.SuperFollowCreatorProductMetadata ? superFollowCreatorProductMetadata;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.AudienceRewardsBenefitsDataFragment ? super_follow_creator_benefits;
+    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId.Result.User.SuperFollowCreatorProductMetadata ? super_follow_creator_product_metadata;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface PaymentsGraphQL.XPaymentsTransactionPresentationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     PaymentsGraphQL.XPaymentsAmountFragment amount;
-    Swift.String? amountDescription;
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.XPaymentsTransactionPresentationFragment.EntityResults ? entityResults;
+    Swift.String? amount_description;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.XPaymentsTransactionPresentationFragment.EntityResults ? entity_results;
     Swift.String? subtitle;
 }
 

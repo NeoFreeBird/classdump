@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.MLBTeamStandingFragment.Away : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 losses;
-    Swift.Double? winPct;
+    Swift.Double? win_pct;
     nominal type descriptor for Swift.Int32 wins;
 }
 

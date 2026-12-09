@@ -51,6 +51,7 @@
 @property (nonatomic, readonly) _Bool rendersAsStaticCompactQuoteThumbnail;
 @property (nonatomic, readonly) UIView *attributionOverlayView;
 @property (nonatomic, readonly) UIView *gifBadgeOverlayView;
+@property (nonatomic) _Bool reportsRecentlyPlayedPlayer;
 @property (nonatomic, readonly) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } playerViewFrame;
 @property (nonatomic, readonly) UIView *videoPlayerView;
 @property (nonatomic, readonly) UIView *videoPlayerContainerView;

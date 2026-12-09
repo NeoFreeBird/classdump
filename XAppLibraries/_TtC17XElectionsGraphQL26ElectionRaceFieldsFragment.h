@@ -7,14 +7,14 @@
 
 @interface XElectionsGraphQL.ElectionRaceFieldsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XElectionsGraphQL.ElectionRaceFieldsFragment.FeaturedCandidates ? featuredCandidates;
+    Swift.Array -> XElectionsGraphQL.ElectionRaceFieldsFragment.FeaturedCandidates ? featured_candidates;
     XElectionsGraphQL.ElectionRaceFieldsFragment.Forecast ? forecast;
     Swift.String id;
     XElectionsGraphQL.ElectionRaceFieldsFragment.Info ? info;
     XElectionsGraphQL.ElectionRaceFieldsFragment.Pulse ? pulse;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XElectionsGraphQL.ElectionResultFieldsFragment ? results;
-    XElectionsGraphQL.ElectionRaceFieldsFragment.ToplinePoll ? toplinePoll;
+    XElectionsGraphQL.ElectionRaceFieldsFragment.ToplinePoll ? topline_poll;
 }
 
 @end

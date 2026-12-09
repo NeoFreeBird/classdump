@@ -7,17 +7,17 @@
 
 @interface XElectionsGraphQL.ElectionResultFieldsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? calledMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? called_ms;
     Swift.Array -> XElectionsGraphQL.ElectionResultFieldsFragment.Candidates ? candidates;
-    Swift.Double? expectedPctHigh;
-    Swift.Double? expectedPctLow;
-    Swift.Double? expectedPctMid;
+    Swift.Double? expected_pct_high;
+    Swift.Double? expected_pct_low;
+    Swift.Double? expected_pct_mid;
     Swift.String? phase;
-    Swift.Bool? pollsClosed;
-    Swift.Double? reportingPct;
+    Swift.Bool? polls_closed;
+    Swift.Double? reporting_pct;
     Swift.String? status;
-    nominal type descriptor for Swift.Int64 ? totalVotes;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for Swift.Int64 ? total_votes;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
     nominal type descriptor for GraphQLScalars.NumericString ? version;
 }
 

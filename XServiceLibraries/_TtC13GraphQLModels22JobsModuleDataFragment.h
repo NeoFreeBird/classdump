@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.JobsModuleDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.JobsModuleDataFragment.FeaturedJobsResults ? featuredJobsResults;
+    Swift.Array -> GraphQLModels.JobsModuleDataFragment.FeaturedJobsResults ? featured_jobs_results;
 }
 
 @end

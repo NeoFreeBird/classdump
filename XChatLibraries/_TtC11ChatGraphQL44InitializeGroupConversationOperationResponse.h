@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.InitializeGroupConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.InitializeGroupConversationOperationResponse.XchatInitializeGroup ? xchatInitializeGroup;
+    ChatGraphQL.InitializeGroupConversationOperationResponse.XchatInitializeGroup ? xchat_initialize_group;
 }
 
 @end

@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.ArticleUnavailableReason reason;
     GraphQLModels.TimelineRichTextFragment ? subtitle;
-    GraphQLModels.TimelineRichTextFragment ? unavailableTitle;
+    GraphQLModels.TimelineRichTextFragment ? unavailable_title;
 }
 
 @end

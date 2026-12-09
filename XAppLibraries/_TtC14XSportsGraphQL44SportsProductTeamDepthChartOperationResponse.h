@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsProductTeamDepthChartOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.SportsProductTeamDepthChartOperationResponse.SportsProductTeamDepthChart ? sportsProductTeamDepthChart;
+    XSportsGraphQL.SportsProductTeamDepthChartOperationResponse.SportsProductTeamDepthChart ? sports_product_team_depth_chart;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnpinTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.UnpinTimelineOperationResponse.UnpinTimeline ? unpinTimeline;
+    GraphQLModels.Union GraphQLModels.UnpinTimelineOperationResponse.UnpinTimeline ? unpin_timeline;
 }
 
 @end

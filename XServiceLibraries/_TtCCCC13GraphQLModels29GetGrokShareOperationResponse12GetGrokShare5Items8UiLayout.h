@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.UiLayout : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ReasoningUILayout reasoningUiLayout;
-    [Swift.String]? rolloutIds;
+    GraphQLModels.Enumeration GraphQLScalars.ReasoningUILayout reasoning_ui_layout;
+    [Swift.String]? rollout_ids;
 }
 
 @end

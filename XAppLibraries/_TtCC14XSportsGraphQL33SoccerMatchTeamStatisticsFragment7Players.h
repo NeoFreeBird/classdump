@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String name;
     XSportsGraphQL.SoccerMatchTeamStatisticsFragment.Players.Player ? player;
-    Swift.String sportradarId;
+    Swift.String sportradar_id;
     Swift.Bool starter;
     Swift.Array -> XSportsGraphQL.SoccerMatchTeamStatisticsFragment.Players.Statistics statistics;
 }

@@ -8,12 +8,12 @@
 @interface GraphQLModels.AiTrendFragment.Page : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.AiTrendFragment.Page.Article article;
-    GraphQLModels.AiTrendFragment.Page.ComposerConfig ? composerConfig;
+    GraphQLModels.AiTrendFragment.Page.ComposerConfig ? composer_config;
     Swift.String? disclaimer;
-    Swift.String? grokDeeplink;
-    Swift.Array -> GraphQLModels.AiTrendFragment.Page.MediaCarousel ? mediaCarousel;
-    Swift.Array -> GraphQLModels.AiTrendFragment.Page.PostTimelines ? postTimelines;
-    Swift.String? promptQuestion;
+    Swift.String? grok_deeplink;
+    Swift.Array -> GraphQLModels.AiTrendFragment.Page.MediaCarousel ? media_carousel;
+    Swift.Array -> GraphQLModels.AiTrendFragment.Page.PostTimelines ? post_timelines;
+    Swift.String? prompt_question;
 }
 
 @end

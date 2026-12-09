@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SearchPlaceNameOperationResponse.PlaceNameSearch.Items.PlaceNames : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String fullName;
+    Swift.String full_name;
     Swift.String language;
 }
 

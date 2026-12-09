@@ -7,21 +7,21 @@
 
 @interface XElectionsGraphQL.ElectionRaceFieldsFragment.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionGeographyFieldsFragment ? admin1Geography;
+    XElectionsGraphQL.ElectionGeographyFieldsFragment ? admin1_geography;
     Swift.Array -> XElectionsGraphQL.ElectionCandidacyFieldsFragment ? candidacies;
     XElectionsGraphQL.ElectionRaceFieldsFragment.Info.Chamber ? chamber;
-    Swift.String? districtLabel;
+    Swift.String? district_label;
     XElectionsGraphQL.ElectionGeographyFieldsFragment ? geography;
-    Swift.Bool? isBallotMeasure;
-    Swift.Bool? isMarquee;
-    Swift.Bool? isSpecial;
-    Swift.Bool? isUncontested;
+    Swift.Bool? is_ballot_measure;
+    Swift.Bool? is_marquee;
+    Swift.Bool? is_special;
+    Swift.Bool? is_uncontested;
     Swift.String? level;
     Swift.String? name;
-    Swift.String? officeLabel;
-    nominal type descriptor for GraphQLScalars.NumericString ? pollCloseMs;
-    Swift.String? raceType;
-    nominal type descriptor for Swift.Int32 ? seatsToFill;
+    Swift.String? office_label;
+    nominal type descriptor for GraphQLScalars.NumericString ? poll_close_ms;
+    Swift.String? race_type;
+    nominal type descriptor for Swift.Int32 ? seats_to_fill;
     Swift.String? status;
     Swift.String? title;
 }

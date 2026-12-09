@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubBracket.Regions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? logoDarkUrl;
-    Swift.String? logoLightUrl;
-    Swift.String regionKey;
+    Swift.String? logo_dark_url;
+    Swift.String? logo_light_url;
+    Swift.String region_key;
     Swift.String title;
 }
 

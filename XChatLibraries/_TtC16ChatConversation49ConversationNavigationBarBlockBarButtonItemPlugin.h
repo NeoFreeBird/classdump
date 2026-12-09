@@ -3,14 +3,13 @@
 #define _TtC16ChatConversation49ConversationNavigationBarBlockBarButtonItemPlugin_h
 @import Foundation;
 
-@class ChatConversation.ConversationNavigationBarRightBarButtonItemPluginContext, ChatConversation.MessageRequestActing, ChatKotlin.ObjectGraphProvider, ChatModels.ChatToastActionTriggerStream, ChatModelsCore.ConversationID, _TtCs12_SwiftObject;
+@class ChatConversation.ConversationNavigationBarRightBarButtonItemPluginContext, ChatConversation.MessageRequestActing, ChatModels.ChatToastActionTriggerStream, ChatModelsCore.ConversationID, _TtCs12_SwiftObject;
 
 @interface ChatConversation.ConversationNavigationBarBlockBarButtonItemPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatConversation.ConversationNavigationBarRightBarButtonItemPluginContext context;
     ChatModelsCore.ConversationID conversationID;
     ChatConversation.MessageRequestActing messageRequestActionSender;
-    ChatKotlin.ObjectGraphProvider objectGraphProvider;
     ChatModels.ChatToastActionTriggerStream toastActionTriggerStream;
 }
 

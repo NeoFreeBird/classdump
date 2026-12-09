@@ -9,14 +9,14 @@
     /* instance variables */
     Swift.String? assistant;
     Swift.String? decision;
-    Swift.String? finalMessage;
-    Swift.String? functionCall;
+    Swift.String? final_message;
+    Swift.String? function_call;
     Swift.String? header;
-    Swift.String? rawFunctionResult;
+    Swift.String? raw_function_result;
     Swift.String? summary;
-    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.ToolUsageCardResults ? toolUsageCardResults;
-    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.WebResults ? webResults;
-    [Swift.String]? xPostIds;
+    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.ToolUsageCardResults ? tool_usage_card_results;
+    Swift.Array -> GraphQLModels.GrokConversationItemsByRestIdOperationResponse.GrokConversationItemsByRestId.Items.DeepsearchHeaders.Steps.WebResults ? web_results;
+    [Swift.String]? x_post_ids;
 }
 
 @end

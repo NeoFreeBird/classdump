@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsLiveActivityUnregisterOperationResponse.SportsLiveActivityUnregister : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String activityId;
+    Swift.String activity_id;
     Swift.Bool registered;
 }
 

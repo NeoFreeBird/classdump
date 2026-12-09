@@ -3,11 +3,12 @@
 #define _TtC12ChatPasscode36ChatPasscodeDeviceTransferFlowPlugin_h
 @import Foundation;
 
-@class ChatSyncState.ChatDeviceEnrolling, _TtCs12_SwiftObject;
+@class ChatPasscode.ChatPasscodeBranch, ChatSyncState.ChatDeviceEnrolling, _TtCs12_SwiftObject;
 
 @interface ChatPasscode.ChatPasscodeDeviceTransferFlowPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatSyncState.ChatDeviceEnrolling deviceEnrollment;
+    ChatPasscode.ChatPasscodeBranch resetBranch;
 }
 
 @end

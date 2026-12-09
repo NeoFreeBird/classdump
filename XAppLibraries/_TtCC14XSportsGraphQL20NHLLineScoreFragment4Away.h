@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NHLLineScoreFragment.Away : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? goals;
-    nominal type descriptor for Swift.Int32 ? shootoutGoals;
+    nominal type descriptor for Swift.Int32 ? shootout_goals;
     nominal type descriptor for Swift.Int32 ? shots;
 }
 

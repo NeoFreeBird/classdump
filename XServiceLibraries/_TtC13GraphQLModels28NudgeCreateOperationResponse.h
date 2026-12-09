@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.NudgeCreateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2 ? createNudgeV2;
+    GraphQLModels.NudgeCreateOperationResponse.CreateNudgeV2 ? create_nudge_v2;
 }
 
 @end

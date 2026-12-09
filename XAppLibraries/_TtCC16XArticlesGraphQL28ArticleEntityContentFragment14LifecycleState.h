@@ -8,7 +8,7 @@
 @interface XArticlesGraphQL.ArticleEntityContentFragment.LifecycleState : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ArticleLifecycle lifecycle;
-    nominal type descriptor for Swift.Int64 ? modifiedAtSecs;
+    nominal type descriptor for Swift.Int64 ? modified_at_secs;
 }
 
 @end

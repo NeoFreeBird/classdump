@@ -10,7 +10,7 @@
 
 @required
 
-@property (readonly, nonatomic) TUIUserBannerImageViewModel *bannerImageViewModel;
+@property (nonatomic, readonly) TUIUserBannerImageViewModel *bannerImageViewModel;
 
 @optional
 

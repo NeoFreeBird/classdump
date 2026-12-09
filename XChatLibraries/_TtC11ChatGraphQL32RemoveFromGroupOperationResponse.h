@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.RemoveFromGroupOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.RemoveFromGroupOperationResponse.XchatRemoveGroupMembers ? xchatRemoveGroupMembers;
+    ChatGraphQL.RemoveFromGroupOperationResponse.XchatRemoveGroupMembers ? xchat_remove_group_members;
 }
 
 @end

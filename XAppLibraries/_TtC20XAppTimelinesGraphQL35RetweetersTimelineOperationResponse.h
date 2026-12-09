@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.RetweetersTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.RetweetersTimelineOperationResponse.RetweetersTimeline ? retweetersTimeline;
+    XAppTimelinesGraphQL.RetweetersTimelineOperationResponse.RetweetersTimeline ? retweeters_timeline;
 }
 
 @end

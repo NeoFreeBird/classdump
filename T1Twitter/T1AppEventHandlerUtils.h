@@ -17,6 +17,8 @@
 + (id)crashlyticsLoggingEnabledSwitch;
 + (id)launchFinishBlockFirstEnabledSwitch;
 + (_Bool)isLaunchFinishBlockFirstEnabled;
++ (id)callServicesAfterLaunchContentEnabledSwitch;
++ (_Bool)isCallServicesAfterLaunchContentEnabled;
 + (id)currentAccountID;
 + (id)clientAppIdentificationProvider;
 

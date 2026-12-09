@@ -7,7 +7,7 @@
 
 @interface XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer.UserResults.Result.User.BookmarkCollectionsSlice.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? containsRequestedTweet;
+    Swift.Bool? contains_requested_tweet;
     nominal type descriptor for GraphQLScalars.NumericString id;
     nominal type descriptor for GraphQLModels.ApiMediaFragment ? media;
     Swift.String name;

@@ -7,16 +7,16 @@
 
 @interface XSportsGraphQL.LiveOddsCardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? asOfMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? as_of_ms;
     XSportsGraphQL.LiveOddsLineFragment ? draw;
-    Swift.String? eventUrl;
-    Swift.String? gamblingDisclaimer;
-    Swift.String? headerText;
+    Swift.String? event_url;
+    Swift.String? gambling_disclaimer;
+    Swift.String? header_text;
     XSportsGraphQL.LiveOddsSideFragment leading;
     Swift.String provider;
-    XSportsGraphQL.LiveOddsCardFragment.ProviderColors ? providerColors;
-    XSportsGraphQL.LiveOddsCardFragment.ProviderLogo ? providerLogo;
-    Swift.String? providerName;
+    XSportsGraphQL.LiveOddsCardFragment.ProviderColors ? provider_colors;
+    XSportsGraphQL.LiveOddsCardFragment.ProviderLogo ? provider_logo;
+    Swift.String? provider_name;
     XSportsGraphQL.LiveOddsSideFragment trailing;
     Swift.String? url;
 }

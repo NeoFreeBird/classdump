@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NHLMatchupTeamFragment.DepthChart.Positions.Players.Player.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.SportsDataImageFragment ? headshot;
-    XSportsGraphQL.SportsRosterXAccountFragment ? xAccount;
+    XSportsGraphQL.SportsRosterXAccountFragment ? x_account;
 }
 
 @end

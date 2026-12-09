@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinishTwoFactorAuthOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.FinishTwoFactorAuthOperationResponse.FinishTwoFactorAuth ? finishTwoFactorAuth;
+    GraphQLModels.FinishTwoFactorAuthOperationResponse.FinishTwoFactorAuth ? finish_two_factor_auth;
 }
 
 @end

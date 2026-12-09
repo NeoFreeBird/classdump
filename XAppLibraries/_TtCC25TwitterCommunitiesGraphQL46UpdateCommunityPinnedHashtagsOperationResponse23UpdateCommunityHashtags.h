@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.UpdateCommunityPinnedHashtagsOperationResponse.UpdateCommunityHashtags : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    TwitterCommunitiesGraphQL.CommunityHashtagSliceFragment trendingHashtagsSlice;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    TwitterCommunitiesGraphQL.CommunityHashtagSliceFragment trending_hashtags_slice;
 }
 
 @end

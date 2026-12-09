@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ToggledProfessionalCategoriesOperationResponse.UserUpdateProfessionalCategoryDisplay : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultsFragment userResult;
+    GraphQLModels.UserResultsFragment user_result;
 }
 
 @end

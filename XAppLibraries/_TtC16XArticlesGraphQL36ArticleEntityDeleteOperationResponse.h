@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityDeleteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? articleentityDelete;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? articleentity_delete;
 }
 
 @end

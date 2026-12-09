@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ProfileAnalyticsOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.ProfileAnalyticsOperationResponse.UserResultByRestId.Result.User.FreeMetricsRollup ? freeMetricsRollup;
-    GraphQLScalars.NumericString restId;
+    Swift.Array -> GraphQLModels.ProfileAnalyticsOperationResponse.UserResultByRestId.Result.User.FreeMetricsRollup ? free_metrics_rollup;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

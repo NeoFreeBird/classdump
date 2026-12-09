@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ApiGrokTranslateDataFragment.Entities.Urls : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? displayUrl;
-    Swift.String? expandedUrl;
+    Swift.String? display_url;
+    Swift.String? expanded_url;
     Swift.Array -> nominal type descriptor for Swift.Int64 indices;
     Swift.String url;
 }

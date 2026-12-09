@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions ? callToActions;
+    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.CallToActions ? call_to_actions;
     Swift.String? description;
     Swift.Bool? monetizable;
-    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.SourceUser ? sourceUser;
+    GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo.SourceUser ? source_user;
     Swift.String? title;
 }
 

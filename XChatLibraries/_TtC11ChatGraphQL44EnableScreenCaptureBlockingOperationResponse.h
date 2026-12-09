@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.EnableScreenCaptureBlockingOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.EnableScreenCaptureBlockingOperationResponse.XchatEnableScreenCaptureBlocking ? xchatEnableScreenCaptureBlocking;
+    ChatGraphQL.EnableScreenCaptureBlockingOperationResponse.XchatEnableScreenCaptureBlocking ? xchat_enable_screen_capture_blocking;
 }
 
 @end

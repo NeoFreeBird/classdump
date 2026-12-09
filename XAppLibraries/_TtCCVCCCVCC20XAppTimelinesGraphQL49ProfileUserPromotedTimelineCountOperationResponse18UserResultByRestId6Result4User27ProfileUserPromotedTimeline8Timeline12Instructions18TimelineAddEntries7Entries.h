@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ProfileUserPromotedTimelineCountOperationResponse.UserResultByRestId.Result.User.ProfileUserPromotedTimeline.Timeline.Instructions.TimelineAddEntries.Entries : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String entryId;
+    Swift.String entry_id;
 }
 
 @end

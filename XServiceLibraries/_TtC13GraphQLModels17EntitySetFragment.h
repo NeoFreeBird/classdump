@@ -12,7 +12,7 @@
     Swift.Array -> GraphQLModels.ApiTagEntityFragment ? symbols;
     Swift.Array -> GraphQLModels.ApiTimestampEntityFragment ? timestamps;
     Swift.Array -> GraphQLModels.UrlsEntityFragment ? urls;
-    Swift.Array -> GraphQLModels.ApiMentionEntityFragment ? userMentions;
+    Swift.Array -> GraphQLModels.ApiMentionEntityFragment ? user_mentions;
 }
 
 @end

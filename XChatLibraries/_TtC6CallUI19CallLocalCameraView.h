@@ -3,7 +3,7 @@
 #define _TtC6CallUI19CallLocalCameraView_h
 @import Foundation;
 
-@class CallUI.CallCameraPreviewView, CallUI.CallPixelBufferVideoView, UIView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo13RTCVideoTrackCSg, _$sSo26AVCaptureVideoPreviewLayerCSg, _$sSo6UIViewC;
+@class CallUI.CallCameraPreviewView, CallUI.CallPixelBufferVideoView, UIView, _$s10Foundation21NSKeyValueObservationCMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo13RTCVideoTrackCSg, _$sSo15AVCaptureDeviceCSg, _$sSo26AVCaptureVideoPreviewLayerCSg, _$sSo26AVCaptureVideoPreviewLayerCSgXw, _$sSo6UIViewC, _$syXlSg;
 
 @interface CallUI.CallLocalCameraView : UIView { // (Swift)
     /* instance variables */
@@ -14,6 +14,10 @@
     __C.AVCaptureVideoPreviewLayer? previewLayer;
     __C.RTCVideoTrack? cameraTrack;
     __C.RTCVideoTrack? renderedTrack;
+    Swift.AnyObject? rotationCoordinator;
+    __C.AVCaptureDevice? rotationCoordinatorDevice;
+    weak __C.AVCaptureVideoPreviewLayer? rotationCoordinatorPreviewLayer;
+    nominal type descriptor for Foundation.NSKeyValueObservation ? rotationObservation;
 }
 
 /* instance methods */

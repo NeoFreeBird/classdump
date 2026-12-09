@@ -25,11 +25,12 @@
     NSNumber"16@0:8 *dismissForegroundViewsForIndex;
     NSNumber"16@0:8 *dismissCoveringViewForIndex;
     NSNumber"16@0:8 *originIndexForMediaIndex;
+    NSNumber"16@0:8 *setBackingVisibleForIndex;
 }
 
 /* instance methods */
 - (id)initWithViewForIndex:(id /* block */)index frameInWindowForIndex:(id /* block */)index prepareForIndex:(id /* block */)index hideForIndex:(id /* block */)index restoreHiddenViews:(id /* block */)views;
-- (id)initWithViewForIndex:(id /* block */)index frameInWindowForIndex:(id /* block */)index contentFrameInWindowForIndex:(id /* block */)index playerViewForIndex:(id /* block */)index playerForIndex:(id /* block */)index prepareForIndex:(id /* block */)index hideForIndex:(id /* block */)index restoreHiddenViews:(id /* block */)views willReceivePlayerHandoffForIndex:(id /* block */)index didReceivePlayerHandoffForIndex:(id /* block */)index transitionViewForIndex:(id /* block */)index dismissDidCompleteForIndex:(id /* block */)index overlayViewsForIndex:(id /* block */)index dismissForegroundViewsForIndex:(id /* block */)index dismissCoveringViewForIndex:(id /* block */)index originIndexForMediaIndex:(id /* block */)index;
+- (id)initWithViewForIndex:(id /* block */)index frameInWindowForIndex:(id /* block */)index contentFrameInWindowForIndex:(id /* block */)index playerViewForIndex:(id /* block */)index playerForIndex:(id /* block */)index prepareForIndex:(id /* block */)index hideForIndex:(id /* block */)index restoreHiddenViews:(id /* block */)views willReceivePlayerHandoffForIndex:(id /* block */)index didReceivePlayerHandoffForIndex:(id /* block */)index transitionViewForIndex:(id /* block */)index dismissDidCompleteForIndex:(id /* block */)index overlayViewsForIndex:(id /* block */)index dismissForegroundViewsForIndex:(id /* block */)index dismissCoveringViewForIndex:(id /* block */)index originIndexForMediaIndex:(id /* block */)index setBackingVisibleForIndex:(id /* block */)index;
 - (id)mediaOriginViewForIndex:(long long)index;
 - (id)mediaOriginPlayerViewForIndex:(long long)index;
 - (id)mediaOriginPlayerForIndex:(long long)index;
@@ -43,6 +44,7 @@
 - (void)prepareMediaOriginForIndex:(long long)index;
 - (_Bool)hideMediaOriginForIndex:(long long)index;
 - (_Bool)restoreHiddenMediaOrigins;
+- (void)setMediaOriginBackingVisible:(_Bool)visible forIndex:(long long)index;
 - (void)mediaOriginWillReceivePlayerHandoffForIndex:(long long)index;
 - (void)mediaOriginDidReceivePlayerHandoffForIndex:(long long)index;
 - (id)init;

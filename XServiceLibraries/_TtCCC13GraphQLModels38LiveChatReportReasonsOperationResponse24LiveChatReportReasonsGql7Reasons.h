@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String label;
     GraphQLModels.Enumeration GraphQLScalars.LiveChatReportReason reason;
-    Swift.Bool requiresDetails;
+    Swift.Bool requires_details;
 }
 
 @end

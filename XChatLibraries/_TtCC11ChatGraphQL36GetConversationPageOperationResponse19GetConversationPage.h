@@ -7,10 +7,10 @@
 
 @interface ChatGraphQL.GetConversationPageOperationResponse.GetConversationPage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String] encodedMessageEvents;
-    Swift.Bool? hasMore;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatMessageRequestState ? messageRequestState;
-    [Swift.String]? missingConversationKeyChangeEvents;
+    [Swift.String] encoded_message_events;
+    Swift.Bool? has_more;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatMessageRequestState ? message_request_state;
+    [Swift.String]? missing_conversation_key_change_events;
 }
 
 @end

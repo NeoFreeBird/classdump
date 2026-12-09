@@ -8,9 +8,9 @@
 @interface XElectionsGraphQL.ElectionRaceDetailsOperationResponse.ElectionRaces.Races.Forecast : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XElectionsGraphQL.ElectionRaceDetailsOperationResponse.ElectionRaces.Races.Forecast.Composition ? composition;
-    Swift.Double? compositionFundamentals;
-    Swift.Double? compositionMarkets;
-    Swift.Double? compositionPolls;
+    Swift.Double? composition_fundamentals;
+    Swift.Double? composition_markets;
+    Swift.Double? composition_polls;
     Swift.Array -> XElectionsGraphQL.ElectionRaceDetailsOperationResponse.ElectionRaces.Races.Forecast.Parties ? parties;
 }
 

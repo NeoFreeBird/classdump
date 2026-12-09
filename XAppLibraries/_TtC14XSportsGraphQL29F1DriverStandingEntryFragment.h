@@ -8,15 +8,15 @@
 @interface XSportsGraphQL.F1DriverStandingEntryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.F1DriverFragment driver;
-    nominal type descriptor for Swift.Int32 ? fastestLaps;
+    nominal type descriptor for Swift.Int32 ? fastest_laps;
     Swift.String name;
     nominal type descriptor for Swift.Int32 ? podiums;
     Swift.Double? points;
-    nominal type descriptor for Swift.Int32 ? polePositions;
+    nominal type descriptor for Swift.Int32 ? pole_positions;
     nominal type descriptor for Swift.Int32 ? position;
     Swift.Array -> XSportsGraphQL.F1StandingRoundFragment rounds;
     XSportsGraphQL.F1ConstructorFragment ? team;
-    Swift.String? teamName;
+    Swift.String? team_name;
     nominal type descriptor for Swift.Int32 ? victories;
 }
 

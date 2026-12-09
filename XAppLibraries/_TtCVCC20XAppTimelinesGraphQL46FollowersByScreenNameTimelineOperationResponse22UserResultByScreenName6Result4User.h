@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.FollowersByScreenNameTimelineOperationResponse.UserResultByScreenName.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.FollowersByScreenNameTimelineOperationResponse.UserResultByScreenName.Result.User.FollowersTimeline ? followersTimeline;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XAppTimelinesGraphQL.FollowersByScreenNameTimelineOperationResponse.UserResultByScreenName.Result.User.FollowersTimeline ? followers_timeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

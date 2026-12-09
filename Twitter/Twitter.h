@@ -381,6 +381,7 @@
 #import "T1FeedbackActionProvider-Protocol.h"
 #import "T1FleetLineControlling-Protocol.h"
 #import "T1GapDataViewAdapterDelegate-Protocol.h"
+#import "T1ImmersiveHost-Protocol.h"
 #import "T1OnboardingFlowHost-Protocol.h"
 #import "T1PickAndFilterPhotoFlowControllerDelegate-Protocol.h"
 #import "T1ShareViaActionItemDetailsProvider-Protocol.h"

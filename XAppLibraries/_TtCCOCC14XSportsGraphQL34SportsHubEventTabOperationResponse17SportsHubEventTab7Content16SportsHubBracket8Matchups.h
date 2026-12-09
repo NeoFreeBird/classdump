@@ -7,24 +7,24 @@
 
 @interface XSportsGraphQL.SportsHubEventTabOperationResponse.SportsHubEventTab.Content.SportsHubBracket.Matchups : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? bestOf;
+    nominal type descriptor for Swift.Int32 ? best_of;
     nominal type descriptor for Swift.Int32 column;
     Swift.Array -> XSportsGraphQL.SportsHubCompetitorFragment competitors;
     Swift.Array -> XSportsGraphQL.SportsHubEventCardFragment games;
-    Swift.String? logoDarkUrl;
-    Swift.String? logoLightUrl;
-    nominal type descriptor for GraphQLScalars.NumericString ? loserToMatchupRestId;
-    nominal type descriptor for Swift.Int32 ? loserToSlot;
-    nominal type descriptor for GraphQLScalars.NumericString matchupRestId;
-    Swift.String? regionKey;
-    nominal type descriptor for Swift.Int32 roundSequence;
-    Swift.String roundTitle;
+    Swift.String? logo_dark_url;
+    Swift.String? logo_light_url;
+    nominal type descriptor for GraphQLScalars.NumericString ? loser_to_matchup_rest_id;
+    nominal type descriptor for Swift.Int32 ? loser_to_slot;
+    nominal type descriptor for GraphQLScalars.NumericString matchup_rest_id;
+    Swift.String? region_key;
+    nominal type descriptor for Swift.Int32 round_sequence;
+    Swift.String round_title;
     nominal type descriptor for Swift.Int32 row;
-    nominal type descriptor for Swift.Int32 rowSpan;
-    Swift.String? statusText;
+    nominal type descriptor for Swift.Int32 row_span;
+    Swift.String? status_text;
     Swift.String? title;
-    nominal type descriptor for GraphQLScalars.NumericString ? winnerToMatchupRestId;
-    nominal type descriptor for Swift.Int32 ? winnerToSlot;
+    nominal type descriptor for GraphQLScalars.NumericString ? winner_to_matchup_rest_id;
+    nominal type descriptor for Swift.Int32 ? winner_to_slot;
 }
 
 @end

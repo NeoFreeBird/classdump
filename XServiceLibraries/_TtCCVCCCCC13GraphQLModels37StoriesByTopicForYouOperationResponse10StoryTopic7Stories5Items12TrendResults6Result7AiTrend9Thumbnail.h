@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.Thumbnail : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.Thumbnail.ColorInfo ? colorInfo;
+    GraphQLModels.StoriesByTopicForYouOperationResponse.StoryTopic.Stories.Items.TrendResults.Result.AiTrend.Thumbnail.ColorInfo ? color_info;
 }
 
 @end

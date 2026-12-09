@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SuperFollowsUserResultsFragment.Result.User.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

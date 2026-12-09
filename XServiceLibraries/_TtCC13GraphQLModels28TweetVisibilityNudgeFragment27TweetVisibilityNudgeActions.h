@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload ? tweetVisibilityNudgeActionPayload;
-    GraphQLModels.Enumeration GraphQLScalars.TweetVisibilityNudgeActionType tweetVisibilityNudgeActionType;
+    GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload ? tweet_visibility_nudge_action_payload;
+    GraphQLModels.Enumeration GraphQLScalars.TweetVisibilityNudgeActionType tweet_visibility_nudge_action_type;
 }
 
 @end

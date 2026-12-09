@@ -8,7 +8,7 @@
 @interface GraphQLModels.ArticleEntityResultsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.ArticleResultFragment ? result;
 }
 

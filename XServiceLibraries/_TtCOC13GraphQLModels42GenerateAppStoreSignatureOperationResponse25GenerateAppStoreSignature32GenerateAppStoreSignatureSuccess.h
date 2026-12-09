@@ -8,7 +8,7 @@
 @interface GraphQLModels.GenerateAppStoreSignatureOperationResponse.GenerateAppStoreSignature.GenerateAppStoreSignatureSuccess : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String signature;
-    Swift.Array -> GraphQLModels.GenerateAppStoreSignatureOperationResponse.GenerateAppStoreSignature.GenerateAppStoreSignatureSuccess.SignatureContentItems signatureContentItems;
+    Swift.Array -> GraphQLModels.GenerateAppStoreSignatureOperationResponse.GenerateAppStoreSignature.GenerateAppStoreSignatureSuccess.SignatureContentItems signature_content_items;
 }
 
 @end

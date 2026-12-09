@@ -8,10 +8,10 @@
 @interface XElectionsGraphQL.ElectionResultFieldsFragment.Candidates : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XElectionsGraphQL.ElectionResultFieldsFragment.Candidates.Candidacy ? candidacy;
-    Swift.Bool? isAdvancing;
-    Swift.Bool? isWinner;
+    Swift.Bool? is_advancing;
+    Swift.Bool? is_winner;
     nominal type descriptor for Swift.Int32 ? rank;
-    Swift.Double? votePct;
+    Swift.Double? vote_pct;
     nominal type descriptor for Swift.Int64 ? votes;
 }
 

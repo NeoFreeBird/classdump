@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineSocialContextFragment.TimelineGeneralContext : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? contextImageUrls;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineContextType contextType;
-    GraphQLModels.TimelineUrlFragment ? landingUrl;
+    [Swift.String]? context_image_urls;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineContextType context_type;
+    GraphQLModels.TimelineUrlFragment ? landing_url;
     Swift.String text;
 }
 

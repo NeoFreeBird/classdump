@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExclusiveTweetFollowOperationResponse.ExclusiveTweetFollow.ExclusiveTweetFollowInvalidResult.ParameterErrorResponse.ParameterErrors : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String errorMessage;
+    Swift.String error_message;
 }
 
 @end

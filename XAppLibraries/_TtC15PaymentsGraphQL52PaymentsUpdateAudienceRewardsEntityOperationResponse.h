@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsUpdateAudienceRewardsEntityOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsUpdateAudienceRewardsEntityOperationResponse.UpdateAudienceRewardsEntity ? updateAudienceRewardsEntity;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsUpdateAudienceRewardsEntityOperationResponse.UpdateAudienceRewardsEntity ? update_audience_rewards_entity;
 }
 
 @end

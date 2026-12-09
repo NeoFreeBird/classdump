@@ -8,7 +8,7 @@
 @interface GraphQLModels.ArticleEntityFragment.VoiceOver : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.ArticleVoiceOverLanguage language;
-    GraphQLModels.ArticleEntityFragment.VoiceOver.MediaResults mediaResults;
+    GraphQLModels.ArticleEntityFragment.VoiceOver.MediaResults media_results;
 }
 
 @end

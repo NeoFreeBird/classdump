@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserBusinessModuleUpdateEnabledForDisplayOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userbusinessmoduleUpdateEnabledForDisplay;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userbusinessmodule_update_enabled_for_display;
 }
 
 @end

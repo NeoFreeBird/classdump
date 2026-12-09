@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ExclusiveTweetFollowOperationResponse.ExclusiveTweetFollow.ExclusiveTweetFollowInvalidResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ExclusiveTweetFollowInvalidReason exclusiveTweetFollowInvalidReason;
-    GraphQLModels.ExclusiveTweetFollowOperationResponse.ExclusiveTweetFollow.ExclusiveTweetFollowInvalidResult.ParameterErrorResponse parameterErrorResponse;
+    GraphQLModels.Enumeration GraphQLScalars.ExclusiveTweetFollowInvalidReason exclusive_tweet_follow_invalid_reason;
+    GraphQLModels.ExclusiveTweetFollowOperationResponse.ExclusiveTweetFollow.ExclusiveTweetFollowInvalidResult.ParameterErrorResponse parameter_error_response;
 }
 
 @end

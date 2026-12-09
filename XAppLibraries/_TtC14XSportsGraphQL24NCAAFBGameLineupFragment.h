@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NCAAFBGameLineupFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBGameTeamLineupFragment awayTeam;
-    XSportsGraphQL.NCAAFBGameTeamLineupFragment homeTeam;
+    XSportsGraphQL.NCAAFBGameTeamLineupFragment away_team;
+    XSportsGraphQL.NCAAFBGameTeamLineupFragment home_team;
     nominal type descriptor for GraphQLScalars.NumericString id;
 }
 

@@ -8,7 +8,7 @@
 @interface XDraftsGraphQL.DraftTweetRepliedTweetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XDraftsGraphQL.DraftTweetRepliedTweetFragment.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

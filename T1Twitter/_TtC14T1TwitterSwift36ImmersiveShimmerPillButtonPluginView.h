@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift36ImmersiveShimmerPillButtonPluginView_h
 @import Foundation;
 
-@class Swift.Bool, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.ImmersiveShimmerPillButtonState ?, T1TwitterSwift.ImmersiveShimmerPillButtonView ?, UIView, _$s8Dispatch0A8WorkItemCMn ?, _$sSo17TFNTwitterAccountC, _$sSo25UIImpactFeedbackGeneratorC;
+@class T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.ImmersiveShimmerPillButtonPluginView.ExternalPresentationEnd ?, T1TwitterSwift.ImmersiveShimmerPillButtonState ?, T1TwitterSwift.ImmersiveShimmerPillButtonView ?, UIView, _$s8Dispatch0A8WorkItemCMn ?, _$sSo17TFNTwitterAccountC, _$sSo25UIImpactFeedbackGeneratorC;
 
 @interface T1TwitterSwift.ImmersiveShimmerPillButtonPluginView : UIView { // (Swift)
     /* instance variables */
@@ -15,7 +15,7 @@
     T1TwitterSwift.ImmersiveShimmerPillButtonState ? lastEvaluatedShimmerPillButtonState;
     nominal type descriptor for Dispatch.DispatchWorkItem ? shimmerPillButtonTimerWorkItem;
     __C.UIImpactFeedbackGenerator lightImpactGenerator;
-    Swift.Bool pausedForExternalPresentation;
+    T1TwitterSwift.ImmersiveShimmerPillButtonPluginView.ExternalPresentationEnd ? pausedUntil;
 }
 
 /* instance methods */

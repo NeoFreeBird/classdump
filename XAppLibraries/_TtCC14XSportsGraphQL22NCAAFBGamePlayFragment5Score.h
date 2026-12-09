@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.NCAAFBGamePlayFragment.Score : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int16 awayPoints;
+    nominal type descriptor for Swift.Int16 away_points;
     Swift.String clock;
-    nominal type descriptor for Swift.Int16 homePoints;
+    nominal type descriptor for Swift.Int16 home_points;
     nominal type descriptor for Swift.Int16 points;
-    XSportsGraphQL.NCAAFBGamePlayFragment.Score.PointsAfterPlay ? pointsAfterPlay;
+    XSportsGraphQL.NCAAFBGamePlayFragment.Score.PointsAfterPlay ? points_after_play;
     nominal type descriptor for GraphQLScalars.NumericString sequence;
 }
 

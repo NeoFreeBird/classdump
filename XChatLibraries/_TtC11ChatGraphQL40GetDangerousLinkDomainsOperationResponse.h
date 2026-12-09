@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetDangerousLinkDomainsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetDangerousLinkDomainsOperationResponse.GetDangerousLinkDomains ? getDangerousLinkDomains;
+    ChatGraphQL.GetDangerousLinkDomainsOperationResponse.GetDangerousLinkDomains ? get_dangerous_link_domains;
 }
 
 @end

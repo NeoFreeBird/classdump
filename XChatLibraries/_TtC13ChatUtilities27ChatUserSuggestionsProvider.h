@@ -11,7 +11,6 @@
     Swift.Bool isGrokBotsEnabled;
     Swift.Bool isNumbersEnabled;
     Swift.Bool isUnifiedTypeaheadEnabled;
-    Swift.Bool isXNumberSearchResultsEnabled;
     ChatModelsCore.UserID owner;
     ChatSyncState.ChatTypeaheadSurface surface;
     ChatUtilities.ChatTypeaheadScriber typeaheadScriber;

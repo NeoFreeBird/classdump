@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserPreferencesPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userPreferencesPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? user_preferences_put;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AudioSpaceSharingFragment.SharedItem.AudioSpaceSharedTweet : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TweetResultsFragment tweetResults;
+    GraphQLModels.TweetResultsFragment tweet_results;
 }
 
 @end

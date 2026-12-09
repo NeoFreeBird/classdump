@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelinePromotedMetadataFragment.ClickTrackingInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? urlOverride;
-    GraphQLModels.Enumeration GraphQLScalars.UrlOverrideType ? urlOverrideType;
-    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.ClickTrackingInfo.UrlParams urlParams;
+    Swift.String? url_override;
+    GraphQLModels.Enumeration GraphQLScalars.UrlOverrideType ? url_override_type;
+    Swift.Array -> GraphQLModels.TimelinePromotedMetadataFragment.ClickTrackingInfo.UrlParams url_params;
 }
 
 @end

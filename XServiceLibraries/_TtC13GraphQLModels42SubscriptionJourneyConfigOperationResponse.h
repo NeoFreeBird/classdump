@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SubscriptionJourneyConfigOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath ? journeysToRoutePath;
+    GraphQLModels.Union GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath ? journeys_to_route_path;
 }
 
 @end

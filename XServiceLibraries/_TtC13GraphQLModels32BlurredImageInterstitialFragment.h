@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.BlurredImageInterstitialFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.AgeVerificationPromptType _$sGGSg -> availableVerificationOptions;
-    GraphQLModels.Enumeration GraphQLScalars.InterstitialAction ? interstitialAction;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.AgeVerificationPromptType _$sGGSg -> available_verification_options;
+    GraphQLModels.Enumeration GraphQLScalars.InterstitialAction ? interstitial_action;
     Swift.Double? opacity;
     GraphQLModels.TimelineRichTextFragment text;
     GraphQLModels.TimelineRichTextFragment title;

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1ScheduleOperationResponse.F1Season.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? defaultRound;
+    nominal type descriptor for Swift.Int32 ? default_round;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface GraphQLModels.ShopModuleFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ShopModuleDataFragment data;
-    GraphQLModels.Enumeration GraphQLScalars.ShopModuleDisplayType displayType;
-    GraphQLScalars.NumericString ? shopV2Id;
+    GraphQLModels.Enumeration GraphQLScalars.ShopModuleDisplayType display_type;
+    GraphQLScalars.NumericString ? shop_v2_id;
 }
 
 @end

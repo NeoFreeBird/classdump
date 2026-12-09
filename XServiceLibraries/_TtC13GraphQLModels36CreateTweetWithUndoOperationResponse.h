@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateTweetWithUndoOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CreateTweetWithUndoOperationResponse.CreateTweetWithUndoV2 ? createTweetWithUndoV2;
+    GraphQLModels.CreateTweetWithUndoOperationResponse.CreateTweetWithUndoV2 ? create_tweet_with_undo_v2;
 }
 
 @end

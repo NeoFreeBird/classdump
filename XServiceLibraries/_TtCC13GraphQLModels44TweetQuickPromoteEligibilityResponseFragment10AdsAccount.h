@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TweetQuickPromoteEligibilityResponseFragment.AdsAccount : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? countryCode;
-    GraphQLScalars.NumericString restId;
+    Swift.String? country_code;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

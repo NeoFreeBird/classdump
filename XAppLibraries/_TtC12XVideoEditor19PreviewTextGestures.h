@@ -5,14 +5,18 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSObject, XVideoEditor.PreviewGestureTarget ?, XVideoEditor.PreviewGestureTarget _$sSgyc, XVideoEditor.PreviewTextGestures.Event _$scSg ->, XVideoEditor.PreviewTextGestures._Phase, XVideoEditor.PreviewTextInteraction, XVideoEditor.RecognizerFold XVideoEditor.PreviewTextGestures.Recognizer, XVideoEditor.TextGestureTrackingView, XVideoEditor.TouchDownRecording _$s_So22UIPanGestureRecognizerCXc, XVideoEditor.TouchDownRecording _$s_So24UIPinchGestureRecognizerCXc, XVideoEditor.TouchDownRotationGestureRecognizer, XVideoEditor.VideoCaptionsTrackingView, XVideoEditor.VideoEditorGestureGuidesView, XVideoEditor.VideoEditorOverlayTrashController ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo22UITapGestureRecognizerC, __C.CGPoint _$scSg ->, __C.CGRect _$syc;
+@class NSObject, Swift.Bool, XVideoEditor.PreviewGestureTarget ?, XVideoEditor.PreviewGestureTarget _$sSgyc, XVideoEditor.PreviewTextGestures.Event _$scSg ->, XVideoEditor.PreviewTextGestures._Phase, XVideoEditor.PreviewTextInteraction, XVideoEditor.RecognizerFold XVideoEditor.PreviewTextGestures.Recognizer, XVideoEditor.TextGestureTrackingView, XVideoEditor.TouchDownRecording _$s_So22UIPanGestureRecognizerCXc, XVideoEditor.TouchDownRecording _$s_So24UIPinchGestureRecognizerCXc, XVideoEditor.TouchDownRotationGestureRecognizer, XVideoEditor.VideoCaptionsTrackingView, XVideoEditor.VideoEditorGestureGuidesView, XVideoEditor.VideoEditorOverlayTrashController ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo22UITapGestureRecognizerC, _$syyc, __C.CGPoint _$scSg ->, __C.CGRect _$syc;
 
 @interface XVideoEditor.PreviewTextGestures : NSObject <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     __C.CGPoint _$scSg -> onTap;
     XVideoEditor.PreviewTextGestures.Event _$scSg -> onEvent;
     XVideoEditor.PreviewGestureTarget _$sSgyc targetProvider;
+    Swift.Bool __C.CGPoint function type (escaping) isOnText;
+    Swift.Bool __C.CGPoint function type (escaping) holdText;
+    () -> () releaseText;
     XVideoEditor.PreviewTextInteraction interaction;
+    Swift.Bool offersTrash;
     __C.UITapGestureRecognizer tap;
     XVideoEditor.TouchDownRecording _$s_So22UIPanGestureRecognizerCXc pan;
     XVideoEditor.TouchDownRecording _$s_So24UIPinchGestureRecognizerCXc pinch;

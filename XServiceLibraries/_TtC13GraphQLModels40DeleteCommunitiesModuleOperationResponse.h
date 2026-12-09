@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DeleteCommunitiesModuleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userDeleteCommunitiesModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_delete_communities_module;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.ProfileBlocks : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.ProfileBlocks.ItemsResults itemsResults;
-    nominal type descriptor for Swift.Int32 totalCount;
+    Swift.Array -> ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults.Result.ApiProfileSection.ProfileBlocks.ItemsResults items_results;
+    nominal type descriptor for Swift.Int32 total_count;
 }
 
 @end

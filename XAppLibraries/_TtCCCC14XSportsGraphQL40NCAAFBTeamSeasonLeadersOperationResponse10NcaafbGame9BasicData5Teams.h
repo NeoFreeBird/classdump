@@ -8,8 +8,8 @@
 @interface XSportsGraphQL.NCAAFBTeamSeasonLeadersOperationResponse.NcaafbGame.BasicData.Teams : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XSportsGraphQL.NCAAFBTeamSeasonLeadersFragment ? seasonLeaders;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XSportsGraphQL.NCAAFBTeamSeasonLeadersFragment ? season_leaders;
 }
 
 @end

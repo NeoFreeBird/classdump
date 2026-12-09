@@ -7,17 +7,17 @@
 
 @interface WorkExperienceGraphQL.WorkExperienceEntryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    WorkExperienceGraphQL.WorkExperienceEntryFragment.CompanyImage ? companyImage;
-    Swift.String? companyName;
-    WorkExperienceGraphQL.WorkExperienceCompanyUserFragment ? companyUser;
+    WorkExperienceGraphQL.WorkExperienceEntryFragment.CompanyImage ? company_image;
+    Swift.String? company_name;
+    WorkExperienceGraphQL.WorkExperienceCompanyUserFragment ? company_user;
     Swift.String? description;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.WorkExperienceEmploymentType ? employmentType;
-    nominal type descriptor for Swift.Int32 ? endMonth;
-    nominal type descriptor for Swift.Int32 ? endYear;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.WorkExperienceEmploymentType ? employment_type;
+    nominal type descriptor for Swift.Int32 ? end_month;
+    nominal type descriptor for Swift.Int32 ? end_year;
     Swift.String id;
     Swift.String? location;
-    nominal type descriptor for Swift.Int32 startMonth;
-    nominal type descriptor for Swift.Int32 startYear;
+    nominal type descriptor for Swift.Int32 start_month;
+    nominal type descriptor for Swift.Int32 start_year;
     Swift.String title;
 }
 

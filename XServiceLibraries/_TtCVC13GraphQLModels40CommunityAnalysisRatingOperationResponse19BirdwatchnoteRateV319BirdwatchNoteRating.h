@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityAnalysisRatingOperationResponse.BirdwatchnoteRateV3.BirdwatchNoteRating : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunityAnalysisRatingOperationResponse.BirdwatchnoteRateV3.BirdwatchNoteRating.DataV2 ? dataV2;
+    GraphQLModels.CommunityAnalysisRatingOperationResponse.BirdwatchnoteRateV3.BirdwatchNoteRating.DataV2 ? data_v2;
 }
 
 @end

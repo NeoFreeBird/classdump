@@ -8,8 +8,8 @@
 @interface ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.Cursor cursor;
-    Swift.Array -> ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems messageRequestItems;
-    nominal type descriptor for Swift.Int32 ? totalCount;
+    Swift.Array -> ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems message_request_items;
+    nominal type descriptor for Swift.Int32 ? total_count;
 }
 
 @end

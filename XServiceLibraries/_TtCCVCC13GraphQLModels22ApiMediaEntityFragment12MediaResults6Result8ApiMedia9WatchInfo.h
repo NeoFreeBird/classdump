@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.MediaResults.Result.ApiMedia.WatchInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.DateTime lastUpdatedAt;
-    nominal type descriptor for Swift.Int64 lastWatchedSeconds;
+    GraphQLScalars.DateTime last_updated_at;
+    nominal type descriptor for Swift.Int64 last_watched_seconds;
 }
 
 @end

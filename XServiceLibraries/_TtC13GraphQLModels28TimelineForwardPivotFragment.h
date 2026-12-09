@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.TimelineForwardPivotFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineRosettaColor ? backgroundColorName;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineForwardPivotDisplayType displayType;
-    Swift.Bool? engagementNudge;
-    GraphQLModels.TimelineImageVariantFragment ? iconImageVariant;
-    GraphQLModels.TimelineUrlFragment landingUrl;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineSoftInterventionDisplayType ? softInterventionDisplayType;
-    GraphQLModels.TimelineBadgeFragment ? stateBadge;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineRosettaColor ? background_color_name;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineForwardPivotDisplayType display_type;
+    Swift.Bool? engagement_nudge;
+    GraphQLModels.TimelineImageVariantFragment ? icon_image_variant;
+    GraphQLModels.TimelineUrlFragment landing_url;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineSoftInterventionDisplayType ? soft_intervention_display_type;
+    GraphQLModels.TimelineBadgeFragment ? state_badge;
     GraphQLModels.TimelineRichTextFragment ? subtext;
     GraphQLModels.TimelineRichTextFragment text;
 }

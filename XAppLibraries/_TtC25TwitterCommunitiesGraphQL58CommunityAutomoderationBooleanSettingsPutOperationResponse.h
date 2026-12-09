@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityAutomoderationBooleanSettingsPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityAutomoderationBooleanSettingsPut;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_automoderation_boolean_settings_put;
 }
 
 @end

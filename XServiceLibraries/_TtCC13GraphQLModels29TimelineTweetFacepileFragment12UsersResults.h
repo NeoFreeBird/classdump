@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTweetFacepileFragment.UsersResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.TimelineTweetFacepileFragment.UsersResults.Result ? result;
 }
 

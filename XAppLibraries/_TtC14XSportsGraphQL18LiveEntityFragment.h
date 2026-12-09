@@ -9,19 +9,19 @@
     /* instance variables */
     Swift.String abbreviation;
     XSportsGraphQL.LiveEntityFragment.Colors colors;
-    nominal type descriptor for GraphQLScalars.NumericString ? entityRestId;
-    Swift.String? flagCountryCode;
+    nominal type descriptor for GraphQLScalars.NumericString ? entity_rest_id;
+    Swift.String? flag_country_code;
     XSportsGraphQL.LiveEntityFragment.Image ? image;
-    Swift.Bool? isWinner;
+    Swift.Bool? is_winner;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveEntityKind kind;
     Swift.String name;
     nominal type descriptor for Swift.Int32 ? rank;
-    Swift.String? recordText;
-    Swift.String? scoreDisplay;
-    Swift.Double? scoreNumeric;
-    Swift.String shortName;
+    Swift.String? record_text;
+    Swift.String? score_display;
+    Swift.Double? score_numeric;
+    Swift.String short_name;
     Swift.String? subtitle;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_rest_id;
 }
 
 @end

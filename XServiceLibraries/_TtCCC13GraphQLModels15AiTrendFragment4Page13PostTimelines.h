@@ -8,7 +8,7 @@
 @interface GraphQLModels.AiTrendFragment.Page.PostTimelines : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String label;
-    GraphQLModels.AiTrendFragment.Page.PostTimelines.PostTimeline postTimeline;
+    GraphQLModels.AiTrendFragment.Page.PostTimelines.PostTimeline post_timeline;
 }
 
 @end

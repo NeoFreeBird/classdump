@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.FinalizeXChatMediaUploadOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.FinalizeXChatMediaUploadOperationResponse.XchatFinalizeMediaUpload ? xchatFinalizeMediaUpload;
+    ChatGraphQL.FinalizeXChatMediaUploadOperationResponse.XchatFinalizeMediaUpload ? xchat_finalize_media_upload;
 }
 
 @end

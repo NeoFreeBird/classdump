@@ -11,7 +11,7 @@
 #include "TAVVideoQualityState.h"
 #include "TAVVidmanJSONMetadata.h"
 
-@class AVPlayerItem, NSArray, NSError, NSObject;
+@class AVPlayerItem, AVPlayerItemErrorLog, NSArray, NSError, NSObject;
 
 @interface TAVFoundationPlayerTechnologyInternalState : NSObject
 
@@ -30,6 +30,9 @@
 @property (nonatomic) double cachedAccessLogReadTime;
 @property (retain, nonatomic) id <NSObject> accessLogEntryObserver;
 @property (nonatomic) unsigned long long reportedErrorLogEventCount;
+@property (retain, nonatomic) NSError *failureError;
+@property (weak, nonatomic) AVPlayerItem *failureErrorLogItem;
+@property (copy, nonatomic) AVPlayerItemErrorLog *failureErrorLog;
 @property (copy, nonatomic) TAVPerformanceState *performanceStateAtLastRequestCountChange;
 
 /* instance methods */

@@ -3,7 +3,7 @@
 #define _TtC4XGif14GifImageLoader_h
 @import Foundation;
 
-@class DispatchQueue, Swift.Bool, _$sSayyycG, _$sSi, _$sSo12NSURLSessionC, _$sSo33OS_dispatch_source_memorypressure_p, _$sSo6NSLockC, _$sSo7NSCacheCySo5NSURLCSo7UIImageCG, _TtCs12_SwiftObject;
+@class DispatchQueue, Swift.Bool, _$sSayyyYbcG, _$sSi, _$sSo12NSURLSessionC, _$sSo33OS_dispatch_source_memorypressure_p, _$sSo6NSLockC, _$sSo7NSCacheCySo5NSURLCSo7UIImageCG, _TtCs12_SwiftObject;
 
 @interface XGif.GifImageLoader : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     __C.NSLock stateLock;
     Swift.Int maxConcurrentInflightRequests;
     Swift.Int inflightCount;
-    [() -> ()] pendingStarts;
+    [@Sendable () -> ()] pendingStarts;
     Swift.Bool prefersStillImageValue;
     __C.OS_dispatch_source_memorypressure memoryPressureSource;
 }

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1SessionPlaysOperationResponse.F1SessionV2.Plays.Laps : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isFinalLap;
+    Swift.Bool is_final_lap;
     nominal type descriptor for Swift.Int32 number;
     Swift.Array -> XSportsGraphQL.F1PlayFragment plays;
 }

@@ -7,8 +7,8 @@
 
 @interface PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails.XPaymentsGetTransferLinkDetailsFailure.Errors : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsGetTransferLinkDetailsErrorCode errorCode;
-    Swift.String errorMessage;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsGetTransferLinkDetailsErrorCode error_code;
+    Swift.String error_message;
 }
 
 @end

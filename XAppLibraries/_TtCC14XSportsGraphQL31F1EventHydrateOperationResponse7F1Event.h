@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String id;
     XSportsGraphQL.F1EventInfoFragment ? info;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     Swift.Array -> XSportsGraphQL.F1SessionResultFragment results;
     XSportsGraphQL.F1EventHydrateOperationResponse.F1Event.Sessions sessions;
 }

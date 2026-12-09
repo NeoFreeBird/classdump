@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTweetFragment.Highlights : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? cardDescriptionHighlights;
-    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? cardTitleHighlights;
-    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? textHighlights;
+    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? card_description_highlights;
+    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? card_title_highlights;
+    Swift.Array -> GraphQLModels.TimelineHighlightedSectionFragment ? text_highlights;
 }
 
 @end

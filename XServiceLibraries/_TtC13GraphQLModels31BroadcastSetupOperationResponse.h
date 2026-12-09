@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastSetupOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastSetupOperationResponse.BroadcastSetupGql broadcastSetupGql;
+    GraphQLModels.BroadcastSetupOperationResponse.BroadcastSetupGql broadcast_setup_gql;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.SensitiveMediaWarning : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? adultContent;
-    Swift.Bool? graphicViolence;
+    Swift.Bool? adult_content;
+    Swift.Bool? graphic_violence;
     Swift.Bool? other;
 }
 

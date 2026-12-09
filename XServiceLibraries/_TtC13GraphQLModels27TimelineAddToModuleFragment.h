@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineAddToModuleFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String moduleEntryId;
-    Swift.String? moduleItemEntryId;
-    Swift.Array -> GraphQLModels.TimelineModuleItemFragment ? moduleItems;
+    Swift.String module_entry_id;
+    Swift.String? module_item_entry_id;
+    Swift.Array -> GraphQLModels.TimelineModuleItemFragment ? module_items;
     Swift.Bool? prepend;
 }
 

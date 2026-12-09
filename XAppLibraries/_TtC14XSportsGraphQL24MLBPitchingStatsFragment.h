@@ -8,34 +8,34 @@
 @interface XSportsGraphQL.MLBPitchingStatsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 ? balks;
-    nominal type descriptor for Swift.Int32 ? battersFaced;
-    nominal type descriptor for Swift.Int32 ? blownSaves;
-    nominal type descriptor for Swift.Int32 ? completeGames;
-    nominal type descriptor for Swift.Int32 ? earnedRuns;
+    nominal type descriptor for Swift.Int32 ? batters_faced;
+    nominal type descriptor for Swift.Int32 ? blown_saves;
+    nominal type descriptor for Swift.Int32 ? complete_games;
+    nominal type descriptor for Swift.Int32 ? earned_runs;
     Swift.Double? era;
     nominal type descriptor for Swift.Int32 ? games;
-    nominal type descriptor for Swift.Int32 ? gamesStarted;
-    nominal type descriptor for Swift.Int32 ? hitBatters;
-    nominal type descriptor for Swift.Int32 ? hitsAllowed;
+    nominal type descriptor for Swift.Int32 ? games_started;
+    nominal type descriptor for Swift.Int32 ? hit_batters;
+    nominal type descriptor for Swift.Int32 ? hits_allowed;
     nominal type descriptor for Swift.Int32 ? holds;
-    nominal type descriptor for Swift.Int32 ? homeRunsAllowed;
-    Swift.Double? inningsPitched;
-    nominal type descriptor for Swift.Int32 ? intentionalWalks;
-    Swift.Double? kPer9;
+    nominal type descriptor for Swift.Int32 ? home_runs_allowed;
+    Swift.Double? innings_pitched;
+    nominal type descriptor for Swift.Int32 ? intentional_walks;
+    Swift.Double? k_per_9;
     nominal type descriptor for Swift.Int32 ? losses;
-    Swift.Double? opponentAvg;
-    nominal type descriptor for Swift.Int32 ? outsRecorded;
+    Swift.Double? opponent_avg;
+    nominal type descriptor for Swift.Int32 ? outs_recorded;
     nominal type descriptor for Swift.Int32 ? pitches;
-    nominal type descriptor for Swift.Int32 ? qualityStarts;
-    nominal type descriptor for Swift.Int32 ? runsAllowed;
-    nominal type descriptor for Swift.Int32 ? saveOpportunities;
+    nominal type descriptor for Swift.Int32 ? quality_starts;
+    nominal type descriptor for Swift.Int32 ? runs_allowed;
+    nominal type descriptor for Swift.Int32 ? save_opportunities;
     nominal type descriptor for Swift.Int32 ? saves;
     nominal type descriptor for Swift.Int32 ? shutouts;
     nominal type descriptor for Swift.Int32 ? strikeouts;
     nominal type descriptor for Swift.Int32 ? strikes;
     nominal type descriptor for Swift.Int32 ? walks;
     Swift.Double? whip;
-    nominal type descriptor for Swift.Int32 ? wildPitches;
+    nominal type descriptor for Swift.Int32 ? wild_pitches;
     nominal type descriptor for Swift.Int32 ? wins;
 }
 

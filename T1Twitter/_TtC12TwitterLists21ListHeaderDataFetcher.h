@@ -3,14 +3,12 @@
 #define _TtC12TwitterLists21ListHeaderDataFetcher_h
 @import Foundation;
 
-@class _$s20TwitterActionService0bC0CMn ?, _$sSS, _$sSo26TFSTwitterAPICommandLoader_pSg, _$sSo27TFSTwitterAPICommandContext_pSg, _TtCs12_SwiftObject;
+@class _$s20TwitterActionService0bC0CMn, _$sSS, _TtCs12_SwiftObject;
 
 @interface TwitterLists.ListHeaderDataFetcher : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String accountID;
-    __C.TFSTwitterAPICommandLoader? $__lazy_storage_$_commandLoader;
-    nominal type descriptor for TwitterActionService.ActionService ? $__lazy_storage_$_actionService;
-    __C.TFSTwitterAPICommandContext? $__lazy_storage_$_context;
+    nominal type descriptor for TwitterActionService.ActionService actionService;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SwitchProfessionalAccountTypeOperationResponse.UserChangeProfessionalAccountTypeV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultsFragment userResult;
+    GraphQLModels.UserResultsFragment user_result;
 }
 
 @end

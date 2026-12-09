@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.AddAsAdminOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.AddAsAdminOperationResponse.XchatAddGroupAdmins ? xchatAddGroupAdmins;
+    ChatGraphQL.AddAsAdminOperationResponse.XchatAddGroupAdmins ? xchat_add_group_admins;
 }
 
 @end

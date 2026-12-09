@@ -3,7 +3,7 @@
 #define _TtCC32TwitterHomeFeatureImplementation21TimelineEngineContent7Trimmer_h
 @import Foundation;
 
-@class Swift.Bool, TFSTwitterCore18URTImpressionCache_p, TwitterHomeFeatureImplementation.TimelineEngineContent.TrimRun _$scSg ->, TwitterHomeFeatureImplementation.TimelineEngineContent.Trimmer.FirstPageTrim, _$s10TwitterURT25URTTimelineUpdatePipelineMp, _$s11TwitterHome29TimelineItemVisibilityTrackerCMn, _$s13TFSObservable8ObserverCMn _$s9URTModels26URTEntriesTruncationActionC11SideChannelVMn ?, _$s14TFSTwitterCore11URTTimelineCMn _$sSgyc, _$s8TFSModel12ModelContextCMn, _TtCs12_SwiftObject;
+@class Swift.Bool, TFSTwitterCore18URTImpressionCache_p, TwitterHomeFeatureImplementation.TimelineEngineContent.TrimRun _$scSg ->, TwitterHomeFeatureImplementation.TimelineEngineContent.Trimmer.FirstPageTrim, _$s10TwitterURT25URTTimelineUpdatePipelineMp, _$s10XUtilities20MainActorObservationCMn ?, _$s11TwitterHome29TimelineItemVisibilityTrackerCMn, _$s14TFSTwitterCore11URTTimelineCMn _$sSgyc, _$s8TFSModel12ModelContextCMn, _TtCs12_SwiftObject;
 
 @interface TwitterHomeFeatureImplementation.TimelineEngineContent.Trimmer : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,7 +15,7 @@
     Swift.Bool protectsTruncationSeam;
     nominal type descriptor for TFSTwitterCore.URTTimeline _$sSgyc latestTimeline;
     TwitterHomeFeatureImplementation.TimelineEngineContent.Trimmer.FirstPageTrim firstPageTrim;
-    nominal type descriptor for TFSObservable.Observer nominal type descriptor for URTModels.URTEntriesTruncationAction.SideChannel ? sideChannelObserver;
+    nominal type descriptor for XUtilities.MainActorObservation ? sideChannelObserver;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsTeamSeasonStatsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats ? sportsTeamSeasonStats;
+    XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats ? sports_team_season_stats;
 }
 
 @end

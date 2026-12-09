@@ -8,7 +8,7 @@
 @interface GraphQLModels.UserLocationFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? location;
-    GraphQLModels.ApiPlaceFragment ? profileLocationPlace;
+    GraphQLModels.ApiPlaceFragment ? profile_location_place;
 }
 
 @end

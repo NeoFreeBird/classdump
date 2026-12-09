@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList ? scheduledList;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList ? scheduled_list;
 }
 
 @end

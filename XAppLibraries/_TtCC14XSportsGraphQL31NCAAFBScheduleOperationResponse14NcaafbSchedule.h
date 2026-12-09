@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString endTime;
+    nominal type descriptor for GraphQLScalars.NumericString end_time;
     Swift.Array -> XSportsGraphQL.NCAAFBScheduleGameFragment games;
-    Swift.Array -> XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule.LiveEventStyles ? liveEventStyles;
-    nominal type descriptor for GraphQLScalars.NumericString startTime;
+    Swift.Array -> XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule.LiveEventStyles ? live_event_styles;
+    nominal type descriptor for GraphQLScalars.NumericString start_time;
 }
 
 @end

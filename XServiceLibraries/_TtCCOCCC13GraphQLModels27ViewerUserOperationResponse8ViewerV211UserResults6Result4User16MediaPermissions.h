@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ViewerUserOperationResponse.ViewerV2.UserResults.Result.User.MediaPermissions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? canMediaTag;
+    Swift.Bool? can_media_tag;
 }
 
 @end

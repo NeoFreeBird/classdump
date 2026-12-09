@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.UpdateExpandedProfileSectionVisibilityOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? updateExpandedProfileSectionVisibility;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? update_expanded_profile_section_visibility;
 }
 
 @end

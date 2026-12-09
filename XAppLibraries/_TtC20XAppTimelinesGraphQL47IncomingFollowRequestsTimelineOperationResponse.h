@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.IncomingFollowRequestsTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.IncomingFollowRequestsTimelineOperationResponse.ViewerV2 ? viewerV2;
+    XAppTimelinesGraphQL.IncomingFollowRequestsTimelineOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

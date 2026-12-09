@@ -9,7 +9,7 @@
     /* instance variables */
     CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Participants.Result.User.Avatar ? avatar;
     CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Participants.Result.User.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Participants.Result.User.Verification ? verification;
 }
 

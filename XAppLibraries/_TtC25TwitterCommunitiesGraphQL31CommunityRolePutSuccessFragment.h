@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityRolePutSuccessFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    TwitterCommunitiesGraphQL.UserCommunityRelationshipWithUserAndCommunityFragment userRelationship;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    TwitterCommunitiesGraphQL.UserCommunityRelationshipWithUserAndCommunityFragment user_relationship;
 }
 
 @end

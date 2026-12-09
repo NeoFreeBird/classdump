@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarRsvpEventOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarRsvpEventOperationResponse.CalendarRsvpEvent calendarRsvpEvent;
+    GraphQLModels.CalendarRsvpEventOperationResponse.CalendarRsvpEvent calendar_rsvp_event;
 }
 
 @end

@@ -16,7 +16,6 @@
 - (void)didTapInlineActionButton:(id)button;
 - (void)didTapInlineActionButton:(id)button withPrompt:(id)prompt menuItem:(long long)item;
 - (void)didTapInlineActionButton:(id)button withPrompt:(id)prompt menuItem:(long long)item;
-- (void)didTapSecondaryInlineActionButton:(id)button;
 - (void)didTapInlineActionButtonFromAccessibilitySheet:(id)sheet;
 - (void)didTapInlineActionButtonFromAccessibilitySheet:(id)sheet;
 - (_Bool)isAlternateActionEnabledForInlineActionButton:(id)button;

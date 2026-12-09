@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTombstoneFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineTombstoneDisplayType timelineTombstoneDisplayType;
-    GraphQLModels.TimelineTweetFragment ? timelineTombstoneTweet;
-    GraphQLModels.TimelineTombstoneInfoFragment ? tombstoneInfo;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineTombstoneDisplayType timeline_tombstone_display_type;
+    GraphQLModels.TimelineTweetFragment ? timeline_tombstone_tweet;
+    GraphQLModels.TimelineTombstoneInfoFragment ? tombstone_info;
 }
 
 @end

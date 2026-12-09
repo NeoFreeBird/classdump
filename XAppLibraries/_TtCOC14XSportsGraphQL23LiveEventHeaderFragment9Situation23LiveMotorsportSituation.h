@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.LiveEventHeaderFragment.Situation.LiveMotorsportSituation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? currentLap;
-    Swift.String? flagStatus;
-    Swift.Bool isChequered;
-    Swift.Array -> XSportsGraphQL.LiveEntityFragment topStandings;
-    nominal type descriptor for Swift.Int32 ? totalLaps;
+    nominal type descriptor for Swift.Int32 ? current_lap;
+    Swift.String? flag_status;
+    Swift.Bool is_chequered;
+    Swift.Array -> XSportsGraphQL.LiveEntityFragment top_standings;
+    nominal type descriptor for Swift.Int32 ? total_laps;
 }
 
 @end

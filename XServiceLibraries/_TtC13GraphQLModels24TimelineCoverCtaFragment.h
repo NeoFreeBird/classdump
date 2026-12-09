@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineCoverCtaFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.TimelineButtonStyle ? buttonStyle;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineButtonStyle ? button_style;
     Swift.Array -> GraphQLModels.TimelineCallbackFragment ? callbacks;
-    GraphQLModels.TimelineClientEventInfoFragment ? clientEventInfo;
-    GraphQLModels.Union GraphQLModels.TimelineCoverCtaFragment.CtaBehavior ctaBehavior;
+    GraphQLModels.TimelineClientEventInfoFragment ? client_event_info;
+    GraphQLModels.Union GraphQLModels.TimelineCoverCtaFragment.CtaBehavior cta_behavior;
     GraphQLModels.Enumeration GraphQLScalars.TimelineHorizonIcon ? icon;
     Swift.String text;
 }

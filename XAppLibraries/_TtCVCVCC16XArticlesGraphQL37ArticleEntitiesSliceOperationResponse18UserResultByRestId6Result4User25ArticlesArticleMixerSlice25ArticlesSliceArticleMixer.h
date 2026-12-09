@@ -8,7 +8,7 @@
 @interface XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> nominal type descriptor for GraphQLModels.Union XArticlesGraphQL.ArticleEntitiesSliceOperationResponse.UserResultByRestId.Result.User.ArticlesArticleMixerSlice.ArticlesSliceArticleMixer.Items items;
-    nominal type descriptor for GraphQLModels.SliceInfoFragment sliceInfo;
+    nominal type descriptor for GraphQLModels.SliceInfoFragment slice_info;
 }
 
 @end

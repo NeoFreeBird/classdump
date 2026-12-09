@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SpacesTabFeedOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql getSpacesTabFeedGql;
+    GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql get_spaces_tab_feed_gql;
 }
 
 @end

@@ -7,16 +7,16 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.GuideDetails.TransparentGuideDetails.TimelineTrendUrtMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLScalars.NumericString ? associatedAlgoTweetIds;
-    [Swift.String]? associatedCardUrls;
-    Swift.Array -> GraphQLScalars.NumericString ? associatedCuratedTweetIds;
-    Swift.String? categoryModule;
-    GraphQLScalars.NumericString ? clusterId;
-    Swift.String? impressionId;
-    Swift.String? impressionToken;
+    Swift.Array -> GraphQLScalars.NumericString ? associated_algo_tweet_ids;
+    [Swift.String]? associated_card_urls;
+    Swift.Array -> GraphQLScalars.NumericString ? associated_curated_tweet_ids;
+    Swift.String? category_module;
+    GraphQLScalars.NumericString ? cluster_id;
+    Swift.String? impression_id;
+    Swift.String? impression_token;
     nominal type descriptor for Swift.Int16 ? position;
-    [Swift.String]? relatedTerms;
-    Swift.String? trendName;
+    [Swift.String]? related_terms;
+    Swift.String? trend_name;
 }
 
 @end

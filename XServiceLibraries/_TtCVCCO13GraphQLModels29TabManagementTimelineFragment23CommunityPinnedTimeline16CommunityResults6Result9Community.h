@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.CustomBannerMedia ? customBannerMedia;
-    GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.DefaultBannerMedia defaultBannerMedia;
+    GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.CustomBannerMedia ? custom_banner_media;
+    GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.DefaultBannerMedia default_banner_media;
     Swift.String name;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.SoccerGameLiveFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayGoals;
-    nominal type descriptor for Swift.Int32 ? homeGoals;
-    Swift.String? matchClock;
-    Swift.String? matchStatus;
+    nominal type descriptor for Swift.Int32 ? away_goals;
+    nominal type descriptor for Swift.Int32 ? home_goals;
+    Swift.String? match_clock;
+    Swift.String? match_status;
     nominal type descriptor for Swift.Int32 ? period;
-    Swift.String? periodType;
+    Swift.String? period_type;
     Swift.String status;
-    Swift.String? stoppageTimePlayed;
+    Swift.String? stoppage_time_played;
 }
 
 @end

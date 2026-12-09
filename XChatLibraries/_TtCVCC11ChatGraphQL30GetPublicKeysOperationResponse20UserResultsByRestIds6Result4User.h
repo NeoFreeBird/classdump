@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.GetPublicKeysOperationResponse.UserResultsByRestIds.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetPublicKeysOperationResponse.UserResultsByRestIds.Result.User.ChatPermissions ? chatPermissions;
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? getPublicKeys;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    ChatGraphQL.GetPublicKeysOperationResponse.UserResultsByRestIds.Result.User.ChatPermissions ? chat_permissions;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetPublicKeysResponseFragment ? get_public_keys;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

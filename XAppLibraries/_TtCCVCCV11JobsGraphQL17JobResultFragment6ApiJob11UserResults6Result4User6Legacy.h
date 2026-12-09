@@ -10,10 +10,10 @@
     Swift.String? description;
     nominal type descriptor for GraphQLModels.UserEntitiesFragment ? entities;
     Swift.String? name;
-    Swift.String? profileImageUrlHttps;
-    Swift.String? screenName;
+    Swift.String? profile_image_url_https;
+    Swift.String? screen_name;
     Swift.Bool? verified;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verifiedType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verified_type;
 }
 
 @end

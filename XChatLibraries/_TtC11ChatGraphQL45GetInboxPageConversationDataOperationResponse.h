@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetInboxPageConversationDataOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetInboxPageConversationDataOperationResponse.GetInboxPageConversationData ? getInboxPageConversationData;
+    ChatGraphQL.GetInboxPageConversationDataOperationResponse.GetInboxPageConversationData ? get_inbox_page_conversation_data;
 }
 
 @end

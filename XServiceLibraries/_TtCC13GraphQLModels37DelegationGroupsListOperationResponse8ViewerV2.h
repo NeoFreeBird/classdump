@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DelegationGroupsListOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.DelegationGroupFragment ? listDelegationGroups;
+    Swift.Array -> GraphQLModels.DelegationGroupFragment ? list_delegation_groups;
 }
 
 @end

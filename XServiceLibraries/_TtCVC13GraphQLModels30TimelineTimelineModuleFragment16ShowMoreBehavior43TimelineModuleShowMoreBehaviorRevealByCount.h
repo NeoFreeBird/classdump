@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.ShowMoreBehavior.TimelineModuleShowMoreBehaviorRevealByCount : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 initialItemsCount;
-    nominal type descriptor for Swift.Int32 showMoreItemsCount;
+    nominal type descriptor for Swift.Int32 initial_items_count;
+    nominal type descriptor for Swift.Int32 show_more_items_count;
 }
 
 @end

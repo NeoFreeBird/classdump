@@ -8,10 +8,10 @@
 @interface GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig.PromptRevisions : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig.PromptRevisions.Children ? children;
-    Swift.String displayLabel;
-    Swift.String? iconName;
+    Swift.String display_label;
+    Swift.String? icon_name;
     Swift.String? prompt;
-    GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig.PromptRevisions.ToolOverrides ? toolOverrides;
+    GraphQLModels.GetGrokComposePromptRevisionsOperationResponse.GrokConfig.PromptRevisions.ToolOverrides ? tool_overrides;
 }
 
 @end

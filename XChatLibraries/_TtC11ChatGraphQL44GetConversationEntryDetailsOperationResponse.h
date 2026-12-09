@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetConversationEntryDetailsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetConversationEntryDetailsOperationResponse.GetConversationEntryDetails ? getConversationEntryDetails;
+    ChatGraphQL.GetConversationEntryDetailsOperationResponse.GetConversationEntryDetails ? get_conversation_entry_details;
 }
 
 @end

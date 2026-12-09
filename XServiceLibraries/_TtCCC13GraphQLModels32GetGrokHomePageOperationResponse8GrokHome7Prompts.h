@@ -8,8 +8,8 @@
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Prompts : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String header;
-    Swift.String? imageUrl;
-    GraphQLScalars.NumericString ? promptId;
+    Swift.String? image_url;
+    GraphQLScalars.NumericString ? prompt_id;
     Swift.String text;
     Swift.String value;
 }

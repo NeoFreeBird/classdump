@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NBADepthChartPositionFragment.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int32 depth;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
     XSportsGraphQL.NBADepthChartPositionFragment.Players.Player ? player;
 }

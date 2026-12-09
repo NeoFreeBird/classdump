@@ -23,6 +23,7 @@
     T1TwitterSwift.CompositionOutboxFeedbackPresenter outboxFeedbackPresenter;
     nominal type descriptor for Combine.AnyCancellable ? tabBarEventsCancellable;
     nominal type descriptor for Combine.AnyCancellable ? themeColorCancellable;
+    nominal type descriptor for Combine.AnyCancellable ? tabBarHighlightsCancellable;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable tabBadgesCancellables;
     T1TwitterSwift.URTNotificationsInteractionsTimelineBridge interactionsTimelineBridge;
     T1TwitterSwift.DashContentController dashContentController;

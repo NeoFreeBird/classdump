@@ -8,15 +8,15 @@
 @interface XSportsGraphQL.F1DriverFragment.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? abbreviation;
-    nominal type descriptor for Swift.Int32 ? carNumber;
-    Swift.String? countryCode;
-    Swift.String? firstName;
-    Swift.String fullName;
+    nominal type descriptor for Swift.Int32 ? car_number;
+    Swift.String? country_code;
+    Swift.String? first_name;
+    Swift.String full_name;
     XSportsGraphQL.SportsDataImageFragment ? headshot;
-    Swift.String? lastName;
-    Swift.String? teamName;
-    XSportsGraphQL.SportsAthleteXAccountFragment ? xAccount;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserId;
+    Swift.String? last_name;
+    Swift.String? team_name;
+    XSportsGraphQL.SportsAthleteXAccountFragment ? x_account;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_id;
 }
 
 @end

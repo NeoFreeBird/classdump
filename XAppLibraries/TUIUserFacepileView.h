@@ -6,13 +6,16 @@
 #include "TFNLayoutMetricsEnvironment-Protocol.h"
 #include "TUIUserFacepileStyleConfiguration.h"
 
-@class NSArray, NSMutableArray, NSString, TIPImagePipeline, UIColor, UIView;
+@class NSArray, NSMutableArray, NSSet, NSString, TIPImagePipeline, UIColor, UIView;
 
 @interface TUIUserFacepileView : UIView <TFNLayoutMetricsEnvironment>
 
 @property (readonly, nonatomic) NSMutableArray *avatarViews;
 @property (readonly, nonatomic) NSMutableArray *avatarContainerViews;
 @property (retain, nonatomic) TUIUserFacepileStyleConfiguration *styleConfiguration;
+@property (retain, nonatomic) NSSet *pendingInsertedIdentifiers;
+@property (nonatomic) _Bool pendingReplayAllInsertion;
+@property (nonatomic) unsigned long long insertionAnimationGeneration;
 @property (nonatomic) long long maxAvatarsCount;
 @property (retain, nonatomic) TIPImagePipeline *imagePipeline;
 @property (nonatomic) _Bool isRTL;
@@ -25,6 +28,10 @@
 @property (nonatomic) long long variant;
 @property (copy, nonatomic) NSArray *avatarViewModels;
 @property (copy, nonatomic) id /* block */ avatarTappedBlock;
+@property (nonatomic) _Bool insertionAnimationEnabled;
+@property (nonatomic) double insertionAnimationDuration;
+@property (nonatomic) double insertionAnimationStagger;
+@property (nonatomic) double insertionAnimationInitialScale;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -41,6 +48,11 @@
 - (void)private_commonInit;
 - (void)_restackAvatarContainerViews;
 - (void)setAvatarImageViewModels:(id)models;
+- (void)animateInsertionOfAvatarsWithIdentifiers:(id)identifiers;
+- (void)replayInsertionAnimation;
+- (void)didMoveToWindow;
+- (void)_runPendingInsertionAnimationIfNeeded;
+- (void)_resetInsertionAnimationState;
 - (struct CGSize { double x0; double x1; })avatarSize;
 - (long long)overlayForAvatarViewModel:(id)model;
 - (void)layoutSubviews;

@@ -3,7 +3,7 @@
 #define _TtC14XSportsGraphQL45SportsLiveActivityRegisterPushToStartMutation_h
 @import Foundation;
 
-@class Swift.Bool, _$s8TFSModel16PendingStateNodeMp ?, _$sSDyS2SGSg, _$sSS, _$ss5Int32VMn, _TtCs12_SwiftObject, __C.TNLHTTPMethod;
+@class Swift.Bool, _$s8TFSModel16PendingStateNodeMp ?, _$sSDyS2SGSg, _$sSS, _$sSbSg, _$ss5Int32VMn, _TtCs12_SwiftObject, __C.TNLHTTPMethod;
 
 @interface XSportsGraphQL.SportsLiveActivityRegisterPushToStartMutation : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     Swift.String bundleID;
     Swift.String apnsEnvironment;
     nominal type descriptor for Swift.Int32 schemaVersion;
+    Swift.Bool? supportsBroadcast;
 }
 
 @end

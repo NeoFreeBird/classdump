@@ -13,7 +13,7 @@
     NSNumber"16@0:8 *scribe;
     NSNumber"16@0:8 *userDefaults;
     NSNumber"16@0:8 *sendsPresenceRequestsWhileScrolling;
-    NSNumber"16@0:8 *_sessions;
+    NSNumber"16@0:8 *sessions;
     NSNumber"16@0:8 *pendingPresenceUserIDs;
     NSNumber"16@0:8 *requestedPresenceUserIDs;
     NSNumber"16@0:8 *requestedPresenceResetDate;

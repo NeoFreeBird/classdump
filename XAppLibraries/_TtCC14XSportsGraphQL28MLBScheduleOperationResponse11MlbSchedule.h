@@ -9,7 +9,7 @@
     /* instance variables */
     nominal type descriptor for Swift.Int32 count;
     Swift.Array -> XSportsGraphQL.MLBScheduleGameFragment games;
-    Swift.String? nextCursor;
+    Swift.String? next_cursor;
 }
 
 @end

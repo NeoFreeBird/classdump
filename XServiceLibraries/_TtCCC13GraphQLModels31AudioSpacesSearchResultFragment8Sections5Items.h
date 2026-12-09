@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.AudioSpacesSearchResultFragment.Sections.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.AudioSpacesSearchResultFragment.Sections.Items.FollowedParticipantsResults ? followedParticipantsResults;
+    Swift.Array -> GraphQLModels.AudioSpacesSearchResultFragment.Sections.Items.FollowedParticipantsResults ? followed_participants_results;
     GraphQLModels.Enumeration GraphQLScalars.AudioSpaceItemKind ? kind;
-    GraphQLModels.AudioSpacesSearchResultFragment.Sections.Items.SocialProof ? socialProof;
+    GraphQLModels.AudioSpacesSearchResultFragment.Sections.Items.SocialProof ? social_proof;
     GraphQLModels.AudioSpaceFragment ? space;
 }
 

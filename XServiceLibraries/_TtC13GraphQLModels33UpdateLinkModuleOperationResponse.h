@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateLinkModuleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userUpdateLinkModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_update_link_module;
 }
 
 @end

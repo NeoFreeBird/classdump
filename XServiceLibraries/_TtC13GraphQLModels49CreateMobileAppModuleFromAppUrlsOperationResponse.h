@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CreateMobileAppModuleFromAppUrlsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userCreateAppModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_create_app_module;
 }
 
 @end

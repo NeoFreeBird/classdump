@@ -72,6 +72,7 @@
 + (_Bool)isMetricKitLastUsedAccountScribeEnabled;
 + (_Bool)isBatteryDrainScribeEnabled;
 + (_Bool)isMetricKitBatteryDriversScribeEnabled;
++ (_Bool)isMetricKitDailyReportScribeEnabled;
 + (_Bool)isViewControllerScribeFallbackEnabled;
 + (long long)webKitCacheTTLSeconds;
 + (long long)tpmIdSyncFetchIntervalInSeconds;

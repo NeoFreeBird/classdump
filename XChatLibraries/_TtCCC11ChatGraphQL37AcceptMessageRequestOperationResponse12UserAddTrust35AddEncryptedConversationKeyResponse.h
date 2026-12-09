@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust.AddEncryptedConversationKeyResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? conversationKeyChangeSequenceId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.KeyManagementError ? errorCode;
+    nominal type descriptor for GraphQLScalars.NumericString ? conversation_key_change_sequence_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.KeyManagementError ? error_code;
 }
 
 @end

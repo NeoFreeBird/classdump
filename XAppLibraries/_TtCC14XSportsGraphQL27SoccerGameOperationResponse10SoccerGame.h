@@ -10,12 +10,12 @@
     Swift.String id;
     XSportsGraphQL.SoccerGameOperationResponse.SoccerGame.Lineups ? lineups;
     XSportsGraphQL.SoccerGameLiveFragment ? live;
-    XSportsGraphQL.SoccerGameOperationResponse.SoccerGame.MatchStatistics ? matchStatistics;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.String? sidePitch;
+    XSportsGraphQL.SoccerGameOperationResponse.SoccerGame.MatchStatistics ? match_statistics;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.String? side_pitch;
     XSportsGraphQL.SoccerGameSummaryFragment ? summary;
     Swift.Array -> XSportsGraphQL.SoccerTimelineEventFragment ? timeline;
-    Swift.String? topPitch;
+    Swift.String? top_pitch;
 }
 
 @end

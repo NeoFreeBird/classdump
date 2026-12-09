@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetToxicReplyFilterSettingsOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetToxicReplyFilterSettingsOperationResponse.Viewer.UserResults ? userResults;
+    GraphQLModels.GetToxicReplyFilterSettingsOperationResponse.Viewer.UserResults ? user_results;
 }
 
 @end

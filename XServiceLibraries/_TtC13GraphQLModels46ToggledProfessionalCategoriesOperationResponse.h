@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ToggledProfessionalCategoriesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ToggledProfessionalCategoriesOperationResponse.UserUpdateProfessionalCategoryDisplay ? userUpdateProfessionalCategoryDisplay;
+    GraphQLModels.ToggledProfessionalCategoriesOperationResponse.UserUpdateProfessionalCategoryDisplay ? user_update_professional_category_display;
 }
 
 @end

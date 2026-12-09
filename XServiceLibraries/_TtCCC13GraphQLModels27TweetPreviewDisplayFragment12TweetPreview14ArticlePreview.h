@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TweetPreviewDisplayFragment.TweetPreview.ArticlePreview : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 articleId;
-    GraphQLModels.ApiMediaFragment ? coverMedia;
-    Swift.String? previewText;
+    nominal type descriptor for Swift.Int64 article_id;
+    GraphQLModels.ApiMediaFragment ? cover_media;
+    Swift.String? preview_text;
     Swift.String? title;
 }
 

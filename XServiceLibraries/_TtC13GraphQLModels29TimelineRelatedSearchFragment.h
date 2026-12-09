@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineRelatedSearchFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineTextResultFragment relatedSearch;
+    GraphQLModels.TimelineTextResultFragment related_search;
 }
 
 @end

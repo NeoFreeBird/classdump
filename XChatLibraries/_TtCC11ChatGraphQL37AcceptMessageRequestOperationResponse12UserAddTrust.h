@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust.AddEncryptedConversationKeyResponse ? addEncryptedConversationKeyResponse;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
-    ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust.SendMessageCreateEventResponse ? sendMessageCreateEventResponse;
+    ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust.AddEncryptedConversationKeyResponse ? add_encrypted_conversation_key_response;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
+    ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust.SendMessageCreateEventResponse ? send_message_create_event_response;
 }
 
 @end

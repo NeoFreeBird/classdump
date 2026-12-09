@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBLiveGameOperationResponse.NcaafbGame.Stats.HomeTeamStats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBGameTeamStatLineFragment gameStats;
+    XSportsGraphQL.NCAAFBGameTeamStatLineFragment game_stats;
     Swift.Array -> XSportsGraphQL.NCAAFBGamePlayerStatLineFragment players;
 }
 

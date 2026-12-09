@@ -7,18 +7,18 @@
 
 @interface XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Players : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? avatarUrl;
-    Swift.String? headshotUrl;
-    Swift.Bool? isBlueVerified;
-    Swift.String? jerseyNumber;
+    Swift.String? avatar_url;
+    Swift.String? headshot_url;
+    Swift.Bool? is_blue_verified;
+    Swift.String? jersey_number;
     Swift.String name;
-    nominal type descriptor for GraphQLScalars.NumericString playerRestId;
+    nominal type descriptor for GraphQLScalars.NumericString player_rest_id;
     Swift.String? position;
-    Swift.String? screenName;
-    Swift.String? shortName;
-    nominal type descriptor for GraphQLScalars.NumericString ? teamRestId;
+    Swift.String? screen_name;
+    Swift.String? short_name;
+    nominal type descriptor for GraphQLScalars.NumericString ? team_rest_id;
     Swift.Bool? verified;
-    nominal type descriptor for GraphQLScalars.NumericString ? xUserId;
+    nominal type descriptor for GraphQLScalars.NumericString ? x_user_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ProductCatalogOperationResponse.ViewerV2 : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ProductCatalogOperationResponse.ViewerV2.InAppPurchaseProducts ? inAppPurchaseProducts;
+    GraphQLModels.ProductCatalogOperationResponse.ViewerV2.InAppPurchaseProducts ? in_app_purchase_products;
 }
 
 @end

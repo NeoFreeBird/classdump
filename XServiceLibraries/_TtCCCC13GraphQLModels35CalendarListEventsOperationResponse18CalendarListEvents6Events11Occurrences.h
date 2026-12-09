@@ -7,20 +7,20 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool allDay;
+    Swift.Bool all_day;
     Swift.Array -> GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Attendees ? attendees;
     Swift.String? description;
-    nominal type descriptor for Swift.Int32 durationMin;
+    nominal type descriptor for Swift.Int32 duration_min;
     GraphQLModels.Union GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Kind ? kind;
-    GraphQLScalars.NumericString occurrenceStartMin;
+    GraphQLScalars.NumericString occurrence_start_min;
     GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer ? organizer;
     Swift.String? rrule;
-    GraphQLScalars.NumericString startMin;
+    GraphQLScalars.NumericString start_min;
     GraphQLModels.Enumeration GraphQLScalars.CalendarEventStatus status;
     Swift.String? title;
     Swift.String? tz;
-    Swift.String? viewerMetadata;
-    nominal type descriptor for Swift.Int32 ? viewerNotifyBeforeMin;
+    Swift.String? viewer_metadata;
+    nominal type descriptor for Swift.Int32 ? viewer_notify_before_min;
 }
 
 @end

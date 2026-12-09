@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TweetConversationContextFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.UserResultsFragment participantsTopResults;
-    nominal type descriptor for Swift.Int32 replyCount;
-    GraphQLScalars.NumericString restId;
+    Swift.Array -> GraphQLModels.UserResultsFragment participants_top_results;
+    nominal type descriptor for Swift.Int32 reply_count;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

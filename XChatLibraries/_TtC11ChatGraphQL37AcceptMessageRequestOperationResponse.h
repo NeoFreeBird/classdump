@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.AcceptMessageRequestOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust ? userAddTrust;
+    ChatGraphQL.AcceptMessageRequestOperationResponse.UserAddTrust ? user_add_trust;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionFieldsFragment.Info.Chambers.Info.Office.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? branch;
-    Swift.String? districtGeographyType;
+    Swift.String? district_geography_type;
     Swift.String? name;
 }
 

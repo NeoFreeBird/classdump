@@ -9,8 +9,8 @@
     /* instance variables */
     Swift.String? header;
     Swift.String key;
-    Swift.Bool showsTeams;
-    Swift.Bool teamsDisabled;
+    Swift.Bool shows_teams;
+    Swift.Bool teams_disabled;
     Swift.Array -> XSportsGraphQL.SportsProductSettingsFragment.Sections.Toggles toggles;
 }
 

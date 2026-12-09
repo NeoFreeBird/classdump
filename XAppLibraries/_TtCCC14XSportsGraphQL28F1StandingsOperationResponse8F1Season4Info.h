@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1StandingsOperationResponse.F1Season.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.F1StandingsOperationResponse.F1Season.Info.PointsSystem ? pointsSystem;
+    XSportsGraphQL.F1StandingsOperationResponse.F1Season.Info.PointsSystem ? points_system;
 }
 
 @end

@@ -11,14 +11,14 @@
     Swift.Array -> XSportsGraphQL.MLBBattingLineFragment batting;
     nominal type descriptor for Swift.Int32 ? errors;
     nominal type descriptor for Swift.Int32 ? hits;
-    nominal type descriptor for Swift.Int32 ? leftOnBase;
+    nominal type descriptor for Swift.Int32 ? left_on_base;
     Swift.String name;
     Swift.Array -> XSportsGraphQL.MLBPitchingLineFragment pitching;
     nominal type descriptor for Swift.Int32 ? runs;
     XSportsGraphQL.MLBTeamBoxscoreFragment.Team team;
-    XSportsGraphQL.MLBBattingStatsFragment ? teamBatting;
-    XSportsGraphQL.MLBFieldingStatsFragment ? teamFielding;
-    XSportsGraphQL.MLBPitchingStatsFragment ? teamPitching;
+    XSportsGraphQL.MLBBattingStatsFragment ? team_batting;
+    XSportsGraphQL.MLBFieldingStatsFragment ? team_fielding;
+    XSportsGraphQL.MLBPitchingStatsFragment ? team_pitching;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets.SportWidget.Teams : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? iconNameDark;
-    Swift.String? iconNameLight;
+    Swift.String? icon_name_dark;
+    Swift.String? icon_name_light;
     Swift.String? name;
     Swift.String? score;
 }

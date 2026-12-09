@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetInitialXChatPageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetInitialXChatPageOperationResponse.GetInitialChatPage ? getInitialChatPage;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.GetInitialXChatPageOperationResponse.GetInitialChatPage ? get_initial_chat_page;
 }
 
 @end

@@ -8,10 +8,10 @@
 @interface PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails.XPaymentsGetTransferLinkDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
     PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails.XPaymentsGetTransferLinkDetails.Amount amount;
-    nominal type descriptor for GraphQLScalars.DateTime createdAt;
+    nominal type descriptor for GraphQLScalars.DateTime created_at;
     Swift.String description;
-    nominal type descriptor for GraphQLScalars.DateTime expiresAt;
-    PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails.XPaymentsGetTransferLinkDetails.SenderResults senderResults;
+    nominal type descriptor for GraphQLScalars.DateTime expires_at;
+    PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails.XPaymentsGetTransferLinkDetails.SenderResults sender_results;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExchangeAppleAttestationForTokenOperationResponse.ExchangeAppleAttestationForToken : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double expiresIn;
+    Swift.Double expires_in;
     Swift.String token;
 }
 

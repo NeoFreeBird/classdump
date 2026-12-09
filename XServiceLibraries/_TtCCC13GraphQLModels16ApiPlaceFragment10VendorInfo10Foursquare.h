@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiPlaceFragment.VendorInfo.Foursquare : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? venueId;
+    Swift.String? venue_id;
 }
 
 @end

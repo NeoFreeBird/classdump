@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.MomentsDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment.Details.MomentsDetails.ContextScribeInfo ? contextScribeInfo;
-    Swift.String? guideCategoryId;
-    Swift.String? impressionId;
-    GraphQLScalars.NumericString momentId;
-    GraphQLScalars.NumericString ? pivotFromMomentId;
+    GraphQLModels.TimelineClientEventInfoFragment.Details.MomentsDetails.ContextScribeInfo ? context_scribe_info;
+    Swift.String? guide_category_id;
+    Swift.String? impression_id;
+    GraphQLScalars.NumericString moment_id;
+    GraphQLScalars.NumericString ? pivot_from_moment_id;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.DmUnblockOperationResponse.UserDmUnblock : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? errorCode;
-    ChatGraphQL.XChatUserResultsFragment ? userResults;
+    nominal type descriptor for GraphQLScalars.NumericString ? error_code;
+    ChatGraphQL.XChatUserResultsFragment ? user_results;
 }
 
 @end

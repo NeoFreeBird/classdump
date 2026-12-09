@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnmentionUserOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? unmentionUser;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? unmention_user;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerInformation.UserResults.Result.User.Verification : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isBlueVerified;
+    Swift.Bool? is_blue_verified;
     Swift.Bool? verified;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verifiedType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verified_type;
 }
 
 @end

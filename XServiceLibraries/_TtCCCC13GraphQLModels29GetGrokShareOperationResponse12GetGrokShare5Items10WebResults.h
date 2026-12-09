@@ -8,7 +8,7 @@
 @interface GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.WebResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? favicon;
-    Swift.String? faviconBase64;
+    Swift.String? favicon_base64;
     Swift.String? language;
     Swift.String? snippet;
     Swift.String? title;

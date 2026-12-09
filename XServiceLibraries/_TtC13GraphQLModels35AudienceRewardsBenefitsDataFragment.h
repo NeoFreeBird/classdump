@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AudienceRewardsBenefitsDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.AudienceRewardsBenefitInfoFragment ? benefitsData;
-    Swift.String? creatorIntro;
+    Swift.Array -> GraphQLModels.AudienceRewardsBenefitInfoFragment ? benefits_data;
+    Swift.String? creator_intro;
 }
 
 @end

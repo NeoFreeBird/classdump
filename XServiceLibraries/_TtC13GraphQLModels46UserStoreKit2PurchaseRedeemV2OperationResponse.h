@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserStoreKit2PurchaseRedeemV2OperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.UserStoreKit2PurchaseRedeemV2OperationResponse.UserStoreKit2PurchaseRedeemV2 ? userStoreKit2PurchaseRedeemV2;
+    GraphQLModels.Union GraphQLModels.UserStoreKit2PurchaseRedeemV2OperationResponse.UserStoreKit2PurchaseRedeemV2 ? user_store_kit2_purchase_redeem_v2;
 }
 
 @end

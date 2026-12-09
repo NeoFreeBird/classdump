@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.RegisterUserlessPushTokenOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? registerUserlessPushToken;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? register_userless_push_token;
 }
 
 @end

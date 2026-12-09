@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokEditConversationOperationResponse.GrokconversationEdit.EditError : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.GrokErrorCode errorCode;
+    GraphQLModels.Enumeration GraphQLScalars.GrokErrorCode error_code;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SensitiveMediaSettingsOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SensitiveMediaSettingsOperationResponse.Viewer.UserResults ? userResults;
+    GraphQLModels.SensitiveMediaSettingsOperationResponse.Viewer.UserResults ? user_results;
 }
 
 @end

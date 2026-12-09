@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result ? result;
 }
 

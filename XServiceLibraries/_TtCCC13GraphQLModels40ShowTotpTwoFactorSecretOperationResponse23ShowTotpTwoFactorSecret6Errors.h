@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ShowTotpTwoFactorSecretOperationResponse.ShowTotpTwoFactorSecret.Errors : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? fieldName;
+    Swift.String? field_name;
     Swift.String message;
 }
 

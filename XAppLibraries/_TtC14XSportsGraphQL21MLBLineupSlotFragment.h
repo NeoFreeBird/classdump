@@ -9,7 +9,7 @@
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBInningHalf ? half;
     nominal type descriptor for Swift.Int32 ? inning;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
     nominal type descriptor for Swift.Int32 order;
     XSportsGraphQL.MLBPlayerFragment player;

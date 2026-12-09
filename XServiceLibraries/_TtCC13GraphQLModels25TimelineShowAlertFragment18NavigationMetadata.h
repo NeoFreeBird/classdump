@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineShowAlertFragment.NavigationMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? navigateToEntryId;
+    Swift.String? navigate_to_entry_id;
 }
 
 @end

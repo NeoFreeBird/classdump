@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.EditScheduledTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? scheduledtweetPut;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DoneStatus ? scheduledtweet_put;
 }
 
 @end

@@ -8,7 +8,7 @@
 @interface GraphQLModels.TweetFragment.ReplyToUserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TweetFragment.ReplyToUserResults.Result.User.Core ? core;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetMessageEventsPageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.MessageEventsPageResponseFragment ? getMessageEventsPage;
+    ChatGraphQL.MessageEventsPageResponseFragment ? get_message_events_page;
 }
 
 @end

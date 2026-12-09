@@ -11,7 +11,7 @@
     nominal type descriptor for GraphQLModels.CommunityFragment community;
     Swift.String id;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityRole role;
-    nominal type descriptor for GraphQLModels.UserResultsFragment userResults;
+    nominal type descriptor for GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

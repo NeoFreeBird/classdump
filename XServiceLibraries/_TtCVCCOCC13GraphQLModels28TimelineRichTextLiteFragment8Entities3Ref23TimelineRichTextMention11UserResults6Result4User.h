@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineRichTextLiteFragment.Entities.Ref.TimelineRichTextMention.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

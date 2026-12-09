@@ -8,7 +8,7 @@
 @interface PaymentsGraphQL.XPaymentsAmountFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsCurrencyCode currency;
-    nominal type descriptor for GraphQLScalars.NumericString localMicro;
+    nominal type descriptor for GraphQLScalars.NumericString local_micro;
 }
 
 @end

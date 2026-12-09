@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatSendEnrollmentEncryptedKeysOperationResponse.XchatSendEnrollmentEncryptedKeys : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DeviceEnrollmentError ? errorCode;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.DeviceEnrollmentError ? error_code;
 }
 
 @end

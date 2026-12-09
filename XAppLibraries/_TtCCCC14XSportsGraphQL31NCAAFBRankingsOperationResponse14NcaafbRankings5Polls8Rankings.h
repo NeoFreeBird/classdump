@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.NCAAFBRankingsOperationResponse.NcaafbRankings.Polls.Rankings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int16 ? firstPlaceVotes;
+    nominal type descriptor for Swift.Int16 ? first_place_votes;
     nominal type descriptor for Swift.Int16 ? losses;
     nominal type descriptor for Swift.Int32 ? points;
-    nominal type descriptor for Swift.Int16 ? previousRank;
+    nominal type descriptor for Swift.Int16 ? previous_rank;
     nominal type descriptor for Swift.Int16 rank;
-    XSportsGraphQL.NCAAFBTeamFragment teamId;
-    Swift.String teamName;
+    XSportsGraphQL.NCAAFBTeamFragment team_id;
+    Swift.String team_name;
     nominal type descriptor for Swift.Int16 ? ties;
     nominal type descriptor for Swift.Int16 ? wins;
 }

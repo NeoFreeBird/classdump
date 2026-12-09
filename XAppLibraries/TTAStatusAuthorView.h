@@ -50,6 +50,7 @@
 @property (nonatomic) long long displayType;
 @property (retain, nonatomic) UILabel *adLabel;
 @property (nonatomic) _Bool adLabelEligible;
+@property (retain, nonatomic) UIView *pinnedPill;
 @property (readonly, nonatomic) id <TTACoreStatusViewModel> viewModel;
 @property (readonly, nonatomic) unsigned long long options;
 @property (readonly, nonatomic) TFNTwitterAccount *account;

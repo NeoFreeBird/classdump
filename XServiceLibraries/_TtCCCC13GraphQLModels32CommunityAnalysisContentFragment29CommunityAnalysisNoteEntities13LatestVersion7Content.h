@@ -8,7 +8,7 @@
 @interface GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities.LatestVersion.Content : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.LiveNoteCategory ? category;
-    Swift.String? demandExplanation;
+    Swift.String? demand_explanation;
     GraphQLModels.TimelineRichTextLiteFragment ? details;
     GraphQLModels.TimelineRichTextLiteFragment ? note;
 }

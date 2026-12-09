@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsTypeaheadOperationResponse.PaymentsTypeahead : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.UserResultsFragment userResults;
+    nominal type descriptor for GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

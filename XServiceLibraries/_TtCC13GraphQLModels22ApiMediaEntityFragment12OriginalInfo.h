@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.OriginalInfo : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.ApiMediaEntityFragment.OriginalInfo.FocusRects ? focusRects;
+    Swift.Array -> GraphQLModels.ApiMediaEntityFragment.OriginalInfo.FocusRects ? focus_rects;
     nominal type descriptor for Swift.Int32 height;
     nominal type descriptor for Swift.Int32 width;
 }

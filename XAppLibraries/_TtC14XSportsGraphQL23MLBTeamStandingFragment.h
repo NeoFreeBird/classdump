@@ -11,22 +11,22 @@
     XSportsGraphQL.MLBTeamStandingFragment.Away ? away;
     Swift.String? clinched;
     XSportsGraphQL.MLBLeagueRefFragment ? division;
-    nominal type descriptor for Swift.Int32 ? divisionEliminationNumber;
-    nominal type descriptor for Swift.Int32 ? divisionRank;
-    nominal type descriptor for Swift.Int32 ? eliminationNumber;
-    Swift.Double? gamesBack;
+    nominal type descriptor for Swift.Int32 ? division_elimination_number;
+    nominal type descriptor for Swift.Int32 ? division_rank;
+    nominal type descriptor for Swift.Int32 ? elimination_number;
+    Swift.Double? games_back;
     XSportsGraphQL.MLBTeamStandingFragment.Home ? home;
-    XSportsGraphQL.MLBTeamStandingFragment.Last10 ? last10;
+    XSportsGraphQL.MLBTeamStandingFragment.Last10 ? last_10;
     XSportsGraphQL.MLBLeagueRefFragment ? league;
-    nominal type descriptor for Swift.Int32 ? leagueRank;
+    nominal type descriptor for Swift.Int32 ? league_rank;
     nominal type descriptor for Swift.Int32 losses;
     Swift.String name;
-    nominal type descriptor for Swift.Int32 ? overallRank;
+    nominal type descriptor for Swift.Int32 ? overall_rank;
     Swift.String? streak;
     XSportsGraphQL.MLBTeamFragment team;
-    Swift.String? wildcardGamesBack;
-    nominal type descriptor for Swift.Int32 ? wildcardRank;
-    Swift.Double? winPct;
+    Swift.String? wildcard_games_back;
+    nominal type descriptor for Swift.Int32 ? wildcard_rank;
+    Swift.Double? win_pct;
     nominal type descriptor for Swift.Int32 wins;
 }
 

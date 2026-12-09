@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.InboxPageConversationDataFragment.LatestReadEventsPerParticipant : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? latestMarkConversationReadEvent;
-    ChatGraphQL.InboxPageConversationDataFragment.LatestReadEventsPerParticipant.ParticipantIdResults participantIdResults;
+    Swift.String? latest_mark_conversation_read_event;
+    ChatGraphQL.InboxPageConversationDataFragment.LatestReadEventsPerParticipant.ParticipantIdResults participant_id_results;
 }
 
 @end

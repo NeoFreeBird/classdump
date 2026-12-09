@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.FollowTeamRosterOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.FollowTeamRosterOperationResponse.FollowTeamRoster ? followTeamRoster;
+    XSportsGraphQL.FollowTeamRosterOperationResponse.FollowTeamRoster ? follow_team_roster;
 }
 
 @end

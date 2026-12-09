@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.MLBTeamLineupFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.MLBLineupSlotFragment battingOrder;
+    Swift.Array -> XSportsGraphQL.MLBLineupSlotFragment batting_order;
     Swift.Array -> XSportsGraphQL.MLBLineupSlotFragment pitchers;
-    Swift.Array -> XSportsGraphQL.MLBTeamLineupFragment.SeasonBatting seasonBatting;
+    Swift.Array -> XSportsGraphQL.MLBTeamLineupFragment.SeasonBatting season_batting;
     Swift.Array -> XSportsGraphQL.MLBLineupSlotFragment substitutions;
     XSportsGraphQL.MLBTeamLineupFragment.Team team;
 }

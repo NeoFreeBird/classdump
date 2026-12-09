@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.AddWelcomeMessageToConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.AddWelcomeMessageToConversationOperationResponse.AddApiWelcomeMessageToConversation ? addApiWelcomeMessageToConversation;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.AddWelcomeMessageToConversationOperationResponse.AddApiWelcomeMessageToConversation ? add_api_welcome_message_to_conversation;
 }
 
 @end

@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.MLBGameHydrateOperationResponse.MlbGame.Odds : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? asOfMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? as_of_ms;
     Swift.Double? line;
     Swift.String market;
     Swift.String? price;
-    Swift.Double? priceDecimal;
+    Swift.Double? price_decimal;
     Swift.String provider;
-    nominal type descriptor for GraphQLScalars.NumericString ? teamRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? team_rest_id;
     Swift.String? url;
 }
 

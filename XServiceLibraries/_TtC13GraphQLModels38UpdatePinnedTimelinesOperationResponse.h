@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdatePinnedTimelinesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.PinnedTimelinesFragment ? updatePinnedTimelines;
+    GraphQLModels.PinnedTimelinesFragment ? update_pinned_timelines;
 }
 
 @end

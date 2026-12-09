@@ -10,6 +10,7 @@
 /* class methods */
 + (void)updateShortURLLengthSecure:(long long)secure;
 + (_Bool)updateFavoriteActionOpensPost:(_Bool)post;
++ (void)updateNotificationExtensionSwitches:(id)switches forUserID:(long long)id;
 
 @end
 

@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.NBAAthleteProfileOperationResponse.NbaPlayer.CareerStats.Totals : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? fieldGoalsPct;
-    Swift.Double? freeThrowsPct;
-    nominal type descriptor for Swift.Int32 ? gamesPlayed;
-    Swift.Double? threePointsPct;
+    Swift.Double? field_goals_pct;
+    Swift.Double? free_throws_pct;
+    nominal type descriptor for Swift.Int32 ? games_played;
+    Swift.Double? three_points_pct;
 }
 
 @end

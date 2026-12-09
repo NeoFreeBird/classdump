@@ -10,9 +10,9 @@
     Swift.String clock;
     Swift.String description;
     nominal type descriptor for Swift.Int32 period;
-    Swift.String playId;
+    Swift.String play_id;
     nominal type descriptor for GraphQLScalars.NumericString sequence;
-    Swift.Array -> XSportsGraphQL.SportsTeamLastGameHighlightsOperationResponse.SportsProductLastGameHighlights.Highlights.VideoPosts videoPosts;
+    Swift.Array -> XSportsGraphQL.SportsTeamLastGameHighlightsOperationResponse.SportsProductLastGameHighlights.Highlights.VideoPosts video_posts;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.SendSubscriberChatSignupInvitationsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.SendSubscriberChatSignupInvitationsOperationResponse.SendSubscriberChatSignupInvitations sendSubscriberChatSignupInvitations;
+    ChatGraphQL.SendSubscriberChatSignupInvitationsOperationResponse.SendSubscriberChatSignupInvitations send_subscriber_chat_signup_invitations;
 }
 
 @end

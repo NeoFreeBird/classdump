@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.BirdwatchPivotCallToActionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotActionType ? birdwatchPivotActionType;
-    Swift.String? destinationUrl;
+    GraphQLModels.Enumeration GraphQLScalars.BirdwatchPivotActionType ? birdwatch_pivot_action_type;
+    Swift.String? destination_url;
     Swift.String prompt;
     Swift.String title;
 }

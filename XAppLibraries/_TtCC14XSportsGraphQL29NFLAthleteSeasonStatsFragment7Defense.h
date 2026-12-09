@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.NFLAthleteSeasonStatsFragment.Defense : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? combinedTackles;
-    Swift.Double? forcedFumbles;
+    Swift.Double? combined_tackles;
+    Swift.Double? forced_fumbles;
     Swift.Double? interceptions;
-    Swift.Double? passesDefended;
+    Swift.Double? passes_defended;
     Swift.Double? sacks;
 }
 

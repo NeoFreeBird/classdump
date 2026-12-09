@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.ApiProfileBlockFragment.RestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString blockId;
+    nominal type descriptor for GraphQLScalars.NumericString block_id;
 }
 
 @end

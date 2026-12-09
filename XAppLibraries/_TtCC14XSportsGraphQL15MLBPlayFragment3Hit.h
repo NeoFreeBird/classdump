@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.MLBPlayFragment.Hit : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? distanceFt;
-    Swift.Double? exitVelocityMph;
-    Swift.Double? fieldX;
-    Swift.Double? fieldY;
+    Swift.Double? distance_ft;
+    Swift.Double? exit_velocity_mph;
+    Swift.Double? field_x;
+    Swift.Double? field_y;
     Swift.String? hardness;
-    Swift.Double? launchAngle;
+    Swift.Double? launch_angle;
     Swift.String? location;
     Swift.String? trajectory;
     Swift.String? type;

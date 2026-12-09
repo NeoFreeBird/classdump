@@ -26,6 +26,7 @@
 - (_Bool)isDynamicMediaOriginView:(id)view;
 - (void)prepareMediaOriginForDismissal;
 - (_Bool)hideCurrentSourceForMorph;
+- (void)setCurrentSourceBackingVisible:(_Bool)visible;
 - (_Bool)hasMediaOriginCoordinator;
 - (_Bool)restoreHiddenSources;
 - (void)notifyWillReceivePlayerHandoff;

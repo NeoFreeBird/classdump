@@ -8,12 +8,12 @@
 @interface XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Teams : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? abbreviation;
-    Swift.String? colorHex;
-    Swift.String? logoDarkUrl;
-    Swift.String? logoLightUrl;
+    Swift.String? color_hex;
+    Swift.String? logo_dark_url;
+    Swift.String? logo_light_url;
     Swift.String name;
-    Swift.String? shortName;
-    nominal type descriptor for GraphQLScalars.NumericString teamRestId;
+    Swift.String? short_name;
+    nominal type descriptor for GraphQLScalars.NumericString team_rest_id;
 }
 
 @end

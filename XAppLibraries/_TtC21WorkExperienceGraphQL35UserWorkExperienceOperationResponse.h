@@ -7,7 +7,7 @@
 
 @interface WorkExperienceGraphQL.UserWorkExperienceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    WorkExperienceGraphQL.UserWorkExperienceOperationResponse.UserResultByRestId userResultByRestId;
+    WorkExperienceGraphQL.UserWorkExperienceOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

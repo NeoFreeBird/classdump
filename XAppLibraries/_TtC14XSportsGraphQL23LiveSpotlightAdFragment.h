@@ -7,24 +7,24 @@
 
 @interface XSportsGraphQL.LiveSpotlightAdFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String advertiserDisplayName;
-    Swift.String advertiserId;
-    Swift.String advertiserName;
-    Swift.String backgroundHex;
-    Swift.String clickUrl;
+    Swift.String advertiser_display_name;
+    Swift.String advertiser_id;
+    Swift.String advertiser_name;
+    Swift.String background_hex;
+    Swift.String click_url;
     Swift.Bool collapsed;
-    Swift.String collapsedCta;
-    Swift.Bool ctaDisabled;
-    Swift.String ctaText;
-    nominal type descriptor for GraphQLScalars.NumericString endsAtMs;
-    Swift.String foregroundHex;
-    nominal type descriptor for GraphQLScalars.NumericString ? promotedPostRestId;
-    Swift.String scribePrefix;
-    Swift.String slotId;
-    nominal type descriptor for GraphQLScalars.NumericString startsAtMs;
+    Swift.String collapsed_cta;
+    Swift.Bool cta_disabled;
+    Swift.String cta_text;
+    nominal type descriptor for GraphQLScalars.NumericString ends_at_ms;
+    Swift.String foreground_hex;
+    nominal type descriptor for GraphQLScalars.NumericString ? promoted_post_rest_id;
+    Swift.String scribe_prefix;
+    Swift.String slot_id;
+    nominal type descriptor for GraphQLScalars.NumericString starts_at_ms;
     Swift.String subtitle;
     Swift.String title;
-    Swift.String variationId;
+    Swift.String variation_id;
 }
 
 @end

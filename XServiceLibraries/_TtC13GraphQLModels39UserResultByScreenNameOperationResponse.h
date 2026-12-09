@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserResultByScreenNameOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultByScreenNameOperationResponse.UserResults ? userResults;
+    GraphQLModels.UserResultByScreenNameOperationResponse.UserResults ? user_results;
 }
 
 @end

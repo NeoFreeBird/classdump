@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionsViewerBeatOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XElectionsGraphQL.ElectionsViewerBeatOperationResponse.LiveEventHeartbeat liveEventHeartbeat;
+    XElectionsGraphQL.ElectionsViewerBeatOperationResponse.LiveEventHeartbeat live_event_heartbeat;
 }
 
 @end

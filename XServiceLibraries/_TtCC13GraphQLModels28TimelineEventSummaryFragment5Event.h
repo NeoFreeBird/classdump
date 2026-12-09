@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineEventSummaryFragment.Event : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

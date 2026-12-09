@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatCallHistoryOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory xchatCallHistory;
+    CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory xchat_call_history;
 }
 
 @end

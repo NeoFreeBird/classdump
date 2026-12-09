@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PinTweetEventsPublishOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? pinTweetEventsPublish;
+    GraphQLScalars.NumericString ? pin_tweet_events_publish;
 }
 
 @end

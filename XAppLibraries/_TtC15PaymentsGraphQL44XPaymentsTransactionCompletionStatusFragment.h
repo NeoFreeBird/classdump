@@ -7,10 +7,10 @@
 
 @interface PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? challengeId;
+    Swift.String? challenge_id;
     Swift.String id;
     PaymentsGraphQL.XPaymentsTransactionCompletionStatusFragment.Presentation ? presentation;
-    Swift.String? receiptToken;
+    Swift.String? receipt_token;
 }
 
 @end

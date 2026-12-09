@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.ExploreCommunitiesTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.ExploreCommunitiesTimelineOperationResponse.Viewer.ExploreCommunitiesTimeline exploreCommunitiesTimeline;
+    TwitterCommunitiesGraphQL.ExploreCommunitiesTimelineOperationResponse.Viewer.ExploreCommunitiesTimeline explore_communities_timeline;
 }
 
 @end

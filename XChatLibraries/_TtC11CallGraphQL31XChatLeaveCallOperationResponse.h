@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatLeaveCallOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatLeaveCallOperationResponse.XchatLeaveCall xchatLeaveCall;
+    CallGraphQL.XChatLeaveCallOperationResponse.XchatLeaveCall xchat_leave_call;
 }
 
 @end

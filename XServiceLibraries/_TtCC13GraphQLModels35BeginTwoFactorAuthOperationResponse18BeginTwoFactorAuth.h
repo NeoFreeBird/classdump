@@ -9,8 +9,8 @@
     /* instance variables */
     Swift.String challenge;
     Swift.Array -> GraphQLModels.BeginTwoFactorAuthOperationResponse.BeginTwoFactorAuth.Errors ? errors;
-    GraphQLModels.Enumeration GraphQLScalars.OnboardTwoFactorAuthMethodTypeEnum twoFactorAuthMethodType;
-    GraphQLScalars.NumericString userId;
+    GraphQLModels.Enumeration GraphQLScalars.OnboardTwoFactorAuthMethodTypeEnum two_factor_auth_method_type;
+    GraphQLScalars.NumericString user_id;
 }
 
 @end

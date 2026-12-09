@@ -8,12 +8,12 @@
 @interface XSportsGraphQL.F1StandingRoundFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Double? points;
-    Swift.Double? pointsTotal;
-    nominal type descriptor for Swift.Int32 ? positionAfter;
+    Swift.Double? points_total;
+    nominal type descriptor for Swift.Int32 ? position_after;
     Swift.Array -> XSportsGraphQL.F1StandingRoundFragment.Results results;
     nominal type descriptor for Swift.Int32 ? round;
-    nominal type descriptor for GraphQLScalars.NumericString sessionRestId;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1SessionType sessionType;
+    nominal type descriptor for GraphQLScalars.NumericString session_rest_id;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1SessionType session_type;
 }
 
 @end

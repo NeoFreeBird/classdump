@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityAboutTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityAboutTimelineOperationResponse.CommunityByRestId communityByRestId;
+    TwitterCommunitiesGraphQL.CommunityAboutTimelineOperationResponse.CommunityByRestId community_by_rest_id;
 }
 
 @end

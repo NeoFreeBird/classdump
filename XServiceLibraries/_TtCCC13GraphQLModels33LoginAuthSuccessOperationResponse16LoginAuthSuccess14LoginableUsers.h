@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.LoginAuthSuccessOperationResponse.LoginAuthSuccess.LoginableUsers : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? accessToken;
-    Swift.String? knownDeviceToken;
+    Swift.String? access_token;
+    Swift.String? known_device_token;
     Swift.Bool needs2fa;
-    Swift.String? oauthSecret;
-    Swift.String? oauthToken;
-    GraphQLScalars.NumericString userId;
+    Swift.String? oauth_secret;
+    Swift.String? oauth_token;
+    GraphQLScalars.NumericString user_id;
     Swift.String? username;
 }
 

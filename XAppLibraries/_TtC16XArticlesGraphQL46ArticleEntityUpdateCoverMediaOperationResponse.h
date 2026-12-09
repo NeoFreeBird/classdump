@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityUpdateCoverMediaOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleComposerSummaryFragment ? articleentityUpdateCoverMedia;
+    XArticlesGraphQL.ArticleComposerSummaryFragment ? articleentity_update_cover_media;
 }
 
 @end

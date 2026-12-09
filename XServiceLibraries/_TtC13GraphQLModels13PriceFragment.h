@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.PriceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.CurrencyCode currencyCode;
-    GraphQLScalars.NumericString microValue;
+    GraphQLModels.Enumeration GraphQLScalars.CurrencyCode currency_code;
+    GraphQLScalars.NumericString micro_value;
 }
 
 @end

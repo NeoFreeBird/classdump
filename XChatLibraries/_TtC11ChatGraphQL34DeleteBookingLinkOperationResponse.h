@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.DeleteBookingLinkOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.DeleteBookingLinkOperationResponse.CalendarDeleteBookingLink calendarDeleteBookingLink;
+    ChatGraphQL.DeleteBookingLinkOperationResponse.CalendarDeleteBookingLink calendar_delete_booking_link;
 }
 
 @end

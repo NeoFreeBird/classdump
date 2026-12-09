@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserLookupResultsFragment.Result.User.SuperfollowPlatformAvailability : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool appleAppStore;
+    Swift.Bool apple_app_store;
 }
 
 @end

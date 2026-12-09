@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinishFaceIdLivenessSessionOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.FinishFaceIdLivenessSessionOperationResponse.FinishFaceIdLivenessSession finishFaceIdLivenessSession;
+    GraphQLModels.FinishFaceIdLivenessSessionOperationResponse.FinishFaceIdLivenessSession finish_face_id_liveness_session;
 }
 
 @end

@@ -18,7 +18,7 @@
 - (void)immersiveViewControllerDockVideo:(id)video;
 - (void)closeAction;
 - (_Bool)sourceSupportsWithOrientationMask:(unsigned long long)mask;
-- (void)immersiveViewControllerRepliesOpenDidChange:(id)change;
+- (void)immersiveViewControllerHostBottomChromeVisibilityDidChange:(id)change;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;

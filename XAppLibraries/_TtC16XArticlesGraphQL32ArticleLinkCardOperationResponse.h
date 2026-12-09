@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleLinkCardOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri cardByCardUri;
+    XArticlesGraphQL.ArticleLinkCardOperationResponse.CardByCardUri card_by_card_uri;
 }
 
 @end

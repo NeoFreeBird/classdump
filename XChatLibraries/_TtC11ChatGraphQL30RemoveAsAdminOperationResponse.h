@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.RemoveAsAdminOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.RemoveAsAdminOperationResponse.XchatRemoveGroupAdmins ? xchatRemoveGroupAdmins;
+    ChatGraphQL.RemoveAsAdminOperationResponse.XchatRemoveGroupAdmins ? xchat_remove_group_admins;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetSubscriberChatOverviewOperationResponse.SubscriberChatOverview.Users : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SubscriberChatRecommendedAction recommendedAction;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SubscriberChatRecommendedAction recommended_action;
     ChatGraphQL.GetSubscriberChatOverviewOperationResponse.SubscriberChatOverview.Users.User user;
 }
 

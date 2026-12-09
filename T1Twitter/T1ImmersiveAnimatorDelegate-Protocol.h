@@ -4,16 +4,16 @@
 @import Foundation;
 
 #include "T1ImmersiveMediaOriginSnapshot.h"
+#include "T1ImmersiveViewController.h"
 
-@class UIView, UIViewController;
-@protocol T1ImmersiveViewControllerProtocol;
+@class UIView;
 
 @protocol T1ImmersiveAnimatorDelegate
 
 @required
 
 @property (nonatomic, readonly) UIView *containerView;
-@property (nonatomic, readonly) UIViewController<T1ImmersiveViewControllerProtocol> *immersive;
+@property (nonatomic, readonly) T1ImmersiveViewController *immersive;
 @property (nonatomic, readonly) UIView *fullScreenRasterization;
 @property (nonatomic, readonly) T1ImmersiveMediaOriginSnapshot *sourceOriginSnapshot;
 @property (nonatomic, readonly) double sourceCornerRadius;
@@ -36,10 +36,9 @@
 - (id)sourceTransitionView;
 - (id)transitionTopOverlayViews;
 - (_Bool)hideCurrentSourceForMorph;
+- (void)setSourceBackingVisible:(_Bool)visible;
 - (_Bool)shouldUseFallbackSourceVisibility;
 - (_Bool)restoreHiddenSources;
-- (id)createPlayerForFirstCard;
-- (id)tavPlayerViewConfiguration;
 - (_Bool)sourceSupportsWithOrientationMask:(unsigned long long)mask;
 - (void)dismissAnimationCompleteWithTransferPlayer:(_Bool)player;
 - (void)dismissAnimationCancelled;

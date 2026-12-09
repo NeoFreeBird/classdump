@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.ApiGifFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? altText;
-    GraphQLModels.AspectRatioFragment aspectRatio;
-    GraphQLModels.ApiImageFragment ? previewImage;
+    Swift.String? alt_text;
+    GraphQLModels.AspectRatioFragment aspect_ratio;
+    GraphQLModels.ApiImageFragment ? preview_image;
     Swift.Array -> GraphQLModels.VideoVariantFragment variants;
 }
 

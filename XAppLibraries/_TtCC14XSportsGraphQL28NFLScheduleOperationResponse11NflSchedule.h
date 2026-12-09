@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NFLScheduleOperationResponse.NflSchedule : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString endTime;
+    nominal type descriptor for GraphQLScalars.NumericString end_time;
     Swift.Array -> XSportsGraphQL.NFLScheduleGameFragment games;
-    nominal type descriptor for GraphQLScalars.NumericString startTime;
+    nominal type descriptor for GraphQLScalars.NumericString start_time;
 }
 
 @end

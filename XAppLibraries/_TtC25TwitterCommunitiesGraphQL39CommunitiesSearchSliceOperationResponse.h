@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunitiesSearchSliceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunitiesSearchSliceOperationResponse.CommunitiesSearchSlice communitiesSearchSlice;
+    TwitterCommunitiesGraphQL.CommunitiesSearchSliceOperationResponse.CommunitiesSearchSlice communities_search_slice;
 }
 
 @end

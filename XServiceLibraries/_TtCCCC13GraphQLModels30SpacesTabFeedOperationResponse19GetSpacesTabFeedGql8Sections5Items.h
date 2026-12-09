@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql.Sections.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AudioSpaceFragment audioSpace;
-    Swift.Array -> GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql.Sections.Items.SocialProof socialProof;
+    GraphQLModels.AudioSpaceFragment audio_space;
+    Swift.Array -> GraphQLModels.SpacesTabFeedOperationResponse.GetSpacesTabFeedGql.Sections.Items.SocialProof social_proof;
 }
 
 @end

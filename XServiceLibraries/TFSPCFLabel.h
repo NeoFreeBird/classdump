@@ -22,7 +22,6 @@
 + (id)fan;
 + (id)disable;
 + (id)allOptions;
-+ (void)setAllOptions:(id)options;
 
 /* instance methods */
 - (id)initWithRawValue:(id)value;

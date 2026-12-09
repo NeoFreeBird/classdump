@@ -7,20 +7,20 @@
 
 @interface ChatGraphQL.XChatUserFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatUserFragment.AboutProfile ? aboutProfile;
+    ChatGraphQL.XChatUserFragment.AboutProfile ? about_profile;
     ChatGraphQL.XChatUserFragment.Avatar ? avatar;
-    Swift.Bool? canPay;
-    ChatGraphQL.XChatUserFragment.ChatPermissions ? chatPermissions;
+    Swift.Bool? can_pay;
+    ChatGraphQL.XChatUserFragment.ChatPermissions ? chat_permissions;
     ChatGraphQL.XChatUserFragment.Core ? core;
-    Swift.Bool? hasWelcomeMessage;
-    ChatGraphQL.XChatUserFragment.IdentityProfileLabelsHighlightedLabel ? identityProfileLabelsHighlightedLabel;
+    Swift.Bool? has_welcome_message;
+    ChatGraphQL.XChatUserFragment.IdentityProfileLabelsHighlightedLabel ? identity_profile_labels_highlighted_label;
     ChatGraphQL.XChatUserFragment.Privacy ? privacy;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profileImageShape;
-    ChatGraphQL.XChatUserFragment.RelationshipCounts ? relationshipCounts;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.Bool? superFollowedBy;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profile_image_shape;
+    ChatGraphQL.XChatUserFragment.RelationshipCounts ? relationship_counts;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.Bool? super_followed_by;
     ChatGraphQL.VerificationFragment ? verification;
-    ChatGraphQL.XChatUserFragment.XNumberCopy ? xNumberCopy;
+    ChatGraphQL.XChatUserFragment.XNumberCopy ? x_number_copy;
 }
 
 @end

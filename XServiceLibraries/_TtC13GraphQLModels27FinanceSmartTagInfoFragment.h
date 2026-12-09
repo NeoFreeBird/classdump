@@ -9,14 +9,14 @@
     /* instance variables */
     Swift.Bool active;
     Swift.String currency;
-    Swift.String? logoUrl;
+    Swift.String? logo_url;
     Swift.String name;
     GraphQLModels.MoneyFragment price;
-    nominal type descriptor for Swift.Int64 priceCents;
-    Swift.Bool supportsOhlc;
-    GraphQLModels.Enumeration GraphQLScalars.FinanceThemeOverride ? themeOverride;
+    nominal type descriptor for Swift.Int64 price_cents;
+    Swift.Bool supports_ohlc;
+    GraphQLModels.Enumeration GraphQLScalars.FinanceThemeOverride ? theme_override;
     Swift.String ticker;
-    Swift.Array -> GraphQLModels.FinanceSmartTagInfoFragment.TradablePlatforms tradablePlatforms;
+    Swift.Array -> GraphQLModels.FinanceSmartTagInfoFragment.TradablePlatforms tradable_platforms;
     Swift.String? url;
 }
 

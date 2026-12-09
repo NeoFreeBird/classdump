@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityRuleRemoveOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityRuleRemove;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_rule_remove;
 }
 
 @end

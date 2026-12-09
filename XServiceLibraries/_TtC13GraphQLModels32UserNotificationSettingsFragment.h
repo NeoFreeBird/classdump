@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserNotificationSettingsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? notificationsEnabled;
+    Swift.Bool? notifications_enabled;
 }
 
 @end

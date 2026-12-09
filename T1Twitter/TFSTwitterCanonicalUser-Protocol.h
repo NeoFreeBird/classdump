@@ -45,6 +45,8 @@
 @property (nonatomic, readonly) long long profileInterstitialType;
 @property (nonatomic, readonly) unsigned int profileLinkColorHexTriplet;
 @property (nonatomic, readonly) _Bool hasBannerImageURL;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileImageMediaEntity;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileBannerMediaEntity;
 @property (nonatomic, readonly) long long numberOfFollowing;
 @property (nonatomic, readonly) long long numberOfFollowers;
 @property (nonatomic, readonly) NSNumber *statusesCountNumber;

@@ -9,6 +9,7 @@
 
 /* class methods */
 + (id)createWithAccount:(id)account conversationID:(id)id;
++ (id)createWithAccount:(id)account conversationID:(id)id recipient:(id)recipient;
 + (id)createOneOnOneConversationWithAccount:(id)account userID:(long long)id;
 + (id)createGrokBotsWithAccount:(id)account agentID:(id)id;
 + (id)grokBotsAgentIDWithAccount:(id)account agentID:(id)id prompt:(id)prompt promptTemplate:(id)_template source:(id)source fid:(id)fid;
@@ -16,6 +17,7 @@
 + (_Bool)opensInboxBeforeGrokBotsWithAccount:(id)account agentID:(id)id;
 + (void)presentGrokBotsInboxPromptOnceEnrollmentIsKnownWithAccount:(id)account presenter:(id)presenter openGrokBot:(id /* block */)bot;
 + (id)createConversationFromCardWithAccount:(id)account recipientUserID:(long long)id prefilledText:(id)text quotedStatus:(id)status;
++ (id)createCallBookingTrayWithAccount:(id)account url:(id)url openBookingPage:(id /* block */)page;
 + (id)createRequestToJoinGroupWithAccount:(id)account conversationID:(id)id token:(id)token;
 + (void)createChangePasscodeFlowWithAccount:(id)account listener:(id)listener completion:(id /* block */)completion;
 

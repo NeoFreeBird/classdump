@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTileFragment.Content.TimelineTileContentScoreCard : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineScoreEventCardFragment scoreEventSummary;
+    GraphQLModels.TimelineScoreEventCardFragment score_event_summary;
 }
 
 @end

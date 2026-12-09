@@ -9,11 +9,11 @@
     /* instance variables */
     Swift.Bool? confirmed;
     nominal type descriptor for Swift.Int16 ? down;
-    Swift.String? playType;
-    XSportsGraphQL.NFLTeamFragment ? teamId;
+    Swift.String? play_type;
+    XSportsGraphQL.NFLTeamFragment ? team_id;
     nominal type descriptor for Swift.Int16 ? yardline;
-    XSportsGraphQL.NFLTeamFragment ? yardlineTeamId;
-    nominal type descriptor for Swift.Int16 ? yardsToGo;
+    XSportsGraphQL.NFLTeamFragment ? yardline_team_id;
+    nominal type descriptor for Swift.Int16 ? yards_to_go;
 }
 
 @end

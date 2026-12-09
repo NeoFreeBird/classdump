@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.ComparisonCardModule : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment.Content.ComparisonCardModule.ComparisonRows comparisonRows;
+    Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment.Content.ComparisonCardModule.ComparisonRows comparison_rows;
     Swift.String title;
 }
 

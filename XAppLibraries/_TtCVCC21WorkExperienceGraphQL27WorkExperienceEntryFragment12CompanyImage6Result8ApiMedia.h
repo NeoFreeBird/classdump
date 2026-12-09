@@ -8,7 +8,7 @@
 @interface WorkExperienceGraphQL.WorkExperienceEntryFragment.CompanyImage.Result.ApiMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLModels.Union WorkExperienceGraphQL.WorkExperienceEntryFragment.CompanyImage.Result.ApiMedia.MediaInfo ? mediaInfo;
+    nominal type descriptor for GraphQLModels.Union WorkExperienceGraphQL.WorkExperienceEntryFragment.CompanyImage.Result.ApiMedia.MediaInfo ? media_info;
 }
 
 @end

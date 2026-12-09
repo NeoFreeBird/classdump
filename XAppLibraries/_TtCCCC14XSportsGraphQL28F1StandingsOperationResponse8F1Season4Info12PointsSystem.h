@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.F1StandingsOperationResponse.F1Season.Info.PointsSystem : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? fastestLap;
+    Swift.Double? fastest_lap;
     [Swift.Double] race;
     [Swift.Double] sprint;
 }

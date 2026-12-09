@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NCAAFBLiveGameOperationResponse.NcaafbGame.Stats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBLiveGameOperationResponse.NcaafbGame.Stats.AwayTeamStats ? awayTeamStats;
-    XSportsGraphQL.NCAAFBLiveGameOperationResponse.NcaafbGame.Stats.HomeTeamStats ? homeTeamStats;
+    XSportsGraphQL.NCAAFBLiveGameOperationResponse.NcaafbGame.Stats.AwayTeamStats ? away_team_stats;
+    XSportsGraphQL.NCAAFBLiveGameOperationResponse.NcaafbGame.Stats.HomeTeamStats ? home_team_stats;
     nominal type descriptor for GraphQLScalars.NumericString id;
 }
 

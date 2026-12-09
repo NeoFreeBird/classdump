@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.AddEncryptedConversationKeysOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.AddEncryptedConversationKeysOperationResponse.XchatAddEncryptedConversationKey ? xchatAddEncryptedConversationKey;
+    ChatGraphQL.AddEncryptedConversationKeysOperationResponse.XchatAddEncryptedConversationKey ? xchat_add_encrypted_conversation_key;
 }
 
 @end

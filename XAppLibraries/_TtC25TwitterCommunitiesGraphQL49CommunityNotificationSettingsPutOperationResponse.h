@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityNotificationSettingsPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityUserNotificationSettingsPutResultFragment ? communityNotificationSettingsPut;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityUserNotificationSettingsPutResultFragment ? community_notification_settings_put;
 }
 
 @end

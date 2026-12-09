@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Categories.Entries : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayValue;
-    nominal type descriptor for GraphQLScalars.NumericString playerRestId;
+    Swift.String display_value;
+    nominal type descriptor for GraphQLScalars.NumericString player_rest_id;
     Swift.Bool qualified;
     nominal type descriptor for Swift.Int32 rank;
     Swift.Bool tied;

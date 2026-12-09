@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityModeratorsSliceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityModeratorsSliceOperationResponse.CommunityByRestId communityByRestId;
+    TwitterCommunitiesGraphQL.CommunityModeratorsSliceOperationResponse.CommunityByRestId community_by_rest_id;
 }
 
 @end

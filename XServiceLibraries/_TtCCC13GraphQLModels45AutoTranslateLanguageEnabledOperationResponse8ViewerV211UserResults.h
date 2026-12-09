@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AutoTranslateLanguageEnabledOperationResponse.ViewerV2.UserResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.AutoTranslateLanguageEnabledOperationResponse.ViewerV2.UserResults.Result ? result;
 }
 

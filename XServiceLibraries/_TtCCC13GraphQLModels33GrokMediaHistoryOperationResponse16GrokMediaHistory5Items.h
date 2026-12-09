@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.GrokMediaHistoryOperationResponse.GrokMediaHistory.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? chatItemId;
-    nominal type descriptor for Swift.Int64 ? createdAtMs;
-    Swift.String? fileName;
+    GraphQLScalars.NumericString ? chat_item_id;
+    nominal type descriptor for Swift.Int64 ? created_at_ms;
+    Swift.String? file_name;
     GraphQLModels.GrokMediaHistoryOperationResponse.GrokMediaHistory.Items.GrokConversation ? grokConversation;
-    GraphQLScalars.NumericString ? mediaId;
-    Swift.String? mediaUrl;
-    Swift.String? mimeType;
+    GraphQLScalars.NumericString ? media_id;
+    Swift.String? media_url;
+    Swift.String? mime_type;
 }
 
 @end

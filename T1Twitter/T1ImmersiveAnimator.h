@@ -23,6 +23,9 @@
     NSNumber"16@0:8 *presentCapturedBorder;
     NSNumber"16@0:8 *morphBackgroundView;
     NSNumber"16@0:8 *backToFullScreenAnimator;
+    NSNumber"16@0:8 *dismissAnimator;
+    NSNumber"16@0:8 *stackDismissDrag;
+    NSNumber"16@0:8 *isStagingStackTransition;
     NSNumber"16@0:8 *morphMaskDisplayLink;
     NSNumber"16@0:8 *morphMaskLayer;
     NSNumber"16@0:8 *morphMaskStartTime;

@@ -8,7 +8,7 @@
 @interface GraphQLModels.TweetUnavailableFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    GraphQLModels.Enumeration GraphQLScalars.TweetUnavailableReason unavailableReason;
+    GraphQLModels.Enumeration GraphQLScalars.TweetUnavailableReason unavailable_reason;
 }
 
 @end

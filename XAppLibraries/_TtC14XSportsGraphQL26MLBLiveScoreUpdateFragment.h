@@ -7,26 +7,26 @@
 
 @interface XSportsGraphQL.MLBLiveScoreUpdateFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayErrors;
-    nominal type descriptor for Swift.Int32 ? awayHits;
-    nominal type descriptor for Swift.Int32 ? awayRuns;
+    nominal type descriptor for Swift.Int32 ? away_errors;
+    nominal type descriptor for Swift.Int32 ? away_hits;
+    nominal type descriptor for Swift.Int32 ? away_runs;
     nominal type descriptor for Swift.Int32 ? balls;
-    Swift.String? delayDuration;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBInningHalf ? finalHalf;
-    nominal type descriptor for Swift.Int32 ? finalInning;
+    Swift.String? delay_duration;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBInningHalf ? final_half;
+    nominal type descriptor for Swift.Int32 ? final_inning;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBInningHalf ? half;
-    Swift.Bool? halfOver;
-    nominal type descriptor for Swift.Int32 ? homeErrors;
-    nominal type descriptor for Swift.Int32 ? homeHits;
-    nominal type descriptor for Swift.Int32 ? homeRuns;
+    Swift.Bool? half_over;
+    nominal type descriptor for Swift.Int32 ? home_errors;
+    nominal type descriptor for Swift.Int32 ? home_hits;
+    nominal type descriptor for Swift.Int32 ? home_runs;
     nominal type descriptor for Swift.Int32 ? inning;
-    XSportsGraphQL.MLBLivePlayerFragment ? onFirst;
-    XSportsGraphQL.MLBLivePlayerFragment ? onSecond;
-    XSportsGraphQL.MLBLivePlayerFragment ? onThird;
+    XSportsGraphQL.MLBLivePlayerFragment ? on_first;
+    XSportsGraphQL.MLBLivePlayerFragment ? on_second;
+    XSportsGraphQL.MLBLivePlayerFragment ? on_third;
     nominal type descriptor for Swift.Int32 ? outs;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBGameStatus status;
     nominal type descriptor for Swift.Int32 ? strikes;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
     nominal type descriptor for Swift.Int64 version;
 }
 

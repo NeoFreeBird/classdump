@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AiTrendFragment.Page.ComposerConfig : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String promptText;
+    Swift.String prompt_text;
 }
 
 @end

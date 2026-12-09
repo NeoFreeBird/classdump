@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserPreferencesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserPreferencesOperationResponse.UserPreferences ? userPreferences;
+    GraphQLModels.UserPreferencesOperationResponse.UserPreferences ? user_preferences;
 }
 
 @end

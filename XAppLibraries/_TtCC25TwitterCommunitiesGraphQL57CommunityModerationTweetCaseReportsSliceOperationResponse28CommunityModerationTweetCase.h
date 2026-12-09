@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityModerationTweetCaseReportsSliceOperationResponse.CommunityModerationTweetCase : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityTweetReportSliceFragment reportsSlice;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    TwitterCommunitiesGraphQL.CommunityTweetReportSliceFragment reports_slice;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

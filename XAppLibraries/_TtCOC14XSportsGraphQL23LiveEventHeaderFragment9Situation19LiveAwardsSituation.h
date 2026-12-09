@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.LiveEventHeaderFragment.Situation.LiveAwardsSituation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 categoriesAnnounced;
-    nominal type descriptor for Swift.Int32 ? categoriesTotal;
-    Swift.String? currentCategory;
-    nominal type descriptor for GraphQLScalars.NumericString ? currentCategoryRestId;
+    nominal type descriptor for Swift.Int32 categories_announced;
+    nominal type descriptor for Swift.Int32 ? categories_total;
+    Swift.String? current_category;
+    nominal type descriptor for GraphQLScalars.NumericString ? current_category_rest_id;
 }
 
 @end

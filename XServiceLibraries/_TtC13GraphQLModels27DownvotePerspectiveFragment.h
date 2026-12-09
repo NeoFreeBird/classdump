@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DownvotePerspectiveFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isDownvoted;
+    Swift.Bool is_downvoted;
 }
 
 @end

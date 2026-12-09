@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AutoTranslateLanguageControlOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? graphqlqueryUserAutoTranslateLanguageControl;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? graphqlquery_user_auto_translate_language_control;
 }
 
 @end

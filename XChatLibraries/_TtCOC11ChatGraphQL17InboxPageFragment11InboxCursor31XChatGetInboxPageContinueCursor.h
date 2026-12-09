@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.InboxPageFragment.InboxCursor.XChatGetInboxPageContinueCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? cursorId;
-    Swift.String? graphSnapshotId;
-    Swift.Bool? graphSnapshotRestarted;
+    Swift.String? cursor_id;
+    Swift.String? graph_snapshot_id;
+    Swift.Bool? graph_snapshot_restarted;
 }
 
 @end

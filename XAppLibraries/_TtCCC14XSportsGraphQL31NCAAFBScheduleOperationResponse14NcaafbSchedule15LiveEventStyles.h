@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule.LiveEventStyles : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? emblemUrl;
-    nominal type descriptor for GraphQLScalars.NumericString gameId;
+    Swift.String? emblem_url;
+    nominal type descriptor for GraphQLScalars.NumericString game_id;
     Swift.String? nickname;
 }
 

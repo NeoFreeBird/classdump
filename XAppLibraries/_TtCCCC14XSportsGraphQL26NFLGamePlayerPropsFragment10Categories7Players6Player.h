@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player.PlayerHeadshots ? playerHeadshots;
-    XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player.PlayerMetadata ? playerMetadata;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player.PlayerHeadshots ? player_headshots;
+    XSportsGraphQL.NFLGamePlayerPropsFragment.Categories.Players.Player.PlayerMetadata ? player_metadata;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

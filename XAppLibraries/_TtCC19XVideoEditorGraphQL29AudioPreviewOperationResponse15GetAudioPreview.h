@@ -8,7 +8,7 @@
 @interface XVideoEditorGraphQL.AudioPreviewOperationResponse.GetAudioPreview : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String url;
-    Swift.String? waveformUrl;
+    Swift.String? waveform_url;
 }
 
 @end

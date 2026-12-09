@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.LiveEventHeaderFragment.Situation.LiveBasketballSituation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool leadingInBonus;
-    nominal type descriptor for Swift.Int32 ? leadingTeamFouls;
-    nominal type descriptor for Swift.Int32 ? leadingTimeouts;
-    nominal type descriptor for Swift.Int32 timeoutsPerGame;
-    Swift.Bool trailingInBonus;
-    nominal type descriptor for Swift.Int32 ? trailingTeamFouls;
-    nominal type descriptor for Swift.Int32 ? trailingTimeouts;
+    Swift.Bool leading_in_bonus;
+    nominal type descriptor for Swift.Int32 ? leading_team_fouls;
+    nominal type descriptor for Swift.Int32 ? leading_timeouts;
+    nominal type descriptor for Swift.Int32 timeouts_per_game;
+    Swift.Bool trailing_in_bonus;
+    nominal type descriptor for Swift.Int32 ? trailing_team_fouls;
+    nominal type descriptor for Swift.Int32 ? trailing_timeouts;
 }
 
 @end

@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineTweetContextDetailsFragment.TopicFeedbackContext : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? topic;
-    GraphQLModels.TimelineUrlFragment ? topicFeedbackUrl;
-    Swift.String? topicId;
+    GraphQLModels.TimelineUrlFragment ? topic_feedback_url;
+    Swift.String? topic_id;
 }
 
 @end

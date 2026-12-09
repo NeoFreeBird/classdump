@@ -8,8 +8,8 @@
 @interface GraphQLModels.FinanceCryptoAssetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String chain;
-    Swift.String? chainLogoUrl;
-    Swift.String contractAddress;
+    Swift.String? chain_logo_url;
+    Swift.String contract_address;
 }
 
 @end

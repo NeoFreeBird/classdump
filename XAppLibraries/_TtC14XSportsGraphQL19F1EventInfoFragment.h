@@ -8,13 +8,13 @@
 @interface XSportsGraphQL.F1EventInfoFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.F1CircuitFragment ? circuit;
-    XSportsGraphQL.F1SessionSummaryFragment ? liveSession;
+    XSportsGraphQL.F1SessionSummaryFragment ? live_session;
     Swift.String name;
-    XSportsGraphQL.F1SessionSummaryFragment ? nextSession;
+    XSportsGraphQL.F1SessionSummaryFragment ? next_session;
     nominal type descriptor for Swift.Int32 ? round;
-    nominal type descriptor for GraphQLScalars.NumericString ? scheduledEndMs;
-    nominal type descriptor for GraphQLScalars.NumericString scheduledMs;
-    Swift.Bool sprintWeekend;
+    nominal type descriptor for GraphQLScalars.NumericString ? scheduled_end_ms;
+    nominal type descriptor for GraphQLScalars.NumericString scheduled_ms;
+    Swift.Bool sprint_weekend;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.F1SessionStatus status;
 }
 

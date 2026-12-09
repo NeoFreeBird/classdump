@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.LinkModuleFragment.Data : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiShortenedUrlFragment ? apiShortenedUrl;
-    GraphQLModels.LinkModuleFragment.Data.CallToActionDisplay ? callToActionDisplay;
+    GraphQLModels.ApiShortenedUrlFragment ? api_shortened_url;
+    GraphQLModels.LinkModuleFragment.Data.CallToActionDisplay ? call_to_action_display;
 }
 
 @end

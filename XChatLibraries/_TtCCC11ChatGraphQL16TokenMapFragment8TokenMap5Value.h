@@ -8,7 +8,7 @@
 @interface ChatGraphQL.TokenMapFragment.TokenMap.Value : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String address;
-    Swift.String? publicKey;
+    Swift.String? public_key;
     Swift.String token;
 }
 

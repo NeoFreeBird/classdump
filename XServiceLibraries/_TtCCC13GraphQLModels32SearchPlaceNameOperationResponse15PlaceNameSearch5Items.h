@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.SearchPlaceNameOperationResponse.PlaceNameSearch.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String placeId;
-    Swift.Array -> GraphQLModels.SearchPlaceNameOperationResponse.PlaceNameSearch.Items.PlaceNames placeNames;
-    Swift.String preferredFullName;
+    Swift.String place_id;
+    Swift.Array -> GraphQLModels.SearchPlaceNameOperationResponse.PlaceNameSearch.Items.PlaceNames place_names;
+    Swift.String preferred_full_name;
 }
 
 @end

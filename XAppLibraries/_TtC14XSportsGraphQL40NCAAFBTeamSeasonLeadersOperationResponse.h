@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBTeamSeasonLeadersOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBTeamSeasonLeadersOperationResponse.NcaafbGame ? ncaafbGame;
+    XSportsGraphQL.NCAAFBTeamSeasonLeadersOperationResponse.NcaafbGame ? ncaafb_game;
 }
 
 @end

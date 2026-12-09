@@ -7,18 +7,18 @@
 
 @interface XSportsGraphQL.MLBInjuryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? bodyPart;
+    Swift.String? body_part;
     Swift.String? comment;
-    Swift.String? estimatedReturnDate;
-    Swift.String? jerseyNumber;
+    Swift.String? estimated_return_date;
+    Swift.String? jersey_number;
     Swift.String name;
     XSportsGraphQL.MLBPlayerFragment player;
     Swift.String? position;
-    Swift.String? startDate;
+    Swift.String? start_date;
     Swift.String status;
-    Swift.String? statusCode;
+    Swift.String? status_code;
     XSportsGraphQL.MLBInjuryFragment.Team ? team;
-    Swift.String? updateDate;
+    Swift.String? update_date;
 }
 
 @end

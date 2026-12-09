@@ -43,6 +43,8 @@
 - (id)mediaOriginDismissForegroundViewsForIndex:(long long)index;
 - (id)mediaOriginDismissCoveringViewForIndex:(long long)index;
 - (id)mediaOriginDismissCoveringViewForIndex:(long long)index;
+- (void)setMediaOriginBackingVisible:(_Bool)visible forIndex:(long long)index;
+- (void)setMediaOriginBackingVisible:(_Bool)visible forIndex:(long long)index;
 
 @end
 

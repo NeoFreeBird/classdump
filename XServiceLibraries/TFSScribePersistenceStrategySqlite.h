@@ -11,7 +11,7 @@
 #include "TFSScribeDatabaseLog.h"
 #include "TFSScribePersistenceStrategy-Protocol.h"
 
-@class NSArray, NSMutableDictionary, NSObject, NSString;
+@class NSArray, NSMutableArray, NSMutableDictionary, NSObject, NSString;
 @protocol OS_dispatch_queue;
 
 @interface TFSScribePersistenceStrategySqlite : NSObject <TFSScribePersistenceStrategy> {
@@ -29,9 +29,14 @@
     NSMutableDictionary *_groupToCachedSequenceNumberRecord;
     NSArray *_tableInfoList;
     TFSEventsTableInfo *_tableInfoEvents;
+    struct os_unfair_lock_s { unsigned int _os_unfair_lock_opaque; } _coalescedEventsLock;
+    NSMutableArray *_coalescedEvents;
+    NSMutableArray *_coalescedCompletionBlocks;
+    id _resignActiveObserver;
 }
 
 @property (weak, nonatomic) id <TFSScribeDataDeletionDelegate> deletionDelegate;
+@property (nonatomic) double enqueueCoalescingInterval;
 @property (readonly, copy, nonatomic) id /* block */ errorLogger;
 @property (readonly, nonatomic) id <TFSLogger> debugLogger;
 @property (copy) id /* block */ didEnqueueEvent;
@@ -58,6 +63,11 @@
 - (_Bool)isOpen;
 - (void)enqueueCompletionBlock:(id /* block */)block;
 - (void)enqueueEvent:(id)event timestamp:(id)timestamp;
+- (void)_coalesceEvent:(id)event timestamp:(id)timestamp;
+- (void)_dispatchCoalescedEvents;
+- (void)_dispatchAfterCoalescedEvents:(id /* block */)events;
+- (void)_dispatchCoalescedEventsWithLockHeld;
+- (void)_enqueueCoalescedEvents:(id)events;
 - (void)_enqueueEvents:(id)events timestamp:(id)timestamp;
 - (void)enqueueImpression:(id)impression eventName:(id)name query:(id)query group:(id)group timestamp:(id)timestamp;
 - (void)_enqueueImpression:(id)impression eventName:(id)name query:(id)query timestamp:(id)timestamp group:(id)group;
@@ -69,7 +79,7 @@
 - (void)_reportMaxRetriesDeletionIfNeeded;
 - (void)_didFlushEvents:(id)events retrySubsetEvents:(id)events;
 - (id)_retryDistributionForEvents:(id)events;
-- (void)_setSequenceTimestampAndNumberForSerializer:(id)serializer;
+- (id)_setSequenceTimestampAndNumberForSerializer:(id)serializer persistingRecord:(_Bool)record;
 - (void)deleteGroups:(id)groups completion:(id /* block */)completion;
 - (void)_deleteEventsForGroups:(id)groups;
 - (void)_deleteImpressionsForGroups:(id)groups;

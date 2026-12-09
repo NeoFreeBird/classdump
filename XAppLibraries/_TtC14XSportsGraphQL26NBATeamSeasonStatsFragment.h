@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NBATeamSeasonStatsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NBATeamSeasonStatsFragment.OpponentStats ? opponentStats;
-    XSportsGraphQL.NBATeamSeasonStatsFragment.TeamStats ? teamStats;
+    XSportsGraphQL.NBATeamSeasonStatsFragment.OpponentStats ? opponent_stats;
+    XSportsGraphQL.NBATeamSeasonStatsFragment.TeamStats ? team_stats;
 }
 
 @end

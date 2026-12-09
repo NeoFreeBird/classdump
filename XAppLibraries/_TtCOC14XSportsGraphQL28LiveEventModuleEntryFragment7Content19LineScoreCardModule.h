@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.LineScoreCardModule : Swift._SwiftObject { // (Swift)
     /* instance variables */
     [Swift.String] columns;
-    Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment.Content.LineScoreCardModule.LineScoreRows lineScoreRows;
+    Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment.Content.LineScoreCardModule.LineScoreRows line_score_rows;
 }
 
 @end

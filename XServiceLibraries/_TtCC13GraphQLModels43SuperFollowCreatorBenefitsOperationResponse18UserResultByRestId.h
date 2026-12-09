@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId.Result ? result;
 }
 

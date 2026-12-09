@@ -9,7 +9,7 @@
     /* instance variables */
     GraphQLModels.CommunityAnalysisViewerStateOperationResponse.BirdwatchNoteByRestId.Content ? content;
     GraphQLModels.CommunityAnalysisViewerStateOperationResponse.BirdwatchNoteByRestId.Rating ? rating;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

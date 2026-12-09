@@ -39,10 +39,11 @@
 @property (nonatomic) long long selectedIndex;
 @property (nonatomic, readonly) double fractionalSelectedIndex;
 @property (nonatomic, readonly) UIViewController *selectedViewController;
-@property (nonatomic) _Bool isHorizontalPagingEnabled;
 @property (nonatomic) long long tabBarHideMode;
 @property (nonatomic) _Bool prefersTabBarShadowHidden;
 @property (nonatomic, readonly) double barHeight;
+@property (nonatomic) _Bool addsSpacingBelowBar;
+@property (nonatomic, readonly) double spacingBelowBar;
 @property (nonatomic, readonly) double maximumBarHeight;
 @property (nonatomic, readonly) double tabLabelFontCapHeight;
 @property (nonatomic, readonly) long long numberOfTabs;

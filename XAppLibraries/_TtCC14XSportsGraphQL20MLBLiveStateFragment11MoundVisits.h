@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.MLBLiveStateFragment.MoundVisits : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayRemaining;
-    nominal type descriptor for Swift.Int32 ? awayUsed;
-    nominal type descriptor for Swift.Int32 ? homeRemaining;
-    nominal type descriptor for Swift.Int32 ? homeUsed;
+    nominal type descriptor for Swift.Int32 ? away_remaining;
+    nominal type descriptor for Swift.Int32 ? away_used;
+    nominal type descriptor for Swift.Int32 ? home_remaining;
+    nominal type descriptor for Swift.Int32 ? home_used;
 }
 
 @end

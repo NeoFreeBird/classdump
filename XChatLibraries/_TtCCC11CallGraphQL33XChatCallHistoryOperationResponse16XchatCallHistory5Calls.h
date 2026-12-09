@@ -7,14 +7,14 @@
 
 @interface CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool audioOnly;
-    Swift.String callId;
+    Swift.Bool audio_only;
+    Swift.String call_id;
     CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Caller ? caller;
-    Swift.String? conversationId;
-    nominal type descriptor for GraphQLScalars.NumericString endedAtMs;
+    Swift.String? conversation_id;
+    nominal type descriptor for GraphQLScalars.NumericString ended_at_ms;
     Swift.Array -> CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Participants participants;
-    nominal type descriptor for GraphQLScalars.NumericString startedAtMs;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatCallOutcome viewerOutcome;
+    nominal type descriptor for GraphQLScalars.NumericString started_at_ms;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatCallOutcome viewer_outcome;
 }
 
 @end

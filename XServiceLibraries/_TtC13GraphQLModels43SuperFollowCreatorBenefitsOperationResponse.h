@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SuperFollowCreatorBenefitsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId userResultByRestId;
-    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.ViewerV2 ? viewerV2;
+    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.UserResultByRestId user_result_by_rest_id;
+    GraphQLModels.SuperFollowCreatorBenefitsOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

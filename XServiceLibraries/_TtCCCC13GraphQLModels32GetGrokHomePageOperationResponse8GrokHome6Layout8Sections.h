@@ -8,7 +8,7 @@
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Prompts ? prompts;
-    Swift.String? sectionType;
+    Swift.String? section_type;
     Swift.String? subtitle;
     Swift.String? title;
     Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections.Widgets ? widgets;

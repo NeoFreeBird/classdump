@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastEndOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastEndOperationResponse.BroadcastEndGql broadcastEndGql;
+    GraphQLModels.BroadcastEndOperationResponse.BroadcastEndGql broadcast_end_gql;
 }
 
 @end

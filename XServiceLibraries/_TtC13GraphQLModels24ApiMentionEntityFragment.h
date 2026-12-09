@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.ApiMentionEntityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? idStr;
+    Swift.String? id_str;
     Swift.Array -> nominal type descriptor for Swift.Int64 ? indices;
     Swift.String? name;
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsGetXMoneyApiCheckoutSessionPreviewOperationResponse.GetXMoneyApiCheckoutSessionPreview.XMoneyApiGetCheckoutSessionPreviewSuccess.Business.UserResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsGetXMoneyApiCheckoutSessionPreviewOperationResponse.GetXMoneyApiCheckoutSessionPreview.XMoneyApiGetCheckoutSessionPreviewSuccess.Business.UserResults.Result ? result;
 }
 

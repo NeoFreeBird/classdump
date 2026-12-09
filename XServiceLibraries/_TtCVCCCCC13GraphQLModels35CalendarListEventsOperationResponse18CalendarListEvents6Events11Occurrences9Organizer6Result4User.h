@@ -9,8 +9,8 @@
     /* instance variables */
     GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer.Result.User.Avatar ? avatar;
     GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer.Result.User.Core ? core;
-    GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer.Result.User.IdentityProfileLabelsHighlightedLabel ? identityProfileLabelsHighlightedLabel;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer.Result.User.IdentityProfileLabelsHighlightedLabel ? identity_profile_labels_highlighted_label;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Organizer.Result.User.Verification ? verification;
 }
 

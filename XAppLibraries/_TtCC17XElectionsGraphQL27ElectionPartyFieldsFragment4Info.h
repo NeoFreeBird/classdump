@@ -10,11 +10,11 @@
     Swift.String? abbreviation;
     Swift.Array -> XElectionsGraphQL.ElectionPartyFieldsFragment.Info.Colors ? colors;
     Swift.Array -> XElectionsGraphQL.ElectionPartyFieldsFragment.Info.Images ? images;
-    Swift.Bool? isMajor;
+    Swift.Bool? is_major;
     Swift.String? name;
-    Swift.String? shortAbbreviation;
-    Swift.String? shortName;
-    nominal type descriptor for Swift.Int32 ? sortOrder;
+    Swift.String? short_abbreviation;
+    Swift.String? short_name;
+    nominal type descriptor for Swift.Int32 ? sort_order;
 }
 
 @end

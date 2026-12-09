@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AppModuleFragment.Data.AppMetadataByStore : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.AppMetadataFragment ? appleAppStore;
-    Swift.Array -> GraphQLModels.AppMetadataFragment ? googlePlayStore;
+    Swift.Array -> GraphQLModels.AppMetadataFragment ? apple_app_store;
+    Swift.Array -> GraphQLModels.AppMetadataFragment ? google_play_store;
 }
 
 @end

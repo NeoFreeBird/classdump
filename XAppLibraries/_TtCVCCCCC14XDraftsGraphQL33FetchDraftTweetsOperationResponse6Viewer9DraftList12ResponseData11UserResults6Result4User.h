@@ -8,7 +8,7 @@
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.UserResults.Result.User.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

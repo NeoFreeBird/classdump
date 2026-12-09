@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player.PlayerInformation.UserResults.Result.User.MediaPermissions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? canMediaTag;
+    Swift.Bool? can_media_tag;
 }
 
 @end

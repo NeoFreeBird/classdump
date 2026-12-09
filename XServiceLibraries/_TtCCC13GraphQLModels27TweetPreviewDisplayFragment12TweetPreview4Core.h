@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetPreviewDisplayFragment.TweetPreview.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultsFragment userResults;
+    GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

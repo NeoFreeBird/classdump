@@ -3,13 +3,14 @@
 #define T1ComplatPaywallViewController_h
 @import Foundation;
 
+#include "SKStoreProductViewControllerDelegate-Protocol.h"
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 #include "WKNavigationDelegate-Protocol.h"
 #include "WKUIDelegate-Protocol.h"
 
 @class UIViewController;
 
-@interface T1ComplatPaywallViewController : UIViewController <WKNavigationDelegate, WKUIDelegate, TFNJumpBackToHomeTimelineBehavior> { // (Swift)
+@interface T1ComplatPaywallViewController : UIViewController <SKStoreProductViewControllerDelegate, WKNavigationDelegate, WKUIDelegate, TFNJumpBackToHomeTimelineBehavior> { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *account;
     NSNumber"16@0:8 *entrypoint;
@@ -29,8 +30,8 @@
     NSNumber"16@0:8 *contentReadyTimeoutTimer;
     NSNumber"16@0:8 *storefrontState;
     NSNumber"16@0:8 *storefrontResolutionTask;
-    NSNumber"16@0:8 *appleAppTransactionJws;
-    NSNumber"16@0:8 *appTransactionReadTask;
+    NSNumber"16@0:8 *appTransactionReader;
+    NSNumber"16@0:8 *adoptedPageLoadObservation;
     NSNumber"16@0:8 *sessionProbeTask;
     NSNumber"16@0:8 *isAwaitingSessionProbe;
     NSNumber"16@0:8 *hasDeferredContentReady;
@@ -45,6 +46,8 @@
     NSNumber"16@0:8 *activeStoreSubscriptionsRequestId;
     NSNumber"16@0:8 *lastStoreSnapshot;
     NSNumber"16@0:8 *storeSnapshotTask;
+    NSNumber"16@0:8 *pendingStoreProduct;
+    NSNumber"16@0:8 *storeProductLoadWatchdog;
     NSNumber"16@0:8 *accountObserverTokens;
     NSNumber"16@0:8 *dynamicTypeObserver;
     NSNumber"16@0:8 *foregroundObserver;
@@ -87,6 +90,7 @@
 }
 
 /* instance methods */
+- (void)productViewControllerDidFinish:(id)finish;
 - (void)webView:(id)view decidePolicyForNavigationAction:(id)action decisionHandler:(id /* block */)handler;
 - (void)webView:(id)view decidePolicyForNavigationResponse:(id)response decisionHandler:(id /* block */)handler;
 - (id)webView:(id)view createWebViewWithConfiguration:(id)configuration forNavigationAction:(id)action windowFeatures:(id)features;

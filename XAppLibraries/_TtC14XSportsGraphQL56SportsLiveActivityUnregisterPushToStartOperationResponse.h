@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsLiveActivityUnregisterPushToStartOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.SportsLiveActivityUnregisterPushToStartOperationResponse.SportsLiveActivityUnregisterPushToStart ? sportsLiveActivityUnregisterPushToStart;
+    XSportsGraphQL.SportsLiveActivityUnregisterPushToStartOperationResponse.SportsLiveActivityUnregisterPushToStart ? sports_live_activity_unregister_push_to_start;
 }
 
 @end

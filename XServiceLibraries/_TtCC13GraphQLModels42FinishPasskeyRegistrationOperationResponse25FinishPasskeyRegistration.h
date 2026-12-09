@@ -8,7 +8,7 @@
 @interface GraphQLModels.FinishPasskeyRegistrationOperationResponse.FinishPasskeyRegistration : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.FinishPasskeyRegistrationOperationResponse.FinishPasskeyRegistration.Errors ? errors;
-    Swift.String nextComponent;
+    Swift.String next_component;
     Swift.Bool successful;
 }
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ArticleEntityDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ArticleEntityResultsFragment articleResults;
+    GraphQLModels.ArticleEntityResultsFragment article_results;
 }
 
 @end

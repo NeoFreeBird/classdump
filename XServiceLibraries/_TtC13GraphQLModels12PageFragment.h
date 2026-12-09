@@ -8,8 +8,8 @@
 @interface GraphQLModels.PageFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Union GraphQLModels.PageFragment.PageBody pageBody;
-    GraphQLModels.TimelineTimelineScribeConfigFragment ? scribeConfig;
+    GraphQLModels.Union GraphQLModels.PageFragment.PageBody page_body;
+    GraphQLModels.TimelineTimelineScribeConfigFragment ? scribe_config;
 }
 
 @end

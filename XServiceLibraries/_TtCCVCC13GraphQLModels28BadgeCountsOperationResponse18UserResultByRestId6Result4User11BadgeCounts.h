@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.BadgeCountsOperationResponse.UserResultByRestId.Result.User.BadgeCounts : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? dmUnreadCount;
-    nominal type descriptor for Swift.Int64 ? grokBotUnreadConversations;
-    Swift.Bool? isFromUrt;
-    nominal type descriptor for Swift.Int64 ? ntabUnreadCount;
-    nominal type descriptor for Swift.Int64 ? totalUnreadCount;
-    nominal type descriptor for Swift.Int64 ? xchatUnreadCount;
+    nominal type descriptor for Swift.Int64 ? dm_unread_count;
+    nominal type descriptor for Swift.Int64 ? grok_bot_unread_conversations;
+    Swift.Bool? is_from_urt;
+    nominal type descriptor for Swift.Int64 ? ntab_unread_count;
+    nominal type descriptor for Swift.Int64 ? total_unread_count;
+    nominal type descriptor for Swift.Int64 ? xchat_unread_count;
 }
 
 @end

@@ -18,6 +18,7 @@
 @property (readonly, nonatomic) double canvasWidth;
 @property (readonly, weak, nonatomic) UIWindow *window;
 @property (readonly, nonatomic) double visibleWindowHeight;
+@property (readonly, nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } windowHorizontalSafeAreaInsets;
 @property (readonly, nonatomic) UITraitCollection *traitCollection;
 @property (readonly, nonatomic) UIFont *metricsFont;
 @property (readonly, nonatomic) NSNumber *customInsetDisplayAreaForLineLength;

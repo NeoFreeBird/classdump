@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokAccountJwtOperationResponse.GrokAccountJwt : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? grokUserId;
+    Swift.String? grok_user_id;
     GraphQLModels.Enumeration GraphQLScalars.GrokAccountJwtStatus status;
     Swift.String? token;
 }

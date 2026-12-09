@@ -7,7 +7,7 @@
 
 @interface TwitterListsGraphQL.ListDiscoveryTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.ListDiscoveryTimelineOperationResponse.Viewer.ListDiscoveryTimeline ? listDiscoveryTimeline;
+    TwitterListsGraphQL.ListDiscoveryTimelineOperationResponse.Viewer.ListDiscoveryTimeline ? list_discovery_timeline;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineRichTextFragment.Entities.Ref.TimelineRichTextUser : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserResultsFragment userResults;
+    GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

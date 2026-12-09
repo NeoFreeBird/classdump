@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.AudioSpacesAreSubscribedByRestIDsOperationResponse.AudioSpacesByRestIds : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isSubscribed;
-    Swift.String restId;
-    nominal type descriptor for Swift.Int64 ? subscriberCount;
+    Swift.Bool? is_subscribed;
+    Swift.String rest_id;
+    nominal type descriptor for Swift.Int64 ? subscriber_count;
 }
 
 @end

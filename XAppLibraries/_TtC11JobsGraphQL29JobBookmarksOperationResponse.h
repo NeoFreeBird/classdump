@@ -7,7 +7,7 @@
 
 @interface JobsGraphQL.JobBookmarksOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    JobsGraphQL.JobBookmarksOperationResponse.ViewerV2 ? viewerV2;
+    JobsGraphQL.JobBookmarksOperationResponse.ViewerV2 ? viewer_v2;
 }
 
 @end

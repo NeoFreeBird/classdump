@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NCAAFBGameOddsOperationResponse.NcaafbGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBBettingOddsFragment ? bettingOddsV2;
+    XSportsGraphQL.NCAAFBBettingOddsFragment ? betting_odds_v2;
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BusinessAccountFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? affiliatesCount;
+    nominal type descriptor for Swift.Int32 ? affiliates_count;
 }
 
 @end

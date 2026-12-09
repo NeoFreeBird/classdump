@@ -3,12 +3,12 @@
 #define _TtC12TwitterLists23ListRankingModeArchiver_h
 @import Foundation;
 
-@class _$sSD -> _$ss5Int64VMn _$sSbSg5value_ _$s13TFSObservable15ObservableInputVMn _$syABG15observableInput _$s13TFSObservable16ObservableEntityCMn _$sABG0B0t, _$sSS, _$sSSSg, _$sSo16TFSLRUDictionaryCySo8NSNumberCADG, _TtCs12_SwiftObject;
+@class _$sSD -> _$ss5Int64VMn _$s10XUtilities16AsyncBroadcasterCMn TwitterLists.ListRankingModeArchiver.RankingMode, _$sSS, _$sSSSg, _$sSo16TFSLRUDictionaryCySo8NSNumberCADG, _TtCs12_SwiftObject;
 
 @interface TwitterLists.ListRankingModeArchiver : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String accountID;
-    Swift.Dictionary -> nominal type descriptor for Swift.Int64 Swift.Bool?value first-element-marker  nominal type descriptor for TFSObservable.ObservableInput _$syABG15observableInput nominal type descriptor for TFSObservable.ObservableEntity _$sABG0B0t inMemoryDictionary;
+    Swift.Dictionary -> nominal type descriptor for Swift.Int64 nominal type descriptor for XUtilities.AsyncBroadcaster TwitterLists.ListRankingModeArchiver.RankingMode inMemoryDictionary;
     __C.TFSLRUDictionary<__C.NSNumber, __C.NSNumber> lruDictionary;
     Swift.String? $__lazy_storage_$_listsRankingModeFilePath;
 }

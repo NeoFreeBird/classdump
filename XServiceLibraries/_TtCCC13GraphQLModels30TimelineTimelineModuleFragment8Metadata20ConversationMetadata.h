@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment.Metadata.ConversationMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLScalars.NumericString ? allTweetIds;
-    Swift.Bool? enableDeduplication;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
+    Swift.Array -> GraphQLScalars.NumericString ? all_tweet_ids;
+    Swift.Bool? enable_deduplication;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.MentionSettingsOperationResponse.Viewer.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.MentionSettingsOperationResponse.Viewer.UserResults.Result.User.MentionSettingsInfo ? mentionSettingsInfo;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.MentionSettingsOperationResponse.Viewer.UserResults.Result.User.MentionSettingsInfo ? mention_settings_info;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

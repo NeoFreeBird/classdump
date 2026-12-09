@@ -8,7 +8,7 @@
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.TweetCreateRequest.PostTweetRequest.ThreadTweets.MediaOptions.InlineMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int64 index;
-    Swift.String mediaId;
+    Swift.String media_id;
 }
 
 @end

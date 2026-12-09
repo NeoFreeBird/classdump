@@ -8,7 +8,7 @@
 @interface DMV2.DMNotificationDecrypter : NSObject // (Swift)
 
 /* class methods */
-+ (void)decryptWithAccountID:(id)id recipient:(id)recipient sender:(id)sender userInfo:(id)info completion:(id /* block */)completion;
++ (void)decryptWithAccountID:(id)id recipient:(id)recipient sender:(id)sender userInfo:(id)info serviceExtensionBody:(id)body completion:(id /* block */)completion;
 
 /* instance methods */
 - (id)init;

@@ -7,13 +7,13 @@
 
 @interface CallGraphQL.XChatRecoverMediaOperationResponse.XchatRecoverMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String gwUrl;
-    Swift.String? iceCredential;
-    [Swift.String] iceUrls;
-    Swift.String? iceUsername;
-    Swift.String roomId;
-    Swift.String streamJwt;
-    Swift.String streamName;
+    Swift.String gw_url;
+    Swift.String? ice_credential;
+    [Swift.String] ice_urls;
+    Swift.String? ice_username;
+    Swift.String room_id;
+    Swift.String stream_jwt;
+    Swift.String stream_name;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.ProductSubscriptionFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.UserSubscriptionClientPlatformAttribution ? clientPlatformAttribution;
-    GraphQLModels.Enumeration GraphQLScalars.UserSubscriptionPaymentSource ? paymentSource;
+    GraphQLModels.Enumeration GraphQLScalars.UserSubscriptionClientPlatformAttribution ? client_platform_attribution;
+    GraphQLModels.Enumeration GraphQLScalars.UserSubscriptionPaymentSource ? payment_source;
     GraphQLModels.SubscriptionProductFragment ? product;
-    Swift.String restId;
+    Swift.String rest_id;
     GraphQLModels.Enumeration GraphQLScalars.UserSubscriptionState ? state;
 }
 

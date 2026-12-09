@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityTweetUnpinOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityTweetUnpinResultFragment ? communityTweetUnpin;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityTweetUnpinResultFragment ? community_tweet_unpin;
 }
 
 @end

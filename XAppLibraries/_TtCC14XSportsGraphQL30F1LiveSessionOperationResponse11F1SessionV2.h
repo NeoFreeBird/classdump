@@ -11,7 +11,7 @@
     Swift.String id;
     XSportsGraphQL.F1LiveSessionOperationResponse.F1SessionV2.Info ? info;
     Swift.Array -> XSportsGraphQL.F1SessionPartFragment parts;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLScalars.NumericString ? version;
 }
 

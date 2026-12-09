@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.BroadcastSetupOperationResponse.BroadcastSetupGql : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String broadcastId;
+    Swift.String broadcast_id;
     Swift.String credential;
-    Swift.Array -> GraphQLModels.BroadcastSetupOperationResponse.BroadcastSetupGql.PublishLadder publishLadder;
-    Swift.String rtmpUrl;
-    Swift.String setupTicket;
+    Swift.Array -> GraphQLModels.BroadcastSetupOperationResponse.BroadcastSetupGql.PublishLadder publish_ladder;
+    Swift.String rtmp_url;
+    Swift.String setup_ticket;
 }
 
 @end

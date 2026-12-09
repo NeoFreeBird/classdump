@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String activeTabKey;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LivePageEmptyReason ? emptyReason;
+    Swift.String active_tab_key;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LivePageEmptyReason ? empty_reason;
     XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Header header;
     XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Meta meta;
     Swift.Array -> XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules modules;

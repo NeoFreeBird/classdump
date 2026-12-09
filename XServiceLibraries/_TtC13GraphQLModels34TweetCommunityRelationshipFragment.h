@@ -8,7 +8,7 @@
 @interface GraphQLModels.TweetCommunityRelationshipFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.TweetCommunityRelationshipActionsFragment actions;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

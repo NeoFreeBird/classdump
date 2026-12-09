@@ -9,12 +9,12 @@
     /* instance variables */
     Swift.String? abbreviation;
     Swift.Array -> XSportsGraphQL.SoccerTeamFragment.TeamInformation.Colors ? colors;
-    Swift.String? darkModeFlagSmall;
+    Swift.String? dark_mode_flag_small;
     Swift.String? flag;
-    Swift.String? lightModeFlagSmall;
-    XSportsGraphQL.SoccerTeamFragment.TeamInformation.PreferredTwitterUserResults ? preferredTwitterUserResults;
-    Swift.String? shortName;
-    Swift.String teamName;
+    Swift.String? light_mode_flag_small;
+    XSportsGraphQL.SoccerTeamFragment.TeamInformation.PreferredTwitterUserResults ? preferred_twitter_user_results;
+    Swift.String? short_name;
+    Swift.String team_name;
 }
 
 @end

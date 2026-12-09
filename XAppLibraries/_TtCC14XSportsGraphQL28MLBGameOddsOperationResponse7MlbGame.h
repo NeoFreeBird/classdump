@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.MLBGameOddsOperationResponse.MlbGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBBettingOddsFragment ? bettingOddsV2;
+    XSportsGraphQL.MLBBettingOddsFragment ? betting_odds_v2;
     Swift.String id;
-    XSportsGraphQL.SportsDataPlayerPropsFragment ? playerProps;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    XSportsGraphQL.SportsDataPlayerPropsFragment ? player_props;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

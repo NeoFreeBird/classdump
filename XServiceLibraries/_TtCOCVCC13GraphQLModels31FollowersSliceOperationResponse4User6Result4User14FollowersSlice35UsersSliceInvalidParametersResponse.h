@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FollowersSliceOperationResponse.User.Result.User.FollowersSlice.UsersSliceInvalidParametersResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.FollowersSliceOperationResponse.User.Result.User.FollowersSlice.UsersSliceInvalidParametersResponse.ParameterErrors parameterErrors;
+    Swift.Array -> GraphQLModels.FollowersSliceOperationResponse.User.Result.User.FollowersSlice.UsersSliceInvalidParametersResponse.ParameterErrors parameter_errors;
 }
 
 @end

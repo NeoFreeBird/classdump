@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Tabs : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveHubTabKind kind;
-    Swift.String tabKey;
+    Swift.String tab_key;
     Swift.String title;
 }
 

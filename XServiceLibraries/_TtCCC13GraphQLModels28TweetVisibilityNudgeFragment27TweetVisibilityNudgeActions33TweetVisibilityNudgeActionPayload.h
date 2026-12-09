@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? ctaTitle;
-    GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload.CtaUrl ? ctaUrl;
+    Swift.String? cta_title;
+    GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload.CtaUrl ? cta_url;
     Swift.String? heading;
-    Swift.String? iconName;
-    GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload.PostCtaText ? postCtaText;
+    Swift.String? icon_name;
+    GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload.PostCtaText ? post_cta_text;
     GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions.TweetVisibilityNudgeActionPayload.Subheading ? subheading;
 }
 

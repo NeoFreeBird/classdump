@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionCandidacyFieldsFragment.Info.Candidate.Info.XAccount.Result.User.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? screenName;
+    Swift.String? screen_name;
 }
 
 @end

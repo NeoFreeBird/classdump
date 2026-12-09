@@ -8,12 +8,12 @@
 @interface XSportsGraphQL.SportsHubBySportOperationResponse.SportsHubBySport.Leagues : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String abbreviation;
-    Swift.String leagueKey;
-    XSportsGraphQL.SportsHubEventFragment ? liveEvent;
-    Swift.String? logoUrl;
+    Swift.String league_key;
+    XSportsGraphQL.SportsHubEventFragment ? live_event;
+    Swift.String? logo_url;
     Swift.String name;
     Swift.String sport;
-    nominal type descriptor for GraphQLScalars.NumericString ? timelineId;
+    nominal type descriptor for GraphQLScalars.NumericString ? timeline_id;
 }
 
 @end

@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String? city;
     Swift.String? country;
-    Swift.String? countryCode;
+    Swift.String? country_code;
     Swift.Double? lat;
     Swift.Double? lng;
     Swift.String? state;

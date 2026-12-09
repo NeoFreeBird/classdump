@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineUserReactiveTriggersFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineTimelineReactionFragment ? onFollow;
+    GraphQLModels.TimelineTimelineReactionFragment ? on_follow;
 }
 
 @end

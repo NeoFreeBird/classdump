@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityTweetPinOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityTweetPinResultFragment ? communityTweetPin;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityTweetPinResultFragment ? community_tweet_pin;
 }
 
 @end

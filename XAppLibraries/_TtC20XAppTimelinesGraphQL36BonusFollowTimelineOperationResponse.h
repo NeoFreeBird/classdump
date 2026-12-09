@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.BonusFollowTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.BonusFollowTimelineOperationResponse.BonusFollowTimeline ? bonusFollowTimeline;
+    XAppTimelinesGraphQL.BonusFollowTimelineOperationResponse.BonusFollowTimeline ? bonus_follow_timeline;
 }
 
 @end

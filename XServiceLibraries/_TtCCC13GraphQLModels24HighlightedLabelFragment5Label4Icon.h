@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.HighlightedLabelFragment.Label.Icon : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.IconType iconType;
+    GraphQLModels.Enumeration GraphQLScalars.IconType icon_type;
 }
 
 @end

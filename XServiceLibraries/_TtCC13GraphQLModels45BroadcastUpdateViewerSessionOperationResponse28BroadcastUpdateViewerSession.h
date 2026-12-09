@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastUpdateViewerSessionOperationResponse.BroadcastUpdateViewerSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isTimedOut;
+    Swift.Bool is_timed_out;
 }
 
 @end

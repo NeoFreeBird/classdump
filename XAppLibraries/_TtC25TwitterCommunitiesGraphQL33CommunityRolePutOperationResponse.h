@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityRolePutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.CommunityRolePutSuccessFragment ? communityRolePut;
+    TwitterCommunitiesGraphQL.CommunityRolePutSuccessFragment ? community_role_put;
 }
 
 @end

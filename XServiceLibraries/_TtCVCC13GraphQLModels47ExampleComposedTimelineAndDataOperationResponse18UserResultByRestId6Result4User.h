@@ -8,8 +8,8 @@
 @interface GraphQLModels.ExampleComposedTimelineAndDataOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ExampleComposedTimelineAndDataOperationResponse.UserResultByRestId.Result.User.Core ? core;
-    GraphQLModels.ExampleComposedTimelineAndDataOperationResponse.UserResultByRestId.Result.User.ProfileTimeline ? profileTimeline;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.ExampleComposedTimelineAndDataOperationResponse.UserResultByRestId.Result.User.ProfileTimeline ? profile_timeline;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

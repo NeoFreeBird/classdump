@@ -8,7 +8,7 @@
 @interface GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities.LatestVersion : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities.LatestVersion.Content ? content;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

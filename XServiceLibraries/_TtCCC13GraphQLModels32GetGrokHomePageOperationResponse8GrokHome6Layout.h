@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.ModeButtons ? modeButtons;
+    Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.ModeButtons ? mode_buttons;
     Swift.String name;
     Swift.Array -> GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.Sections sections;
 }

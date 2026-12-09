@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestDenyOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityJoinRequestDenyResultFragment ? communityJoinRequestDeny;
+    nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunityJoinRequestDenyResultFragment ? community_join_request_deny;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface XArticlesGraphQL.ArticleComposerSummaryFragment.Metadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleComposerSummaryFragment.Metadata.AuthorResults authorResults;
-    nominal type descriptor for Swift.Int64 modifiedAtSecs;
-    XArticlesGraphQL.ArticleComposerSummaryFragment.Metadata.TweetResults ? tweetResults;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ArticleVisibilitySetting ? visibilitySetting;
+    XArticlesGraphQL.ArticleComposerSummaryFragment.Metadata.AuthorResults author_results;
+    nominal type descriptor for Swift.Int64 modified_at_secs;
+    XArticlesGraphQL.ArticleComposerSummaryFragment.Metadata.TweetResults ? tweet_results;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ArticleVisibilitySetting ? visibility_setting;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarRefreshExternalOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.CalendarRefreshExternalOperationResponse.CalendarRefreshExternal calendarRefreshExternal;
+    Swift.Array -> GraphQLModels.CalendarRefreshExternalOperationResponse.CalendarRefreshExternal calendar_refresh_external;
 }
 
 @end

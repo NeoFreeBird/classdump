@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.MLBMatchupSeasonOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.MLBMatchupTeamFragment ? awayTeam;
-    XSportsGraphQL.MLBMatchupTeamFragment ? homeTeam;
+    XSportsGraphQL.MLBMatchupTeamFragment ? away_team;
+    XSportsGraphQL.MLBMatchupTeamFragment ? home_team;
 }
 
 @end

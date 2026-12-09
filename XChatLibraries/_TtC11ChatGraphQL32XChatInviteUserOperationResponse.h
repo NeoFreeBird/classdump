@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatInviteUserOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatInviteUserOperationResponse.XchatInviteUser ? xchatInviteUser;
+    ChatGraphQL.XChatInviteUserOperationResponse.XchatInviteUser ? xchat_invite_user;
 }
 
 @end

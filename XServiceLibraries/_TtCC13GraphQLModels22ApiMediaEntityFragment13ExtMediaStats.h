@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ApiMediaEntityFragment.ExtMediaStats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? viewCount;
+    nominal type descriptor for Swift.Int64 ? view_count;
 }
 
 @end

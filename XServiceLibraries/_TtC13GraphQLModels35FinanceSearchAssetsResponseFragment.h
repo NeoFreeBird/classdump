@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.FinanceSearchAssetsResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.FinancePageCursorFragment ? nextCursor;
-    Swift.String? normalizedQuery;
-    Swift.String? requestId;
+    GraphQLModels.FinancePageCursorFragment ? next_cursor;
+    Swift.String? normalized_query;
+    Swift.String? request_id;
     Swift.Array -> GraphQLModels.FinanceAssetSuggestionFragment suggestions;
 }
 

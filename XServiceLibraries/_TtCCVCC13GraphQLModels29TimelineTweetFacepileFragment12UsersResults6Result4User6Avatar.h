@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineTweetFacepileFragment.UsersResults.Result.User.Avatar : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? imageUrl;
+    Swift.String? image_url;
 }
 
 @end

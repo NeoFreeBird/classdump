@@ -7,8 +7,8 @@
 
 @interface CallGraphQL.XChatCallHistoryOperationResponse.XchatCallHistory.Calls.Participants.Result.User.Verification : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isBlueVerified;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verifiedType;
+    Swift.Bool? is_blue_verified;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ApiVerifiedType ? verified_type;
 }
 
 @end

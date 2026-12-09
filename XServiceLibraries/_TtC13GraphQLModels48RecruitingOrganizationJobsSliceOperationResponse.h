@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.RecruitingOrganizationJobsSliceOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.ProfileSuperFollowTimelineOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XAppTimelinesGraphQL.ProfileSuperFollowTimelineOperationResponse.UserResultByRestId.Result.User.SuperFollowProfileTimeline ? superFollowProfileTimeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XAppTimelinesGraphQL.ProfileSuperFollowTimelineOperationResponse.UserResultByRestId.Result.User.SuperFollowProfileTimeline ? super_follow_profile_timeline;
 }
 
 @end

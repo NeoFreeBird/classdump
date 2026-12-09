@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityDescriptionPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.CommunityFragment ? communityDescriptionPut;
+    nominal type descriptor for GraphQLModels.CommunityFragment ? community_description_put;
 }
 
 @end

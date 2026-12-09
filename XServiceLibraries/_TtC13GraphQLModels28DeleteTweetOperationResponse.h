@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DeleteTweetOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.DeleteTweetOperationResponse.DeleteTweet ? deleteTweet;
+    GraphQLModels.DeleteTweetOperationResponse.DeleteTweet ? delete_tweet;
 }
 
 @end

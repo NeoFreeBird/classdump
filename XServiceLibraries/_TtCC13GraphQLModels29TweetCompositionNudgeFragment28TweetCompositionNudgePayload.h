@@ -8,8 +8,8 @@
 @interface GraphQLModels.TweetCompositionNudgeFragment.TweetCompositionNudgePayload : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? heading;
-    Swift.String? iconName;
-    GraphQLModels.TweetNudgeFeedbackFragment ? nudgeFeedbackPayload;
+    Swift.String? icon_name;
+    GraphQLModels.TweetNudgeFeedbackFragment ? nudge_feedback_payload;
     Swift.String? subheading;
 }
 

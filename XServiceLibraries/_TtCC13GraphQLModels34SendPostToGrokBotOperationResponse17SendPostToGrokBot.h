@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SendPostToGrokBotOperationResponse.SendPostToGrokBot : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? actionUrl;
-    Swift.String? botId;
+    Swift.String? action_url;
+    Swift.String? bot_id;
     Swift.String? message;
     GraphQLModels.Enumeration GraphQLScalars.SendPostToGrokBotStatus status;
 }

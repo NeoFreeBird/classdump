@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.AddGroupMembersOperationResponse.XchatAddGroupMembers : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? conversationKeyChangeSequenceId;
-    Swift.Array -> ChatGraphQL.AddGroupMembersOperationResponse.XchatAddGroupMembers.CurrentMemberIdsResults ? currentMemberIdsResults;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? errorCode;
+    nominal type descriptor for GraphQLScalars.NumericString ? conversation_key_change_sequence_id;
+    Swift.Array -> ChatGraphQL.AddGroupMembersOperationResponse.XchatAddGroupMembers.CurrentMemberIdsResults ? current_member_ids_results;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ConversationError ? error_code;
 }
 
 @end

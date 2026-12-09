@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityPublishOperationResponse.ArticleentityPublish : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleEntityPublishOperationResponse.ArticleentityPublish.ArticleEntityResults ? articleEntityResults;
+    XArticlesGraphQL.ArticleEntityPublishOperationResponse.ArticleentityPublish.ArticleEntityResults ? article_entity_results;
 }
 
 @end

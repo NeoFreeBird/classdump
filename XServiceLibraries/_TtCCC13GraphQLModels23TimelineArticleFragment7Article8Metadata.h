@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.TimelineArticleFragment.Article.Metadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String articleUrl;
+    Swift.String article_url;
     Swift.String? description;
     Swift.String? domain;
-    Swift.String domainUrl;
-    Swift.String? imageUrl;
-    Swift.String? publishDate;
-    Swift.String? rawUrl;
+    Swift.String domain_url;
+    Swift.String? image_url;
+    Swift.String? publish_date;
+    Swift.String? raw_url;
     Swift.String? title;
 }
 

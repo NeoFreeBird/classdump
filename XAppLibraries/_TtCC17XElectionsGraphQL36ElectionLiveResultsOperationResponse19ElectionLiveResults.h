@@ -7,8 +7,8 @@
 
 @interface XElectionsGraphQL.ElectionLiveResultsOperationResponse.ElectionLiveResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? asOfMs;
-    Swift.String? nextCursor;
+    nominal type descriptor for GraphQLScalars.NumericString ? as_of_ms;
+    Swift.String? next_cursor;
     Swift.Array -> XElectionsGraphQL.ElectionLiveResultsOperationResponse.ElectionLiveResults.Results ? results;
 }
 

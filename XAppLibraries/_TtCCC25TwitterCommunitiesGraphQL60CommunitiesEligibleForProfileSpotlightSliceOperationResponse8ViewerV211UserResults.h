@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.CommunitiesEligibleForProfileSpotlightSliceOperationResponse.ViewerV2.UserResults : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     nominal type descriptor for GraphQLModels.Union TwitterCommunitiesGraphQL.CommunitiesEligibleForProfileSpotlightSliceOperationResponse.ViewerV2.UserResults.Result ? result;
 }
 

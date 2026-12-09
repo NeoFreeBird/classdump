@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ReportBadTrendOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? aitrendSpamFeedbackPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? aitrend_spam_feedback_put;
 }
 
 @end

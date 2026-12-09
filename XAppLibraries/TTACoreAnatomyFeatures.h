@@ -71,6 +71,7 @@
 @property (readonly, nonatomic) _Bool moduleHeaderFontOct2026RefreshEnabled;
 @property (readonly, nonatomic) _Bool isHideCardsInCarouselsEnabled;
 @property (readonly, nonatomic) _Bool timelineCarouselBleedEnabled;
+@property (readonly, nonatomic) _Bool pinnedPostPillEnabled;
 @property (readonly, nonatomic) _Bool multiMediaCarouselEnabled;
 @property (readonly, nonatomic) _Bool multiMediaCarouselAltTextEnabled;
 @property (readonly, nonatomic) _Bool quoteTweetMultiMediaCarouselEnabled;
@@ -108,6 +109,7 @@
 @property (readonly, nonatomic) _Bool isNativeArticleComposerEnabled;
 @property (readonly, nonatomic) NSNumber *articleComposerMediaLimit;
 @property (readonly, nonatomic) NSNumber *articleComposerCharacterLimitInThousands;
+@property (readonly, nonatomic) _Bool isArticleFreeCreationEnabled;
 @property (readonly, nonatomic) double audioArticlesFloatingBarCollapseSpeed;
 @property (readonly, nonatomic) _Bool isAudioArticleProgressRestorationEnabled;
 @property (readonly, nonatomic) _Bool isDashHistoryFeedBookmarksEnabled;
@@ -158,6 +160,7 @@
 - (_Bool)isCustomPostSwipeGesturesSupported;
 - (_Bool)isAuthorLineLayoutIgnoresHiddenViewCountEnabled;
 - (_Bool)isTimelineCarouselBleedEnabled;
+- (_Bool)isPinnedPostPillEnabled;
 - (_Bool)isMultiMediaCarouselEnabled;
 - (_Bool)isMultiMediaCarouselAltTextEnabled;
 - (_Bool)isQuoteTweetMultiMediaCarouselEnabled;

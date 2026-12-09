@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.BroadcastReplayEditOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BroadcastReplayEditOperationResponse.BroadcastReplayEditGql broadcastReplayEditGql;
+    GraphQLModels.BroadcastReplayEditOperationResponse.BroadcastReplayEditGql broadcast_replay_edit_gql;
 }
 
 @end

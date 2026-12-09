@@ -5,14 +5,14 @@
 
 #include "UICollectionViewDelegate-Protocol.h"
 
-@class UIView, XDesignSystem.Input ?, XGifPicker.GifPickerCellRegistrationProvider ?, XGifPicker.GifPickerChipsState, XGifPicker.GifPickerCollectionView ?, XGifPicker.GifPickerContentViewListener ?, XGifPicker.GifPickerDataSource ?, XGifPicker.GifPickerErrorView ?, XGifPicker.GifPickerMasonryLayout, _$s7Combine11CancellableMp _$s_p _$s10Foundation3URLVMn _$s_yABSgctc, _$sSDySS XGifPicker.GifPickerItem;
+@class UIView, XDesignSystem.Input ?, XGifPicker.GifPickerCellRegistrationProvider ?, XGifPicker.GifPickerChipsState, XGifPicker.GifPickerCollectionView ?, XGifPicker.GifPickerContentViewListener ?, XGifPicker.GifPickerDataSource ?, XGifPicker.GifPickerErrorView ?, XGifPicker.GifPickerMasonryLayout, _$s7Combine11CancellableMp _$s_p _$s10Foundation3URLVMn _$s_yABSgYbScMYcctc, _$sSDySS XGifPicker.GifPickerItem;
 
 @interface XGifPicker.GifPickerContentView : UIView <UICollectionViewDelegate> { // (Swift)
     /* instance variables */
     XGifPicker.GifPickerContentViewListener ? listener;
     XGifPicker.GifPickerChipsState chipsState;
     Swift.Dictionary empty-list Swift.String XGifPicker.GifPickerItem gifsByIdentifier;
-    protocol descriptor for Combine.Cancellable _$s_p nominal type descriptor for Foundation.URL _$s_yABSgctc loadVideo;
+    protocol descriptor for Combine.Cancellable _$s_p nominal type descriptor for Foundation.URL _$s_yABSgYbScMYcctc loadVideo;
     XGifPicker.GifPickerMasonryLayout masonryLayout;
     XGifPicker.GifPickerCollectionView ? $__lazy_storage_$_collectionView;
     XGifPicker.GifPickerDataSource ? $__lazy_storage_$_dataSource;

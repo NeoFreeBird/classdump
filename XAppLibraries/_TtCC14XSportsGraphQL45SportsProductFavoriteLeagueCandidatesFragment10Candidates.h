@@ -8,11 +8,11 @@
 @interface XSportsGraphQL.SportsProductFavoriteLeagueCandidatesFragment.Candidates : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Bool favorited;
-    Swift.String leagueKey;
-    nominal type descriptor for GraphQLScalars.NumericString leagueRestId;
-    Swift.String? logoUrl;
+    Swift.String league_key;
+    nominal type descriptor for GraphQLScalars.NumericString league_rest_id;
+    Swift.String? logo_url;
     Swift.String name;
-    Swift.String shortName;
+    Swift.String short_name;
 }
 
 @end

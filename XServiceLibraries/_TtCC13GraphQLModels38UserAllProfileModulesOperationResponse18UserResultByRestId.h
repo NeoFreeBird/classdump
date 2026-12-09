@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserAllProfileModulesOperationResponse.UserResultByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.Union GraphQLModels.UserAllProfileModulesOperationResponse.UserResultByRestId.Result ? result;
 }
 

@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.LineScoreCardModule.LineScoreRows : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.LiveStatValueFragment cells;
-    nominal type descriptor for GraphQLScalars.NumericString ? entityRestId;
+    nominal type descriptor for GraphQLScalars.NumericString ? entity_rest_id;
     Swift.String label;
 }
 

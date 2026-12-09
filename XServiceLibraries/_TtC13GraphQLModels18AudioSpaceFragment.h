@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.AudioSpaceFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? hasTicket;
-    Swift.Bool? isSubscribed;
+    Swift.Bool? has_ticket;
+    Swift.Bool? is_subscribed;
     GraphQLModels.AudioSpaceMetadataFragment ? metadata;
     GraphQLModels.AudioSpaceParticipantsFragment ? participants;
-    Swift.String restId;
-    nominal type descriptor for Swift.Int64 ? subscriberCount;
+    Swift.String rest_id;
+    nominal type descriptor for Swift.Int64 ? subscriber_count;
 }
 
 @end

@@ -5,13 +5,17 @@
 
 #include "TFSAPIRequestDelegate-Protocol.h"
 
-@class NSObject, _$s10Foundation4DataVMn, _$ss5Int64VMn ?, _$sySfYbc;
+@class DispatchQueue, NSObject, _$s10Foundation4DataVMn, _$sSo12NSFileHandleCSg, _$ss5ErrorMp ?, _$ss5Int64VMn, _$ss5Int64VMn ?, _$sySfYbc;
 
 @interface ChatTransport.ChatMediaDownloadDelegate : NSObject <TFSAPIRequestDelegate> { // (Swift)
     /* instance variables */
     nominal type descriptor for Foundation.Data receivedData;
     nominal type descriptor for Swift.Int64 ? expectedByteCount;
+    __C.NSFileHandle? fileHandle;
+    DispatchQueue fileWriteQueue;
+    protocol descriptor for Swift.Error ? fileWriteError;
     @Sendable (Swift.Float) -> () progress;
+    nominal type descriptor for Swift.Int64 receivedByteCount;
 }
 
 /* instance methods */

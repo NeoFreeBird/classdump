@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityAnalysisContentFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities ? communityAnalysisNoteEntities;
+    Swift.Array -> GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities ? community_analysis_note_entities;
 }
 
 @end

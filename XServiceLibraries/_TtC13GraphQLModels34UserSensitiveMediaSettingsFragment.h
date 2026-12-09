@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserSensitiveMediaSettingsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool canUserAllowSensitiveContent;
+    Swift.Bool can_user_allow_sensitive_content;
 }
 
 @end

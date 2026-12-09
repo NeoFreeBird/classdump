@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.MessageEventsPageResponseFragment.Cursor.XChatGetMessageEventsPageContinueCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? maxLocalSequenceId;
+    nominal type descriptor for GraphQLScalars.NumericString ? max_local_sequence_id;
 }
 
 @end

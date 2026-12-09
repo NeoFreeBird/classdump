@@ -8,9 +8,9 @@
 @interface GraphQLModels.BeginLoginOperationResponse.BeginLogin : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.BeginLoginOperationResponse.BeginLogin.Errors ? errors;
-    Swift.String nextComponent;
-    Swift.String? passkeyChallenge;
-    Swift.String sessionToken;
+    Swift.String next_component;
+    Swift.String? passkey_challenge;
+    Swift.String session_token;
 }
 
 @end

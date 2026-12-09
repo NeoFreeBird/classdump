@@ -8,10 +8,10 @@
 @interface GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Avatar ? avatar;
-    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.ChatPermissions ? chatPermissions;
+    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.ChatPermissions ? chat_permissions;
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Core ? core;
-    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.IdentityProfileLabelsHighlightedLabel ? identityProfileLabelsHighlightedLabel;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.IdentityProfileLabelsHighlightedLabel ? identity_profile_labels_highlighted_label;
+    GraphQLScalars.NumericString rest_id;
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Verification ? verification;
 }
 

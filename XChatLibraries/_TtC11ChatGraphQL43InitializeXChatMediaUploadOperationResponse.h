@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.InitializeXChatMediaUploadOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.InitializeXChatMediaUploadOperationResponse.XchatInitializeMediaUpload ? xchatInitializeMediaUpload;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.InitializeXChatMediaUploadOperationResponse.XchatInitializeMediaUpload ? xchat_initialize_media_upload;
 }
 
 @end

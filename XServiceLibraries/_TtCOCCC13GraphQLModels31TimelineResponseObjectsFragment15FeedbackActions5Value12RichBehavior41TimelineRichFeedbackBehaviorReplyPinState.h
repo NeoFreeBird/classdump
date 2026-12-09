@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorReplyPinState : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ReplyPinState replyPinState;
+    GraphQLModels.Enumeration GraphQLScalars.ReplyPinState reply_pin_state;
 }
 
 @end

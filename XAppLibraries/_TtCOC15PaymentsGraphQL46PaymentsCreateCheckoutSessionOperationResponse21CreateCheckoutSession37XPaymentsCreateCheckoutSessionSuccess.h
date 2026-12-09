@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsCreateCheckoutSessionOperationResponse.CreateCheckoutSession.XPaymentsCreateCheckoutSessionSuccess : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    PaymentsGraphQL.PaymentsCreateCheckoutSessionOperationResponse.CreateCheckoutSession.XPaymentsCreateCheckoutSessionSuccess.CheckoutSession checkoutSession;
+    PaymentsGraphQL.PaymentsCreateCheckoutSessionOperationResponse.CreateCheckoutSession.XPaymentsCreateCheckoutSessionSuccess.CheckoutSession checkout_session;
 }
 
 @end

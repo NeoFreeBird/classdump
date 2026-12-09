@@ -17,7 +17,7 @@
 #include "UIDropInteractionDelegate-Protocol.h"
 #include "XNAVConfigurationProviding-Protocol.h"
 
-@class NSArray, NSString, TFNAvatarHeaderView, TFNButton, TFNLegacyFormViewController, TFNTwitterAccount, UIBarButtonItem, UIImageView, UIScrollView, UIView, XDSBlur, XNAVConfiguration;
+@class NSArray, NSString, TFNAvatarHeaderView, TFNButton, TFNLegacyFormViewController, TFNTwitterAccount, UIBarButtonItem, UIImageView, UIScrollView, UIView, XDSBlur, XNAVConfiguration, XPREditProfileDarkImagesController, XPREditProfileImageSlotDataSource, XPRProfileImageSlotControlsView;
 
 @interface T1EditProfileViewController : TFNLegacyFormViewController <XNAVConfigurationProviding, T1EditProfileFormDelegate, T1PickAndFilterPhotoFlowControllerDelegate, T1ProfessionalModuleObserver, T1TweetTakeoverPromptViewControllerDelegate, TFNLayoutMetricsEnvironment, UIDropInteractionDelegate, TFNJumpBackToHomeTimelineBehavior> {
     /* instance variables */
@@ -35,6 +35,7 @@
     long long _keyboardAnimationCurve;
     double _keyboardAnimationDuration;
     TFNButton *_grokImaginePromptButton;
+    double _grokImaginePromptTitledWidth;
 }
 
 @property (readonly, nonatomic) XNAVConfiguration *xnav_navigationConfiguration;
@@ -48,6 +49,10 @@
 @property (readonly, nonatomic) TFNTwitterAccount *account;
 @property (readonly, nonatomic) unsigned long long blueCheckmarkCalloutType;
 @property (readonly, nonatomic) T1EditProfileForm *profileForm;
+@property (readonly, nonatomic) XPREditProfileImageSlotDataSource *imageSlotDataSource;
+@property (readonly, nonatomic) XPREditProfileDarkImagesController *darkImages;
+@property (retain, nonatomic) XPRProfileImageSlotControlsView *avatarControls;
+@property (retain, nonatomic) XPRProfileImageSlotControlsView *bannerControls;
 @property (retain, nonatomic) T1EditProfileBlurrableBannerImageView *bannerView;
 @property (retain, nonatomic) XDSBlur *bannerBlur;
 @property (retain, nonatomic) UIImageView *cameraIcon;
@@ -74,7 +79,13 @@
 - (id)doneBarButtonItem;
 - (unsigned long long)inputRequiredBehavior;
 - (void)_t1_selectPhotoOfTypeWithPhotoGallery:(long long)gallery fromView:(id)view;
+- (long long)_t1_imageKindForPhotoType:(long long)type;
 - (void)setPhoto:(id)photo ofType:(long long)type;
+- (void)_t1_resetAvatarStyle;
+- (void)_t1_installImageSlotControls;
+- (void)_t1_removeShownImageOfType:(long long)type;
+- (void)_t1_darkImagesDidChange;
+- (void)_t1_updateImageSlotControls;
 - (void)_removeBanner;
 - (void)save;
 - (void)proceedAfterSaving;
@@ -88,6 +99,7 @@
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
+- (void)viewWillDisappear:(_Bool)disappear;
 - (void)loadBlueProfileEditWarningMessageConfig;
 - (void)_didSelectField:(id)field;
 - (void)didSelectItem:(id)item atIndexPath:(id)path;
@@ -98,6 +110,8 @@
 - (void)applicationWillEnterForegroundFromBackground:(id)background;
 - (void)_updateNavigationBarStyle:(_Bool)style;
 - (void)scrollViewDidScroll:(id)scroll;
+- (void)_t1_layoutGrokImaginePromptRow;
+- (void)_t1_layoutImageSlotControlsWithAvatarScale:(double)scale;
 - (void)_t1_setBannerBlurPercent:(double)percent;
 - (void)pickAndFilterPhotoFlowController:(id)controller userDidSelectPhoto:(id)photo type:(long long)type;
 - (void)pickAndFilterPhotoFlowController:(id)controller userDidCancelPhotoType:(long long)type;

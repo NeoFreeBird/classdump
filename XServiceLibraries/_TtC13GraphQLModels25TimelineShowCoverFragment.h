@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineShowCoverFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment ? clientEventInfo;
+    GraphQLModels.TimelineClientEventInfoFragment ? client_event_info;
     GraphQLModels.Union GraphQLModels.TimelineCoverFragment cover;
 }
 

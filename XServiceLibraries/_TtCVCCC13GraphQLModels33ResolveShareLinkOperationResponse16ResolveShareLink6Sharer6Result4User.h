@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink.Sharer.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink.Sharer.Result.User.RelationshipPerspectives ? relationshipPerspectives;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink.Sharer.Result.User.RelationshipPerspectives ? relationship_perspectives;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

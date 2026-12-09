@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.SportsGameViewerBeatOperationResponse.SportsProductLiveViewersForGame : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString asOfMs;
+    nominal type descriptor for GraphQLScalars.NumericString as_of_ms;
     nominal type descriptor for GraphQLScalars.NumericString viewers;
 }
 

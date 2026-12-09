@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExclusiveTweetUnfollowOperationResponse.ExclusiveTweetUnfollow.ExclusiveTweetUnfollowSuccessResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ExclusiveTweetUnfollowSuccessReason exclusiveTweetUnfollowSuccessReason;
+    GraphQLModels.Enumeration GraphQLScalars.ExclusiveTweetUnfollowSuccessReason exclusive_tweet_unfollow_success_reason;
 }
 
 @end

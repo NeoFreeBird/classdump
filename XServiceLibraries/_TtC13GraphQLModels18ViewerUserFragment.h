@@ -7,25 +7,25 @@
 
 @interface GraphQLModels.ViewerUserFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AdvertiserInfoFragment ? advertiserInfo;
-    GraphQLModels.BusinessAccountFragment ? businessAccount;
+    GraphQLModels.AdvertiserInfoFragment ? advertiser_info;
+    GraphQLModels.BusinessAccountFragment ? business_account;
     Swift.Array -> GraphQLModels.ClaimFragment ? claims;
-    nominal type descriptor for Swift.Int64 ? creatorSubscriptionsCount;
-    GraphQLModels.ApiGrokTranslateResponseFragment ? grokTranslatedBioWithAvailability;
-    Swift.Bool? hasGraduatedAccess;
-    Swift.Bool? hasHiddenLikesOnProfile;
-    Swift.Bool? hasHiddenSubscriptionsOnProfile;
-    Swift.Bool? hasParodyProfileLabel;
-    GraphQLModels.UserHighlightsInfoFragment ? highlightsInfo;
-    Swift.Bool? isProfileTranslatable;
-    GraphQLModels.ViewerUserFragment.LegacyExtendedProfile ? legacyExtendedProfile;
-    GraphQLModels.Enumeration GraphQLScalars.PCFLabel ? parodyCommentaryFanLabel;
+    nominal type descriptor for Swift.Int64 ? creator_subscriptions_count;
+    GraphQLModels.ApiGrokTranslateResponseFragment ? grok_translated_bio_with_availability;
+    Swift.Bool? has_graduated_access;
+    Swift.Bool? has_hidden_likes_on_profile;
+    Swift.Bool? has_hidden_subscriptions_on_profile;
+    Swift.Bool? has_parody_profile_label;
+    GraphQLModels.UserHighlightsInfoFragment ? highlights_info;
+    Swift.Bool? is_profile_translatable;
+    GraphQLModels.ViewerUserFragment.LegacyExtendedProfile ? legacy_extended_profile;
+    GraphQLModels.Enumeration GraphQLScalars.PCFLabel ? parody_commentary_fan_label;
     GraphQLModels.UserPrivacyFragment ? privacy;
-    Swift.String? profileDescriptionLanguage;
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.UserTweetCountsFragment ? tweetCounts;
-    nominal type descriptor for Swift.Int64 ? userSeedTweetCount;
-    GraphQLModels.ViewerUserFragment.VerifiedProgramCreatorFeatures ? verifiedProgramCreatorFeatures;
+    Swift.String? profile_description_language;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.UserTweetCountsFragment ? tweet_counts;
+    nominal type descriptor for Swift.Int64 ? user_seed_tweet_count;
+    GraphQLModels.ViewerUserFragment.VerifiedProgramCreatorFeatures ? verified_program_creator_features;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.ManagedLabelFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.UserLabelType labelType;
-    Swift.String ownerScreenName;
+    GraphQLModels.Enumeration GraphQLScalars.UserLabelType label_type;
+    Swift.String owner_screen_name;
 }
 
 @end

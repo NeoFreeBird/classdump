@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome ? grokHome;
+    GraphQLModels.GetGrokHomePageOperationResponse.GrokHome ? grok_home;
 }
 
 @end

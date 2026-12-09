@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatSendCallEventOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatSendCallEventOperationResponse.XchatSendCallEvent xchatSendCallEvent;
+    CallGraphQL.XChatSendCallEventOperationResponse.XchatSendCallEvent xchat_send_call_event;
 }
 
 @end

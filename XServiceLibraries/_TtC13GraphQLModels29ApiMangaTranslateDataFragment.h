@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.ApiMangaTranslateDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int64 ? createdAtMs;
-    Swift.String destinationLanguage;
-    GraphQLScalars.NumericString mediaId;
-    Swift.String? sourceLanguage;
-    Swift.Array -> GraphQLModels.ApiMangaTextElementFragment ? textElements;
-    Swift.String translatedImageUrl;
+    nominal type descriptor for Swift.Int64 ? created_at_ms;
+    Swift.String destination_language;
+    GraphQLScalars.NumericString media_id;
+    Swift.String? source_language;
+    Swift.Array -> GraphQLModels.ApiMangaTextElementFragment ? text_elements;
+    Swift.String translated_image_url;
 }
 
 @end

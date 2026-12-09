@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UploadSelfCustodyBackupOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UploadSelfCustodyBackupOperationResponse.UserUploadSelfCustodyBackup ? userUploadSelfCustodyBackup;
+    ChatGraphQL.UploadSelfCustodyBackupOperationResponse.UserUploadSelfCustodyBackup ? user_upload_self_custody_backup;
 }
 
 @end

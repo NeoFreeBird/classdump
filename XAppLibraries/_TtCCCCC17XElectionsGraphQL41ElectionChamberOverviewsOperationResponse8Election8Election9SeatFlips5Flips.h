@@ -8,9 +8,9 @@
 @interface XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.Chamber ? chamber;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.GainingParty ? gainingParty;
-    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.LosingParty ? losingParty;
-    nominal type descriptor for GraphQLScalars.NumericString ? observedMs;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.GainingParty ? gaining_party;
+    XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.LosingParty ? losing_party;
+    nominal type descriptor for GraphQLScalars.NumericString ? observed_ms;
     XElectionsGraphQL.ElectionChamberOverviewsOperationResponse.Election.Election.SeatFlips.Flips.Race ? race;
 }
 

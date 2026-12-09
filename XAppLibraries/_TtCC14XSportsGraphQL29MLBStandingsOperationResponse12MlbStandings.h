@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.MLBStandingsOperationResponse.MlbStandings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? asOfMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? as_of_ms;
     Swift.Array -> XSportsGraphQL.MLBStandingsOperationResponse.MlbStandings.Leagues leagues;
     Swift.Array -> XSportsGraphQL.MLBTeamStandingFragment overall;
     XSportsGraphQL.MLBStandingsOperationResponse.MlbStandings.Season ? season;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBSeasonType seasonType;
-    nominal type descriptor for Swift.Int32 seasonYear;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.MLBSeasonType season_type;
+    nominal type descriptor for Swift.Int32 season_year;
 }
 
 @end

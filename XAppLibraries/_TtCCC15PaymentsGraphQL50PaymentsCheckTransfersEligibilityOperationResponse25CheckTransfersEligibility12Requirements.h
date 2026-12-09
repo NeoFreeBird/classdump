@@ -7,8 +7,8 @@
 
 @interface PaymentsGraphQL.PaymentsCheckTransfersEligibilityOperationResponse.CheckTransfersEligibility.Requirements : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool passesRequirement;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsRequirementType requirementType;
+    Swift.Bool passes_requirement;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsRequirementType requirement_type;
 }
 
 @end

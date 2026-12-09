@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.NHLAthleteProfileOperationResponse.NhlPlayer.CareerStats.Goalie : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? gamesPlayed;
-    Swift.Double? goalsAgainstAverage;
+    nominal type descriptor for Swift.Int32 ? games_played;
+    Swift.Double? goals_against_average;
     nominal type descriptor for Swift.Int32 ? losses;
-    nominal type descriptor for Swift.Int32 ? overtimeLosses;
-    Swift.Double? savePct;
+    nominal type descriptor for Swift.Int32 ? overtime_losses;
+    Swift.Double? save_pct;
     nominal type descriptor for Swift.Int32 ? shutouts;
     nominal type descriptor for Swift.Int32 ? wins;
 }

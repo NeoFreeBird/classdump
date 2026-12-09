@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.ReportFrankedMessageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union ChatGraphQL.ReportFrankedMessageOperationResponse.XchatReportFrankedMessage ? xchatReportFrankedMessage;
+    nominal type descriptor for GraphQLModels.Union ChatGraphQL.ReportFrankedMessageOperationResponse.XchatReportFrankedMessage ? xchat_report_franked_message;
 }
 
 @end

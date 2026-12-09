@@ -59,7 +59,6 @@
     B24@0:8@"NSString"16 configurationApplications;
     B24@0:8@"NSString"16 appliedSearchController;
     B24@0:8@"NSString"16 searchPresentationRequest;
-    B24@0:8@"NSString"16 notificationObservations;
     B24@0:8@"NSString"16 restingPageInsets;
     B24@0:8@"NSString"16 reportedDisablingVerticalBar;
 }
@@ -77,7 +76,11 @@
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
-- (void)dealloc;
+- (void)textDidChange;
+- (void)applicationDidEnterBackground;
+- (void)applicationWillEnterForeground;
+- (void)sceneDidEnterBackground:(id)background;
+- (void)sceneDidLeaveBackground:(id)background;
 - (void)setNavigationBarHidden:(_Bool)hidden animated:(_Bool)animated;
 - (_Bool)isNavigationBarHidden;
 - (void)setViewControllers:(id)controllers animated:(_Bool)animated;

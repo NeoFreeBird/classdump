@@ -24,7 +24,6 @@
 
 /* class methods */
 + (_Bool)supportsSecureCoding;
-+ (void)setSupportsSecureCoding:(_Bool)coding;
 
 /* instance methods */
 - (id)scribeParametersWithProfileID:(_Bool)id scribeItem:(_Bool)item;

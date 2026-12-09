@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.NoteTweetDataFragment.NoteTweetResults.Result.NoteTweet.Richtext : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.NoteTweetDataFragment.NoteTweetResults.Result.NoteTweet.Richtext.RichtextTags richtextTags;
+    Swift.Array -> GraphQLModels.NoteTweetDataFragment.NoteTweetResults.Result.NoteTweet.Richtext.RichtextTags richtext_tags;
 }
 
 @end

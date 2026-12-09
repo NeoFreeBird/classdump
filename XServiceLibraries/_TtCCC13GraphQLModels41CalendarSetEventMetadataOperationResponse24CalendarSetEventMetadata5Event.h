@@ -8,7 +8,7 @@
 @interface GraphQLModels.CalendarSetEventMetadataOperationResponse.CalendarSetEventMetadata.Event : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> GraphQLModels.CalendarSetEventMetadataOperationResponse.CalendarSetEventMetadata.Event.Occurrences occurrences;
-    GraphQLScalars.NumericString restId;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

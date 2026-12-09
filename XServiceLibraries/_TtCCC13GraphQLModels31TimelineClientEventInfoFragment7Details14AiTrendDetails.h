@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineClientEventInfoFragment.Details.AiTrendDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString ? trendId;
+    GraphQLScalars.NumericString ? trend_id;
 }
 
 @end

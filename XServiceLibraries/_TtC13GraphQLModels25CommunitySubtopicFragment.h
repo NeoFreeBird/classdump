@@ -8,7 +8,7 @@
 @interface GraphQLModels.CommunitySubtopicFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLScalars.NumericString id;
-    Swift.String topicName;
+    Swift.String topic_name;
 }
 
 @end

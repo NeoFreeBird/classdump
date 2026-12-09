@@ -7,21 +7,21 @@
 
 @interface XSportsGraphQL.NCAAFBSeasonStatsOperationResponse.NcaafbSeasonStats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment completionPercentage;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment fieldGoalsMade;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment interceptionsMadeByDefense;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment interceptionsThrownByQb;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment passerRating;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment passingTouchdowns;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment passingYards;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment receivingTouchdowns;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment receivingYards;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment completion_percentage;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment field_goals_made;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment interceptions_made_by_defense;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment interceptions_thrown_by_qb;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment passer_rating;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment passing_touchdowns;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment passing_yards;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment receiving_touchdowns;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment receiving_yards;
     Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment receptions;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment rushingTouchdowns;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment rushingYards;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment rushing_touchdowns;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment rushing_yards;
     Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment sacks;
     Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment tackles;
-    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment totalTouchdowns;
+    Swift.Array -> XSportsGraphQL.NCAAFBTopPlayerStatFragment total_touchdowns;
 }
 
 @end

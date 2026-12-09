@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserVerificationInfoIsIdentityVerifiedLabelHiddenPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userverificationinfoIsIdentityVerifiedLabelHiddenPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userverificationinfo_is_identity_verified_label_hidden_put;
 }
 
 @end

@@ -9,8 +9,8 @@
     /* instance variables */
     Swift.String id;
     JobsGraphQL.JobResultFragment.ApiJob.UserResults.Result.User.Legacy ? legacy;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profileImageShape;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.ProfileImageShape ? profile_image_shape;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,26 +7,26 @@
 
 @interface GraphQLModels.TimelineTweetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineConversationAnnotationFragment ? conversationAnnotation;
-    GraphQLModels.TimelineForwardPivotFragment ? forwardPivot;
-    Swift.Bool? hasModeratedReplies;
+    GraphQLModels.TimelineConversationAnnotationFragment ? conversation_annotation;
+    GraphQLModels.TimelineForwardPivotFragment ? forward_pivot;
+    Swift.Bool? has_moderated_replies;
     GraphQLModels.TimelineTweetFragment.Highlights ? highlights;
-    GraphQLModels.TimelineForwardPivotFragment ? innerForwardPivot;
-    GraphQLModels.TimelineTombstoneInfoFragment ? innerTombstoneInfo;
-    nominal type descriptor for Swift.Int16 ? minSpacing;
-    GraphQLModels.TimelineTweetFragment.PrerollMetadata ? prerollMetadata;
-    GraphQLModels.Union GraphQLModels.TimelineTweetFragment.PreviewMetadata ? previewMetadata;
-    GraphQLModels.TimelinePromotedMetadataFragment ? promotedMetadata;
-    GraphQLModels.TimelineTweetFragment.QuotePivot ? quotePivot;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialContext;
-    GraphQLModels.TimelineSspMetadataFragment ? sspMetadata;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineTweetDisplayType timelineTweetDisplayType;
-    GraphQLModels.TimelineTweetFragment.TimelinesScoreInfo ? timelinesScoreInfo;
-    GraphQLModels.TimelineTweetComposerFragment ? tweetComposer;
-    GraphQLModels.TimelineTweetContextFragment ? tweetContext;
-    GraphQLModels.TimelineTweetFacepileFragment ? tweetFacepile;
-    Swift.Array -> GraphQLModels.TimelineTweetReactiveTriggerFragment ? tweetReactiveTriggers;
-    GraphQLModels.TweetResultsFragment tweetResults;
+    GraphQLModels.TimelineForwardPivotFragment ? inner_forward_pivot;
+    GraphQLModels.TimelineTombstoneInfoFragment ? inner_tombstone_info;
+    nominal type descriptor for Swift.Int16 ? min_spacing;
+    GraphQLModels.TimelineTweetFragment.PrerollMetadata ? preroll_metadata;
+    GraphQLModels.Union GraphQLModels.TimelineTweetFragment.PreviewMetadata ? preview_metadata;
+    GraphQLModels.TimelinePromotedMetadataFragment ? promoted_metadata;
+    GraphQLModels.TimelineTweetFragment.QuotePivot ? quote_pivot;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_context;
+    GraphQLModels.TimelineSspMetadataFragment ? ssp_metadata;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineTweetDisplayType timeline_tweet_display_type;
+    GraphQLModels.TimelineTweetFragment.TimelinesScoreInfo ? timelines_score_info;
+    GraphQLModels.TimelineTweetComposerFragment ? tweet_composer;
+    GraphQLModels.TimelineTweetContextFragment ? tweet_context;
+    GraphQLModels.TimelineTweetFacepileFragment ? tweet_facepile;
+    Swift.Array -> GraphQLModels.TimelineTweetReactiveTriggerFragment ? tweet_reactive_triggers;
+    GraphQLModels.TweetResultsFragment tweet_results;
 }
 
 @end

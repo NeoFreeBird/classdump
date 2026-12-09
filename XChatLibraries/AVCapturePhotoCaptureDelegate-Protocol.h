@@ -1,0 +1,46 @@
+//
+#ifndef AVCapturePhotoCaptureDelegate_Protocol_h
+#define AVCapturePhotoCaptureDelegate_Protocol_h
+@import Foundation;
+
+#include "NSObject-Protocol.h"
+
+@protocol AVCapturePhotoCaptureDelegate <NSObject>
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)captureOutput:(id)output willBeginCaptureForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output willBeginCaptureForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output willBeginCaptureForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output willCapturePhotoForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output willCapturePhotoForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output willCapturePhotoForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didCapturePhotoForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didCapturePhotoForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didCapturePhotoForResolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didFinishProcessingPhoto:(id)photo error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingPhoto:(id)photo error:(id)error;
+- (void)captureOutput:(id)output didFinishCapturingDeferredPhotoProxy:(id)proxy error:(id)error;
+- (void)captureOutput:(id)output didFinishCapturingDeferredPhotoProxy:(id)proxy error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer previewPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer resolvedSettings:(id)settings bracketSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer previewPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer resolvedSettings:(id)settings bracketSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer previewPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer resolvedSettings:(id)settings bracketSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingRawPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer previewPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer resolvedSettings:(id)settings bracketSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingRawPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer previewPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer resolvedSettings:(id)settings bracketSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingRawPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer previewPhotoSampleBuffer:(struct opaqueCMSampleBuffer *)buffer resolvedSettings:(id)settings bracketSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishRecordingLivePhotoMovieForEventualFileAtURL:(id)url resolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didFinishRecordingLivePhotoMovieForEventualFileAtURL:(id)url resolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didFinishRecordingLivePhotoMovieForEventualFileAtURL:(id)url resolvedSettings:(id)settings;
+- (void)captureOutput:(id)output didFinishProcessingLivePhotoToMovieFileAtURL:(id)url duration:(struct { long long x0; int x1; unsigned int x2; long long x3; })duration photoDisplayTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time resolvedSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingLivePhotoToMovieFileAtURL:(id)url duration:(struct { long long x0; int x1; unsigned int x2; long long x3; })duration photoDisplayTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time resolvedSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishProcessingLivePhotoToMovieFileAtURL:(id)url duration:(struct { long long x0; int x1; unsigned int x2; long long x3; })duration photoDisplayTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time resolvedSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishCaptureForResolvedSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishCaptureForResolvedSettings:(id)settings error:(id)error;
+- (void)captureOutput:(id)output didFinishCaptureForResolvedSettings:(id)settings error:(id)error;
+
+@end
+
+#endif /* AVCapturePhotoCaptureDelegate_Protocol_h */

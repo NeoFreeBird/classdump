@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.DeltaPatch : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.LiveMomentFragment appendedMoments;
-    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.DeltaPatch.LatestMoment ? latestMoment;
-    Swift.Bool modulesChanged;
-    [Swift.String] removedModuleIds;
-    [Swift.String] removedMomentIds;
-    Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment updatedModules;
-    Swift.Array -> XSportsGraphQL.LiveMomentFragment updatedMoments;
+    Swift.Array -> XSportsGraphQL.LiveMomentFragment appended_moments;
+    XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.DeltaPatch.LatestMoment ? latest_moment;
+    Swift.Bool modules_changed;
+    [Swift.String] removed_module_ids;
+    [Swift.String] removed_moment_ids;
+    Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment updated_modules;
+    Swift.Array -> XSportsGraphQL.LiveMomentFragment updated_moments;
 }
 
 @end

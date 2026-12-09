@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarSetEventReminderOperationResponse.CalendarSetEventReminder.Event.Occurrences : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? viewerNotifyBeforeMin;
+    nominal type descriptor for Swift.Int32 ? viewer_notify_before_min;
 }
 
 @end

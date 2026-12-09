@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.F1AthleteProfileOperationResponse.F1Driver.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? birthDate;
-    Swift.String? birthPlace;
+    Swift.String? birth_date;
+    Swift.String? birth_place;
     Swift.String? debut;
-    Swift.String? firstPole;
-    Swift.String? firstVictory;
+    Swift.String? first_pole;
+    Swift.String? first_victory;
     Swift.String? nationality;
-    nominal type descriptor for Swift.Int32 ? worldChampionships;
-    XSportsGraphQL.SportsRosterXAccountFragment ? xAccount;
+    nominal type descriptor for Swift.Int32 ? world_championships;
+    XSportsGraphQL.SportsRosterXAccountFragment ? x_account;
 }
 
 @end

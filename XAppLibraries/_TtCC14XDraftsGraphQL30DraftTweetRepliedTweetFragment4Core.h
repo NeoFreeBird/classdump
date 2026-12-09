@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.DraftTweetRepliedTweetFragment.Core : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XDraftsGraphQL.DraftTweetRepliedTweetFragment.Core.UserResults userResults;
+    XDraftsGraphQL.DraftTweetRepliedTweetFragment.Core.UserResults user_results;
 }
 
 @end

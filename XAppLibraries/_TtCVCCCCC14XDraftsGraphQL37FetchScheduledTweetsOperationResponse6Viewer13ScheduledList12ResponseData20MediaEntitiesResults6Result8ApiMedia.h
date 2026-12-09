@@ -8,10 +8,10 @@
 @interface XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    nominal type descriptor for GraphQLScalars.NumericString ? mediaId;
-    nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo ? mediaInfo;
-    Swift.String? mediaKey;
-    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.SensitiveMediaWarning ? sensitiveMediaWarning;
+    nominal type descriptor for GraphQLScalars.NumericString ? media_id;
+    nominal type descriptor for GraphQLModels.Union XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo ? media_info;
+    Swift.String? media_key;
+    XDraftsGraphQL.FetchScheduledTweetsOperationResponse.Viewer.ScheduledList.ResponseData.MediaEntitiesResults.Result.ApiMedia.SensitiveMediaWarning ? sensitive_media_warning;
 }
 
 @end

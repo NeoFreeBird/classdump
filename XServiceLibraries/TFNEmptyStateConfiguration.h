@@ -21,6 +21,7 @@
 @property (nonatomic, retain) TFNEmptyStateButtonConfiguration *buttonConfiguration;
 @property (nonatomic, copy) NSArray *buttonConfigurations;
 @property (nonatomic, copy) NSString *footerText;
+@property (nonatomic) long long style;
 
 /* instance methods */
 - (id)copyWithZone:(void *)zone;

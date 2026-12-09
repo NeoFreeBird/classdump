@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Kind.XChatCallEvent : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool audioOnly;
-    Swift.String callId;
-    Swift.String? conversationId;
-    GraphQLModels.Enumeration GraphQLScalars.XChatCallOutcome viewerOutcome;
+    Swift.Bool audio_only;
+    Swift.String call_id;
+    Swift.String? conversation_id;
+    GraphQLModels.Enumeration GraphQLScalars.XChatCallOutcome viewer_outcome;
 }
 
 @end

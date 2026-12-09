@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateCommunitiesModuleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? userUpdateCommunitiesModule;
+    GraphQLModels.Union GraphQLModels.EditableProfileModulesOrValidationErrorResponseFragment ? user_update_communities_module;
 }
 
 @end

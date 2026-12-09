@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser typeaheadUser;
+    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser typeahead_user;
 }
 
 @end

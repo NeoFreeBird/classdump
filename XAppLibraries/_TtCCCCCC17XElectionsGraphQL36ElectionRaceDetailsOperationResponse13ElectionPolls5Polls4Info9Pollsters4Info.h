@@ -7,7 +7,7 @@
 
 @interface XElectionsGraphQL.ElectionRaceDetailsOperationResponse.ElectionPolls.Polls.Info.Pollsters.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? displayName;
+    Swift.String? display_name;
     Swift.String? name;
 }
 

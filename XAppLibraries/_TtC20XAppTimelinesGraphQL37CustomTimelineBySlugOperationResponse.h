@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.CustomTimelineBySlugOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.TagPinnedTimelineFragment ? customTimelineBySlug;
+    nominal type descriptor for GraphQLModels.TagPinnedTimelineFragment ? custom_timeline_by_slug;
 }
 
 @end

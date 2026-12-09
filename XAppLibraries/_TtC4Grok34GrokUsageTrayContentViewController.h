@@ -3,7 +3,7 @@
 #define _TtC4Grok34GrokUsageTrayContentViewController_h
 @import Foundation;
 
-@class Grok.GrokBotUsageReader, Grok.GrokMonthlySpendLimit ?, Grok.GrokMonthlySpendLimitVisit, Grok.GrokTopUpAccountState, Grok.GrokTopUpService, Grok.GrokUsageTrayContentViewController.GrokBotPool, Grok.GrokUsageTrayStateView, Swift.Bool, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s13XDesignSystem9ListItemsCMn, _$s7Combine14AnyCancellableCMn ?, _$sSbyYaScMYccSg, _$syycSg;
+@class Grok.GrokBotUsageReader, Grok.GrokMonthlySpendLimit ?, Grok.GrokMonthlySpendLimitVisit, Grok.GrokTopUpAccountState, Grok.GrokTopUpService, Grok.GrokUsageTrayContentViewController.GrokBotPool, Grok.GrokUsageTrayStateView, Swift.Bool, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s13XDesignSystem9ListItemsCMn, _$s7Combine14AnyCancellableCMn ?, _$sSbyYaScMYccSg, _$sSi, _$syycSg;
 
 @interface Grok.GrokUsageTrayContentViewController : type metadata for XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
@@ -27,6 +27,9 @@
     Grok.GrokUsageTrayContentViewController.GrokBotPool grokBotPool;
     Swift.Bool isTopUpEnabled;
     Swift.Bool hasRoutedNotUnified;
+    Swift.Bool opensTopUp;
+    Swift.Bool hasFinishedPresenting;
+    Swift.Int revealsInFlight;
 }
 
 /* instance methods */

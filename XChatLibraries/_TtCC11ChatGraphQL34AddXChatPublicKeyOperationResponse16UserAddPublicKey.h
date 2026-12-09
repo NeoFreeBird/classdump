@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.AddXChatPublicKeyOperationResponse.UserAddPublicKey : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.KeyManagementError ? errorCode;
-    ChatGraphQL.TokenMapFragment ? tokenMap;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.KeyManagementError ? error_code;
+    ChatGraphQL.TokenMapFragment ? token_map;
     nominal type descriptor for GraphQLScalars.NumericString ? version;
 }
 

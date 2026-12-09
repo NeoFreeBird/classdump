@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.RelevantOtherSubscribers : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool areFollowedByViewer;
-    Swift.Array -> GraphQLModels.UserResultsFragment subscribersResults;
+    Swift.Bool are_followed_by_viewer;
+    Swift.Array -> GraphQLModels.UserResultsFragment subscribers_results;
 }
 
 @end

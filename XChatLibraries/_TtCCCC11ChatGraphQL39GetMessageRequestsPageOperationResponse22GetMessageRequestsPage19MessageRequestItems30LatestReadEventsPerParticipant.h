@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.LatestReadEventsPerParticipant : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? latestMarkConversationReadEvent;
-    ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.LatestReadEventsPerParticipant.ParticipantIdResults participantIdResults;
+    Swift.String? latest_mark_conversation_read_event;
+    ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.LatestReadEventsPerParticipant.ParticipantIdResults participant_id_results;
 }
 
 @end

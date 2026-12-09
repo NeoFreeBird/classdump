@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ReceiptRedeemOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ReceiptRedeemOperationResponse.UserInAppPurchaseRedeemV2 ? userInAppPurchaseRedeemV2;
+    GraphQLModels.ReceiptRedeemOperationResponse.UserInAppPurchaseRedeemV2 ? user_in_app_purchase_redeem_v2;
 }
 
 @end

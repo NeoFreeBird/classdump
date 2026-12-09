@@ -6,17 +6,28 @@
 #include "TFSTwitterCanonicalUser-Protocol.h"
 #include "TUIAvatarImageViewDataSource-Protocol.h"
 #include "TUIAvatarImageViewModel.h"
+#include "TUIImageViewFetchHelperDelegate-Protocol.h"
+#include "TUIProfileImageVariantResolver.h"
 
-@class TFNAvatarImageView, TIPImagePipeline;
+@class NSString, TFNAvatarImageView, TFSTwitterEntityMedia, TIPImagePipeline;
 
-@interface TUIAvatarImageView : TFNAvatarImageView
+@interface TUIAvatarImageView : TFNAvatarImageView <TUIImageViewFetchHelperDelegate> {
+    /* instance variables */
+    TUIProfileImageVariantResolver *_variantResolver;
+}
 
 @property (retain, nonatomic) TUIAvatarImageViewModel *viewModel;
 @property (retain, nonatomic) id <TFSTwitterCanonicalUser> user;
 @property (retain, nonatomic) TIPImagePipeline *imagePipeline;
 @property (retain, nonatomic) id <TUIAvatarImageViewDataSource> dataSource;
 @property (readonly, nonatomic) TUIAvatarImageViewModel *currentViewModel;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *displayedMediaEntity;
+@property (copy, nonatomic) id /* block */ displayedMediaEntityDidChange;
 @property (nonatomic) _Bool shouldDeriveStyleFromViewModel;
+@property (readonly) unsigned long long hash;
+@property (readonly) Class superclass;
+@property (readonly, copy) NSString *description;
+@property (readonly, copy) NSString *debugDescription;
 
 /* class methods */
 + (long long)avatarImageViewStyleWithProfileImageShape:(long long)shape identityType:(long long)type;
@@ -28,6 +39,11 @@
 - (void)_tui_dataSourceDidUpdate:(id)update;
 - (void)_tui_updateCurrentViewModel;
 - (void)updateImageFromViewModel;
+- (void)_tui_updateImageAfterAppearanceChange:(_Bool)change;
+- (id)_tui_resolvedMediaEntityAfterAppearanceChange:(_Bool)change;
+- (void)traitCollectionDidChange:(id)change;
+- (void)didMoveToWindow;
+- (void)tui_fetchHelper:(id)helper didFailToLoadImageWithError:(id)error;
 - (void)_tui_didSetStyle:(long long)style oldStyleOrNil:(id)nil;
 - (void)setStyle:(long long)style;
 - (void)currentViewModelWillChange:(id)change;

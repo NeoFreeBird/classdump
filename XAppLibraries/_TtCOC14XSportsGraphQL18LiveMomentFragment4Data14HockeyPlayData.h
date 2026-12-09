@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.LiveMomentFragment.Data.HockeyPlayData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? coordX;
-    Swift.Double? coordY;
-    Swift.Double? distanceFt;
-    Swift.String? goalZone;
-    nominal type descriptor for Swift.Int32 ? penaltyMinutes;
-    Swift.String? penaltyType;
-    Swift.String playType;
-    Swift.String? shotType;
+    Swift.Double? coord_x;
+    Swift.Double? coord_y;
+    Swift.Double? distance_ft;
+    Swift.String? goal_zone;
+    nominal type descriptor for Swift.Int32 ? penalty_minutes;
+    Swift.String? penalty_type;
+    Swift.String play_type;
+    Swift.String? shot_type;
     Swift.String? strength;
 }
 

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NFLRosterPlayerFragment.PlayerInformation.UserResults.Result.User.Verification : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isBlueVerified;
+    Swift.Bool? is_blue_verified;
     Swift.Bool? verified;
 }
 

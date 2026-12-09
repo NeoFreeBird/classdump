@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.DMUnblockByRestIDOperationResponse.DmUnblockByRestId.DmUnblockInvalidRequestResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DmUnblockInvalidRequestReason dmUnblockInvalidRequestReason;
+    GraphQLModels.Enumeration GraphQLScalars.DmUnblockInvalidRequestReason dm_unblock_invalid_request_reason;
 }
 
 @end

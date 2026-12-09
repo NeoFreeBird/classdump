@@ -33,6 +33,10 @@
 @property (readonly, nonatomic) _Bool isConversationSSPClientsideEnabled;
 @property (readonly, nonatomic) _Bool isProfileSSPEnabled;
 @property (readonly, nonatomic) _Bool isProfileSSPClientsideEnabled;
+@property (readonly, nonatomic) _Bool isHomeSSPEnabledNoImpression;
+@property (readonly, nonatomic) _Bool isImmersiveSSPEnabledNoImpression;
+@property (readonly, nonatomic) _Bool isConversationSSPEnabledNoImpression;
+@property (readonly, nonatomic) _Bool isProfileSSPEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isSSPReportIllegalContentEnabled;
 @property (readonly, nonatomic) _Bool isSSPReportEnabled;
 @property (readonly, nonatomic) NSString *googleSSPNativeAdUnitID;

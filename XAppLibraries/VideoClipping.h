@@ -9,9 +9,11 @@
 
 /* class methods */
 + (id)fullScreenClipTimestampForStatus:(id)status account:(id)account;
++ (id)sourceStartTimestampForStatus:(id)status account:(id)account;
 + (_Bool)isRepostMenuClipEligibleForStatus:(id)status account:(id)account;
 + (_Bool)isLiveReplayEnabledForFeatureSwitches:(id)switches;
 + (id)liveReplayBroadcastForStatus:(id)status account:(id)account;
++ (id)cardBroadcastForStatus:(id)status account:(id)account;
 + (id)scribeParameters:(id)parameters forClipCreationFromStatus:(id)status account:(id)account;
 + (id)repostMenuScribeEntryPoint;
 + (id)composerButtonScribeEntryPoint;

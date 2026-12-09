@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AdAccountsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts ? quickPromoteAdvertiserAccounts;
+    GraphQLModels.AdAccountsOperationResponse.QuickPromoteAdvertiserAccounts ? quick_promote_advertiser_accounts;
 }
 
 @end

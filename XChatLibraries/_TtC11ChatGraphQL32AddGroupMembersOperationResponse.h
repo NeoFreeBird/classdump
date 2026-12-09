@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.AddGroupMembersOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.AddGroupMembersOperationResponse.XchatAddGroupMembers ? xchatAddGroupMembers;
+    ChatGraphQL.AddGroupMembersOperationResponse.XchatAddGroupMembers ? xchat_add_group_members;
 }
 
 @end

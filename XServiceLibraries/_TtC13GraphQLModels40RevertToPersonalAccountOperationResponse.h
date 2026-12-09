@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.RevertToPersonalAccountOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.RevertToPersonalAccountOperationResponse.UserSwitchToNonProfessionalV2 ? userSwitchToNonProfessionalV2;
+    GraphQLModels.RevertToPersonalAccountOperationResponse.UserSwitchToNonProfessionalV2 ? user_switch_to_non_professional_v2;
 }
 
 @end

@@ -8,6 +8,8 @@
 @required
 
 @property (nonatomic, readonly) _Bool isDismissGestureActive;
+@property (nonatomic, readonly) _Bool hostsPlayerOnStack;
+@property (nonatomic, readonly) _Bool isPlayerLeavingStack;
 
 /* required instance methods */
 - (void)immersiveViewControllerDockVideo:(id)video;
@@ -17,7 +19,7 @@
 @optional
 
 /* optional instance methods */
-- (void)immersiveViewControllerRepliesOpenDidChange:(id)change;
+- (void)immersiveViewControllerHostBottomChromeVisibilityDidChange:(id)change;
 
 @end
 

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorBlockUser : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorBlockUser.UserResults userResults;
+    GraphQLModels.TimelineResponseObjectsFragment.FeedbackActions.Value.RichBehavior.TimelineRichFeedbackBehaviorBlockUser.UserResults user_results;
 }
 
 @end

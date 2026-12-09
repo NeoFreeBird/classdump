@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateParodyLabelOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.UpdateParodyLabelOperationResponse.UpdateParodyLabel ? updateParodyLabel;
+    GraphQLModels.Union GraphQLModels.UpdateParodyLabelOperationResponse.UpdateParodyLabel ? update_parody_label;
 }
 
 @end

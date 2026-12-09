@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ShopModuleDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Union GraphQLModels.CommerceItemResultsFragment ? itemsResults;
+    Swift.Array -> GraphQLModels.Union GraphQLModels.CommerceItemResultsFragment ? items_results;
 }
 
 @end

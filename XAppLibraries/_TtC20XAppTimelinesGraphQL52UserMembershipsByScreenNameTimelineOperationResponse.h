@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.UserMembershipsByScreenNameTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.UserMembershipsByScreenNameTimelineOperationResponse.UserResultByScreenName ? userResultByScreenName;
+    XAppTimelinesGraphQL.UserMembershipsByScreenNameTimelineOperationResponse.UserResultByScreenName ? user_result_by_screen_name;
 }
 
 @end

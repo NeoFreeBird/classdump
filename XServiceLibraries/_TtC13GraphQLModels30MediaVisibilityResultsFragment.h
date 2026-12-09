@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.MediaVisibilityResultsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.BlurredImageInterstitialFragment ? blurredImageInterstitial;
+    GraphQLModels.BlurredImageInterstitialFragment ? blurred_image_interstitial;
 }
 
 @end

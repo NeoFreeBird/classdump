@@ -7,12 +7,12 @@
 
 @interface XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats.CoreStats coreStats;
-    nominal type descriptor for Swift.Int32 ? gamesPlayed;
+    Swift.Array -> XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats.CoreStats core_stats;
+    nominal type descriptor for Swift.Int32 ? games_played;
     Swift.Array -> XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats.Groups groups;
-    nominal type descriptor for Swift.Int32 rankedTeams;
-    Swift.Array -> XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats.SeasonSummary seasonSummary;
-    nominal type descriptor for Swift.Int32 seasonYear;
+    nominal type descriptor for Swift.Int32 ranked_teams;
+    Swift.Array -> XSportsGraphQL.SportsTeamSeasonStatsOperationResponse.SportsTeamSeasonStats.SeasonSummary season_summary;
+    nominal type descriptor for Swift.Int32 season_year;
 }
 
 @end

@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.EnableTotpTwoFactorBeginOperationResponse.EnableTotpTwoFactorBegin : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.OnboardReauthMethodEnum _$sGGSg -> availableReauthMethods;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.OnboardReauthMethodEnum _$sGGSg -> available_reauth_methods;
     Swift.Array -> GraphQLModels.EnableTotpTwoFactorBeginOperationResponse.EnableTotpTwoFactorBegin.Errors ? errors;
-    Swift.String nextComponent;
-    Swift.String sessionToken;
+    Swift.String next_component;
+    Swift.String session_token;
 }
 
 @end

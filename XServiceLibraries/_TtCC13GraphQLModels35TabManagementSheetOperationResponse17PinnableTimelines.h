@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TabManagementSheetOperationResponse.PinnableTimelines : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment pinnableTimelines;
+    Swift.Array -> GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment pinnable_timelines;
 }
 
 @end

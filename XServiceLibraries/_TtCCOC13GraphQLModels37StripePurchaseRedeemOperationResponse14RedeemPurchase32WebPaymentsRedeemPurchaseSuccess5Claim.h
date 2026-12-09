@@ -8,7 +8,7 @@
 @interface GraphQLModels.StripePurchaseRedeemOperationResponse.RedeemPurchase.WebPaymentsRedeemPurchaseSuccess.Claim : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.SubscriptionProductFragment ? product;
-    Swift.String restId;
+    Swift.String rest_id;
 }
 
 @end

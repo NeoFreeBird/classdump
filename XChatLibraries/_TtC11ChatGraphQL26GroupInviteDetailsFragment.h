@@ -7,17 +7,17 @@
 
 @interface ChatGraphQL.GroupInviteDetailsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? adminUserId;
-    Swift.String? affiliateId;
-    Swift.String? conversationId;
-    nominal type descriptor for GraphQLScalars.NumericString ? expiresAtMsec;
-    Swift.String? groupAvatarUrl;
-    Swift.String? groupName;
-    Swift.String? inviteUrl;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatGroupJoinState ? joinState;
-    nominal type descriptor for Swift.Int32 ? memberCount;
+    nominal type descriptor for GraphQLScalars.NumericString ? admin_user_id;
+    Swift.String? affiliate_id;
+    Swift.String? conversation_id;
+    nominal type descriptor for GraphQLScalars.NumericString ? expires_at_msec;
+    Swift.String? group_avatar_url;
+    Swift.String? group_name;
+    Swift.String? invite_url;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatGroupJoinState ? join_state;
+    nominal type descriptor for Swift.Int32 ? member_count;
     Swift.String? token;
-    Swift.String? welcomeMessage;
+    Swift.String? welcome_message;
 }
 
 @end

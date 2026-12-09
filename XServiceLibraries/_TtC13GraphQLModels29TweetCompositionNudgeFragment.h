@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetCompositionNudgeFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TweetCompositionNudgeFragment.TweetCompositionNudgePayload tweetCompositionNudgePayload;
+    GraphQLModels.TweetCompositionNudgeFragment.TweetCompositionNudgePayload tweet_composition_nudge_payload;
 }
 
 @end

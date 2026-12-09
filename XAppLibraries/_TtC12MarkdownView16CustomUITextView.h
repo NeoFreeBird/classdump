@@ -29,7 +29,6 @@
 - (void)textStorage:(id)storage didProcessEditing:(unsigned long long)editing range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range changeInLength:(long long)length;
 - (void)traitCollectionDidChange:(id)change;
 - (_Bool)resignFirstResponder;
-- (void)dealloc;
 - (void)copy:(id)copy;
 - (void)updateAnimation:(id)animation;
 - (_Bool)gestureRecognizer:(id)recognizer shouldRecognizeSimultaneouslyWithGestureRecognizer:(id)recognizer;

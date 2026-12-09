@@ -8,7 +8,7 @@
 @interface ChatGraphQL.GetUsersByScreenNameForXChatOperationResponse.GetMemberResultsByScreenName.Results : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLScalars.NumericString ? id;
-    ChatGraphQL.XChatUserResultsFragment ? memberResults;
+    ChatGraphQL.XChatUserResultsFragment ? member_results;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatMemberStatus ? status;
 }
 

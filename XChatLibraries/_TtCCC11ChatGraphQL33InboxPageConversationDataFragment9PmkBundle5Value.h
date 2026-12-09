@@ -7,11 +7,11 @@
 
 @interface ChatGraphQL.InboxPageConversationDataFragment.PmkBundle.Value : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? conversationKeyVersion;
-    nominal type descriptor for GraphQLScalars.Binary ? encryptedEditMessageKey;
-    nominal type descriptor for GraphQLScalars.Binary ? encryptedMessageKey;
-    nominal type descriptor for GraphQLScalars.Binary ? encryptedPmk;
-    nominal type descriptor for GraphQLScalars.NumericString ? pmeSequenceId;
+    Swift.String? conversation_key_version;
+    nominal type descriptor for GraphQLScalars.Binary ? encrypted_edit_message_key;
+    nominal type descriptor for GraphQLScalars.Binary ? encrypted_message_key;
+    nominal type descriptor for GraphQLScalars.Binary ? encrypted_pmk;
+    nominal type descriptor for GraphQLScalars.NumericString ? pme_sequence_id;
 }
 
 @end

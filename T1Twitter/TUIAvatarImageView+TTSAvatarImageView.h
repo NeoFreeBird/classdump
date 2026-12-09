@@ -11,7 +11,7 @@
 - (void)setUserViewModel:(id)model;
 - (id)userDataSource;
 - (void)setUserDataSource:(id)source;
-- (void)updateViewModelWithName:(id)name mediaEntity:(id)entity identityType:(long long)type;
+- (void)updateViewModelWithName:(id)name mediaEntity:(id)entity darkMediaEntity:(id)entity identityType:(long long)type;
 - (void)nullifyViewModel;
 
 @end

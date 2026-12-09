@@ -37,6 +37,7 @@
 - (long long)notificationsPermissionReengagementBannerRespawnInterval;
 - (_Bool)isNotificationsGraphQLChromePageEnabled;
 - (_Bool)isNotificationsBadgeCountGraphQLEnabled;
+- (_Bool)isAppIconBadgeKeptUntilCountsRefreshEnabled;
 - (_Bool)isLegacyVoiceRoomCardViewInNTabEnabled;
 - (_Bool)isNtabRedesignHideVerifiedTabEnabled;
 - (_Bool)isNtabRedesignHideSubscribersTabEnabled;
@@ -191,6 +192,8 @@
 - (double)ncaafbGameBackgroundPollIntervalSeconds;
 - (double)ncaafbGameFeedAutoRefreshIntervalSeconds;
 - (_Bool)isSportsPostContextEnabledPeeking;
+- (_Bool)isLiveEventsEnabled;
+- (id)liveEventsEnabledVerticals;
 - (_Bool)isSMS2faEnabled;
 - (_Bool)isTOTPGeneratorEnabled;
 - (_Bool)is2faStandaloneSecurityKeyEnabled;
@@ -223,7 +226,9 @@
 - (void)grokBotUsageWithCompletion:(id /* block */)completion;
 - (void)grokSignedInWebURLForURL:(id)url completion:(id /* block */)completion;
 - (id)complatMigrationIntroWithReferringPage:(id)page;
+- (void)fetchServerUnreadCountsUpdatingBadgingWithCompletion:(id /* block */)completion;
 - (void)_updateBadgingFromServerWithCompletion:(id /* block */)completion;
+- (void)_updateBadgingFromServerWithCountsCompletion:(id /* block */)completion;
 - (void)_updateBadgingFromGraphQLWithCompletion:(id /* block */)completion;
 - (void)_updateBadgingFromRESTWithCompletion:(id /* block */)completion;
 - (void)_applyRemoteBadgeCountsWithNtab:(id)ntab dm:(id)dm xchat:(id)xchat grokBot:(id)bot total:(id)total date:(id)date;
@@ -233,6 +238,7 @@
 - (unsigned long long)dataViewModelBoundViewCacheLimit;
 - (long long)renderedImageCacheCapBytes;
 - (_Bool)isImageMemoryCacheEntryKeepsNoDecodedImageEnabled;
+- (_Bool)isAdsKitStartAfterFirstPostsEnabled;
 - (_Bool)isTwitterTextBuiltinConfigurationEnabled;
 - (_Bool)isPostWritesBackgroundTaskCutEnabled;
 - (_Bool)isTIPImageDeferredProgressiveRenderingEnabled;
@@ -254,6 +260,7 @@
 - (_Bool)isNavigationBarOriginReadOncePerContentScrollEnabled;
 - (_Bool)isRowHeightRefinementReloadAskedOncePerListUpdateEnabled;
 - (_Bool)isListReloadStormCountEnabled;
+- (_Bool)isTimelineListReloadWorkReducedEnabled;
 - (_Bool)isDeferFleetlineLoadingUntilHomeTimelineIsLoadedEnabled;
 - (_Bool)isDeferNotificationsLoadingUntilViewWillAppearEnabled;
 - (_Bool)isDeferDashHostLoadEnabled;
@@ -263,14 +270,20 @@
 - (_Bool)isRecurringTaskServiceHashflagTriggerOnRegistrationEnabled;
 - (_Bool)isUserMuteCacheUpdateOnForegroundEnabled;
 - (_Bool)isTextGlyphWarmUpEnabled;
+- (_Bool)isPillTextHeightFromLabelEnabled;
 - (_Bool)isImmersiveBackdropLowResolutionEnabled;
 - (_Bool)isComplatPrewarmSkipForPremiumUsersEnabled;
 - (_Bool)isFrameRateMonitorIdleWhenNotScrollingEnabled;
+- (_Bool)isSmallMainThreadWaitsCutEnabled;
 - (_Bool)isAddressBookTaskCappedAtLeaveEnabled;
 - (_Bool)isTAVPlaybackPollingReducedEnabled;
 - (_Bool)isTAVCaptionSelectionReadOnceEnabled;
+- (_Bool)isTAVCaptionSelectionFromSnapshotEnabled;
 - (_Bool)isImmersivePlaybackReportUpdatesOnChangeEnabled;
 - (_Bool)isReadRequestsReleasedAtLeaveEnabled;
+- (_Bool)isAdsSignalsForEnabledPagesOnlyEnabled;
+- (_Bool)isAdsSignalsForEnabledPagesOnlyEnabledNoImpression;
+- (_Bool)isTAVErrorLogReadOffMainThreadEnabled;
 - (_Bool)isContactsSyncBackgroundSkipWhenUnchangedEnabled;
 - (_Bool)isAddressBookTaskOnlyWithContactsCacheEnabled;
 - (_Bool)isTimelineCellWorkReductionEnabled;
@@ -288,6 +301,7 @@
 - (double)appWidePreventSleepIdleSeconds;
 - (long long)memoryReliefTerminationToastMinimumPressure;
 - (_Bool)isMemoryReliefUnloadInactiveTabsOnBackgroundEnabled;
+- (_Bool)isDashItemActionsReleaseControllerEnabled;
 - (double)dockingViewSwipeVelocity;
 - (_Bool)isDockingHapticFeedbackEnabled;
 - (double)dockingVideoMinimumDuration;

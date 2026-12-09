@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GenerateXChatTokenOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GenerateXChatTokenOperationResponse.UserGetXChatAuthToken ? userGetXChatAuthToken;
+    ChatGraphQL.GenerateXChatTokenOperationResponse.UserGetXChatAuthToken ? user_get_x_chat_auth_token;
 }
 
 @end

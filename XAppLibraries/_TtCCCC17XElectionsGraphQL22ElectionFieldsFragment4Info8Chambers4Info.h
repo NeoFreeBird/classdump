@@ -7,14 +7,14 @@
 
 @interface XElectionsGraphQL.ElectionFieldsFragment.Info.Chambers.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? isAggregate;
+    Swift.Bool? is_aggregate;
     XElectionsGraphQL.ElectionGeographyFieldsFragment ? jurisdiction;
-    nominal type descriptor for Swift.Int32 ? majorityNeeded;
+    nominal type descriptor for Swift.Int32 ? majority_needed;
     Swift.String? name;
     XElectionsGraphQL.ElectionFieldsFragment.Info.Chambers.Info.Office ? office;
-    Swift.String? seatLabelPlural;
-    Swift.String? seatLabelSingular;
-    Swift.String? shortName;
+    Swift.String? seat_label_plural;
+    Swift.String? seat_label_singular;
+    Swift.String? short_name;
 }
 
 @end

@@ -9,12 +9,12 @@
     /* instance variables */
     XElectionsGraphQL.ElectionKeyRacesOperationResponse.Election.Election.KeyRaces.Races.Chamber ? chamber;
     nominal type descriptor for Swift.Int32 ? district;
-    XElectionsGraphQL.ElectionKeyRacesOperationResponse.Election.Election.KeyRaces.Races.HolderParty ? holderParty;
+    XElectionsGraphQL.ElectionKeyRacesOperationResponse.Election.Election.KeyRaces.Races.HolderParty ? holder_party;
     Swift.String? label;
-    XElectionsGraphQL.ElectionKeyRacesOperationResponse.Election.Election.KeyRaces.Races.LeaderParty ? leaderParty;
+    XElectionsGraphQL.ElectionKeyRacesOperationResponse.Election.Election.KeyRaces.Races.LeaderParty ? leader_party;
     XElectionsGraphQL.ElectionRaceFieldsFragment ? race;
     Swift.String? state;
-    Swift.Double? winProbability;
+    Swift.Double? win_probability;
 }
 
 @end

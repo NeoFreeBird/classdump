@@ -8,8 +8,8 @@
 @interface GraphQLModels.TimelineRelevancePromptFollowUpFeedbackTypeFragment.TimelineRelevancePromptFollowUpFeedbackText : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String context;
-    GraphQLModels.TimelineCallbackFragment sendTextCallback;
-    Swift.String textFieldPlaceholder;
+    GraphQLModels.TimelineCallbackFragment send_text_callback;
+    Swift.String text_field_placeholder;
 }
 
 @end

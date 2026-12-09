@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.Meta.IpPolicy : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool brandLogosAllowed;
-    Swift.Bool entityLogosAllowed;
-    Swift.Bool personHeadshotsAllowed;
+    Swift.Bool brand_logos_allowed;
+    Swift.Bool entity_logos_allowed;
+    Swift.Bool person_headshots_allowed;
 }
 
 @end

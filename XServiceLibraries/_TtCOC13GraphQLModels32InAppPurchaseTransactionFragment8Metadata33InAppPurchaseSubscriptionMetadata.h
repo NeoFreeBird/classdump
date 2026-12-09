@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.InAppPurchaseTransactionFragment.Metadata.InAppPurchaseSubscriptionMetadata : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String claimId;
+    Swift.String claim_id;
     GraphQLModels.SubscriptionProductFragment product;
-    GraphQLModels.SuperFollowsUserResultsFragment ? superFollowCreatorResults;
+    GraphQLModels.SuperFollowsUserResultsFragment ? super_follow_creator_results;
 }
 
 @end

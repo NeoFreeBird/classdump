@@ -7,15 +7,15 @@
 
 @interface XSportsGraphQL.LiveEventCardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString eventRestId;
-    Swift.String? groupLabel;
+    nominal type descriptor for GraphQLScalars.NumericString event_rest_id;
+    Swift.String? group_label;
     XSportsGraphQL.LiveEventHeaderFragment header;
     XSportsGraphQL.LiveOddsCardFragment ? odds;
     XSportsGraphQL.LiveEventCardFragment.Route ? route;
-    nominal type descriptor for GraphQLScalars.NumericString ? startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? starts_at_ms;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.LiveEventState state;
-    Swift.String? venueName;
-    Swift.String verticalSlug;
+    Swift.String? venue_name;
+    Swift.String vertical_slug;
 }
 
 @end

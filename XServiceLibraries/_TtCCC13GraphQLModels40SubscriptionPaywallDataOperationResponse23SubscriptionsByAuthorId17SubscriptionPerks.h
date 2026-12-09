@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.SubscriptionPerks : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.SubscriptionPerks.CustomPerks customPerks;
-    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.SubscriptionPerk subscriptionPerks;
+    Swift.Array -> GraphQLModels.SubscriptionPaywallDataOperationResponse.SubscriptionsByAuthorId.SubscriptionPerks.CustomPerks custom_perks;
+    Swift.Array -> GraphQLModels.Enumeration GraphQLScalars.SubscriptionPerk subscription_perks;
 }
 
 @end

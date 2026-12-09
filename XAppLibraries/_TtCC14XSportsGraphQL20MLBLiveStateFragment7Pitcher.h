@@ -8,11 +8,11 @@
 @interface XSportsGraphQL.MLBLiveStateFragment.Pitcher : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? hand;
-    Swift.String? jerseyNumber;
-    Swift.Double? lastPitchSpeedMph;
-    Swift.String? lastPitchType;
+    Swift.String? jersey_number;
+    Swift.Double? last_pitch_speed_mph;
+    Swift.String? last_pitch_type;
     Swift.String name;
-    nominal type descriptor for Swift.Int32 ? pitchCount;
+    nominal type descriptor for Swift.Int32 ? pitch_count;
     XSportsGraphQL.MLBLiveStateFragment.Pitcher.Player ? player;
 }
 

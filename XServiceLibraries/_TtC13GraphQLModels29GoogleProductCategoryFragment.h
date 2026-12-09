@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GoogleProductCategoryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? shortenedGoogleProductCategoryName;
+    Swift.String? shortened_google_product_category_name;
 }
 
 @end

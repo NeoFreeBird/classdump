@@ -7,7 +7,7 @@
 
 @interface XVideoEditorGraphQL.ReportAudioUsageOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XVideoEditorGraphQL.ReportAudioUsageOperationResponse.ReportAudioUsage reportAudioUsage;
+    XVideoEditorGraphQL.ReportAudioUsageOperationResponse.ReportAudioUsage report_audio_usage;
 }
 
 @end

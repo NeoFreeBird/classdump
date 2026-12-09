@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserAccountLabelFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ManagedLabelFragment ? managedLabel;
+    GraphQLModels.ManagedLabelFragment ? managed_label;
 }
 
 @end

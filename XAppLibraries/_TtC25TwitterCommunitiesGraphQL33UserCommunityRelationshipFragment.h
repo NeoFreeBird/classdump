@@ -8,10 +8,10 @@
 @interface TwitterCommunitiesGraphQL.UserCommunityRelationshipFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     TwitterCommunitiesGraphQL.UserCommunityRelationshipActionsFragment actions;
-    TwitterCommunitiesGraphQL.CommunityReferenceFragment communityReference;
+    TwitterCommunitiesGraphQL.CommunityReferenceFragment community_reference;
     Swift.String id;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityRole role;
-    nominal type descriptor for GraphQLModels.UserResultsFragment userResults;
+    nominal type descriptor for GraphQLModels.UserResultsFragment user_results;
 }
 
 @end

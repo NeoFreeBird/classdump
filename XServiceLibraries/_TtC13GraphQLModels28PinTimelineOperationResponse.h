@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.PinTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.PinTimelineOperationResponse.PinTimeline ? pinTimeline;
+    GraphQLModels.Union GraphQLModels.PinTimelineOperationResponse.PinTimeline ? pin_timeline;
 }
 
 @end

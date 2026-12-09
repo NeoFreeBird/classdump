@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.ApiGrokTranslateDataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiGrokTranslateAssociatedDataFragment ? associatedData;
+    GraphQLModels.ApiGrokTranslateAssociatedDataFragment ? associated_data;
     GraphQLModels.ApiGrokTranslateDataFragment.Entities entities;
     GraphQLScalars.NumericString id;
-    Swift.String? previewTranslation;
-    Swift.Array -> GraphQLModels.ApiGrokTranslateRichTextEntityFragment ? richTextEntities;
-    Swift.String? sourceLanguage;
+    Swift.String? preview_translation;
+    Swift.Array -> GraphQLModels.ApiGrokTranslateRichTextEntityFragment ? rich_text_entities;
+    Swift.String? source_language;
     Swift.String translation;
-    Swift.Bool? translationAvailable;
+    Swift.Bool? translation_available;
 }
 
 @end

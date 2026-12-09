@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.UpdateXChatNumberPermissionsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.UpdateXChatNumberPermissionsOperationResponse.XchatUpdateXNumberPermissions xchatUpdateXNumberPermissions;
+    ChatGraphQL.UpdateXChatNumberPermissionsOperationResponse.XchatUpdateXNumberPermissions xchat_update_x_number_permissions;
 }
 
 @end

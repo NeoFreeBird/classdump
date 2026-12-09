@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.ConversationDeleteOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.ConversationDeleteOperationResponse.XchatDeleteConversation ? xchatDeleteConversation;
+    ChatGraphQL.ConversationDeleteOperationResponse.XchatDeleteConversation ? xchat_delete_conversation;
 }
 
 @end

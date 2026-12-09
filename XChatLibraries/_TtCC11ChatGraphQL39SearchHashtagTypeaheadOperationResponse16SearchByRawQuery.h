@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.SearchHashtagTypeaheadOperationResponse.SearchByRawQuery : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ChatGraphQL.SearchHashtagTypeaheadOperationResponse.SearchByRawQuery.HashtagSearchTypeahead ? hashtagSearchTypeahead;
-    Swift.String restId;
+    Swift.Array -> ChatGraphQL.SearchHashtagTypeaheadOperationResponse.SearchByRawQuery.HashtagSearchTypeahead ? hashtag_search_typeahead;
+    Swift.String rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserAVCallSettingsPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? userAvCallSettingsPut;
+    GraphQLModels.Enumeration GraphQLScalars.DoneStatus ? user_av_call_settings_put;
 }
 
 @end

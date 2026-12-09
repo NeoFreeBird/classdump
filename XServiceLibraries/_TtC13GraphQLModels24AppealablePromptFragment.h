@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AppealablePromptFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.AppealableReportSource reportSource;
+    GraphQLModels.Enumeration GraphQLScalars.AppealableReportSource report_source;
     GraphQLModels.TimelineRichTextFragment shorttext;
 }
 

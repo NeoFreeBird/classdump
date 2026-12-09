@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.SportsProductTeamTalliesOperationResponse.SportsProductTeamTallies.Tallies : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int64 count;
-    nominal type descriptor for GraphQLScalars.NumericString teamRestId;
+    nominal type descriptor for GraphQLScalars.NumericString team_rest_id;
 }
 
 @end

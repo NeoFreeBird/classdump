@@ -9,8 +9,8 @@
     /* instance variables */
     GraphQLModels.SportsGameSummaryTeamFragment away;
     GraphQLModels.SportsGameSummaryTeamFragment home;
-    Swift.String? liveClock;
-    GraphQLScalars.NumericString ? startsAtMs;
+    Swift.String? live_clock;
+    GraphQLScalars.NumericString ? starts_at_ms;
     Swift.String state;
     Swift.String title;
 }

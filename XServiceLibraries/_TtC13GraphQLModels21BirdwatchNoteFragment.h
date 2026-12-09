@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.BirdwatchNoteFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.ApiGrokTranslateResponseFragment ? grokTranslatedCommunityNoteWithAvailability;
-    Swift.Bool? isCommunityNoteTranslatable;
-    Swift.Bool? isInAccountLanguage;
+    GraphQLModels.ApiGrokTranslateResponseFragment ? grok_translated_community_note_with_availability;
+    Swift.Bool? is_community_note_translatable;
+    Swift.Bool? is_in_account_language;
     Swift.String? language;
-    GraphQLModels.Enumeration GraphQLScalars.BirdwatchNoteRatingStatus ? ratingStatus;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.Enumeration GraphQLScalars.BirdwatchNoteRatingStatus ? rating_status;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

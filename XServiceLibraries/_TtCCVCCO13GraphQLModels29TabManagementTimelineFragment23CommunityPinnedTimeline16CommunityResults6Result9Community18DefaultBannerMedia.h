@@ -8,7 +8,7 @@
 @interface GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.DefaultBannerMedia : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.DefaultBannerMedia.MediaInfo ? mediaInfo;
+    GraphQLModels.Union GraphQLModels.TabManagementTimelineFragment.CommunityPinnedTimeline.CommunityResults.Result.Community.DefaultBannerMedia.MediaInfo ? media_info;
 }
 
 @end

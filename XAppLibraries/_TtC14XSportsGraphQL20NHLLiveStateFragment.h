@@ -7,24 +7,24 @@
 
 @interface XSportsGraphQL.NHLLiveStateFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? awayGoals;
-    Swift.Bool awayPowerplay;
-    nominal type descriptor for Swift.Int32 ? awayShootoutGoals;
-    nominal type descriptor for Swift.Int32 ? awayShots;
-    Swift.String? awayStrength;
+    nominal type descriptor for Swift.Int32 ? away_goals;
+    Swift.Bool away_powerplay;
+    nominal type descriptor for Swift.Int32 ? away_shootout_goals;
+    nominal type descriptor for Swift.Int32 ? away_shots;
+    Swift.String? away_strength;
     Swift.String? clock;
-    Swift.Bool clockRunning;
-    nominal type descriptor for Swift.Int32 ? homeGoals;
-    Swift.Bool homePowerplay;
-    nominal type descriptor for Swift.Int32 ? homeShootoutGoals;
-    nominal type descriptor for Swift.Int32 ? homeShots;
-    Swift.String? homeStrength;
+    Swift.Bool clock_running;
+    nominal type descriptor for Swift.Int32 ? home_goals;
+    Swift.Bool home_powerplay;
+    nominal type descriptor for Swift.Int32 ? home_shootout_goals;
+    nominal type descriptor for Swift.Int32 ? home_shots;
+    Swift.String? home_strength;
     Swift.Bool intermission;
     nominal type descriptor for Swift.Int32 ? period;
-    Swift.String? periodLabel;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLPeriodType ? periodType;
+    Swift.String? period_label;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLPeriodType ? period_type;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NHLGameStatus status;
-    nominal type descriptor for GraphQLScalars.NumericString ? updatedMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? updated_ms;
     nominal type descriptor for Swift.Int64 version;
 }
 

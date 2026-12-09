@@ -7,19 +7,19 @@
 
 @interface GraphQLModels.PostAboutTrayOperationResponse.UserResultByRestId.Result.User.AboutProfile : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? accountBasedIn;
-    Swift.String? accountBasedInCountryOrRegion;
-    Swift.String? affiliateUrl;
-    Swift.String? affiliateUsername;
-    Swift.String? createdCountry;
-    Swift.Bool? createdCountryAccurate;
-    Swift.String? learnMoreUrl;
-    Swift.Bool? locationAccurate;
-    Swift.String? reportProblemUrl;
+    Swift.String? account_based_in;
+    Swift.String? account_based_in_country_or_region;
+    Swift.String? affiliate_url;
+    Swift.String? affiliate_username;
+    Swift.String? created_country;
+    Swift.Bool? created_country_accurate;
+    Swift.String? learn_more_url;
+    Swift.Bool? location_accurate;
+    Swift.String? report_problem_url;
     Swift.String? source;
-    GraphQLModels.Enumeration GraphQLScalars.AboutProfileSourcePlatform ? sourcePlatform;
-    GraphQLModels.PostAboutTrayOperationResponse.UserResultByRestId.Result.User.AboutProfile.UsernameChanges ? usernameChanges;
-    GraphQLScalars.NumericString ? verifiedSinceMsec;
+    GraphQLModels.Enumeration GraphQLScalars.AboutProfileSourcePlatform ? source_platform;
+    GraphQLModels.PostAboutTrayOperationResponse.UserResultByRestId.Result.User.AboutProfile.UsernameChanges ? username_changes;
+    GraphQLScalars.NumericString ? verified_since_msec;
 }
 
 @end

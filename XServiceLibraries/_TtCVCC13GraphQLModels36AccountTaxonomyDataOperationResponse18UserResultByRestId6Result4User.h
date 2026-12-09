@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.AccountTaxonomyDataOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserAccountLabelFragment ? accountLabel;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.UserAccountLabelFragment ? account_label;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

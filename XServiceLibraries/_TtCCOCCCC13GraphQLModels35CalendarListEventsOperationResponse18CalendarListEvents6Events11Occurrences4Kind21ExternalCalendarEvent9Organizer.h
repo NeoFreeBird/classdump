@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CalendarListEventsOperationResponse.CalendarListEvents.Events.Occurrences.Kind.ExternalCalendarEvent.Organizer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? displayName;
+    Swift.String? display_name;
     Swift.String email;
 }
 

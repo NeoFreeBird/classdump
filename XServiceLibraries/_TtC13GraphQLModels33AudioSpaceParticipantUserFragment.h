@@ -7,12 +7,12 @@
 
 @interface GraphQLModels.AudioSpaceParticipantUserFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.CommunityRole ? communityRole;
-    Swift.Bool? isMutedByAdmin;
-    Swift.Bool? isMutedByGuest;
-    Swift.String? raiseHandEmoji;
-    Swift.String? userId;
-    GraphQLModels.UserResultsFragment ? userResults;
+    GraphQLModels.Enumeration GraphQLScalars.CommunityRole ? community_role;
+    Swift.Bool? is_muted_by_admin;
+    Swift.Bool? is_muted_by_guest;
+    Swift.String? raise_hand_emoji;
+    Swift.String? user_id;
+    GraphQLModels.UserResultsFragment ? user_results;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.ArchiveConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.ArchiveConversationOperationResponse.XchatArchiveConversation ? xchatArchiveConversation;
+    ChatGraphQL.ArchiveConversationOperationResponse.XchatArchiveConversation ? xchat_archive_conversation;
 }
 
 @end

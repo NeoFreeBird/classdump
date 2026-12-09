@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String? preview;
     Swift.String? title;
-    Swift.Bool? unreadBadge;
+    Swift.Bool? unread_badge;
 }
 
 @end

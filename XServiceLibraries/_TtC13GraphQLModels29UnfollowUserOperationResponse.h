@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnfollowUserOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.UnfollowUserOperationResponse.UnfollowUser ? unfollowUser;
+    GraphQLModels.Union GraphQLModels.UnfollowUserOperationResponse.UnfollowUser ? unfollow_user;
 }
 
 @end

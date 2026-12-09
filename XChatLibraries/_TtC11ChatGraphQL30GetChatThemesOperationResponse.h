@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetChatThemesOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetChatThemesOperationResponse.GetChatThemes ? getChatThemes;
+    ChatGraphQL.GetChatThemesOperationResponse.GetChatThemes ? get_chat_themes;
 }
 
 @end

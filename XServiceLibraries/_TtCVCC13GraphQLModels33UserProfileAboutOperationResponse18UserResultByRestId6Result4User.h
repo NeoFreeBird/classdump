@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.UserProfileAboutOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AboutProfileFragment ? aboutProfile;
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.UserProfileAboutOperationResponse.UserResultByRestId.Result.User.VerificationInfo ? verificationInfo;
+    GraphQLModels.AboutProfileFragment ? about_profile;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.UserProfileAboutOperationResponse.UserResultByRestId.Result.User.VerificationInfo ? verification_info;
 }
 
 @end

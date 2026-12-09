@@ -7,20 +7,20 @@
 
 @interface XSportsGraphQL.NBARosterPlayerFragment.Info : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? birthDate;
-    Swift.String? birthPlace;
+    Swift.String? birth_date;
+    Swift.String? birth_place;
     Swift.String? college;
-    Swift.String fullName;
+    Swift.String full_name;
     XSportsGraphQL.SportsDataImageFragment ? headshot;
-    nominal type descriptor for Swift.Int32 ? heightIn;
+    nominal type descriptor for Swift.Int32 ? height_in;
     Swift.Array -> XSportsGraphQL.SportsDataImageFragment images;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String? position;
-    Swift.String? primaryPosition;
-    nominal type descriptor for Swift.Int32 ? rookieYear;
+    Swift.String? primary_position;
+    nominal type descriptor for Swift.Int32 ? rookie_year;
     XSportsGraphQL.NBATeamFragment ? team;
-    nominal type descriptor for Swift.Int32 ? weightLb;
-    XSportsGraphQL.SportsRosterXAccountFragment ? xAccount;
+    nominal type descriptor for Swift.Int32 ? weight_lb;
+    XSportsGraphQL.SportsRosterXAccountFragment ? x_account;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetPinnedMessagesPageOperationResponse.GetPinnedMessagesPage.Cursor.XChatGetPinnedMessagesPageEndCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? listExhausted;
+    Swift.Bool? list_exhausted;
 }
 
 @end

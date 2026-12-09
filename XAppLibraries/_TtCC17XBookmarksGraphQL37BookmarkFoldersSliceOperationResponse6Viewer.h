@@ -7,7 +7,7 @@
 
 @interface XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer.UserResults ? userResults;
+    XBookmarksGraphQL.BookmarkFoldersSliceOperationResponse.Viewer.UserResults ? user_results;
 }
 
 @end

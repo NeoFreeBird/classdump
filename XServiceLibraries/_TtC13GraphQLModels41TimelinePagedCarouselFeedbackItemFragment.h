@@ -8,11 +8,11 @@
 @interface GraphQLModels.TimelinePagedCarouselFeedbackItemFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Union GraphQLModels.TimelinePagedCarouselFeedbackItemContentFragment content;
-    GraphQLModels.TimelinePagedCarouselFeedbackItemReactiveTriggersFragment ? reactiveTriggers;
-    GraphQLModels.TimelineCallbackFragment showLessCallback;
-    Swift.String showLessText;
-    GraphQLModels.TimelineCallbackFragment showMoreCallback;
-    Swift.String showMoreText;
+    GraphQLModels.TimelinePagedCarouselFeedbackItemReactiveTriggersFragment ? reactive_triggers;
+    GraphQLModels.TimelineCallbackFragment show_less_callback;
+    Swift.String show_less_text;
+    GraphQLModels.TimelineCallbackFragment show_more_callback;
+    Swift.String show_more_text;
 }
 
 @end

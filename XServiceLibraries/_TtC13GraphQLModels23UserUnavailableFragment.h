@@ -8,9 +8,9 @@
 @interface GraphQLModels.UserUnavailableFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    GraphQLModels.TimelineRichTextLiteFragment ? unavailableHeader;
-    GraphQLModels.TimelineRichTextLiteFragment ? unavailableMessage;
-    GraphQLModels.Enumeration GraphQLScalars.UserUnavailableReason unavailableReason;
+    GraphQLModels.TimelineRichTextLiteFragment ? unavailable_header;
+    GraphQLModels.TimelineRichTextLiteFragment ? unavailable_message;
+    GraphQLModels.Enumeration GraphQLScalars.UserUnavailableReason unavailable_reason;
 }
 
 @end

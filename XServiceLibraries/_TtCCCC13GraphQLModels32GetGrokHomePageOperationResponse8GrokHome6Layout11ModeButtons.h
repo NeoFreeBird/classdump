@@ -7,13 +7,13 @@
 
 @interface GraphQLModels.GetGrokHomePageOperationResponse.GrokHome.Layout.ModeButtons : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokFilterKey ? filterKey;
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokModeStatus ? freeStatus;
-    Swift.String? iconName;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokFilterKey ? filter_key;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokModeStatus ? free_status;
+    Swift.String? icon_name;
     Swift.String? label;
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokModeStatus ? premiumPlusStatus;
-    GraphQLModels.Enumeration GraphQLScalars.ApiGrokModeStatus ? premiumStatus;
-    [Swift.String]? supportedModels;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokModeStatus ? premium_plus_status;
+    GraphQLModels.Enumeration GraphQLScalars.ApiGrokModeStatus ? premium_status;
+    [Swift.String]? supported_models;
 }
 
 @end

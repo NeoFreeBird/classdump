@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.BasicData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NflSeasonType ? seasonType;
-    nominal type descriptor for Swift.Int16 ? seasonWeek;
-    Swift.String? startTime;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NflSeasonType ? season_type;
+    nominal type descriptor for Swift.Int16 ? season_week;
+    Swift.String? start_time;
     Swift.Array -> XSportsGraphQL.NCAAFBGameHydrateOperationResponse.NcaafbGame.BasicData.Teams teams;
 }
 

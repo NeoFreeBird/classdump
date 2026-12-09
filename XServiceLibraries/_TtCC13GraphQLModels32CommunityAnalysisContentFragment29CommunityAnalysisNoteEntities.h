@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities.LatestVersion ? latestVersion;
+    GraphQLModels.CommunityAnalysisContentFragment.CommunityAnalysisNoteEntities.LatestVersion ? latest_version;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface XSportsGraphQL.NCAAFBScheduleOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule ? ncaafbSchedule;
+    XSportsGraphQL.NCAAFBScheduleOperationResponse.NcaafbSchedule ? ncaafb_schedule;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults.Result.User.OwnershipsTimeline ? ownershipsTimeline;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    TwitterListsGraphQL.AddRemoveUserFromListsTimelineOperationResponse.Viewer.UserResults.Result.User.OwnershipsTimeline ? ownerships_timeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

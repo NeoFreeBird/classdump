@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.Array -> XSportsGraphQL.NHLTeamBoxscoreFragment.Goalies goalies;
     Swift.Array -> XSportsGraphQL.NHLTeamBoxscoreFragment.Skaters skaters;
-    XSportsGraphQL.NHLTeamBoxscoreFragment.TeamStats ? teamStats;
+    XSportsGraphQL.NHLTeamBoxscoreFragment.TeamStats ? team_stats;
 }
 
 @end

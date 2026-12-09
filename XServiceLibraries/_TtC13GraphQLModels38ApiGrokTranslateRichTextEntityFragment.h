@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.ApiGrokTranslateRichTextEntityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLScalars.NumericString fromIndex;
+    GraphQLScalars.NumericString from_index;
     GraphQLModels.ApiGrokTranslateRichTextReferenceObjectFragment ref;
-    GraphQLScalars.NumericString toIndex;
+    GraphQLScalars.NumericString to_index;
 }
 
 @end

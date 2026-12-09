@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.BroadcastFragment.PeriscopeUser : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String displayName;
-    Swift.String? profileImageUrl;
-    Swift.String restId;
+    Swift.String display_name;
+    Swift.String? profile_image_url;
+    Swift.String rest_id;
     Swift.String username;
 }
 

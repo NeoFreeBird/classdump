@@ -7,7 +7,7 @@
 
 @interface XArticlesGraphQL.ArticleEntityDraftCreateOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleEntityDraftCreateOperationResponse.ArticleentityCreateDraft ? articleentityCreateDraft;
+    XArticlesGraphQL.ArticleEntityDraftCreateOperationResponse.ArticleentityCreateDraft ? articleentity_create_draft;
 }
 
 @end

@@ -9,7 +9,7 @@
     /* instance variables */
     Swift.String key;
     Swift.String value;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductMediaMetadataType valueType;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.SportsProductMediaMetadataType value_type;
 }
 
 @end

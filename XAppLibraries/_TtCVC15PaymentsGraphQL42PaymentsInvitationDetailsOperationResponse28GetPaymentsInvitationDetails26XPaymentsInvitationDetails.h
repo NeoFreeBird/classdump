@@ -7,14 +7,14 @@
 
 @interface PaymentsGraphQL.PaymentsInvitationDetailsOperationResponse.GetPaymentsInvitationDetails.XPaymentsInvitationDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? apyBasisPoints;
-    Swift.String? apyTagline;
+    nominal type descriptor for GraphQLScalars.NumericString ? apy_basis_points;
+    Swift.String? apy_tagline;
     nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XPaymentsCurrencyCode currency;
-    nominal type descriptor for GraphQLScalars.NumericString ? incentiveAmountLocalMicro;
-    Swift.String? incentiveMemo;
-    nominal type descriptor for GraphQLModels.UserResultsFragment ? incentiveSenderResults;
-    nominal type descriptor for GraphQLScalars.NumericString invitationAmountLocalMicro;
-    nominal type descriptor for GraphQLScalars.NumericString invitationCount;
+    nominal type descriptor for GraphQLScalars.NumericString ? incentive_amount_local_micro;
+    Swift.String? incentive_memo;
+    nominal type descriptor for GraphQLModels.UserResultsFragment ? incentive_sender_results;
+    nominal type descriptor for GraphQLScalars.NumericString invitation_amount_local_micro;
+    nominal type descriptor for GraphQLScalars.NumericString invitation_count;
     Swift.Array -> PaymentsGraphQL.PaymentsInvitationDetailsOperationResponse.GetPaymentsInvitationDetails.XPaymentsInvitationDetails.Transactions ? transactions;
 }
 

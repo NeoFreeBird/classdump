@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.SoccerRosterPlayerFragment.PlayerInformation : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? headshotLarge;
-    Swift.String? headshotSmall;
+    Swift.String? headshot_large;
+    Swift.String? headshot_small;
     Swift.String name;
-    Swift.String shortName;
-    XSportsGraphQL.SportsRosterXAccountFragment ? userResults;
+    Swift.String short_name;
+    XSportsGraphQL.SportsRosterXAccountFragment ? user_results;
 }
 
 @end

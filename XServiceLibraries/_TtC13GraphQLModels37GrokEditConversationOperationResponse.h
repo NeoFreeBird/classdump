@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.GrokEditConversationOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.GrokEditConversationOperationResponse.GrokconversationEdit ? grokconversationEdit;
+    GraphQLModels.GrokEditConversationOperationResponse.GrokconversationEdit ? grokconversation_edit;
 }
 
 @end

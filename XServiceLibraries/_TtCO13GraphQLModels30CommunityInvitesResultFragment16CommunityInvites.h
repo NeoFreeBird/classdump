@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.CommunityInvitesResultFragment.CommunityInvites : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 remainingInviteCount;
-    GraphQLScalars.NumericString restId;
+    nominal type descriptor for Swift.Int32 remaining_invite_count;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.QuickPromoteValidationOperationResponse.QuickPromotePromoteValidation.QuickPromoteSetupError : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.QuickPromoteErrorCode errorCode;
+    GraphQLModels.Enumeration GraphQLScalars.QuickPromoteErrorCode error_code;
 }
 
 @end

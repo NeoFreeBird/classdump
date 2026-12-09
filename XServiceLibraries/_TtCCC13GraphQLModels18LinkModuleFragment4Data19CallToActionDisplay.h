@@ -8,7 +8,7 @@
 @interface GraphQLModels.LinkModuleFragment.Data.CallToActionDisplay : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.Enumeration GraphQLScalars.CallToAction cta;
-    Swift.String? localizedCtaDisplay;
+    Swift.String? localized_cta_display;
 }
 
 @end

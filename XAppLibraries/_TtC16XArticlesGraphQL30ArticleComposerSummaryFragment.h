@@ -7,10 +7,10 @@
 
 @interface XArticlesGraphQL.ArticleComposerSummaryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XArticlesGraphQL.ArticleComposerSummaryFragment.LifecycleState ? lifecycleState;
+    XArticlesGraphQL.ArticleComposerSummaryFragment.LifecycleState ? lifecycle_state;
     XArticlesGraphQL.ArticleComposerSummaryFragment.Metadata ? metadata;
-    Swift.String? previewText;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    Swift.String? preview_text;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     Swift.String? title;
 }
 

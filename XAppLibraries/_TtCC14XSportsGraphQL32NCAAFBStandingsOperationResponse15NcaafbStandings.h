@@ -7,19 +7,19 @@
 
 @interface XSportsGraphQL.NCAAFBStandingsOperationResponse.NcaafbStandings : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NcaafbConference conferenceAlias;
-    Swift.String conferenceName;
-    XSportsGraphQL.NCAAFBStandingsOperationResponse.NcaafbStandings.ConferenceRecord conferenceRecord;
-    Swift.String divisionAlias;
-    Swift.String divisionName;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.NcaafbConference conference_alias;
+    Swift.String conference_name;
+    XSportsGraphQL.NCAAFBStandingsOperationResponse.NcaafbStandings.ConferenceRecord conference_record;
+    Swift.String division_alias;
+    Swift.String division_name;
     nominal type descriptor for Swift.Int16 losses;
-    nominal type descriptor for Swift.Int16 pointsAgainst;
-    nominal type descriptor for Swift.Int16 pointsFor;
+    nominal type descriptor for Swift.Int16 points_against;
+    nominal type descriptor for Swift.Int16 points_for;
     XSportsGraphQL.NCAAFBStandingsOperationResponse.NcaafbStandings.Rank rank;
     XSportsGraphQL.NCAAFBStandingsOperationResponse.NcaafbStandings.Streak streak;
-    XSportsGraphQL.NCAAFBTeamFragment teamId;
+    XSportsGraphQL.NCAAFBTeamFragment team_id;
     nominal type descriptor for Swift.Int16 ties;
-    Swift.Double winPct;
+    Swift.Double win_pct;
     nominal type descriptor for Swift.Int16 wins;
 }
 

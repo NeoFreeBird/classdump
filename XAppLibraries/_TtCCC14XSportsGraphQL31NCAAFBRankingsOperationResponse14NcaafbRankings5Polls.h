@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.NCAAFBRankingsOperationResponse.NcaafbRankings.Polls : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String pollAlias;
-    Swift.String pollName;
+    Swift.String poll_alias;
+    Swift.String poll_name;
     Swift.Array -> XSportsGraphQL.NCAAFBRankingsOperationResponse.NcaafbRankings.Polls.Rankings rankings;
     nominal type descriptor for Swift.Int16 week;
     nominal type descriptor for Swift.Int16 year;

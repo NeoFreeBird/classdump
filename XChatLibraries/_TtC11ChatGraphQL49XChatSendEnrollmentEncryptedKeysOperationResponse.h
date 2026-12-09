@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatSendEnrollmentEncryptedKeysOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.XChatSendEnrollmentEncryptedKeysOperationResponse.XchatSendEnrollmentEncryptedKeys ? xchatSendEnrollmentEncryptedKeys;
+    ChatGraphQL.XChatSendEnrollmentEncryptedKeysOperationResponse.XchatSendEnrollmentEncryptedKeys ? xchat_send_enrollment_encrypted_keys;
 }
 
 @end

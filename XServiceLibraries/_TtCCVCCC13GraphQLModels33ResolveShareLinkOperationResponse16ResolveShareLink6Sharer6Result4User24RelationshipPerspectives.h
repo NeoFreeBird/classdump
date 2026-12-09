@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ResolveShareLinkOperationResponse.ResolveShareLink.Sharer.Result.User.RelationshipPerspectives : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? followedBy;
+    Swift.Bool? followed_by;
     Swift.Bool? following;
 }
 

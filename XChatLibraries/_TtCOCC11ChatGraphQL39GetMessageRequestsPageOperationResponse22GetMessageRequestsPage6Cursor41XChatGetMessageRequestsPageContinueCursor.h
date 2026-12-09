@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.Cursor.XChatGetMessageRequestsPageContinueCursor : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? cursorId;
+    Swift.String? cursor_id;
     Swift.Bool? descending;
 }
 

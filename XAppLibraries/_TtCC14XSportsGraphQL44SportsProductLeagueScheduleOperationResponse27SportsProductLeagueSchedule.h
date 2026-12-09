@@ -7,11 +7,11 @@
 
 @interface XSportsGraphQL.SportsProductLeagueScheduleOperationResponse.SportsProductLeagueSchedule : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XSportsGraphQL.MLBScheduleGameFragment mlbGames;
-    Swift.Array -> XSportsGraphQL.NBAScheduleGameFragment nbaGames;
-    Swift.Array -> XSportsGraphQL.NCAAFBScheduleGameFragment ncaafbGames;
-    Swift.Array -> XSportsGraphQL.NFLScheduleGameFragment nflGames;
-    Swift.Array -> XSportsGraphQL.NHLScheduleGameFragment nhlGames;
+    Swift.Array -> XSportsGraphQL.MLBScheduleGameFragment mlb_games;
+    Swift.Array -> XSportsGraphQL.NBAScheduleGameFragment nba_games;
+    Swift.Array -> XSportsGraphQL.NCAAFBScheduleGameFragment ncaafb_games;
+    Swift.Array -> XSportsGraphQL.NFLScheduleGameFragment nfl_games;
+    Swift.Array -> XSportsGraphQL.NHLScheduleGameFragment nhl_games;
 }
 
 @end

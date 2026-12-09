@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.ConnectTabTimelineOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XAppTimelinesGraphQL.ConnectTabTimelineOperationResponse.ConnectTabTimeline ? connectTabTimeline;
+    XAppTimelinesGraphQL.ConnectTabTimelineOperationResponse.ConnectTabTimeline ? connect_tab_timeline;
 }
 
 @end

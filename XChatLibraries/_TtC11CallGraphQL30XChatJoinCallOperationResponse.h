@@ -7,7 +7,7 @@
 
 @interface CallGraphQL.XChatJoinCallOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    CallGraphQL.XChatJoinCallOperationResponse.XchatJoinCall xchatJoinCall;
+    CallGraphQL.XChatJoinCallOperationResponse.XchatJoinCall xchat_join_call;
 }
 
 @end

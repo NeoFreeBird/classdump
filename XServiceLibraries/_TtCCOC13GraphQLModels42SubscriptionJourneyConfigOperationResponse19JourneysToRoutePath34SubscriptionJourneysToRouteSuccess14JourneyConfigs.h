@@ -7,11 +7,11 @@
 
 @interface GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? experimentGateDisplayTypeFsName;
-    Swift.String? experimentGateFsName;
-    GraphQLModels.Union GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig journeyConfig;
+    Swift.String? experiment_gate_display_type_fs_name;
+    Swift.String? experiment_gate_fs_name;
+    GraphQLModels.Union GraphQLModels.SubscriptionJourneyConfigOperationResponse.JourneysToRoutePath.SubscriptionJourneysToRouteSuccess.JourneyConfigs.JourneyConfig journey_config;
     GraphQLModels.Enumeration GraphQLScalars.SubscriptionJourneyMoment moment;
-    Swift.String? momentVariant;
+    Swift.String? moment_variant;
 }
 
 @end

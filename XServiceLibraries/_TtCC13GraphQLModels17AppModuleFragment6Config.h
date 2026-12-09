@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.AppModuleFragment.Config : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.AppModuleFragment.Config.AppUrlsByStore appUrlsByStore;
+    GraphQLModels.AppModuleFragment.Config.AppUrlsByStore app_urls_by_store;
 }
 
 @end

@@ -38,10 +38,11 @@
     NSOperation *_deepLinkHandlerOperation;
     NSOperation *_redirectDeepLinkHandler;
     NSOperation *_scribeDeepLinkOperation;
+    NSOperation *_callServicesStartOperation;
     T1UserReviewPrompt *_userReviewPrompt;
     NSMutableArray *_nonFatalErrorsDuringStartup;
     T1TwitterSwift.T1DeviceStatusAudioReporter *_deviceStatusAudioReporter;
-    struct { unsigned int handledURLOnForeground:1; unsigned int continuedUserActivity:1; unsigned int handledAutomaticHomeNavigationOnWillEnterForeground:1; unsigned int shouldTryToRegisterDeviceToken:1; unsigned int disableWatchdog:1; unsigned int streamDidUpdate:1; unsigned int isUserReady:1; unsigned int didDisplayLaunchContent:1; } _flags;
+    struct { unsigned int handledURLOnForeground:1; unsigned int continuedUserActivity:1; unsigned int handledAutomaticHomeNavigationOnWillEnterForeground:1; unsigned int shouldTryToRegisterDeviceToken:1; unsigned int disableWatchdog:1; unsigned int streamDidUpdate:1; unsigned int isUserReady:1; unsigned int didDisplayLaunchContent:1; unsigned int isCallServicesStartPending:1; unsigned int didStartSceneWithCallServicesPending:1; } _flags;
 }
 
 @property (readonly) unsigned long long hash;
@@ -110,6 +111,9 @@
 - (void)_t1_addPostLaunchOperation:(id)operation stage:(id)stage;
 - (void)_t1_addPostLaunchOperationBlock:(id /* block */)block stage:(id)stage;
 - (void)_t1_addLaunchContentDisplayedOperation:(id)operation;
+- (void)_t1_startPendingCallServicesWithoutScene;
+- (void)_t1_startOrDeferPendingCallServices;
+- (void)_t1_startPendingOrDeferredCallServicesNow;
 - (void)_t1_scheduleLaunchContentDisplayedFallback;
 - (void)_t1_scheduleDeviceTokenRegistration;
 - (void)_t1_scheduleFeatureSwitchesCrashlyticsLogger;
@@ -148,6 +152,7 @@
 - (id)onApplicationDidEnterBackground;
 - (void)onApplicationWillTerminate;
 - (void)_t1_handleApplicationLosingFocusOrResigningActiveState;
+- (_Bool)_t1_keepAppIconBadgeUntilCountsRefreshForAccount:(id)account;
 - (id)_t1_userIDs;
 - (id)_t1_currentUserID;
 - (void)_t1_setupBadgeCountObserver;

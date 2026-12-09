@@ -7,13 +7,13 @@
 
 @interface XSportsGraphQL.LiveMomentFragment.Data.SoccerEventData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? cardColor;
-    Swift.String eventType;
+    Swift.String? card_color;
+    Swift.String event_type;
     Swift.String? method;
     nominal type descriptor for Swift.Int32 ? minute;
     Swift.String? outcome;
-    nominal type descriptor for Swift.Int32 ? stoppageMinute;
-    Swift.String? varDecision;
+    nominal type descriptor for Swift.Int32 ? stoppage_minute;
+    Swift.String? var_decision;
 }
 
 @end

@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.FollowersSliceOperationResponse.User.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.FollowersSliceOperationResponse.User.Result.User.FollowersSlice ? followersSlice;
-    GraphQLScalars.NumericString restId;
+    GraphQLModels.Union GraphQLModels.FollowersSliceOperationResponse.User.Result.User.FollowersSlice ? followers_slice;
+    GraphQLScalars.NumericString rest_id;
 }
 
 @end

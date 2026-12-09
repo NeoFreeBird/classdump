@@ -7,10 +7,10 @@
 
 @interface GraphQLModels.TimelineTagCloudTagFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? iconName;
-    GraphQLModels.TimelineUrlFragment tagUrl;
+    Swift.String? icon_name;
+    GraphQLModels.TimelineUrlFragment tag_url;
     Swift.String text;
-    GraphQLModels.TimelineTagCloudTagFragment.UserResults ? userResults;
+    GraphQLModels.TimelineTagCloudTagFragment.UserResults ? user_results;
 }
 
 @end

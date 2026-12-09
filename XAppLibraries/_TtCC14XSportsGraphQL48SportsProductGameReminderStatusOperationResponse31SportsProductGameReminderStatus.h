@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.SportsProductGameReminderStatusOperationResponse.SportsProductGameReminderStatus : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool hasReminder;
-    nominal type descriptor for GraphQLScalars.NumericString ? notifiedAtMs;
+    Swift.Bool has_reminder;
+    nominal type descriptor for GraphQLScalars.NumericString ? notified_at_ms;
     Swift.Bool snoozed;
-    nominal type descriptor for GraphQLScalars.NumericString ? startsAtMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? starts_at_ms;
 }
 
 @end

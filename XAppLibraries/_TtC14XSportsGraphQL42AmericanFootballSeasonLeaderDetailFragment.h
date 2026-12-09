@@ -7,15 +7,15 @@
 
 @interface XSportsGraphQL.AmericanFootballSeasonLeaderDetailFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Double? passingAttempts;
-    Swift.Double? passingCompletions;
-    Swift.Double? passingInterceptions;
-    Swift.Double? passingTouchdowns;
-    Swift.Double? receivingTouchdowns;
+    Swift.Double? passing_attempts;
+    Swift.Double? passing_completions;
+    Swift.Double? passing_interceptions;
+    Swift.Double? passing_touchdowns;
+    Swift.Double? receiving_touchdowns;
     Swift.Double? receptions;
-    Swift.Double? rushingCarries;
-    Swift.Double? rushingTouchdowns;
-    Swift.Double? soloTackles;
+    Swift.Double? rushing_carries;
+    Swift.Double? rushing_touchdowns;
+    Swift.Double? solo_tackles;
 }
 
 @end

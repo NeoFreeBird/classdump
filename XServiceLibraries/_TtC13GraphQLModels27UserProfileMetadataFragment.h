@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.UserProfileMetadataFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? profileInterstitialType;
-    Swift.String? profileLinkColor;
+    Swift.String? profile_interstitial_type;
+    Swift.String? profile_link_color;
 }
 
 @end

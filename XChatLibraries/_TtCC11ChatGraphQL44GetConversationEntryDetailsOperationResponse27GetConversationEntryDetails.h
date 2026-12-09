@@ -7,8 +7,8 @@
 
 @interface ChatGraphQL.GetConversationEntryDetailsOperationResponse.GetConversationEntryDetails : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatGroupType ? groupType;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatConversationReadOnlyReason ? readOnlyReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatGroupType ? group_type;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.XChatConversationReadOnlyReason ? read_only_reason;
 }
 
 @end

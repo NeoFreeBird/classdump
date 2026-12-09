@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetExternalAppIntegrationsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GetExternalAppIntegrationsOperationResponse.GetExternalAppIntegrations ? getExternalAppIntegrations;
+    ChatGraphQL.GetExternalAppIntegrationsOperationResponse.GetExternalAppIntegrations ? get_external_app_integrations;
 }
 
 @end

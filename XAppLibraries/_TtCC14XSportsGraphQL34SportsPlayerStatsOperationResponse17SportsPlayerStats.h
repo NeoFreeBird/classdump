@@ -10,7 +10,7 @@
     Swift.Array -> XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Categories categories;
     Swift.String league;
     Swift.Array -> XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Players players;
-    nominal type descriptor for Swift.Int32 seasonYear;
+    nominal type descriptor for Swift.Int32 season_year;
     Swift.Array -> XSportsGraphQL.SportsPlayerStatsOperationResponse.SportsPlayerStats.Teams teams;
 }
 

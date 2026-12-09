@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.NFLDefenseStatsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int16 combined;
-    nominal type descriptor for Swift.Int16 forcedFumbles;
+    nominal type descriptor for Swift.Int16 forced_fumbles;
     nominal type descriptor for Swift.Int16 interceptions;
-    nominal type descriptor for Swift.Int16 passesDefended;
+    nominal type descriptor for Swift.Int16 passes_defended;
     Swift.Double sacks;
     nominal type descriptor for Swift.Int16 tackles;
     Swift.Double tloss;

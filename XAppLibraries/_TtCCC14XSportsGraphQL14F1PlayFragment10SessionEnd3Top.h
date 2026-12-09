@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.F1PlayFragment.SessionEnd.Top : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XSportsGraphQL.F1PlayFragment.SessionEnd.Top.Driver ? driver;
-    nominal type descriptor for GraphQLScalars.NumericString ? lapTimeMs;
+    nominal type descriptor for GraphQLScalars.NumericString ? lap_time_ms;
     nominal type descriptor for Swift.Int32 position;
 }
 

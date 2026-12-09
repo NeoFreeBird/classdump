@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ExclusiveTweetFollowOperationResponse.ExclusiveTweetFollow.ExclusiveTweetFollowSuccessResult : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Enumeration GraphQLScalars.ExclusiveTweetFollowSuccessReason exclusiveTweetFollowSuccessReason;
+    GraphQLModels.Enumeration GraphQLScalars.ExclusiveTweetFollowSuccessReason exclusive_tweet_follow_success_reason;
 }
 
 @end

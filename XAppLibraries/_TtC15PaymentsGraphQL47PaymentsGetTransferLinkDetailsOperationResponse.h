@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails ? getTransferLinkDetails;
+    nominal type descriptor for GraphQLModels.Union PaymentsGraphQL.PaymentsGetTransferLinkDetailsOperationResponse.GetTransferLinkDetails ? get_transfer_link_details;
 }
 
 @end

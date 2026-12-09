@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TranslateTweetResultsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TranslateTweetResultsOperationResponse.TweetResults tweetResults;
+    GraphQLModels.TranslateTweetResultsOperationResponse.TweetResults tweet_results;
 }
 
 @end

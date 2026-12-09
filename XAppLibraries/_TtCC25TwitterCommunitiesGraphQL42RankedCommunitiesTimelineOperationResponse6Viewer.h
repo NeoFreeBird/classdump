@@ -7,7 +7,7 @@
 
 @interface TwitterCommunitiesGraphQL.RankedCommunitiesTimelineOperationResponse.Viewer : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    TwitterCommunitiesGraphQL.RankedCommunitiesTimelineOperationResponse.Viewer.RankedCommunitiesTimeline rankedCommunitiesTimeline;
+    TwitterCommunitiesGraphQL.RankedCommunitiesTimelineOperationResponse.Viewer.RankedCommunitiesTimeline ranked_communities_timeline;
 }
 
 @end

@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UnpinTimelineSuccessResultFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.PinnedTimelineFragment updatedPinnedTimeline;
+    GraphQLModels.Union GraphQLModels.PinnedTimelineFragment updated_pinned_timeline;
 }
 
 @end

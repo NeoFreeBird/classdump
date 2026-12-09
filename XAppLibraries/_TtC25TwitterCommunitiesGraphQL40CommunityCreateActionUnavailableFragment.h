@@ -8,7 +8,7 @@
 @interface TwitterCommunitiesGraphQL.CommunityCreateActionUnavailableFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String? message;
-    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityCreateActionUnavailableReason unavailableReason;
+    nominal type descriptor for GraphQLModels.Enumeration nominal type descriptor for GraphQLScalars.CommunityCreateActionUnavailableReason unavailable_reason;
 }
 
 @end

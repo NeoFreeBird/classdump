@@ -7,17 +7,17 @@
 
 @interface GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    [Swift.String]? cardAttachments;
-    Swift.Array -> GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.DeepsearchHeaders ? deepsearchHeaders;
+    [Swift.String]? card_attachments;
+    Swift.Array -> GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.DeepsearchHeaders ? deepsearch_headers;
     GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.Entities ? entities;
-    Swift.Array -> GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.FileAttachments ? fileAttachments;
-    GraphQLModels.Enumeration GraphQLScalars.GrokMode ? grokMode;
+    Swift.Array -> GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.FileAttachments ? file_attachments;
+    GraphQLModels.Enumeration GraphQLScalars.GrokMode ? grok_mode;
     Swift.String? message;
-    Swift.Array -> GraphQLModels.TweetResultsFragment ? postIdsResults;
+    Swift.Array -> GraphQLModels.TweetResultsFragment ? post_ids_results;
     GraphQLModels.Enumeration GraphQLScalars.GrokShareConversationSender ? sender;
-    Swift.String? thinkingTrace;
-    GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.UiLayout ? uiLayout;
-    Swift.Array -> GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.WebResults ? webResults;
+    Swift.String? thinking_trace;
+    GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.UiLayout ? ui_layout;
+    Swift.Array -> GraphQLModels.GetGrokShareOperationResponse.GetGrokShare.Items.WebResults ? web_results;
 }
 
 @end

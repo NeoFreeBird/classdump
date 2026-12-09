@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.NCAAFBGameScoreUpdateFragment.TeamScoreSummaries.AwayTeam : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for Swift.Int16 ? points;
-    nominal type descriptor for Swift.Int16 ? remainingTimeouts;
+    nominal type descriptor for Swift.Int16 ? remaining_timeouts;
 }
 
 @end

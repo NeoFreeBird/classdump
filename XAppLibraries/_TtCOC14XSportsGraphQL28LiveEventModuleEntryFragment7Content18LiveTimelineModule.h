@@ -8,9 +8,9 @@
 @interface XSportsGraphQL.LiveEventModuleEntryFragment.Content.LiveTimelineModule : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XSportsGraphQL.LiveEventModuleEntryFragment.Content.LiveTimelineModule.Filters filters;
-    Swift.Bool hasOlder;
+    Swift.Bool has_older;
     Swift.Array -> XSportsGraphQL.LiveMomentFragment moments;
-    nominal type descriptor for GraphQLScalars.NumericString ? olderCursor;
+    nominal type descriptor for GraphQLScalars.NumericString ? older_cursor;
 }
 
 @end

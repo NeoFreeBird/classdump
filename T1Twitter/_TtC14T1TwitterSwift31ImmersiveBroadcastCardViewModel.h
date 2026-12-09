@@ -60,6 +60,7 @@
     nominal type descriptor for Foundation.Date ? lingerStartTime;
     __C.CMTime ? initialSeekTime;
     nominal type descriptor for TFSTwitterCore.TwitterEntityTimestamp ? clipTimestamp;
+    Swift.Bool playsClipAlone;
     Swift.Bool opensAtTimestamp;
     Swift.Bool retriesInitialSeekUntilLanded;
     Swift.Int initialMediaIndex;

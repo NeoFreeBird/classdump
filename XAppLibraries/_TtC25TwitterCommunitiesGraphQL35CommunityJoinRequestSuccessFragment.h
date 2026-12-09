@@ -8,7 +8,7 @@
 @interface TwitterCommunitiesGraphQL.CommunityJoinRequestSuccessFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String id;
-    TwitterCommunitiesGraphQL.CommunityJoinRequestCommunityFragment joinRequestCommunity;
+    TwitterCommunitiesGraphQL.CommunityJoinRequestCommunityFragment join_request_community;
 }
 
 @end

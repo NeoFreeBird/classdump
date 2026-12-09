@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.CancelBookingLinkBookingOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.CancelBookingLinkBookingOperationResponse.CalendarCancelBooking calendarCancelBooking;
+    ChatGraphQL.CancelBookingLinkBookingOperationResponse.CalendarCancelBooking calendar_cancel_booking;
 }
 
 @end

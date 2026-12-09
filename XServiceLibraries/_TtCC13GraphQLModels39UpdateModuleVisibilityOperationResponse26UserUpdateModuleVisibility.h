@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UpdateModuleVisibilityOperationResponse.UserUpdateModuleVisibility : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UpdateModuleVisibilityOperationResponse.UserUpdateModuleVisibility.UserResults userResults;
+    GraphQLModels.UpdateModuleVisibilityOperationResponse.UserUpdateModuleVisibility.UserResults user_results;
 }
 
 @end

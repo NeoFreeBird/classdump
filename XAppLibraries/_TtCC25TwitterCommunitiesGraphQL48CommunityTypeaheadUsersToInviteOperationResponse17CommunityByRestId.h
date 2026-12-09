@@ -7,8 +7,8 @@
 
 @interface TwitterCommunitiesGraphQL.CommunityTypeaheadUsersToInviteOperationResponse.CommunityByRestId : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    Swift.Array -> TwitterCommunitiesGraphQL.CommunityUserToInviteFragment userRelationshipTypeahead;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    Swift.Array -> TwitterCommunitiesGraphQL.CommunityUserToInviteFragment user_relationship_typeahead;
 }
 
 @end

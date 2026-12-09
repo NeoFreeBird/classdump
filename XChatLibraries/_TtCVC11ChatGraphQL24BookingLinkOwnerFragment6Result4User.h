@@ -9,7 +9,7 @@
     /* instance variables */
     ChatGraphQL.BookingLinkOwnerFragment.Result.User.Avatar ? avatar;
     ChatGraphQL.BookingLinkOwnerFragment.Result.User.Core ? core;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 
 @end

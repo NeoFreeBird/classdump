@@ -63,7 +63,7 @@
 - (id)_t1_openActiveRange:(id)range status:(id)status user:(id)user scribeContext:(id)context account:(id)account profileModalEnabled:(_Bool)enabled communityId:(id)id;
 - (id)_t1_cashTagOpenHandlerWithSmartTagData:(id)data query:(id)query account:(id)account;
 - (id)_t1_cashTagInfoOpenHandlerWithSmartTagData:(id)data account:(id)account;
-- (id)_t1_cashTagSearchOpenHandlerWithQuery:(id)query account:(id)account;
+- (id)t1_cashTagSearchOpenHandlerWithQuery:(id)query account:(id)account;
 - (id)_t1_modalSheetForSearchController:(id)controller;
 - (id)_t1_externalOpenHandlerForURL:(id)url;
 - (_Bool)_isCommunityHashtagsEnabledForAccount:(id)account communityId:(id)id;

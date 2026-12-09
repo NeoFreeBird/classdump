@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetWithVisibilityResultsFragment.Tweet.Legacy.SelfThread : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? idStr;
+    Swift.String? id_str;
 }
 
 @end

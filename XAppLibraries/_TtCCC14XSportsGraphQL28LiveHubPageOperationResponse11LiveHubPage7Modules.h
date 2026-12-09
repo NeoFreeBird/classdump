@@ -8,7 +8,7 @@
 @interface XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules : Swift._SwiftObject { // (Swift)
     /* instance variables */
     nominal type descriptor for GraphQLModels.Union XSportsGraphQL.LiveHubPageOperationResponse.LiveHubPage.Modules.Content ? content;
-    Swift.String moduleId;
+    Swift.String module_id;
 }
 
 @end

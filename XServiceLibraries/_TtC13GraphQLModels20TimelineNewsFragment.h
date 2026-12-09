@@ -9,11 +9,11 @@
     /* instance variables */
     Swift.String? author;
     Swift.String? description;
-    GraphQLModels.TimelineUrlFragment landingUrl;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineNewsDisplayType newsDisplayType;
-    GraphQLModels.TimelineImageVariantFragment ? originalImage;
-    Swift.String? pivotText;
-    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? socialProof;
+    GraphQLModels.TimelineUrlFragment landing_url;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineNewsDisplayType news_display_type;
+    GraphQLModels.TimelineImageVariantFragment ? original_image;
+    Swift.String? pivot_text;
+    GraphQLModels.Union GraphQLModels.TimelineSocialContextFragment ? social_proof;
     Swift.String title;
 }
 

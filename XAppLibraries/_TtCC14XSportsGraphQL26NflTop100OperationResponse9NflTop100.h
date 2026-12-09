@@ -9,7 +9,7 @@
     /* instance variables */
     XSportsGraphQL.NflTop100OperationResponse.NflTop100.Player player;
     nominal type descriptor for Swift.Int16 position;
-    nominal type descriptor for GraphQLModels.TweetResultsFragment postResults;
+    nominal type descriptor for GraphQLModels.TweetResultsFragment post_results;
 }
 
 @end

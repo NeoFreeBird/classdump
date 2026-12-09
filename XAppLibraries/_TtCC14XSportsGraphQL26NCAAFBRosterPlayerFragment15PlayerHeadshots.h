@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NCAAFBRosterPlayerFragment.PlayerHeadshots : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? largeImage;
-    Swift.String? mediumImage;
-    Swift.String? smallImage;
+    Swift.String? large_image;
+    Swift.String? medium_image;
+    Swift.String? small_image;
 }
 
 @end

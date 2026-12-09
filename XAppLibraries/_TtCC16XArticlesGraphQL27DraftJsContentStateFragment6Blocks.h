@@ -7,8 +7,8 @@
 
 @interface XArticlesGraphQL.DraftJsContentStateFragment.Blocks : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.Blocks.EntityRanges ? entityRanges;
-    Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.Blocks.InlineStyleRanges ? inlineStyleRanges;
+    Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.Blocks.EntityRanges ? entity_ranges;
+    Swift.Array -> XArticlesGraphQL.DraftJsContentStateFragment.Blocks.InlineStyleRanges ? inline_style_ranges;
     Swift.String? key;
     Swift.String text;
     Swift.String type;

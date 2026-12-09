@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.XChatUserResultsFragment.Result.User.AboutProfile.UsernameChanges : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString ? lastChangedAtMsec;
+    nominal type descriptor for GraphQLScalars.NumericString ? last_changed_at_msec;
 }
 
 @end

@@ -7,14 +7,14 @@
 
 @interface GraphQLModels.TimelineTimelineModuleFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TimelineClientEventInfoFragment ? clientEventInfo;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleDisplayType displayType;
-    GraphQLModels.TimelineFeedbackInfoFragment ? feedbackInfo;
+    GraphQLModels.TimelineClientEventInfoFragment ? client_event_info;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineModuleDisplayType display_type;
+    GraphQLModels.TimelineFeedbackInfoFragment ? feedback_info;
     GraphQLModels.TimelineTimelineModuleFragment.Footer ? footer;
     GraphQLModels.TimelineTimelineModuleFragment.Header ? header;
     Swift.Array -> GraphQLModels.TimelineModuleItemFragment ? items;
     GraphQLModels.TimelineTimelineModuleFragment.Metadata ? metadata;
-    GraphQLModels.Union GraphQLModels.TimelineTimelineModuleFragment.ShowMoreBehavior ? showMoreBehavior;
+    GraphQLModels.Union GraphQLModels.TimelineTimelineModuleFragment.ShowMoreBehavior ? show_more_behavior;
 }
 
 @end

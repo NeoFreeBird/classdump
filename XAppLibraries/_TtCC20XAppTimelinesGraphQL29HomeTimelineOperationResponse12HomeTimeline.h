@@ -7,7 +7,7 @@
 
 @interface XAppTimelinesGraphQL.HomeTimelineOperationResponse.HomeTimeline : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLModels.TimelineTimelineFragment ? homeTimelineUrt;
+    nominal type descriptor for GraphQLModels.TimelineTimelineFragment ? home_timeline_urt;
     Swift.String id;
 }
 

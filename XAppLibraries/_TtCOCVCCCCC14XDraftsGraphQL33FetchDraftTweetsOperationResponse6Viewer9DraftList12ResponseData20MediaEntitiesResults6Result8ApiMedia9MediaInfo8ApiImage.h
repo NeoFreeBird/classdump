@@ -7,10 +7,10 @@
 
 @interface XDraftsGraphQL.FetchDraftTweetsOperationResponse.Viewer.DraftList.ResponseData.MediaEntitiesResults.Result.ApiMedia.MediaInfo.ApiImage : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? altText;
-    nominal type descriptor for Swift.Int64 originalImgHeight;
-    Swift.String originalImgUrl;
-    nominal type descriptor for Swift.Int64 originalImgWidth;
+    Swift.String? alt_text;
+    nominal type descriptor for Swift.Int64 original_img_height;
+    Swift.String original_img_url;
+    nominal type descriptor for Swift.Int64 original_img_width;
 }
 
 @end

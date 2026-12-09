@@ -7,7 +7,7 @@
 
 @interface ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults itemsResults;
+    Swift.Array -> ExpandedBioGraphQL.ApiExpandedProfileFragment.ProfileSections.ItemsResults items_results;
 }
 
 @end

@@ -7,9 +7,9 @@
 
 @interface XSportsGraphQL.NHLInjuryFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? bodyPart;
+    Swift.String? body_part;
     Swift.String? comment;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     Swift.String name;
     XSportsGraphQL.NHLInjuryFragment.Player player;
     Swift.String? position;

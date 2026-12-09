@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetHighlightsPutOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.TweetHighlightsPutOperationResponse.TweetHighlightsPut ? tweetHighlightsPut;
+    GraphQLModels.TweetHighlightsPutOperationResponse.TweetHighlightsPut ? tweet_highlights_put;
 }
 
 @end

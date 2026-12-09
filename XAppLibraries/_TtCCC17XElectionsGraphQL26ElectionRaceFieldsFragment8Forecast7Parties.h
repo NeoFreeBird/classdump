@@ -8,7 +8,7 @@
 @interface XElectionsGraphQL.ElectionRaceFieldsFragment.Forecast.Parties : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XElectionsGraphQL.ElectionRaceFieldsFragment.Forecast.Parties.Candidacies ? candidacies;
-    Swift.Double? winProbability;
+    Swift.Double? win_probability;
 }
 
 @end

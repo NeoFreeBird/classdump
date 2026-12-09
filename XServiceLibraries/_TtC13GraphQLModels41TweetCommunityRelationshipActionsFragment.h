@@ -7,9 +7,9 @@
 
 @interface GraphQLModels.TweetCommunityRelationshipActionsFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.Union GraphQLModels.CommunityTweetPinActionResultFragment pinActionResult;
-    GraphQLScalars.NumericString restId;
-    GraphQLModels.Union GraphQLModels.CommunityTweetUnpinActionResultFragment unpinActionResult;
+    GraphQLModels.Union GraphQLModels.CommunityTweetPinActionResultFragment pin_action_result;
+    GraphQLScalars.NumericString rest_id;
+    GraphQLModels.Union GraphQLModels.CommunityTweetUnpinActionResultFragment unpin_action_result;
 }
 
 @end

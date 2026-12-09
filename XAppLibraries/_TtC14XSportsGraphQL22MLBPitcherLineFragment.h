@@ -7,10 +7,10 @@
 
 @interface XSportsGraphQL.MLBPitcherLineFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for Swift.Int32 ? blownSaves;
+    nominal type descriptor for Swift.Int32 ? blown_saves;
     Swift.Double? era;
     nominal type descriptor for Swift.Int32 ? holds;
-    Swift.String? jerseyNumber;
+    Swift.String? jersey_number;
     nominal type descriptor for Swift.Int32 ? losses;
     Swift.String name;
     XSportsGraphQL.MLBPitcherLineFragment.Player ? player;

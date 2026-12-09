@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.UserPromotableTweetsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    GraphQLModels.UserPromotableTweetsOperationResponse.UserResultByRestId userResultByRestId;
+    GraphQLModels.UserPromotableTweetsOperationResponse.UserResultByRestId user_result_by_rest_id;
 }
 
 @end

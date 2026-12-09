@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.ContentDisclosureFragment.AdvertisingDisclosure : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool isPaidPromotion;
+    Swift.Bool is_paid_promotion;
 }
 
 @end

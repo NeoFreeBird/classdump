@@ -7,18 +7,18 @@
 
 @interface GraphQLModels.CalendarRefreshExternalOperationResponse.CalendarRefreshExternal : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool allDay;
+    Swift.Bool all_day;
     Swift.String? description;
-    nominal type descriptor for Swift.Int32 durationMin;
+    nominal type descriptor for Swift.Int32 duration_min;
     GraphQLModels.Union GraphQLModels.CalendarRefreshExternalOperationResponse.CalendarRefreshExternal.Kind ? kind;
-    GraphQLScalars.NumericString occurrenceStartMin;
+    GraphQLScalars.NumericString occurrence_start_min;
     Swift.String? rrule;
-    GraphQLScalars.NumericString startMin;
+    GraphQLScalars.NumericString start_min;
     GraphQLModels.Enumeration GraphQLScalars.CalendarEventStatus status;
     Swift.String? title;
     Swift.String? tz;
-    Swift.String? viewerMetadata;
-    nominal type descriptor for Swift.Int32 ? viewerNotifyBeforeMin;
+    Swift.String? viewer_metadata;
+    nominal type descriptor for Swift.Int32 ? viewer_notify_before_min;
 }
 
 @end

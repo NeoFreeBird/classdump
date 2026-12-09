@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.StartIdentityVerificationOperationResponse.StartIdentityVerification.StartIdentityVerificationResultSuccessAu10tixSession : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? sessionUrl;
+    Swift.String? session_url;
 }
 
 @end

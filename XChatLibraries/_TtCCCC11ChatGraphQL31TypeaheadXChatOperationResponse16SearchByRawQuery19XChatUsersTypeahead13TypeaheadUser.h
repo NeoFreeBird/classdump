@@ -7,9 +7,9 @@
 
 @interface ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults followRelationshipResults;
+    ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.FollowRelationshipResults follow_relationship_results;
     ChatGraphQL.TypeaheadXChatOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.Metadata ? metadata;
-    ChatGraphQL.XChatUserResultsFragment userResults;
+    ChatGraphQL.XChatUserResultsFragment user_results;
 }
 
 @end

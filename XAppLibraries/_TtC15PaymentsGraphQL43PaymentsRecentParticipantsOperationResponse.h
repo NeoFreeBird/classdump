@@ -7,7 +7,7 @@
 
 @interface PaymentsGraphQL.PaymentsRecentParticipantsOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> nominal type descriptor for GraphQLModels.UserFragment ? getPaymentsRecentParticipants;
+    Swift.Array -> nominal type descriptor for GraphQLModels.UserFragment ? get_payments_recent_participants;
 }
 
 @end

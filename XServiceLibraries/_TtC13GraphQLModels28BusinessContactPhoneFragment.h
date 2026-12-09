@@ -7,8 +7,8 @@
 
 @interface GraphQLModels.BusinessContactPhoneFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.String? countryCode;
-    Swift.String? countryIsoCode;
+    Swift.String? country_code;
+    Swift.String? country_iso_code;
     Swift.String? number;
 }
 

@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GetConversationRecoveryDataOperationResponse.GetConversationRecoveryData : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment recoveredConversations;
+    Swift.Array -> ChatGraphQL.InboxPageConversationDataFragment recovered_conversations;
 }
 
 @end

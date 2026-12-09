@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.TweetVisibilityNudgeFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions ? tweetVisibilityNudgeActions;
+    Swift.Array -> GraphQLModels.TweetVisibilityNudgeFragment.TweetVisibilityNudgeActions ? tweet_visibility_nudge_actions;
 }
 
 @end

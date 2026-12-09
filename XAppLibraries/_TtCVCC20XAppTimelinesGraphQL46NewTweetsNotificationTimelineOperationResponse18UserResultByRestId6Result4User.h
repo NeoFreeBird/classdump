@@ -7,8 +7,8 @@
 
 @interface XAppTimelinesGraphQL.NewTweetsNotificationTimelineOperationResponse.UserResultByRestId.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString restId;
-    XAppTimelinesGraphQL.NewTweetsNotificationTimelineOperationResponse.UserResultByRestId.Result.User.TweetNotificationTimeline tweetNotificationTimeline;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
+    XAppTimelinesGraphQL.NewTweetsNotificationTimelineOperationResponse.UserResultByRestId.Result.User.TweetNotificationTimeline tweet_notification_timeline;
 }
 
 @end

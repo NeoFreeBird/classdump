@@ -7,8 +7,8 @@
 
 @interface XSportsGraphQL.LiveEventPageOperationResponse.LiveEventPage.ParticipantStatLines : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    nominal type descriptor for GraphQLScalars.NumericString entityRestId;
-    Swift.String statLineKey;
+    nominal type descriptor for GraphQLScalars.NumericString entity_rest_id;
+    Swift.String stat_line_key;
     Swift.String text;
 }
 

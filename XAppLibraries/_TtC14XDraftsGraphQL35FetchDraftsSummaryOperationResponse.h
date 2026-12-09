@@ -7,7 +7,7 @@
 
 @interface XDraftsGraphQL.FetchDraftsSummaryOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XDraftsGraphQL.FetchDraftsSummaryOperationResponse.DraftsSummary ? draftsSummary;
+    XDraftsGraphQL.FetchDraftsSummaryOperationResponse.DraftsSummary ? drafts_summary;
 }
 
 @end

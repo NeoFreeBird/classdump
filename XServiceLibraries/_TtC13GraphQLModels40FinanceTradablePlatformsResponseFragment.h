@@ -7,7 +7,7 @@
 
 @interface GraphQLModels.FinanceTradablePlatformsResponseFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Array -> GraphQLModels.FinanceTradablePlatformFragment tradablePlatforms;
+    Swift.Array -> GraphQLModels.FinanceTradablePlatformFragment tradable_platforms;
 }
 
 @end

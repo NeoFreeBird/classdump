@@ -8,7 +8,7 @@
 @interface GraphQLModels.TimelineGroupedTrendFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String name;
-    GraphQLModels.TimelineUrlFragment trendUrl;
+    GraphQLModels.TimelineUrlFragment trend_url;
 }
 
 @end

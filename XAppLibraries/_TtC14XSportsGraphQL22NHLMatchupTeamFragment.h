@@ -7,14 +7,14 @@
 
 @interface XSportsGraphQL.NHLMatchupTeamFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XSportsGraphQL.NHLMatchupTeamFragment.DepthChart ? depthChart;
+    XSportsGraphQL.NHLMatchupTeamFragment.DepthChart ? depth_chart;
     Swift.String id;
     Swift.Array -> XSportsGraphQL.NHLInjuryFragment injuries;
-    nominal type descriptor for GraphQLScalars.NumericString restId;
+    nominal type descriptor for GraphQLScalars.NumericString rest_id;
     XSportsGraphQL.NHLMatchupTeamFragment.Schedule schedule;
-    XSportsGraphQL.NHLTeamSeasonStatsFragment ? seasonStats;
+    XSportsGraphQL.NHLTeamSeasonStatsFragment ? season_stats;
     XSportsGraphQL.NHLMatchupTeamFragment.Standing ? standing;
-    XSportsGraphQL.SportsDataTeamLeadersFragment ? teamLeaders;
+    XSportsGraphQL.SportsDataTeamLeadersFragment ? team_leaders;
 }
 
 @end

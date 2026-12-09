@@ -7,7 +7,7 @@
 
 @interface ChatGraphQL.GifEnumerateCategoryOperationResponse : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    ChatGraphQL.GifEnumerateCategoryOperationResponse.GifEnumerateCategorySlice ? gifEnumerateCategorySlice;
+    ChatGraphQL.GifEnumerateCategoryOperationResponse.GifEnumerateCategorySlice ? gif_enumerate_category_slice;
 }
 
 @end
