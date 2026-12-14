@@ -3,11 +3,15 @@
 #define _TtC13XDesignSystem7Tooltip_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XDesignSystem.Button ?, XDesignSystem.Tooltip.Configuration, XDesignSystem.TooltipArrowDirection, XDesignSystem.TooltipContainerView, _$s12CoreGraphics7CGFloatVMn, _$sSo7UILabelC, _$sSo7UILabelCSg, _$syycSg, __C.CGSize;
+@class Swift.Bool, UIView, XDesignSystem.Button ?, XDesignSystem.Pill ?, XDesignSystem.Tooltip.Configuration, XDesignSystem.TooltipArrowDirection, XDesignSystem.TooltipContainerView, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIFontC, _$sSo7UILabelC, _$sSo7UILabelCSg, _$syycSg, __C.CGSize, __C.UIUserInterfaceLayoutDirection ?;
 
 @interface XDesignSystem.Tooltip : UIView { // (Swift)
     /* instance variables */
     XDesignSystem.TooltipContainerView container;
+    XDesignSystem.Pill ? badge;
+    __C.CGSize badgeSize;
+    __C.UIFont textFont;
+    __C.UIUserInterfaceLayoutDirection ? badgedTextDirection;
     __C.UILabel label;
     __C.UILabel? detailLabel;
     XDesignSystem.Button ? button;

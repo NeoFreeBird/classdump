@@ -3,10 +3,11 @@
 #define _TtC23ChatConversationDetails29ConversationAttachmentRowView_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationAttachmentSenderAvatarView, ChatConversationDetails.ConversationAttachmentThumbnailView, UIView, _$sSo11UIStackViewC, _$sSo7UILabelC;
+@class ChatConversationDetails.ConversationAttachmentSenderAvatarView, ChatConversationDetails.ConversationAttachmentThumbnailView, ChatUI.MessageSurfaceStyle, UIView, _$sSo11UIStackViewC, _$sSo7UILabelC;
 
 @interface ChatConversationDetails.ConversationAttachmentRowView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatConversationDetails.ConversationAttachmentSenderAvatarView avatarView;
     __C.UIStackView stackView;
     __C.UILabel subtitleLabel;

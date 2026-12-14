@@ -6,7 +6,7 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class NSArray, Swift.Bool, UIView, XVideoEditor.CaptionsRowStrings, XVideoEditor.ClipSoundButtonView, XVideoEditor.ClipThumbnailProvider, XVideoEditor.DisplayLinkTicker, XVideoEditor.EdgeAutoscroller, XVideoEditor.FloatingButtonView, XVideoEditor.MusicRowLayout ?, XVideoEditor.MusicRowStrings, XVideoEditor.PillRowsLayout ?, XVideoEditor.ProjectTime _$sycSg, XVideoEditor.ProjectTimeline ?, XVideoEditor.ScrubberView, XVideoEditor.SoundEffectRowStrings, XVideoEditor.SoundThreadRowStrings, XVideoEditor.TimelineScale ?, XVideoEditor.TimelineScale.Pinch ?, XVideoEditor.TouchDownRecorder, XVideoEditor.TracksAreaModel ?, XVideoEditor.TracksAreaView.AccessibilityElements, XVideoEditor.TracksAreaView.ClipReorder ?, XVideoEditor.TracksAreaView.PillMove _$sy_ XVideoEditor.MusicMoveDrag ?, XVideoEditor.TracksAreaView.PillMove _$sy_ XVideoEditor.TracksAreaView.TextPillDrag ?, XVideoEditor.TracksAreaView.SlideState, XVideoEditor.TracksAreaViewDelegate ?, XVideoEditor.TracksInteraction, XVideoEditor.TracksScrollView, XVideoEditor.VoiceoverRowStrings, XVideoEditor.VoiceoverWaveformStore ?, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSDySdSSG, _$sSS, _$sSS2up_SS4downt, _$sSa -> XVideoEditor.VideoRowLayout.ClipFrame, _$sSaySfG, _$sSbycSg, _$sScTyyt _$ss5NeverOMn ?, _$sSiSg, _$sSo22UITapGestureRecognizerC, _$sSo24UIPinchGestureRecognizerC, _$sSo28UILongPressGestureRecognizerC;
+@class NSArray, Swift.Bool, UIView, XVideoEditor.CaptionsRowStrings, XVideoEditor.ClipSoundButtonView, XVideoEditor.ClipThumbnailProvider, XVideoEditor.DisplayLinkTicker, XVideoEditor.EdgeAutoscroller, XVideoEditor.FloatingButtonView, XVideoEditor.MusicCoverColorStore ?, XVideoEditor.MusicRowLayout ?, XVideoEditor.MusicRowStrings, XVideoEditor.PillRowsLayout ?, XVideoEditor.ProjectTime _$sycSg, XVideoEditor.ProjectTimeline ?, XVideoEditor.ScrubberView, XVideoEditor.SoundEffectRowStrings, XVideoEditor.SoundThreadRowStrings, XVideoEditor.TextThreadRowStrings, XVideoEditor.TimelineScale ?, XVideoEditor.TimelineScale.Pinch ?, XVideoEditor.TouchDownRecorder, XVideoEditor.TracksAreaModel ?, XVideoEditor.TracksAreaView.AccessibilityElements, XVideoEditor.TracksAreaView.ClipReorder ?, XVideoEditor.TracksAreaView.PillMove _$sy_ XVideoEditor.MusicMoveDrag ?, XVideoEditor.TracksAreaView.PillMove _$sy_ XVideoEditor.TracksAreaView.TextPillDrag ?, XVideoEditor.TracksAreaView.SlideState, XVideoEditor.TracksAreaViewDelegate ?, XVideoEditor.TracksInteraction, XVideoEditor.TracksScrollView, XVideoEditor.TracksThread ?, XVideoEditor.VoiceoverRowStrings, XVideoEditor.VoiceoverWaveformStore ?, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSDySdSSG, _$sSS, _$sSS2up_SS4downt, _$sSa -> XVideoEditor.VideoRowLayout.ClipFrame, _$sSaySfG, _$sSbycSg, _$sScTyyt _$ss5NeverOMn ?, _$sSiSg, _$sSo22UITapGestureRecognizerC, _$sSo24UIPinchGestureRecognizerC, _$sSo28UILongPressGestureRecognizerC;
 
 @interface XVideoEditor.TracksAreaView : UIView <UIScrollViewDelegate, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -28,6 +28,7 @@
     XVideoEditor.PillRowsLayout ? soundEffectRowsLayout;
     XVideoEditor.PillRowsLayout ? voiceoverRowsLayout;
     XVideoEditor.VoiceoverWaveformStore ? voiceoverWaveforms;
+    XVideoEditor.MusicCoverColorStore ? musicCoverColors;
     [Swift.Float] recordingLevels;
     Swift.String textTitle;
     (up: Swift.String, down: Swift.String) textMoveTitles;
@@ -35,6 +36,7 @@
     XVideoEditor.SoundEffectRowStrings soundEffectStrings;
     XVideoEditor.VoiceoverRowStrings voiceoverStrings;
     XVideoEditor.SoundThreadRowStrings soundThreadStrings;
+    XVideoEditor.TextThreadRowStrings textThreadStrings;
     XVideoEditor.CaptionsRowStrings captionsStrings;
     XVideoEditor.TracksInteraction interaction;
     XVideoEditor.ClipThumbnailProvider _thumbnails;
@@ -57,7 +59,7 @@
     XVideoEditor.DisplayLinkTicker follower;
     nominal type descriptor for CoreGraphics.CGFloat lastContentOffsetX;
     Swift.Bool revealsSelectionOnSettle;
-    Swift.Bool focusesSoundThreadTop;
+    XVideoEditor.TracksThread ? focusesThreadTop;
     XVideoEditor.TracksAreaView.SlideState slides;
 }
 

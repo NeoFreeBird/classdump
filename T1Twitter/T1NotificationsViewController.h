@@ -52,8 +52,6 @@
 - (void)tooltipDidTap:(id)tap;
 - (id)scribePage;
 - (id)scribeSection;
-- (void)dismissNotificationsDisabledBanner;
-- (void)enableNotificationsFromBanner:(id)banner;
 - (void)showSettings;
 - (id)tfs_debugStrings;
 - (void)tfn_addDirectlyOwnedViewControllersToMutableArray:(id)array;

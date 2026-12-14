@@ -14,13 +14,14 @@
 #include "TFNModalSheetViewControllerLayoutDelegate-Protocol.h"
 #include "TFNToasterContextDelegate-Protocol.h"
 
-@class NSString, TFNItemsDataViewController, TFNTwitterUser, TFNViewDataViewAdapter;
+@class NSString, TFNItemsDataViewController, TFNTwitterUser, TFNTwitterUserDataSource, TFNViewDataViewAdapter;
 
 @interface T1VoiceRoomUserViewController : TFNItemsDataViewController <TFNMenuSheetActionAdapterDelegate, T1VoiceRoomUserPrivateEmojisViewDelegate, TFNToasterContextDelegate, T1VoiceRoomCohostInviteViewControllerDelegate, TASUserActionsHandler, TFNModalSheetViewControllerLayoutDelegate>
 
 @property (retain, nonatomic) id <TASSpaceModel> spaceModel;
 @property (retain, nonatomic) id <TASUserModel> userModel;
 @property (retain, nonatomic) TFNTwitterUser *user;
+@property (retain, nonatomic) TFNTwitterUserDataSource *userDataSource;
 @property (retain, nonatomic) T1UserOrRecommendationTableRowAdapter *userViewAdapter;
 @property (retain, nonatomic) T1VoiceRoomUserPrivateEmojisView *emojisView;
 @property (retain, nonatomic) TFNViewDataViewAdapter *emojisViewAdapter;
@@ -40,6 +41,8 @@
 - (void)voiceRoomUserPrivateEmojisView:(id)view didTapEmoji:(id)emoji;
 - (double)preferredHeightForModalSheetViewController:(id)controller modalContentViewVisibleEdgeInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
 - (void)menuActionSheetAdapter:(id)adapter didSelectActionItem:(id)item atIndexPath:(id)path;
+- (void)_t1_userDataSourceDidUpdate:(id)update;
+- (id)_t1_makeUserViewAdapterWithAccount:(id)account;
 - (id)_t1_actionItems;
 - (void)_t1_presentProfile;
 - (void)_t1_sendDM;

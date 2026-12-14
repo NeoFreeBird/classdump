@@ -16,6 +16,7 @@
 #include "TAVPlayerViewConfiguration.h"
 #include "TAVPlayerViewDebugOverlay.h"
 #include "TAVPlayerViewZoomContext.h"
+#include "TAVUpscalingOutputView-Protocol.h"
 #include "_TtC14XGravityLayout24XGravityLayoutController.h"
 
 @class NSHashTable, NSLayoutConstraint, NSString, UIColor, UIImpactFeedbackGenerator, UILayoutGuide, UIView;
@@ -52,10 +53,12 @@
 @property (retain, nonatomic) TAVErrorLabel *errorLabel;
 @property (retain, nonatomic) TAVCaptionContainerView *captionContainerView;
 @property (readonly, nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } visibleCaptionFrameInView;
+@property (copy, nonatomic) id /* block */ captionTextFilter;
 @property (weak, nonatomic) id <TAVPlayerViewZoomDelegate> zoomDelegate;
 @property (retain, nonatomic) UIColor *videoBackgroundColor;
 @property (nonatomic) double outputViewCornerRadius;
 @property (nonatomic) unsigned long long outputViewMaskedCorners;
+@property (readonly, nonatomic) UIView<TAVUpscalingOutputView> *upscalingOutputView;
 @property (nonatomic) _Bool skipsLiveCatchUp;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -93,6 +96,8 @@
 - (void)pictureInPictureController:(id)controller failedToStartPictureInPictureWithError:(id)error;
 - (void)pictureInPictureController:(id)controller restoreUserInterfaceForPictureInPictureStopWithCompletionHandler:(id /* block */)handler;
 - (_Bool)tav_shouldAllowNativePictureInPictureForBehavior:(long long)behavior;
+- (id)tav_nativePictureInPictureOutputView;
+- (id)tav_makePictureInPictureControllerForOutputView:(id)view;
 - (_Bool)tav_isNativePictureInPicturePossible;
 - (_Bool)tav_isNativePictureInPictureActive;
 - (void)tav_startNativePictureInPicture;

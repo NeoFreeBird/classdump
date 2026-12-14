@@ -14,6 +14,7 @@
 - (void)setWindowHorizontalSafeAreaInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
 - (void)setTraitCollection:(id)collection;
 - (void)setMetricsFont:(id)font;
+- (void)setHorizontalFoldInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
 - (void)setCustomInsetDisplayAreaForLineLength:(id)length;
 - (void)setCustomDisplayAreaEdgeInsets:(id)insets;
 - (void)setCustomContentEdgeInsets:(id)insets;

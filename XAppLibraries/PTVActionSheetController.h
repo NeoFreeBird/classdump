@@ -4,13 +4,13 @@
 @import Foundation;
 
 #include "PTVActionSheetContainerViewDelegate-Protocol.h"
-#include "PTVActionSheetDelegate-Protocol.h"
 #include "PTVActionSheetViewDelegate-Protocol.h"
 #include "PTVAnimatedTransitionWithShadeCoordinator.h"
 #include "PTVAnimatedTransitionWithShadeCoordinatorComponent-Protocol.h"
 #include "UIViewControllerTransitioningDelegate-Protocol.h"
 
 @class NSAttributedString, NSMutableArray, NSMutableSet, NSString, UIViewController;
+@protocol PTVActionSheetDelegate;
 
 @interface PTVActionSheetController : UIViewController <UIViewControllerTransitioningDelegate, PTVActionSheetViewDelegate, PTVAnimatedTransitionWithShadeCoordinatorComponent, PTVActionSheetContainerViewDelegate> {
     /* instance variables */

@@ -5,11 +5,12 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.SportsDashedSeparator, XSports.SportsHubEventBracketState.Matchup ?, XSports.SportsHubEventGlowView, XSports.SportsImageLoader, _$sSa -> XSports.SportsHubEventBracketChampionshipCardView.TeamView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class XSports.SportsDashedSeparator, XSports.SportsHubEventBracketState.Matchup ?, XSports.SportsHubEventGlowView, XSports.SportsImageLoader, XSports.SportsWatchLinkControl, _$s10Foundation3URLVMn _$scSg ->, _$sSa -> XSports.SportsHubEventBracketChampionshipCardView.TeamView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsHubEventBracketChampionshipCardView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     (() -> ())? onTap;
+    nominal type descriptor for Foundation.URL _$scSg -> onWatch;
     __C.UIView surfaceView;
     XSports.SportsHubEventGlowView accentGlowView;
     XSports.SportsHubEventGlowView leftGlowView;
@@ -18,6 +19,7 @@
     XSports.SportsDashedSeparator divider;
     __C.UILabel statusLabel;
     __C.UILabel titleLabel;
+    XSports.SportsWatchLinkControl watchControl;
     Swift.Array -> XSports.SportsHubEventBracketChampionshipCardView.TeamView teamViews;
     XSports.SportsImageLoader markLoader;
     XSports.SportsHubEventBracketState.Matchup ? matchup;

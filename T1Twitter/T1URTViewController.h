@@ -37,11 +37,14 @@
     NSNumber"16@0:8 *unreadTintedEntryIDs;
     NSNumber"16@0:8 *unreadHighlightFadeDuration;
     NSNumber"16@0:8 *facepileAvatarIDsByEntryID;
+    NSNumber"16@0:8 *notificationContentByEntryID;
+    NSNumber"16@0:8 *pendingNotificationChangeByEntryID;
     NSNumber"16@0:8 *sectionTransformer;
     NSNumber"16@0:8 *timelineInjectionListeners;
     NSNumber"16@0:8 *timelineUpdater;
     NSNumber"16@0:8 *timelineCommonEventsObserver;
     NSNumber"16@0:8 *lastSeenCursorUpdater;
+    NSNumber"16@0:8 *reportsInitialLastSeenCursor;
     NSNumber"16@0:8 *hydration;
     NSNumber"16@0:8 *hydrationObserver;
     NSNumber"16@0:8 *timelineItemForViewModelLookup;

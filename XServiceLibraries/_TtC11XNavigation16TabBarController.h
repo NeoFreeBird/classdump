@@ -19,6 +19,7 @@
     Swift.Bool isKeyboardUp;
     nominal type descriptor for CoreGraphics.CGFloat barHiddenProgress;
     Swift.Int hideAnimationsInFlight;
+    Swift.Int barHiddenWrites;
     XNavigation.TabBarView ? barView;
     XNavigation.TabBarPlacementView barPlacementView;
     __C.NSLayoutConstraint? barCenterXConstraint;
@@ -62,6 +63,7 @@
 
 @property (nonatomic, readonly) _Bool shouldAutomaticallyForwardAppearanceMethods;
 @property (nonatomic, readonly) UIViewController *childViewControllerForStatusBarStyle;
+@property (nonatomic, readonly) UIViewController *childViewControllerForStatusBarHidden;
 @property (nonatomic, readonly) unsigned long long supportedInterfaceOrientations;
 @property (nonatomic, readonly) long long preferredInterfaceOrientationForPresentation;
 

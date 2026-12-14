@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor17FullScreenBarView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XVideoEditor.EditorStrings, XVideoEditor.FullScreenBarModel ?, XVideoEditor.FullScreenBarView.Action _$scSg ->, XVideoEditor.FullScreenScrubberView, XVideoEditor._RemainingLabel, _$s13XDesignSystem6ButtonCMn;
+@class UIView, XVideoEditor.EditorStrings, XVideoEditor.FullScreenBarModel ?, XVideoEditor.FullScreenBarView.Action _$scSg ->, XVideoEditor.FullScreenScrubberView, XVideoEditor._RemainingLabel, _$s13XDesignSystem6ButtonCMn;
 
 @interface XVideoEditor.FullScreenBarView : UIView { // (Swift)
     /* instance variables */
@@ -14,7 +14,6 @@
     XVideoEditor.FullScreenScrubberView _scrubber;
     XVideoEditor._RemainingLabel _remainingLabel;
     XVideoEditor.EditorStrings _strings;
-    Swift.Bool _isScrubbing;
 }
 
 /* instance methods */

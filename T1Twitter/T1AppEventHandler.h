@@ -42,7 +42,7 @@
     T1UserReviewPrompt *_userReviewPrompt;
     NSMutableArray *_nonFatalErrorsDuringStartup;
     T1TwitterSwift.T1DeviceStatusAudioReporter *_deviceStatusAudioReporter;
-    struct { unsigned int handledURLOnForeground:1; unsigned int continuedUserActivity:1; unsigned int handledAutomaticHomeNavigationOnWillEnterForeground:1; unsigned int shouldTryToRegisterDeviceToken:1; unsigned int disableWatchdog:1; unsigned int streamDidUpdate:1; unsigned int isUserReady:1; unsigned int didDisplayLaunchContent:1; unsigned int isCallServicesStartPending:1; unsigned int didStartSceneWithCallServicesPending:1; } _flags;
+    struct { unsigned int handledURLOnForeground:1; unsigned int continuedUserActivity:1; unsigned int handledAutomaticHomeNavigationOnWillEnterForeground:1; unsigned int shouldTryToRegisterDeviceToken:1; unsigned int disableWatchdog:1; unsigned int streamDidUpdate:1; unsigned int isUserReady:1; unsigned int didDisplayLaunchContent:1; unsigned int isCallServicesStartPending:1; unsigned int didStartSceneWithCallServicesPending:1; unsigned int didCrashDuringPreviousExecution:1; } _flags;
 }
 
 @property (readonly) unsigned long long hash;
@@ -101,7 +101,7 @@
 - (void)onApplicationDelegateLoad;
 - (void)onApplicationDelegateInit;
 - (void)_t1_startScribingViewControllerLifecycleEvents;
-- (void)_t1_setupHostViewControllerWithAccount:(id)account;
+- (void)_t1_setupHostViewControllerWithAccount:(id)account didLaunchInBackground:(_Bool)background;
 - (void)_t1_startUI;
 - (void)_t1_configureUIOverrides;
 - (id)_t1_accountForStartUp;
@@ -127,6 +127,8 @@
 - (void)_t1_setupSSPServicesWithAccount:(id)account;
 - (void)_t1_registerBackgroundLaunchHandlers;
 - (void)_t1_sanitizeAccountInfoFiles;
+- (void)_t1_removeSavedPostsAfterInterruptedLoadOfAccounts:(id)accounts withSanitize:(id)sanitize;
+- (_Bool)_t1_hasReachedSavedPostsInterruptedLoadLimit;
 - (void)_t1_handleUniversalLinkInPasteboard;
 - (id)_t1_paymentLinkInPasteboard;
 - (_Bool)_t1_openPaymentLinkInPasteboardForMoneyAppStorePageDeepLink:(id)link;

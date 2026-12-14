@@ -7,6 +7,8 @@
 #include "PhotoEditorScribeManager.h"
 #include "T1AISignatureDetectionScribeSink-Protocol.h"
 #include "T1AltTextViewControllerDelegate-Protocol.h"
+#include "T1CameraCapturePresenter.h"
+#include "T1CameraCapturePresenterDelegate-Protocol.h"
 #include "T1CameraCaptureViewControllerDelegate-Protocol.h"
 #include "T1ComposeDropManager.h"
 #include "T1ComposeDropManagerDelegate-Protocol.h"
@@ -43,7 +45,7 @@
 
 @class NSArray, NSLayoutConstraint, NSMutableArray, NSNumber, NSString, TCMCommunityTweetInfoView, TCMCommunityTweetVisibilityPromptInteraction, TCRAudienceTweetInfoView, TCRAutocompleteController, TCRComposeUndoView, TCRComposerAddToThreadView, TCRComposerGlassHeader, TCRComposerGlassHeaderPost, TCRComposerHeaderAccessorySlot, TCRComposerInlineUpsellBannerView, TCRComposerKeyboardLayoutGuideFollower, TCRComposerSchedulePickerPresenter, TCRComposerScheduledBannerView, TCRComposerToolbarView, TCRCompositionState, TCRTweetComposeAutocompleteViewController, TCRTweetComposeTimerView, TCRTweetComposeTooltipper, TFNButton, TFNButtonBarView, TFNCircularCountProgressView, TFNDragDropIndicationView, TFNDualPhaseCircularProgressView, TFNInlineCalloutView, TFNTwitterAccount, TFNTwitterComposition, TFNTwitterStatus, TFNViewController, TSAQuickPromoteDraftRestrictions, TTDScheduledPostSnapshot, TTDTweetDraftListViewController, TTMAsset, TUITweetAudienceSelectionModel, UIBarButtonItem, UIButton, UIScrollView, UIView, UIViewController, XDSButton, XNAVConfiguration, _TtC4Grok17GrokFeatureAccess, _TtC4Grok30GrokImaginePresentationManager, _TtC4Grok38GrokImagineLightboxPresentationManager;
 
-@interface T1TweetComposeViewController : TFNViewController <XNAVConfigurationProviding, T1AltTextViewControllerDelegate, TCRAutocompleteControllerDelegate, TCMCommunityTweetInfoViewDelegate, TUITweetAudienceSelectionModelObserver, T1CameraCaptureViewControllerDelegate, T1ComposeDropManagerDelegate, T1ComposerAttachmentDelegate, XPhotoEditorPhotoEditorViewControllerDelegate, TCRComposerGlassHeaderDelegate, MASMediaAttachmentSettingsViewControllerDelegate, T1SimpleQuickPromoteFlowPresenterDelegate, TCRTweetComposeAutocompleteViewControllerDelegate, T1TweetComposeScriberDelegate, TwitterComposer.TweetComposeTableViewControllerDelegate, TCRTweetComposerTimerViewDelegate, XVEVideoEditorHostDelegate, TCRComposeUndoViewDelegate, TCRComposerToolbarViewDelegate, TCRComposerAddToThreadViewDelegate, TUINativePhotoPickerDelegate, TwitterCommunitiesUI.UnableToTweetPromptViewControllerDelegate, TFNTwitterCompositionAttachmentsDelegate, TFNTooltipDelegate, TTDTweetDraftListViewControllerDelegate, Grok.GrokImaginePresentationManagerDelegate, T1AISignatureDetectionScribeSink, T1ComposeMorphDestination> {
+@interface T1TweetComposeViewController : TFNViewController <XNAVConfigurationProviding, T1AltTextViewControllerDelegate, TCRAutocompleteControllerDelegate, TCMCommunityTweetInfoViewDelegate, TUITweetAudienceSelectionModelObserver, T1CameraCapturePresenterDelegate, T1CameraCaptureViewControllerDelegate, T1ComposeDropManagerDelegate, T1ComposerAttachmentDelegate, XPhotoEditorPhotoEditorViewControllerDelegate, TCRComposerGlassHeaderDelegate, MASMediaAttachmentSettingsViewControllerDelegate, T1SimpleQuickPromoteFlowPresenterDelegate, TCRTweetComposeAutocompleteViewControllerDelegate, T1TweetComposeScriberDelegate, TwitterComposer.TweetComposeTableViewControllerDelegate, TCRTweetComposerTimerViewDelegate, XVEVideoEditorHostDelegate, TCRComposeUndoViewDelegate, TCRComposerToolbarViewDelegate, TCRComposerAddToThreadViewDelegate, TUINativePhotoPickerDelegate, TwitterCommunitiesUI.UnableToTweetPromptViewControllerDelegate, TFNTwitterCompositionAttachmentsDelegate, TFNTooltipDelegate, TTDTweetDraftListViewControllerDelegate, Grok.GrokImaginePresentationManagerDelegate, T1AISignatureDetectionScribeSink, T1ComposeMorphDestination> {
     /* instance variables */
     T1TweetComposeScriber *_scriber;
     NSLayoutConstraint *_tableViewTopAnchorConstraint;
@@ -108,6 +110,7 @@
 @property (nonatomic) _Bool tweetSchedulingThreadsEnabled;
 @property (nonatomic) _Bool isSchedulingInFlight;
 @property (retain, nonatomic) TCRComposerSchedulePickerPresenter *schedulePickerPresenter;
+@property (retain, nonatomic) T1CameraCapturePresenter *cameraCapturePresenter;
 @property (retain, nonatomic) TFNButton *chevronButton;
 @property (retain, nonatomic) TFNButton *boldButton;
 @property (retain, nonatomic) TFNButton *italicButton;
@@ -568,6 +571,7 @@
 - (_Bool)_t1_shouldShowEditTimer;
 - (void)_t1_editTimerViewDidUpdate;
 - (void)_t1_presentCameraFromContext:(unsigned long long)context;
+- (void)_t1_presentLegacyCamera;
 - (_Bool)_t1_canPresentRedesignedVideoRecorder;
 - (void)_t1_presentRedesignedVideoRecorder;
 - (void)_t1_convertActiveCompositionToVideoReactionWithStatus:(id)status;
@@ -699,6 +703,8 @@
 - (void)_t1_setupDropIndicationView;
 - (void)composer:(id)composer didAddOrReplaceAttachment:(id)attachment;
 - (void)composer:(id)composer didReplaceAllAttachments:(id)attachments;
+- (void)cameraCapturePresenter:(id)presenter cameraViewController:(id)controller didFinishWithAttachments:(id)attachments;
+- (void)cameraCapturePresenterDidFinishAnimatingCancelNativeCameraViewController;
 - (void)cameraCaptureViewController:(id)controller dismissWithResult:(id)result;
 - (id)cameraCaptureViewControllerPreferredPresentation:(id)presentation;
 - (void)unableToTweetPromptViewControllerDidSelectActionWithAction:(long long)action;

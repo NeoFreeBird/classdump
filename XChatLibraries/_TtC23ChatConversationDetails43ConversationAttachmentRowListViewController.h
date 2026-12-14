@@ -3,12 +3,12 @@
 #define _TtC23ChatConversationDetails43ConversationAttachmentRowListViewController_h
 @import Foundation;
 
-@class ChatConversationDetails.AttachmentListCellActionHandler ?, ChatConversationDetails.AttachmentListTapActionPluginPoint, ChatConversationDetails.ConversationAttachmentCurrentTabStream, ChatConversationDetails.ConversationAttachmentListItem.ID ?, ChatConversationDetails.ConversationAttachmentListMediaStream, ChatConversationDetails.ConversationAttachmentLoadMoreStream, ChatConversationDetails.ConversationAttachmentPaginationStream, ChatConversationDetails.ConversationAttachmentTab, ChatMessageComposer.MessageComposerSendCoordinating, ChatUI.ChatColorProviding, ChatUI.ChatImageLoading, Swift.Bool, UICollectionViewController, _$s11XFoundation17WorkerPluginPointCMn ChatConversationDetails.ConversationAttachmentListWorkerPluginContext, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySi ChatConversationDetails.ConversationAttachmentListItem ?, _$sSa -> ChatConversationDetails.ConversationAttachmentListItem, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatConversationDetails.AttachmentListCellActionHandler ?, ChatConversationDetails.AttachmentListTapActionPluginPoint, ChatConversationDetails.ConversationAttachmentCurrentTabStream, ChatConversationDetails.ConversationAttachmentListItem.ID ?, ChatConversationDetails.ConversationAttachmentListMediaStream, ChatConversationDetails.ConversationAttachmentLoadMoreStream, ChatConversationDetails.ConversationAttachmentPaginationStream, ChatConversationDetails.ConversationAttachmentTab, ChatConversationDetails.ConversationChatThemeStream, ChatMessageComposer.MessageComposerSendCoordinating, ChatUI.ChatImageLoading, ChatUI.MessageSurfaceStyle, Swift.Bool, UICollectionViewController, _$s11XFoundation17WorkerPluginPointCMn ChatConversationDetails.ConversationAttachmentListWorkerPluginContext, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySi ChatConversationDetails.ConversationAttachmentListItem ?, _$sSa -> ChatConversationDetails.ConversationAttachmentListItem, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatConversationDetails.ConversationAttachmentRowListViewController : UICollectionViewController { // (Swift)
     /* instance variables */
     ChatConversationDetails.ConversationAttachmentTab attachmentTab;
-    ChatUI.ChatColorProviding colorProvider;
+    ChatConversationDetails.ConversationChatThemeStream conversationChatThemeStream;
     ChatConversationDetails.ConversationAttachmentCurrentTabStream currentTabStream;
     ChatUI.ChatImageLoading imageLoader;
     ChatConversationDetails.ConversationAttachmentListMediaStream itemsStream;
@@ -23,6 +23,7 @@
     Swift.Array -> ChatConversationDetails.ConversationAttachmentListItem items;
     ChatConversationDetails.ConversationAttachmentListItem.ID ? pendingOpenItemID;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
 }
 
 /* instance methods */

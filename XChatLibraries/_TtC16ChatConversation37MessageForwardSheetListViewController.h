@@ -6,21 +6,19 @@
 #include "UISearchControllerDelegate-Protocol.h"
 #include "UISearchResultsUpdating-Protocol.h"
 
-@class ChatConversation.MessageForwardSheetCompletionStream, ChatConversation.MessageForwardSheetEligibilityStream, ChatConversation.MessageForwardSheetInviteActionStream, ChatConversation.MessageForwardSheetSearchBarStyle, ChatConversation.MessageForwardSheetWorkerPluginPoint, ChatConversationList.ConversationListBuilder, ChatConversationServices.ConversationBuildable, ChatInboxServices.InboxSelectedConversationStream, ChatModels.ChatSourceMessage, ChatModelsCore.AttachmentID ?, ChatModelsCore.ConversationID, ChatSearch.SearchQueryStream, UIView, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, _$sSo18UISearchControllerCSg, _$sSo6UIViewCSgSg;
+@class ChatConversation.MessageForwardSheetCompletionStream, ChatConversation.MessageForwardSheetEligibilityStream, ChatConversation.MessageForwardSheetInviteActionStream, ChatConversation.MessageForwardSheetSearchBarStyle, ChatConversation.MessageForwardSheetSource, ChatConversation.MessageForwardSheetWorkerPluginPoint, ChatConversationList.ConversationListBuilder, ChatGrokBot.GrokBotForwardConversationBuildable, ChatInboxServices.InboxSelectedConversationStream, ChatSearch.SearchQueryStream, UIView, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, _$sSo18UISearchControllerCSg, _$sSo6UIViewCSgSg;
 
 @interface ChatConversation.MessageForwardSheetListViewController : UIViewController <UISearchControllerDelegate, UISearchResultsUpdating> { // (Swift)
     /* instance variables */
     ChatConversation.MessageForwardSheetCompletionStream completionStream;
-    ChatConversationServices.ConversationBuildable conversationBuilder;
     ChatConversationList.ConversationListBuilder conversationListBuilder;
     ChatConversation.MessageForwardSheetEligibilityStream eligibilityStream;
-    ChatModelsCore.AttachmentID ? forwardedAttachmentId;
-    ChatModels.ChatSourceMessage forwardedMessage;
+    ChatGrokBot.GrokBotForwardConversationBuildable grokBotForwardConversationBuilder;
     ChatInboxServices.InboxSelectedConversationStream inboxSelectedConversationStream;
     ChatConversation.MessageForwardSheetInviteActionStream inviteActionStream;
     ChatConversation.MessageForwardSheetSearchBarStyle searchBarStyle;
     ChatSearch.SearchQueryStream searchQueryStream;
-    ChatModelsCore.ConversationID sourceConversationID;
+    ChatConversation.MessageForwardSheetSource source;
     ChatConversation.MessageForwardSheetWorkerPluginPoint workerPluginPoint;
     __C.UIViewController? listViewController;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;

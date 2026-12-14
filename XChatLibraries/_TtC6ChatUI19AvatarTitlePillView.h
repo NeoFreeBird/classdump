@@ -3,10 +3,11 @@
 #define _TtC6ChatUI19AvatarTitlePillView_h
 @import Foundation;
 
-@class ChatUI.ChatImageLoading, ChatUI.ConversationAvatarStyle, ChatUI.ConversationAvatarView, ChatUI.PillView, NSString, UIView;
+@class ChatUI.ChatImageLoading, ChatUI.ConversationAvatarStyle, ChatUI.ConversationAvatarView, ChatUI.PillView, NSString, UIView, _$sSo6UIViewC;
 
 @interface ChatUI.AvatarTitlePillView : UIView { // (Swift)
     /* instance variables */
+    __C.UIView avatarShadowView;
     ChatUI.ConversationAvatarView avatarView;
     ChatUI.ChatImageLoading imageLoader;
     ChatUI.PillView pillView;

@@ -1,0 +1,15 @@
+//
+#ifndef _TtCCVCCCCCC11ChatGraphQL37GetGroupJoinRequestsOperationResponse20ChatByConversationId12Conversation20GetGroupJoinRequests11SocialProof23SocialProofUsersResults6Result4User10DarkAvatar_h
+#define _TtCCVCCCCCC11ChatGraphQL37GetGroupJoinRequestsOperationResponse20ChatByConversationId12Conversation20GetGroupJoinRequests11SocialProof23SocialProofUsersResults6Result4User10DarkAvatar_h
+@import Foundation;
+
+@class _$sSSSg, _TtCs12_SwiftObject;
+
+@interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.DarkAvatar : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    Swift.String? image_url;
+}
+
+@end
+
+#endif /* _TtCCVCCCCCC11ChatGraphQL37GetGroupJoinRequestsOperationResponse20ChatByConversationId12Conversation20GetGroupJoinRequests11SocialProof23SocialProofUsersResults6Result4User10DarkAvatar_h */

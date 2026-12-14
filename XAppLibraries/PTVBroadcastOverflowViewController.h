@@ -9,11 +9,11 @@
 #include "PTVBroadcastOverflowViewDelegate-Protocol.h"
 #include "PTVInteractiveSlideTransition.h"
 #include "PTVInteractiveSlideTransitionDelegate-Protocol.h"
-#include "PTVOverflowViewControllerAppearanceDelegate-Protocol.h"
 #include "UINavigationControllerDelegate-Protocol.h"
 #include "UIViewControllerTransitioningDelegate-Protocol.h"
 
 @class NSString, UINavigationController, UIViewController;
+@protocol PTVOverflowViewControllerAppearanceDelegate;
 
 @interface PTVBroadcastOverflowViewController : UIViewController <UINavigationControllerDelegate, UIViewControllerTransitioningDelegate, PTVBroadcastOverflowViewDelegate, PTVInteractiveSlideTransitionDelegate> {
     /* instance variables */

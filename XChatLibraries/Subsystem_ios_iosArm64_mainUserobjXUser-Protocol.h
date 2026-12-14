@@ -24,6 +24,7 @@
 @property (nonatomic, readonly) Subsystem_ios_iosArm64_mainUserPcfLabel *parodyCommentaryFanLabel;
 @property (nonatomic, readonly) NSString *profileBackgroundPhotoUrl;
 @property (nonatomic, readonly) NSString *profileDescription;
+@property (nonatomic, readonly) NSString *profileImageDarkUrl;
 @property (nonatomic, readonly) Subsystem_ios_iosArm64_mainUserProfileImageShape *profileImageShape;
 @property (nonatomic, readonly) NSString *profileImageUrl;
 @property (nonatomic, readonly) Subsystem_ios_iosArm64_mainUserobjRelationshipCounts *relationshipCounts;

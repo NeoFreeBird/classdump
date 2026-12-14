@@ -22,6 +22,7 @@
 @property (retain, nonatomic) TUCDefaultContainerViewFactory *factory;
 @property (retain, nonatomic) TUCCarouselViewController *carouselViewController;
 @property (weak, nonatomic) TAVUIAutoplayManager *autoplayManager;
+@property (nonatomic) _Bool roundedFreeScrollEnabled;
 @property (readonly, nonatomic) UIView *currentVideoView;
 @property (nonatomic) _Bool hideBorder;
 @property (nonatomic) _Bool roundBottomCorners;
@@ -54,6 +55,8 @@
 - (id)filterComponentViewsWithBlock:(id /* block */)block;
 - (_Bool)hasURL;
 - (_Bool)openURL;
+- (id)currentDestination;
+- (id)_tuc_currentComponentViewWithURL;
 - (void)prepareForReuse;
 - (void)_tuc_removeCarouselViewController;
 - (id)accessibilityCustomUCActions;
@@ -74,6 +77,7 @@
 - (void)carouselViewController:(id)controller didAutoAdvanceFrom:(long long)from to:(long long)to;
 - (void)notifyAccessibilityPageScrolled;
 - (_Bool)isDataSaverEnabled;
+- (_Bool)isRoundedFreeScrollEnabled;
 
 @end
 

@@ -7,9 +7,7 @@
 
 @interface XGif.(LoadToken in _64FAA41D5A666B6787AD46F203AD4801) : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    B24@0:8@"NSString"16 lock;
-    B24@0:8@"NSString"16 dataTask;
-    B24@0:8@"NSString"16 cancelled;
+    B24@0:8@"NSString"16 state;
 }
 
 @end

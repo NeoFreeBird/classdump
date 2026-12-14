@@ -25,6 +25,7 @@
 - (void)authorView:(id)view didTapMessage:(id)message withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (void)authorView:(id)view didTapGrokAnalyze:(id)analyze withPrompt:(id)prompt menuItem:(long long)item withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (void)authorView:(id)view didTapNotInterested:(id)interested withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+- (void)authorView:(id)view didResolveCaretTouch:(id)touch caretOpensMenu:(_Bool)menu showsPostAboutGlyph:(_Bool)glyph;
 - (void)authorView:(id)view didTapPromote:(id)promote withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame scribeElement:(id)element;
 - (void)authorView:(id)view didTapAnalytics:(id)analytics withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame scribeElement:(id)element;
 

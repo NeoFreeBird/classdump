@@ -29,6 +29,7 @@
 @property (nonatomic) double progress;
 @property (readonly, nonatomic) NSString *imageName;
 @property (readonly, nonatomic) TFSTwitterEntityMedia *imageMediaEntity;
+@property (readonly, nonatomic) TFSTwitterEntityMedia *darkImageMediaEntity;
 @property (readonly, nonatomic) TUIUserBadge *representedStatusUserBadge;
 @property (readonly, nonatomic) NSAttributedString *titleAttributedString;
 @property (readonly, nonatomic) NSAttributedString *subtitleAttributedString;

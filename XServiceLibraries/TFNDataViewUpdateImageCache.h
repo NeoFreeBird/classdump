@@ -16,6 +16,7 @@
 /* instance methods */
 - (id)initWithDataView:(id)view;
 - (void)dataViewWillUpdate;
+- (void)dataViewDidLayoutSubviews;
 - (void)_tfn_cacheImagesFromView:(id)view;
 - (void)_tfn_cacheImageForView:(id)view;
 - (void)_tfn_restoreImagesFromView:(id)view;

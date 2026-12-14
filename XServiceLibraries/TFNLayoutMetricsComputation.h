@@ -20,6 +20,7 @@
 + (id)_computeOutputsForUncustomizedInputs:(id)inputs;
 + (void)_updateDerivativeValuesInOutputs:(id)outputs isBodyBelowAvatar:(_Bool)avatar extendedUsernamePadding:(double)padding;
 + (_Bool)_adjustOutputs:(id)outputs forCanvasWidthWithInputs:(id)inputs;
++ (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_foldInsetsBeyondSafeAreaForOutputs:(id)outputs inputs:(id)inputs;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_computeHorizontalSafeAreaInsetsForCanvasWidth:(double)width window:(id)window traitCollection:(id)collection;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })horizontalInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets swappedForLayoutDirectionOfTraitCollection:(id)collection;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_computeBarItemInsetsForHorizontalSafeAreaInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets window:(id)window;

@@ -10,7 +10,7 @@
 @property (nonatomic, readonly) _Bool isRedesignEnabled;
 
 /* class methods */
-+ (_Bool)isRedesignEnabledNoImpressionWithFeatureSwitches:(id)switches isSecondFactorSatisfied:(_Bool)satisfied;
++ (_Bool)isRedesignEnabledNoImpressionWithFeatureSwitches:(id)switches;
 + (_Bool)isQuickComposerEnabledWithFeatureSwitches:(id)switches;
 + (_Bool)isQuickComposerEnabledNoImpressionWithFeatureSwitches:(id)switches;
 + (_Bool)isPostZoomEnabledWithFeatureSwitches:(id)switches;
@@ -20,7 +20,7 @@
 + (_Bool)isTabBarHighlightsSettingAvailableWithFeatureSwitches:(id)switches;
 
 /* instance methods */
-- (id)initWithFeatureSwitches:(id)switches isSecondFactorSatisfied:(_Bool)satisfied;
+- (id)initWithFeatureSwitches:(id)switches;
 - (id)init;
 
 @end

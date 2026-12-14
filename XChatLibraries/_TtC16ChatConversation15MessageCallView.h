@@ -3,12 +3,13 @@
 #define _TtC16ChatConversation15MessageCallView_h
 @import Foundation;
 
-@class ChatModels.ChatMessageCallCard ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, UIView, _$sSo11UIImageViewC, _$sSo12UIScrollViewCSgXw, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class ChatModels.ChatMessageCallCard ?, ChatUI.MessageSurfaceStyle, ChatUI.ScrollViewAwareTapGestureRecognizer ?, UIView, _$sSo11UIImageViewC, _$sSo12UIScrollViewCSgXw, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface ChatConversation.MessageCallView : UIView { // (Swift)
     /* instance variables */
     (() -> ())? onTap;
     weak __C.UIScrollView? scrollView;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     __C.UIView containerView;
     __C.UIImageView iconImageView;
     __C.UILabel titleLabel;

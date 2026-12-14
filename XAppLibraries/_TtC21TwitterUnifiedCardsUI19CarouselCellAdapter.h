@@ -12,6 +12,7 @@
     [__C.TUCDefaultContainer] containers;
     TwitterUnifiedCardsUI.DefaultContainerViewFactory factory;
     nominal type descriptor for XVideo.AutoplayManager autoplayManager;
+    Swift.Bool roundsEveryContainerCorner;
 }
 
 /* instance methods */

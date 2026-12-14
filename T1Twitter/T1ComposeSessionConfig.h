@@ -3,7 +3,7 @@
 #define T1ComposeSessionConfig_h
 @import Foundation;
 
-@class NSArray, NSDictionary, NSMutableDictionary, NSObject, NSString, TFNTwitterAccount, TFNTwitterComposition, UIViewController;
+@class NSArray, NSDictionary, NSMutableDictionary, NSObject, NSString, TFNTwitterAccount, TFNTwitterComposition, UIViewController, XVEPendingSong;
 
 @interface T1ComposeSessionConfig : NSObject {
     /* instance variables */
@@ -35,6 +35,7 @@
 @property (nonatomic) _Bool wantStartFromLocationPicker;
 @property (nonatomic) _Bool wantStartFromGraduatedAccessPrompt;
 @property (nonatomic) _Bool videoReactionStartsWithPostMediaOnly;
+@property (retain, nonatomic) XVEPendingSong *pendingSong;
 @property (readonly, nonatomic) _Bool shouldAddPoll;
 @property (readonly, nonatomic) _Bool shouldRequestCameraAuthorization;
 @property (readonly, nonatomic) _Bool shouldOpenCamera;

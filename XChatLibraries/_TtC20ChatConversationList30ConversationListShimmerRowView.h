@@ -10,7 +10,6 @@
     __C.UIView avatarContainerView;
     nominal type descriptor for XDesignSystem.ShimmerPlaceholderView avatarView;
     nominal type descriptor for XDesignSystem.ShimmerPlaceholderView subtitleView;
-    nominal type descriptor for XDesignSystem.ShimmerPlaceholderView timestampView;
     nominal type descriptor for XDesignSystem.ShimmerPlaceholderView titleView;
 }
 

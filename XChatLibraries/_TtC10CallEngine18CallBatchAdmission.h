@@ -11,6 +11,7 @@
     CallModels.CallConfiguration configuration;
     CallMedia.CallApi callApi;
     CallMedia.CallBatchConnecting batchConnector;
+    CallMedia.CallBatchConnecting rebuildConnector;
     CallMedia.CallMediaSessionControlling callMediaSessionStream;
     CallModels.CallIDStream callIDStream;
     CallEngine.CallMediaTopologyStream callMediaTopologyStream;

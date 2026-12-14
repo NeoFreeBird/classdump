@@ -5,7 +5,7 @@
 
 #include "UITableViewDelegate-Protocol.h"
 
-@class ChatConversationServices.ConversationNavigation, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationDetailsBuilder, ChatEmail.EmailConversationView ?, ChatEmail.EmailConversationVisibilityStream, ChatEmail.EmailConversationWorkerPluginPoint, ChatEmail.EmailInboxStateStream, ChatEmail.EmailMessageComposerBuilder, ChatEmail.EmailOutgoingReplyStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailThread, ChatEmail.EmailThreadDetailsStream, ChatEmail.EmailThreadLoadStateStream, ChatModels.ChatToastActionTriggerStream, ChatUI.AvatarTitlePillView ?, ChatUI.ChatColorProviding, ChatUI.ChatNavigationStackFactory, Swift.Bool, UIViewController, _$s5UIKit29UITableViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatEmail.EmailConversationItem, _$sSS, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, __C.CGRect ?;
+@class ChatAttachmentViewer.AttachmentViewerBuilder, ChatConversationServices.ConversationNavigation, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAttachmentActionTriggerStream, ChatEmail.EmailAttachmentDownloadStream, ChatEmail.EmailAttachmentViewModel ?, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationDetailsBuilder, ChatEmail.EmailConversationView ?, ChatEmail.EmailConversationVisibilityStream, ChatEmail.EmailConversationWorkerPluginPoint, ChatEmail.EmailInboxStateStream, ChatEmail.EmailMessageComposerBuilder, ChatEmail.EmailOutgoingReplyStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailThread, ChatEmail.EmailThreadDetailsStream, ChatEmail.EmailThreadLoadStateStream, ChatModels.ChatToastActionTriggerStream, ChatUI.AvatarTitlePillView ?, ChatUI.ChatColorProviding, ChatUI.ChatNavigationStackFactory, Swift.Bool, UIViewController, _$s5UIKit29UITableViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatEmail.EmailConversationItem, _$sSS, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg, __C.CGRect ?;
 
 @interface ChatEmail.EmailConversationViewController : UIViewController <UITableViewDelegate> { // (Swift)
     /* instance variables */
@@ -14,6 +14,9 @@
     ChatUI.AvatarTitlePillView ? $__lazy_storage_$_titleView;
     __C.UIViewController? $__lazy_storage_$_messageComposerViewController;
     ChatEmail.EmailActionTriggerStream actionTriggerStream;
+    ChatEmail.EmailAttachmentActionTriggerStream attachmentActionTriggerStream;
+    ChatEmail.EmailAttachmentDownloadStream attachmentDownloadStream;
+    ChatAttachmentViewer.AttachmentViewerBuilder attachmentViewerBuilder;
     ChatEmail.EmailAvatarImageLoader avatarImageLoader;
     ChatUI.ChatColorProviding colorProvider;
     ChatEmail.EmailConnectionStream connectionStream;
@@ -37,6 +40,7 @@
     Swift.Bool isComposerHidden;
     Swift.Bool isViewAppeared;
     Swift.Dictionary empty-list Swift.String ChatEmail.EmailConversationItem itemsByID;
+    ChatEmail.EmailAttachmentViewModel ? pendingAttachment;
     __C.CGRect ? quickComposerFrame;
     Swift.Bool scrollsToBottomOnNextApply;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;

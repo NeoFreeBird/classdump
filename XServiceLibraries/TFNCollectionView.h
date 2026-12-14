@@ -36,6 +36,7 @@
 
 /* instance methods */
 - (id)initWithDataViewController:(id)controller collectionViewLayout:(id)layout;
+- (void)layoutSubviews;
 - (void)reloadData;
 - (void)insertItemsAtIndexPaths:(id)paths;
 - (void)moveItemAtIndexPath:(id)path toIndexPath:(id)path;

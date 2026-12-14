@@ -5,7 +5,7 @@
 
 #include "TFNSwiftUIComponentRepresentableViewFactory-Protocol.h"
 
-@class NSObject, NSString, Swift.Bool, UIColor, UIImage, _$sSSSg, _$sSo7UIColorCSg, _$sSo7UIImageCSg, _$sySo9TFNButtonCcSg, __C.TFNButtonSizeClass, __C.TFNButtonStyle;
+@class NSObject, NSString, Swift.Bool, UIColor, UIImage, _$sSSSg, _$sSo7UIColorCSg, _$sSo7UIImageCSg, _$sySo9TFNButtonCcSg, __C.TFNButtonSizeClass, __C.TFNButtonStyle, __C.TFNButtonTitleWeight;
 
 @interface TFNUISwift.TFNButtonConfiguration : NSObject <TFNSwiftUIComponentRepresentableViewFactory> // (Swift)
 
@@ -15,6 +15,7 @@
 @property (nonatomic, copy) NSString *imageName;
 @property (nonatomic) _Bool isFontScalingEnabled;
 @property (nonatomic) long long sizeClass;
+@property (nonatomic) long long titleWeight;
 @property (nonatomic, retain) UIColor *backgroundColor;
 @property (nonatomic) _Bool isRounded;
 @property (nonatomic) long long style;

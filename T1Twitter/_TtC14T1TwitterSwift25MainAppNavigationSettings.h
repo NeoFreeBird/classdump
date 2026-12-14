@@ -16,6 +16,7 @@
     T1TwitterSwift.TabCustomizationConfig ? $__lazy_storage_$_tabCustomizationConfig;
     Swift.AnyObject? tabCustomizationConfigUpdateObserver;
     __C.NSObject? userDataObserver;
+    __C.NSObject? claimsObserver;
     [__C.NSObject] censusObservers;
     T1TwitterSwift.T1CommunitiesAppNavigationEntryVisibilityManager ? $__lazy_storage_$_communitiesAppNavigationEntryVisibilityManager;
 }

@@ -11,10 +11,13 @@
     NSNumber"16@0:8 *page;
     NSNumber"16@0:8 *section;
     NSNumber"16@0:8 *parameters;
+    NSNumber"16@0:8 *logsFunnelDetail;
+    NSNumber"16@0:8 *didSelectRow;
 }
 
 /* class methods */
 + (void)instrumentLegacyMenuSheet:(id)sheet statusViewModel:(id)model account:(id)account controller:(id)controller scribeContext:(id)context;
++ (void)logCaretTouchAttempt:(id)attempt statusViewModel:(id)model account:(id)account controller:(id)controller caretOpensMenu:(_Bool)menu showsPostAboutGlyph:(_Bool)glyph;
 
 /* instance methods */
 - (id)init;

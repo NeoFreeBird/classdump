@@ -10,7 +10,7 @@
 /* class methods */
 + (id)makeContextMenuWithShowOtherOption:(_Bool)option handler:(id /* block */)handler;
 + (_Bool)shouldShowGrokAnalyzeButtonForAuthorViewWithViewModel:(id)model account:(id)account options:(unsigned long long)options displayType:(long long)type;
-+ (long long)inlineActionsViewCountSlotContentWithViewModel:(id)model account:(id)account options:(unsigned long long)options;
++ (long long)inlineActionsViewCountSlotContentWithViewModel:(id)model account:(id)account options:(unsigned long long)options displayType:(long long)type;
 
 /* instance methods */
 - (id)init;

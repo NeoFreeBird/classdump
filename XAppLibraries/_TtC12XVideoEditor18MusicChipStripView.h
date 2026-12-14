@@ -12,6 +12,7 @@
     Swift.Array -> XVideoEditor.MusicPickerModel.Chip chip_SS5title nominal type descriptor for XDesignSystem.Button buttont _chips;
     XVideoEditor.MusicPickerModel.Chip ? _selected;
     Swift.Bool _hasScrolledToStart;
+    Swift.Bool _reducesMotion;
 }
 
 /* instance methods */

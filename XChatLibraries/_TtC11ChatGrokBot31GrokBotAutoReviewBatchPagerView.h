@@ -3,10 +3,12 @@
 #define _TtC11ChatGrokBot31GrokBotAutoReviewBatchPagerView_h
 @import Foundation;
 
-@class UIView, _$s13XDesignSystem6ButtonCMn, _$sSo7UILabelC, _$syycSg;
+@class UIView, _$s13XDesignSystem6ButtonCMn, _$sSS, _$sSo7UILabelC, _$syycSg;
 
 @interface ChatGrokBot.GrokBotAutoReviewBatchPagerView : UIView { // (Swift)
     /* instance variables */
+    Swift.String nextAccessibilityLabel;
+    Swift.String previousAccessibilityLabel;
     nominal type descriptor for XDesignSystem.Button nextButton;
     (() -> ())? onNext;
     (() -> ())? onPrevious;

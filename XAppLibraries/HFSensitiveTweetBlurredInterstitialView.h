@@ -32,6 +32,7 @@
 @property (nonatomic, weak) id <HFSensitiveTweetBlurredInterstitialDelegate> delegate;
 
 /* class methods */
++ (double)controlInsetAboveButton;
 + (double)preferredHeightForWidth:(double)width viewModel:(id)model;
 
 /* instance methods */

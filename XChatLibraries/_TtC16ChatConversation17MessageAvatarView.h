@@ -3,14 +3,14 @@
 #define _TtC16ChatConversation17MessageAvatarView_h
 @import Foundation;
 
-@class ChatConversation.MessageAvatarView.Configuration ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, UIView, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo12UIScrollViewCSgXw, _$syycSg;
+@class ChatConversation.MessageAvatarView.Configuration ?, ChatUI.ChatAvatarVariantImageLoader ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, UIView, _$sSo11UIImageViewC, _$sSo12UIScrollViewCSgXw, _$syycSg;
 
 @interface ChatConversation.MessageAvatarView : UIView { // (Swift)
     /* instance variables */
     __C.UIImageView imageView;
     (() -> ())? onTap;
     weak __C.UIScrollView? scrollView;
-    protocol descriptor for Combine.Cancellable ? imageTask;
+    ChatUI.ChatAvatarVariantImageLoader ? $__lazy_storage_$_avatarLoader;
     ChatConversation.MessageAvatarView.Configuration ? configuration;
     ChatUI.ScrollViewAwareTapGestureRecognizer ? $__lazy_storage_$_tapRecognizer;
 }
@@ -20,6 +20,8 @@
 - (id)initWithCoder:(id)coder;
 - (void)handleTap;
 - (void)layoutSubviews;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
 - (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 

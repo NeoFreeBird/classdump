@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation31MessageAttachmentPostQuotedView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentPostCommunityNoteView, ChatConversation.MessageAttachmentPostQuotedView.Configuration ?, ChatUI.AffiliateBadgeView, ChatUI.ChatImageLoading ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, UIView, _$sSo7UILabelC;
+@class ChatConversation.MessageAttachmentPostCommunityNoteView, ChatConversation.MessageAttachmentPostQuotedView.Configuration ?, ChatUI.AffiliateBadgeView, ChatUI.ChatImageLoading ?, ChatUI.ChatRemoteImageView, ChatUI.MessageSurfaceStyle, ChatUI.PlayIconView, UIView, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentPostQuotedView : UIView { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     ChatUI.ChatRemoteImageView mediaThumbnailView;
     ChatUI.PlayIconView mediaPlayIconView;
     ChatConversation.MessageAttachmentPostCommunityNoteView communityNoteView;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatUI.ChatImageLoading ? imageLoader;
     ChatConversation.MessageAttachmentPostQuotedView.Configuration ? configuration;
 }

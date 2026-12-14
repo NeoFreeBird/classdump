@@ -41,7 +41,6 @@
 + (double)_t1_inlineActionsHeightForViewModel:(id)model options:(unsigned long long)options displayType:(long long)type account:(id)account maximumWidth:(double)width;
 + (id)_t1_inlineActionViewClassesForViewModel:(id)model options:(unsigned long long)options displayType:(long long)type account:(id)account;
 + (_Bool)_t1_shouldShowReplyButtonForDisplayType:(long long)type;
-+ (long long)_t1_viewCountSlotContentForViewModel:(id)model options:(unsigned long long)options account:(id)account displayType:(long long)type;
 + (_Bool)_t1_shouldShowAnalyticsButtonForViewModel:(id)model options:(unsigned long long)options account:(id)account displayType:(long long)type;
 + (_Bool)_t1_shouldShowBookmarkButtonForViewModel:(id)model options:(unsigned long long)options anatomyFeatures:(id)features displayType:(long long)type;
 + (_Bool)t1_shouldShowDownvoteButtonForViewModel:(id)model options:(unsigned long long)options anatomyFeatures:(id)features displayType:(long long)type account:(id)account;

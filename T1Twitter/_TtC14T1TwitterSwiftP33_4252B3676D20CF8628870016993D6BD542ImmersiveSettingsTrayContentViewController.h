@@ -11,6 +11,7 @@
     NSNumber"16@0:8 *toggleStates;
     NSNumber"16@0:8 *segmentSelections;
     NSNumber"16@0:8 *pickerSelections;
+    NSNumber"16@0:8 *pickerToggleStates;
 }
 
 /* instance methods */

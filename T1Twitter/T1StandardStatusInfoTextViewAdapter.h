@@ -16,6 +16,7 @@
 - (void)view:(id)view willMoveToHostView:(id)view;
 - (void)setViewModel:(id)model forView:(id)view;
 - (void)viewModel:(id)model didUpdateWithInfo:(id)info forView:(id)view;
+- (void)_t1_updateView:(id)view withViewModel:(id)model;
 - (id)layoutStateForViewModel:(id)model layoutMetrics:(id)metrics;
 - (_Bool)isLayoutState:(id)state validForViewModel:(id)model layoutMetrics:(id)metrics;
 - (void)_t1_dismissInfoTextTapAction:(id)action forHostView:(id)view;

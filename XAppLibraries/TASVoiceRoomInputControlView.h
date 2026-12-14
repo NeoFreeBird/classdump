@@ -26,6 +26,7 @@
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame sizeClass:(long long)_class style:(long long)style;
 - (id)initWithCoder:(id)coder;
+- (void)applyGlass;
 - (void)didTapButton:(id)button;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 

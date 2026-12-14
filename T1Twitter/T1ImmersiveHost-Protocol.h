@@ -13,10 +13,12 @@
 
 @property (nonatomic, retain) id <T1ImmersivePinnedBar> pinnedBar;
 @property (nonatomic) _Bool defersPresentTransitionSettle;
+@property (nonatomic) _Bool opensPromotedWebsiteSheet;
 @property (nonatomic, readonly) _Bool isDockingToPictureInPicture;
 @property (nonatomic, readonly) UIView *currentCardPlayerView;
 
 /* required instance methods */
+- (id)currentCardStatus;
 - (void)settleDeferredPresentTransition;
 - (void)setRawSearchQueryForNewSession:(id)session;
 - (void)presentTaggedUserListView;

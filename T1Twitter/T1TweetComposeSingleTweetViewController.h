@@ -383,6 +383,7 @@
 - (void)linkPreviewCoordinator:(id)coordinator hideTriggerText:(id)text;
 - (void)linkPreviewCoordinator:(id)coordinator restoreTriggerText:(id)text;
 - (void)videoEmbedComposerPreviewControllerDidShowPreview:(id)preview;
+- (void)videoEmbedComposerPreviewControllerDidFinishLoadingPhoto:(id)photo;
 - (void)videoEmbedComposerPreviewControllerDidRemovePreview:(id)preview;
 - (void)videoEmbedComposerPreviewController:(id)controller didDeclineURL:(id)url;
 - (void)cashTagComposerPreviewControllerDidShowPreview:(id)preview;

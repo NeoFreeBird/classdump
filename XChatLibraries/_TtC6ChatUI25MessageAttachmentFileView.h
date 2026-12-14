@@ -3,10 +3,11 @@
 #define _TtC6ChatUI25MessageAttachmentFileView_h
 @import Foundation;
 
-@class ChatUI.AttachmentLoadingIndicatorView, UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatUI.AttachmentLoadingIndicatorView, ChatUI.MessageSurfaceStyle, UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatUI.MessageAttachmentFileView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     __C.UIView containerView;
     __C.UIImageView iconView;
     ChatUI.AttachmentLoadingIndicatorView loadingIndicator;

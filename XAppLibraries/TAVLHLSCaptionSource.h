@@ -14,6 +14,7 @@
 @property (retain, nonatomic) TAVCaptionStyle *captionStyle;
 @property (weak, nonatomic) id <TAVCaptionSink> captionSink;
 @property (nonatomic) _Bool captionsEnabled;
+@property (copy, nonatomic) id /* block */ captionTextFilter;
 
 /* instance methods */
 - (id)init;

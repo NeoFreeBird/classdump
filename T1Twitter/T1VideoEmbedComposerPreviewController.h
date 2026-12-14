@@ -5,11 +5,12 @@
 
 #include "T1VideoEmbedComposerPreviewControllerDelegate-Protocol.h"
 #include "T1VideoEmbedPreviewView.h"
+#include "TUIImageViewFetchHelperDelegate-Protocol.h"
 #include "_TtP15TwitterComposer43VideoEmbedComposerPreviewControllerProtocol_-Protocol.h"
 
 @class NSObject, NSString, TFNTwitterStatus, TFSTwitterEntityMedia;
 
-@interface T1VideoEmbedComposerPreviewController : NSObject <TwitterComposer.VideoEmbedComposerPreviewControllerProtocol> { // (Swift)
+@interface T1VideoEmbedComposerPreviewController : NSObject <TUIImageViewFetchHelperDelegate, TwitterComposer.VideoEmbedComposerPreviewControllerProtocol> { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *allowedClipRange;
     NSNumber"16@0:8 *account;
@@ -46,6 +47,7 @@
 + (id)embedPathFragmentsFor:(id)_for;
 
 /* instance methods */
+- (void)tui_fetchHelper:(id)helper didUpdateImageFromSource:(long long)source isFinal:(_Bool)final;
 - (id)initWithAccount:(id)account;
 - (void)changePreviewIfNeededForComposerText:(id)text;
 - (void)cancelPendingRequest;

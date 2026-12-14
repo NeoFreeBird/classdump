@@ -44,6 +44,7 @@
 - (_Bool)isNtabRedesignPriorityInboxEnabled;
 - (long long)ntabRedesignMinimumFollowersToShowPriorityTab;
 - (_Bool)isNtabRedesignEqualTabsEnabled;
+- (_Bool)isNtabTitleMeasuredAtDrawnWidthEnabled;
 - (_Bool)isNotificationsBlueVerifiedEnabled;
 - (_Bool)isNotificationsForceURTEmptyStatesEnabled;
 - (long long)verifiedNotificationTabIndex;
@@ -95,7 +96,6 @@
 - (unsigned long long)videoPrefetchRange;
 - (unsigned long long)videoPrefetchVideosKeptInCache;
 - (_Bool)isVideoPrefetchSkipInitialWaitEnabled;
-- (_Bool)canUseNativePictureInPicture;
 - (id)adaptiveMediaParameters;
 - (id)spacesContext;
 - (id)spacesNavigation;
@@ -142,6 +142,8 @@
 - (long long)homeTimelineExtendedReactivityTweetClicksFatigue;
 - (long long)homeTimelineExtendedReactivityTweetClicksFatigueSessionLengthInMinutes;
 - (_Bool)isPCTZipkinMetadataEnabled;
+- (_Bool)isDynamicContentUpdateReloadsOtherRowsOfPostEnabled;
+- (_Bool)isGrokAutoTranslationRebindsBoundStatusBodyEnabled;
 - (_Bool)isProfileBirthdayBalloonOverridesEnabled;
 - (id)profileBirthdayBalloonOverrides;
 - (_Bool)isProfileBirthdayDelightV2Enabled;
@@ -169,6 +171,9 @@
 - (double)f1GameSelectedPollIntervalSeconds;
 - (double)f1GameBackgroundPollIntervalSeconds;
 - (_Bool)isSportsGameAthleteShareEnabled;
+- (_Bool)isSportsGameExpandableHeroEnabled;
+- (_Bool)isSportsGameExpandableHeroAutoOpenEnabled;
+- (_Bool)isSportsGameHeroHighlightsCarouselEnabled;
 - (_Bool)isNflGameChatEnabled;
 - (_Bool)shouldSportsGameChatHideLogos;
 - (id)sportsGameChatTeamPickDisabledLeagues;
@@ -272,9 +277,9 @@
 - (_Bool)isTextGlyphWarmUpEnabled;
 - (_Bool)isPillTextHeightFromLabelEnabled;
 - (_Bool)isImmersiveBackdropLowResolutionEnabled;
-- (_Bool)isComplatPrewarmSkipForPremiumUsersEnabled;
 - (_Bool)isFrameRateMonitorIdleWhenNotScrollingEnabled;
 - (_Bool)isSmallMainThreadWaitsCutEnabled;
+- (_Bool)isFrameRateMonitorAwakeWhileTouchedEnabled;
 - (_Bool)isAddressBookTaskCappedAtLeaveEnabled;
 - (_Bool)isTAVPlaybackPollingReducedEnabled;
 - (_Bool)isTAVCaptionSelectionReadOnceEnabled;

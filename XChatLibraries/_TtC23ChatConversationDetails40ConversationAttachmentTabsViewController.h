@@ -3,16 +3,21 @@
 #define _TtC23ChatConversationDetails40ConversationAttachmentTabsViewController_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationAttachmentCurrentTabStream, ChatConversationDetails.ConversationAttachmentTabBarView, ChatConversationDetails.ConversationAttachmentTabContentBuilding, ChatConversationDetails.ConversationAttachmentTabsPagingView ?, UIViewController, _$sSD -> ChatConversationDetails.ConversationAttachmentTab _$sSo16UIViewControllerC, _$sSa -> ChatConversationDetails.ConversationAttachmentTab, _$sSo12UIScrollViewCSgXw, _$sSo7UIColorC;
+@class ChatConversationDetails.ChatThemeBlurredBackgroundView, ChatConversationDetails.ConversationAttachmentCurrentTabStream, ChatConversationDetails.ConversationAttachmentTabBarView, ChatConversationDetails.ConversationAttachmentTabContentBuilding, ChatConversationDetails.ConversationAttachmentTabsPagingView ?, ChatConversationDetails.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, ChatUI.ChatImageLoading, UIViewController, _$sSD -> ChatConversationDetails.ConversationAttachmentTab _$sSo16UIViewControllerC, _$sSa -> ChatConversationDetails.ConversationAttachmentTab, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewCSgXw, _$sSo7UIColorC;
 
 @interface ChatConversationDetails.ConversationAttachmentTabsViewController : UIViewController { // (Swift)
     /* instance variables */
+    ChatConversationDetails.ChatThemeBlurredBackgroundView chatThemeBackgroundView;
+    ChatConversationDetails.ConversationChatThemeStream conversationChatThemeStream;
+    ChatConversationServices.ConversationChatThemeTintStream conversationChatThemeTintStream;
     ChatConversationDetails.ConversationAttachmentCurrentTabStream currentTabStream;
+    ChatUI.ChatImageLoading imageLoader;
     __C.UIColor surface;
     ChatConversationDetails.ConversationAttachmentTabBarView tabBarView;
     ChatConversationDetails.ConversationAttachmentTabContentBuilding tabBuilder;
     Swift.Array -> ChatConversationDetails.ConversationAttachmentTab tabs;
     ChatConversationDetails.ConversationAttachmentTabsPagingView ? $__lazy_storage_$_pagingView;
+    Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
     Swift.Dictionary -> ChatConversationDetails.ConversationAttachmentTab __C.UIViewController tabViewControllers;
     weak __C.UIScrollView? visibleScrollView;
 }
@@ -21,6 +26,8 @@
 - (id)initWithCoder:(id)coder;
 - (void)loadView;
 - (void)viewDidLoad;
+- (void)viewDidAppear:(_Bool)appear;
+- (void)viewDidDisappear:(_Bool)disappear;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

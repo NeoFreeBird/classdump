@@ -46,6 +46,7 @@
 /* instance methods */
 - (id)eventMetadataWithPresenterResult:(id)result;
 - (id)eventTypeKey;
+- (_Bool)opensVideoExpandWebsiteSheetFromFeatures:(id)features;
 - (id)singularAccessibilityString;
 - (id)pluralAccessibilityString;
 - (id)actionAccessibilityStringWithInfo:(id)info;

@@ -3,19 +3,15 @@
 #define _TtC8ChatSend41ChatSendPaymentReceiptActionHandlerPlugin_h
 @import Foundation;
 
-@class ChatSend.ChatConversationKeyCreator, ChatSend.ChatMessageEnvelopeSender, ChatSend.ChatPaymentReceiptLedger, ChatSend.ChatPlaintextSendGate, ChatSend.ChatSendKeyResolver, ChatSync.ChatProjection, ChatSyncState.ChatActionTrigger, ChatSyncState.ChatSessionScribing, Swift.Bool, _TtCs12_SwiftObject;
+@class ChatSend.ChatOutboxQueueStream, ChatSend.ChatOutgoingMessageBuilder, ChatSend.ChatPaymentReceiptLedger, ChatSync.ChatProjection, ChatSyncState.ChatActionTrigger, _TtCs12_SwiftObject;
 
 @interface ChatSend.ChatSendPaymentReceiptActionHandlerPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatSyncState.ChatActionTrigger trigger;
     ChatSend.ChatPaymentReceiptLedger paymentReceiptLedger;
-    ChatSend.ChatSendKeyResolver keyResolver;
-    ChatSend.ChatConversationKeyCreator keyCreator;
-    ChatSend.ChatMessageEnvelopeSender envelopeSender;
-    ChatSend.ChatPlaintextSendGate plaintextSendGate;
+    ChatSend.ChatOutgoingMessageBuilder messageBuilder;
+    ChatSend.ChatOutboxQueueStream outboxQueueStream;
     ChatSync.ChatProjection projection;
-    ChatSyncState.ChatSessionScribing scriber;
-    Swift.Bool rotatesKeyOnRecipientKeyChange;
 }
 
 @end

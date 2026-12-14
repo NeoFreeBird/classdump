@@ -8,6 +8,7 @@
 /* instance methods */
 - (void)scribeViewImpressionWithParameters:(id)parameters;
 - (id)scribe;
+- (_Bool)scribesScreenshots;
 - (id)scribeParameters;
 - (id)scribeImpressionParameters;
 - (id)scribeItemForIndexPath:(id)path;

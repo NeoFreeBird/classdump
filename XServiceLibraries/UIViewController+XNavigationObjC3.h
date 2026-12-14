@@ -6,7 +6,8 @@
 @interface UIViewController (XNavigationObjC3)
 
 /* instance methods */
-- (id)xnav_popoverSourceViewForBarButtonItem:(id)item;
+- (id)xnav_modalTransition;
+- (void)setXnav_modalTransition:(id)transition;
 
 @end
 

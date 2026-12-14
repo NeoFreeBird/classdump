@@ -3,7 +3,7 @@
 #define _TtC6ChatUI19ChatRemoteImageView_h
 @import Foundation;
 
-@class ChatUI.ChatImageLoading ?, ChatUI.ChatRemoteImageView.LoadRequest ?, Swift.Bool, UIImageView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sySo7UIImageCcSg;
+@class ChatUI.ChatAvatarVariantResolver ?, ChatUI.ChatImageLoading ?, ChatUI.ChatRemoteImageView.LoadRequest ?, ChatUI.ChatRemoteImageView.Source, ChatUI.MediaFadeIn ?, Swift.Bool, UIImageView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sySo7UIImageCcSg;
 
 @interface ChatUI.ChatRemoteImageView : UIImageView { // (Swift)
     /* instance variables */
@@ -12,16 +12,22 @@
     Swift.Bool rendersStaticImage;
     Swift.Bool isSensitiveMedia;
     Swift.Bool showsSensitiveMediaIcon;
-    nominal type descriptor for Foundation.URL ? url;
+    ChatUI.ChatAvatarVariantResolver ? $__lazy_storage_$_avatarResolver;
     ChatUI.ChatRemoteImageView.LoadRequest ? failedRequest;
+    Swift.Bool isObservingAppearance;
+    nominal type descriptor for Foundation.URL ? loadURL;
     ChatUI.ChatRemoteImageView.LoadRequest ? loadedRequest;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_mediaFadeIn;
     ChatUI.ChatRemoteImageView.LoadRequest ? pendingRequest;
+    ChatUI.ChatRemoteImageView.Source source;
     protocol descriptor for Combine.Cancellable ? task;
 }
 
 /* instance methods */
 - (void)dealloc;
 - (void)layoutSubviews;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
 - (id)initWithImage:(id)image;
 - (id)initWithImage:(id)image highlightedImage:(id)image;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

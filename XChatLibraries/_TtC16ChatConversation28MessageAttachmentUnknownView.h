@@ -3,10 +3,11 @@
 #define _TtC16ChatConversation28MessageAttachmentUnknownView_h
 @import Foundation;
 
-@class UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatUI.MessageSurfaceStyle, UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentUnknownView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     __C.UIView containerView;
     __C.UIImageView iconView;
     __C.UILabel nameLabel;

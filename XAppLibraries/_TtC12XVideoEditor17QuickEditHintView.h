@@ -3,13 +3,16 @@
 #define _TtC12XVideoEditor17QuickEditHintView_h
 @import Foundation;
 
-@class UIView, _$sSo11UIImageViewC, _$sSo7UILabelC, _$syycSg;
+@class UIView, XVideoEditor.QuickEditHintSequence.Pose, _$sSo11UIImageViewC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo7UILabelC, _$syycSg;
 
 @interface XVideoEditor.QuickEditHintView : UIView { // (Swift)
     /* instance variables */
     (() -> ())? onActivate;
     __C.UIImageView _chevron;
     __C.UILabel _label;
+    XVideoEditor.QuickEditHintSequence.Pose _pose;
+    __C.UIViewPropertyAnimator? _moveAnimator;
+    __C.UIViewPropertyAnimator? _bounceAnimator;
 }
 
 /* instance methods */

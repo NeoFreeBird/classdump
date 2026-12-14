@@ -3,10 +3,11 @@
 #define _TtC13XDesignSystem13PageIndicator_h
 @import Foundation;
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSaySo7CALayerCG, _$sSi, _$sSo7CALayerC, _$sSo7NSTimerCSg;
+@class Swift.Bool, UIView, XDesignSystem.PageIndicator.Style, _$s12CoreGraphics7CGFloatVMn, _$sSaySo7CALayerCG, _$sSi, _$sSo7CALayerC, _$sSo7NSTimerCSg;
 
 @interface XDesignSystem.PageIndicator : UIView { // (Swift)
     /* instance variables */
+    XDesignSystem.PageIndicator.Style style;
     Swift.Bool fadesOutWhenIdle;
     nominal type descriptor for CoreGraphics.CGFloat fractionalPage;
     __C.CALayer dotsLayer;

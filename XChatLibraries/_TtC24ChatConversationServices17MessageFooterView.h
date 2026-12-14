@@ -3,11 +3,11 @@
 #define _TtC24ChatConversationServices17MessageFooterView_h
 @import Foundation;
 
-@class ChatConversationServices.MessageFooterView.Configuration ?, UIView, _$sSo7UILabelC;
+@class ChatConversationServices.MessageFooterView.Configuration ?, ChatUI.MessageTextShadowLabel, UIView;
 
 @interface ChatConversationServices.MessageFooterView : UIView { // (Swift)
     /* instance variables */
-    __C.UILabel label;
+    ChatUI.MessageTextShadowLabel label;
     ChatConversationServices.MessageFooterView.Configuration ? configuration;
 }
 

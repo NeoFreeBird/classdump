@@ -13,6 +13,7 @@
     /* instance variables */
     @40@0:8:16@24@32 delegate;
     @40@0:8:16@24@32 setNeedsRedrawLastFrameSubject;
+    @40@0:8:16@24@32 wrapsAtMaximumWidth;
     @40@0:8:16@24@32 _text;
     @40@0:8:16@24@32 _frameSize;
     @40@0:8:16@24@32 _videoOrientation;

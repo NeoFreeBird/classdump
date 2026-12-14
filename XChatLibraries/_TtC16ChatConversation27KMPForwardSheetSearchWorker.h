@@ -3,16 +3,17 @@
 #define _TtC16ChatConversation27KMPForwardSheetSearchWorker_h
 @import Foundation;
 
-@class ChatConversation.MessageForwardSheetEligibilityStream, ChatConversationList.ConversationListStateStream, ChatModelsCore.ConversationID, ChatSearch.SearchQueryStream, _$s11XFoundation11AsyncWorkerCN, _$sSo014Subsystem_ios_B27Arm64_mainBaseDmObjectGraph_p, _$sSo014Subsystem_ios_B34Arm64_mainShareSheetSuggestionRepo_p;
+@class ChatConversation.MessageForwardSheetEligibilityStream, ChatConversationList.ConversationListStateStream, ChatGrokBot.GrokBotsInboxEntriesStream, ChatModelsCore.ConversationID ?, ChatSearch.SearchQueryStream, _$s11XFoundation11AsyncWorkerCN, _$sSo014Subsystem_ios_B27Arm64_mainBaseDmObjectGraph_p, _$sSo014Subsystem_ios_B34Arm64_mainShareSheetSuggestionRepo_p;
 
 @interface ChatConversation.KMPForwardSheetSearchWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
     ChatConversation.MessageForwardSheetEligibilityStream eligibilityStream;
     __C.Subsystem_ios_iosArm64_mainShareSheetSuggestionRepo forwardSheetSuggestionRepo;
+    ChatGrokBot.GrokBotsInboxEntriesStream grokBotsInboxEntriesStream;
     ChatConversationList.ConversationListStateStream listStateStream;
     __C.Subsystem_ios_iosArm64_mainBaseDmObjectGraph objectGraph;
     ChatSearch.SearchQueryStream searchQueryStream;
-    ChatModelsCore.ConversationID sourceConversationId;
+    ChatModelsCore.ConversationID ? sourceConversationId;
 }
 
 @end

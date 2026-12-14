@@ -4,8 +4,6 @@
 @import Foundation;
 
 #include "PTVTwitterCameraLiveDelegate-Protocol.h"
-#include "T1BroadcasterLiveChatSession.h"
-#include "T1BroadcasterLiveChatSessionDelegate-Protocol.h"
 #include "T1CameraCaptureLiveModeViewControllerTweetPerspective-Protocol.h"
 #include "T1CameraCaptureViewController.h"
 #include "T1CameraCaptureViewControllerEventHashtagsDelegate-Protocol.h"
@@ -28,7 +26,7 @@
 
 @class CAGradientLayer, NSArray, NSLayoutConstraint, NSString, PTVAPIResponseErrorInfo, PTVBroadcast, TCRAutocompleteController, TCRAutocompleteViewController, TCRComposeAccountAvatarImageView, TFNCircularCountProgressView, TFNPlaceholderTextView, TFNTwitterComposition, TFNViewController, TFSTweetTextCounter, TFSTwitterScribeContext, UIActivityIndicatorView, UIButton, UILabel, UIPanGestureRecognizer, UIScrollView, UITapGestureRecognizer, UIView, UIViewController, XGoLiveBroadcasterCoordinator, XGoLiveFrostedBackgroundView, XGoLivePillView;
 
-@interface T1CameraCaptureLiveModeViewController : TFNViewController <UITextViewDelegate, TCRAutocompleteControllerDelegate, TCRAutocompleteViewControllerDelegate, T1CameraCaptureViewControllerEventHashtagsDelegate, T1ComposePresenterDelegate, T1CameraCaptureViewControllerPlacesDelegate, T1CameraGeoPickerControllerDelegate, TFNCircularCountProgressDataSource, TFSTweetTextCounterContext, T1CameraEventHashtagsViewControllerDelegate, UIGestureRecognizerDelegate, T1BroadcasterLiveChatSessionDelegate, XGoLiveBroadcasterCoordinatorDelegate, PTVTwitterCameraLiveDelegate>
+@interface T1CameraCaptureLiveModeViewController : TFNViewController <UITextViewDelegate, TCRAutocompleteControllerDelegate, TCRAutocompleteViewControllerDelegate, T1CameraCaptureViewControllerEventHashtagsDelegate, T1ComposePresenterDelegate, T1CameraCaptureViewControllerPlacesDelegate, T1CameraGeoPickerControllerDelegate, TFNCircularCountProgressDataSource, TFSTweetTextCounterContext, T1CameraEventHashtagsViewControllerDelegate, UIGestureRecognizerDelegate, XGoLiveBroadcasterCoordinatorDelegate, PTVTwitterCameraLiveDelegate>
 
 @property (readonly, weak, nonatomic) T1CameraCaptureViewController *captureViewController;
 @property (retain, nonatomic) PTVAPIResponseErrorInfo *periscopeAccountAuthenticationErrorInfo;
@@ -39,8 +37,6 @@
 @property (retain, nonatomic) UIButton *stopBroadcastButton;
 @property (retain, nonatomic) XGoLiveFrostedBackgroundView *stopBroadcastBlurView;
 @property (retain, nonatomic) CAGradientLayer *topScrimLayer;
-@property (readonly, nonatomic) _Bool usesXDSChrome;
-@property (readonly, nonatomic) struct CGSize { double x0; double x1; } stopLiveButtonSize;
 @property (nonatomic) _Bool stopButtonDidTransitionToIcon;
 @property (retain, nonatomic) NSLayoutConstraint *stopLiveButtonWidthAnchor;
 @property (retain, nonatomic) T1CameraGeoPickerController *geoPickerController;
@@ -73,7 +69,6 @@
 @property (nonatomic) long long liveBroadcastCapabilityStatus;
 @property (retain, nonatomic) PTVBroadcast *broadcast;
 @property (retain, nonatomic) id <T1CameraCaptureLiveModeViewControllerTweetPerspective> sentStatus;
-@property (retain, nonatomic) T1BroadcasterLiveChatSession *liveChatSession;
 @property (nonatomic) _Bool didDetectAuthenticationError;
 @property (nonatomic) _Bool isPresentingRectifyViewController;
 @property (nonatomic) _Bool presented;
@@ -100,7 +95,7 @@
 - (void)viewDidLayoutSubviews;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)_t1_main_createViews;
-- (void)_t1_main_createProgressViewUsingXDSChrome:(_Bool)xdschrome;
+- (void)_t1_main_createProgressView;
 - (void)updateViewConstraints;
 - (void)_t1_main_createDoubleTapGestureRecognizer;
 - (void)tfn_viewControllerWillSwapWithTransitionCoordinator:(id)coordinator;
@@ -125,7 +120,6 @@
 - (void)_t1_main_stopBroadcast;
 - (void)_t1_action_goLiveButtonDidTouchUp:(id)up;
 - (void)_t1_main_sendTweet;
-- (void)cameraCaptureViewController:(id)controller didChangeAudioScopeEnabled:(_Bool)enabled;
 - (void)_t1_main_handleAuthError:(id)error;
 - (void)_t1_main_presentRectifyViewControllerWithURL:(id)url;
 - (void)_t1_main_rectifyViewControllerDidComplete:(_Bool)complete;
@@ -149,7 +143,6 @@
 - (id)twitterCameraLiveBlockedTwitterIDs;
 - (void)twitterCameraLiveDidStartBroadcast:(id)broadcast;
 - (void)twitterCameraLiveDidStopBroadcast:(id)broadcast;
-- (void)twitterCameraLiveDidSendChatMessage:(id)message;
 - (void)twitterCameraLiveDidFailToStartBroadcastWithError:(id)error;
 - (void)twitterCameraLiveDidUpdateTotalViewerCount:(long long)count;
 - (void)_t1_main_presentBroadcasterMenu;
@@ -161,14 +154,10 @@
 - (void)_t1_main_detachLiveChat;
 - (void)twitterCameraLiveDeleteBroadcast:(id)broadcast;
 - (void)_t1_main_deleteBroadcastTweetAndDismiss:(id)dismiss;
-- (id)twitterCameraLiveViewControllerForProfileFollow:(id)follow;
 - (double)twitterCameraLiveGuestViewsTopMargin;
 - (_Bool)twitterCameraLiveIsGuestBroadcastingCreationEnabled;
 - (void)twitterCameraLiveLogAction:(id)action element:(id)element;
 - (_Bool)twitterCameraLiveShouldUseModalSheetForUserProfile;
-- (void)_t1_main_startLiveChatSessionIfNeeded;
-- (void)_t1_main_stopLiveChatSession;
-- (void)broadcasterLiveChatSession:(id)session didReceiveMessages:(id)messages;
 - (void)_t1_notification_compositionDidSend:(id)send;
 - (void)geoPickerDidSelectPlaceWithPlace:(id)place preciseLocation:(id)location;
 - (void)geoPickerRequestedPresentation;
@@ -218,7 +207,6 @@
 - (void)_t1_main_updateConnectionStatus;
 - (_Bool)_t1_main_isPeriscopeReady;
 - (void)cameraCaptureViewControllerDidChangePeriscopeAccountAuthentication:(id)authentication;
-- (void)cameraCaptureViewController:(id)controller didChangeGuestBroadcastingEnabled:(_Bool)enabled;
 - (id)scribe;
 - (id)scribePage;
 - (id)scribeSection;

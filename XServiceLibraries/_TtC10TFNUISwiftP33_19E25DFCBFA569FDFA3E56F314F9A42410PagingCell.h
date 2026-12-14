@@ -8,12 +8,13 @@
 @interface TFNUISwift.(PagingCell in _19E25DFCBFA569FDFA3E56F314F9A424) : UICollectionViewCell { // (Swift)
     /* instance variables */
     B24@0:8@"NSString"16 host;
+    B24@0:8@"NSString"16 pageClipView;
 }
 
 /* instance methods */
-- (void)prepareForReuse;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
+- (void)prepareForReuse;
 
 @end
 

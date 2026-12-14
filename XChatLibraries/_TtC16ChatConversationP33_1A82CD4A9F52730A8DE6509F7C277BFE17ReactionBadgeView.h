@@ -11,10 +11,12 @@
     @40@0:8:16@24@32 countLabel;
     @40@0:8:16@24@32 borderView;
     @40@0:8:16@24@32 containerView;
+    @40@0:8:16@24@32 sentFillView;
     @40@0:8:16@24@32 $__lazy_storage_$_tapRecognizer;
     @40@0:8:16@24@32 $__lazy_storage_$_longPressInteraction;
     @40@0:8:16@24@32 feedbackGenerator;
     @40@0:8:16@24@32 colorProvider;
+    @40@0:8:16@24@32 bubbleStyle;
     @40@0:8:16@24@32 scrollView;
     @40@0:8:16@24@32 reaction;
     @40@0:8:16@24@32 burstLayer;

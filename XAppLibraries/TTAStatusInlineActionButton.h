@@ -41,6 +41,7 @@
 @property (readonly, nonatomic) long long showDisabledEducationForReason;
 @property (readonly, nonatomic) id <TTACoreStatusViewModel> viewModel;
 @property (readonly, nonatomic) _Bool enabled;
+@property (readonly, nonatomic) _Bool appearsDisabled;
 @property (readonly, nonatomic) UIImageView *imageView;
 @property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } touchInsets;
 @property (readonly, nonatomic) double extraWidth;
@@ -71,6 +72,7 @@
 + (id)buttonImageNameForUIControlState:(unsigned long long)state viewModel:(id)model options:(unsigned long long)options account:(id)account;
 + (_Bool)disablesDisplayOverDarkBackgroundVariantWithViewModel:(id)model account:(id)account;
 + (id)fontForButtonSize:(unsigned long long)size;
++ (id)disabledTintColor;
 + (_Bool)skipsRepeatedWork;
 + (void)setSkipsRepeatedWork:(_Bool)work;
 + (void)performActionBarPass:(id /* block */)pass;

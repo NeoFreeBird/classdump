@@ -5,10 +5,10 @@
 
 #include "PTVBroadcastController.h"
 #include "PTVBroadcastOverflowViewControllerDelegate-Protocol.h"
-#include "PTVShareBroadcastCoordinatorDelegate-Protocol.h"
 #include "PTVShareBroadcastViewControllerDelegate-Protocol.h"
 
 @class NSObject, NSString, NSTimer, UIViewController;
+@protocol PTVShareBroadcastCoordinatorDelegate;
 
 @interface PTVShareBroadcastCoordinator : NSObject <PTVBroadcastOverflowViewControllerDelegate, PTVShareBroadcastViewControllerDelegate> {
     /* instance variables */

@@ -18,6 +18,7 @@
     nominal type descriptor for TFSTwitterCore.TwitterEntityTimestamp ? clipTimestamp;
     __C.UIImage? initialPreviewImage;
     Swift.Bool startsPaused;
+    Swift.Bool opensPromotedWebsiteSheet;
     T1TwitterSwift.BottomBarControlsStateForwardProtocol ? bottomBarStateForwarder;
     Swift.Dictionary empty-list Swift.Int T1TwitterSwift.ImmersiveCardViewProtocol cardViews;
     Swift.Array -> T1TwitterSwift.ImmersiveCardViewProtocol cardReusePool;

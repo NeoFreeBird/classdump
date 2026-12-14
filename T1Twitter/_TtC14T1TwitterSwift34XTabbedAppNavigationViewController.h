@@ -48,6 +48,7 @@
 @property (nonatomic, readonly) id <T1AppNavigation> appNavigation;
 @property (nonatomic, readonly) id <T1TwitterSwift.BottomSegmentController> bottomSegmentController;
 @property (nonatomic, readonly) UIViewController *childViewControllerForStatusBarStyle;
+@property (nonatomic, readonly) UIViewController *childViewControllerForStatusBarHidden;
 @property (nonatomic, readonly) unsigned long long tfn_supportedInterfaceOrientations;
 
 /* instance methods */

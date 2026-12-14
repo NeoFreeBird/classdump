@@ -3,11 +3,12 @@
 #define _TtC16ChatConversation19MessageReactionView_h
 @import Foundation;
 
-@class ChatConversation.MessageReactionView.Alignment, ChatConversation.MessageReactionView.BadgeTransition ?, ChatConversation.MessageReactionView.Configuration ?, ChatModels.ChatReaction _$scSg ->, ChatUI.ChatColorProviding ?, UIView, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewCSgXw;
+@class ChatConversation.MessageReactionView.Alignment, ChatConversation.MessageReactionView.BadgeTransition ?, ChatConversation.MessageReactionView.Configuration ?, ChatModels.ChatMessageItemBubbleStyle, ChatModels.ChatReaction _$scSg ->, ChatUI.ChatColorProviding ?, UIView, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo12UIScrollViewCSgXw;
 
 @interface ChatConversation.MessageReactionView : UIView { // (Swift)
     /* instance variables */
     ChatUI.ChatColorProviding ? colorProvider;
+    ChatModels.ChatMessageItemBubbleStyle bubbleStyle;
     weak __C.UIScrollView? scrollView;
     ChatModels.ChatReaction _$scSg -> onReactionTap;
     ChatModels.ChatReaction _$scSg -> onReactionLongPress;

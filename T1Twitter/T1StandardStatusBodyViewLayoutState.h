@@ -3,7 +3,7 @@
 #define T1StandardStatusBodyViewLayoutState_h
 @import Foundation;
 
-@class NSNumber, TFNComposableViewLayoutState;
+@class NSNumber, TFNComposableViewLayoutState, TFSTwitterGrokTranslation;
 
 @interface T1StandardStatusBodyViewLayoutState : TFNComposableViewLayoutState
 
@@ -11,6 +11,7 @@
 @property (retain, nonatomic) NSNumber *validForHashflagVersion;
 @property (nonatomic) _Bool validForFocalTweetIncompleteQuotedStatus;
 @property (nonatomic) _Bool noteTweetInlineExpanded;
+@property (retain, nonatomic) TFSTwitterGrokTranslation *grokTranslatedPost;
 @property (nonatomic) _Bool showingAutoTranslated;
 @property (nonatomic) long long translationState;
 

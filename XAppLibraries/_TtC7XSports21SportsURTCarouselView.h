@@ -3,10 +3,11 @@
 #define _TtC7XSports21SportsURTCarouselView_h
 @import Foundation;
 
-@class UIView, XSports.SportsChipCarouselView XSports.SportsLeaguePillChipView, XSports.SportsScheduleCarouselView, XSports.SportsURTCarouselRouter, XSports.SportsURTCarouselStore, _$sSSSg, _$sSa -> XSports.SportsURTCarouselView.Entry, _$sSa -> XSports.SportsURTCarouselView.Pill, _$sSo16TIPImagePipelineCSg, _$sSo16UIViewControllerCSgXw;
+@class UIView, XSports.SportsChipCarouselView XSports.SportsLeaguePillChipView, XSports.SportsLeague _$s_SSSa -> XSports.SportsPlayVideoChapter _$sGSo16UIViewControllerCtScMYccSg, XSports.SportsScheduleCarouselView, XSports.SportsURTCarouselRouter, XSports.SportsURTCarouselStore, _$sSSSg, _$sSa -> XSports.SportsURTCarouselView.Entry, _$sSa -> XSports.SportsURTCarouselView.Pill, _$sSo16TIPImagePipelineCSg, _$sSo16UIViewControllerCSgXw;
 
 @interface XSports.SportsURTCarouselView : UIView { // (Swift)
     /* instance variables */
+    XSports.SportsLeague  first-element-marker Swift.StringSwift.Array -> XSports.SportsPlayVideoChapter _$sGSo16UIViewControllerCtScMYccSg onPlayHighlights;
     weak __C.UIViewController? hostViewController;
     XSports.SportsChipCarouselView XSports.SportsLeaguePillChipView pillCarousel;
     XSports.SportsURTCarouselStore store;

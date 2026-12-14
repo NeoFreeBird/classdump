@@ -91,6 +91,7 @@
     struct { struct os_unfair_lock_s { unsigned int _os_unfair_lock_opaque; } lock; struct atomic_flag { _Atomic _Bool _Value; } predicate; } _compositionPersistenceManagerOnceToken;
     NSObject<OS_dispatch_queue> *_isActiveQueue;
     _Bool _autoRefreshAccountUser;
+    _Bool _hasObservedAccountUserDetails;
     _Bool _loadedBasicInfo;
     _Bool _loadedDetailInfo;
     struct { struct os_unfair_lock_s { unsigned int _os_unfair_lock_opaque; } lock; struct atomic_flag { _Atomic _Bool _Value; } predicate; } _communitiesContextToken;
@@ -537,6 +538,7 @@
 + (id)sanitizeApplicationState;
 + (id)sanitizeAccountDetails;
 + (id)sanitizeDrafts;
++ (void)removeSavedPostsOfAccounts:(id)accounts;
 + (id)twitterRulesURL;
 + (id)twitterFollowArticleURL;
 + (id)clientApplicationID;
@@ -754,6 +756,8 @@
 - (_Bool)isStatusAssimilationComparesNotePivotByValueEnabled;
 - (_Bool)isAvatarNetworkImageFadeEnabled;
 - (_Bool)isNotificationsFacepileAnimationEnabled;
+- (_Bool)isNotificationsChangeAnimationEnabled;
+- (_Bool)isNotificationsUnreadOnEveryTabEnabled;
 - (_Bool)isNotificationsPushRepermissionPromptEnabled;
 - (_Bool)isConversationControlChangeTooltipEnabled;
 - (_Bool)isConversationControlPersistenceEnabled;
@@ -821,6 +825,7 @@
 - (_Bool)isScribeImmersiveStreamResultsEnabled;
 - (_Bool)isScribeNestedQuotedTweetImpressionEnabled;
 - (_Bool)isScribeFlushOnPromotedLatencySensitiveEventEnabled;
+- (_Bool)isScribeLingerRestartsWhenListReappearsEnabled;
 - (long long)hydrationDurationScribingThresholdMS;
 - (_Bool)isPollSwiftMigrationPollingCardEnabled;
 - (_Bool)isComposerPollRemoveRestoreFocusEnabled;
@@ -833,8 +838,6 @@
 - (_Bool)isOnboardingFunnelSensitiveContentPromptEnabled;
 - (_Bool)isStampRallyFeatureEnabled;
 - (_Bool)shouldShowStampGalleryInDashMenu;
-- (_Bool)isDummyTest1FeatureEnabled;
-- (_Bool)isDummyTest1FeatureEnabledNoImpression;
 - (void)muteConversation:(id)conversation responseBlock:(id /* block */)block;
 - (void)unmuteConversation:(id)conversation responseBlock:(id /* block */)block;
 - (void)private_updateConversationMutingForStatus:(id)status mute:(_Bool)mute responseBlock:(id /* block */)block;

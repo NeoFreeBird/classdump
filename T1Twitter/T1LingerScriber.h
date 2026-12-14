@@ -24,6 +24,8 @@
     double _lastKnownCellHeight;
     _Bool _isApplicationActive;
     _Bool _isLifecycleFlushEnabled;
+    _Bool _startsNewPeriodAfterSkippedReload;
+    unsigned long long _knownSkippedReloadCount;
     TFNLingerFairViewTimeSession *_fairViewTimeSession;
 }
 
@@ -43,6 +45,7 @@
 - (void)startLinger;
 - (void)stopLinger;
 - (void)_t1_endLingerForCell:(id)cell;
+- (void)_t1_startNewViewingPeriodIfListSkippedReload:(id)reload forCell:(id)cell;
 - (double)_t1_scribedHeightForCell:(id)cell;
 - (void)_startLingerIfNeeded;
 - (_Bool)_visibilityCriteriaMetForCell:(id)cell withVisibilityPercentage:(double)percentage;

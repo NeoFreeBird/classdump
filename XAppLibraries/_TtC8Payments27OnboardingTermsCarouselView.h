@@ -5,13 +5,12 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class UIView, _$s13XDesignSystem13PageIndicatorCMn, _$sSa -> Payments.SlideView, _$sSi, _$sSo12UIScrollViewC, _$sSo6UIViewC;
+@class UIView, _$s13XDesignSystem13PageIndicatorCMn, _$sSa -> Payments.SlideView, _$sSi, _$sSo12UIScrollViewC;
 
 @interface Payments.OnboardingTermsCarouselView : UIView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     __C.UIScrollView scrollView;
     nominal type descriptor for XDesignSystem.PageIndicator pageIndicator;
-    __C.UIView bottomBorderView;
     Swift.Array -> Payments.SlideView slideViews;
     Swift.Int currentPage;
 }

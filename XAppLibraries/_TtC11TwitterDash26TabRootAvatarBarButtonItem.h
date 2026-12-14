@@ -14,6 +14,7 @@
     __C.UILongPressGestureRecognizer longPressRecognizer;
     nominal type descriptor for Combine.AnyCancellable ? badgeCancellable;
     nominal type descriptor for Combine.AnyCancellable ? liveCohostUserCancellable;
+    nominal type descriptor for Combine.AnyCancellable ? hostsCohostedLiveVideoCancellable;
 }
 
 @property (nonatomic, copy) NSString *accessibilityValue;

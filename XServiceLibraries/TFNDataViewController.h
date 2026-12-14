@@ -53,6 +53,7 @@
     NSNumber *_overridenContentBreakLength;
     NSDictionary *_savedScrollPositionForReload;
     _Bool _asyncUpdatesHeldByWait;
+    id /* block */ _contextMenuTabBarRestore;
     NSMutableSet *_indexPathsForCellSizeUpdate;
     TFNDataViewUpdateImageCache *_updateImageCache;
     TFNEstimatedRowHeightTableViewDelegateProxy *_estimatedRowHeightTableViewDelegateProxy;
@@ -93,6 +94,7 @@
 @property (readonly, nonatomic) _Bool hidesVerticalSafeAreaFromRows;
 @property (readonly, nonatomic) struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } visibleCellsRectInWindowSpace;
 @property (readonly, nonatomic) _Bool needsUpdate;
+@property (readonly, nonatomic) unsigned long long skippedLayoutMetricsReloadCount;
 @property (nonatomic) _Bool shouldReloadDataOnFirstViewWillAppear;
 @property (nonatomic) _Bool defersUpdatesWhileEditingTextInput;
 @property (nonatomic) _Bool dataViewUpdatesAreAnimated;
@@ -126,6 +128,8 @@
 + (Class)tableViewClass;
 + (_Bool)isWaitingReloadKeepsScrollEnabled;
 + (void)setWaitingReloadKeepsScrollEnabled:(_Bool)enabled;
++ (_Bool)isSkippedLayoutMetricsReloadCountEnabled;
++ (void)setSkippedLayoutMetricsReloadCountEnabled:(_Bool)enabled;
 + (id)dataViewAccessibilityIdentifierForClass:(Class)_class;
 
 /* instance methods */
@@ -191,10 +195,14 @@
 - (void)tableView:(id)view willPerformPreviewActionForMenuWithConfiguration:(id)configuration animator:(id)animator;
 - (id)tableView:(id)view previewForHighlightingContextMenuWithConfiguration:(id)configuration;
 - (id)tableView:(id)view previewForDismissingContextMenuWithConfiguration:(id)configuration;
+- (void)tableView:(id)view willDisplayContextMenuWithConfiguration:(id)configuration animator:(id)animator;
+- (void)tableView:(id)view willEndContextMenuInteractionWithConfiguration:(id)configuration animator:(id)animator;
 - (id)collectionView:(id)view contextMenuConfigurationForItemAtIndexPath:(id)path point:(struct CGPoint { double x0; double x1; })point;
 - (void)collectionView:(id)view willPerformPreviewActionForMenuWithConfiguration:(id)configuration animator:(id)animator;
 - (id)collectionView:(id)view previewForHighlightingContextMenuWithConfiguration:(id)configuration;
 - (id)collectionView:(id)view previewForDismissingContextMenuWithConfiguration:(id)configuration;
+- (void)collectionView:(id)view willDisplayContextMenuWithConfiguration:(id)configuration animator:(id)animator;
+- (void)collectionView:(id)view willEndContextMenuInteractionWithConfiguration:(id)configuration animator:(id)animator;
 - (id)tableView:(id)view itemsForBeginningDragSession:(id)session atIndexPath:(id)path;
 - (long long)numberOfSectionsInTableView:(id)view;
 - (long long)numberOfSectionsInCollectionView:(id)view;
@@ -228,6 +236,7 @@
 - (double)viewPercentageInVisibleCellsRect:(id)rect;
 - (id)calculatedLayoutMetrics;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
+- (void)tfn_layoutMetricsWereKeptAfterTraitCollectionChange;
 - (id)indexPathForElementWithScrollPositionIdentifier:(id)identifier inView:(id)view;
 - (id)scrollPositionIdentifierForElementAtIndexPath:(id)path inView:(id)view;
 - (void)updateIfNeeded;
@@ -255,6 +264,7 @@
 - (id)tfn_calculatedLayoutMetricsForItemAtIndexPath:(id)path;
 - (_Bool)dataViewWillUpdate:(long long)update;
 - (void)dataViewDidUpdate:(long long)update animated:(_Bool)animated;
+- (void)dataViewDidLayoutSubviews;
 - (void)dataViewDidDisplay;
 - (void)dataViewDidEndDisplaying;
 - (void)dateFormatChanged;

@@ -5,7 +5,7 @@
 
 #include "TFNCellVisibilityBroadcasterDelegate-Protocol.h"
 
-@class NSObject, _$s10TFNUISwift20BadgesImageGeneratorCMn ?, _$s10TwitterURT19URTFeedbackExecutorMp ?, _$s10TwitterURT20URTFeedbackPresenterMp ?, _$s14TwitterUISwift10UserBadgerVMn ?, _$sSo10NSMapTableC T1TwitterSwift.URTTimelineNotificationTableRowAdapter.ItemCacheKey T1TwitterSwift.URTTimelineNotificationCell.ViewModel, _$sSo16TIPImagePipelineC, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC, _$sSo25TUCUnifiedCardViewFactory_p, _$sSo26TFNItemsDataViewControllerCSgXw;
+@class NSObject, Swift.Bool, _$s10TFNUISwift20BadgesImageGeneratorCMn ?, _$s10TwitterURT19URTFeedbackExecutorMp ?, _$s10TwitterURT20URTFeedbackPresenterMp ?, _$s14TwitterUISwift10UserBadgerVMn ?, _$sSo10NSMapTableC T1TwitterSwift.URTTimelineNotificationTableRowAdapter.ItemCacheKey T1TwitterSwift.URTTimelineNotificationCell.ViewModel, _$sSo16TIPImagePipelineC, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC, _$sSo25TUCUnifiedCardViewFactory_p, _$sSo26TFNItemsDataViewControllerCSgXw;
 
 @interface T1TwitterSwift.URTTimelineNotificationTableRowAdapter : NSObject <TFNCellVisibilityBroadcasterDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,8 @@
     __C.TFSTwitterScribeContext scribeContext;
     __C.TIPImagePipeline imagePipeline;
     __C.TUCUnifiedCardViewFactory unifiedCardViewFactory;
+    Swift.Bool measuresTitleAtDrawnWidth;
+    Swift.Bool changeAnimationEnabled;
     weak __C.TFNItemsDataViewController? dataViewController;
     nominal type descriptor for TwitterUISwift.UserBadger ? $__lazy_storage_$_userBadger;
     nominal type descriptor for TFNUISwift.BadgesImageGenerator ? $__lazy_storage_$_userBadgesImageGenerator;

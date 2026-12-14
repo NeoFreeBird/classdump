@@ -6,7 +6,7 @@
 #include "UIViewControllerAnimatedTransitioning-Protocol.h"
 #include "UIViewControllerInteractiveTransitioning-Protocol.h"
 
-@class ChatAttachmentViewer.AttachmentViewerSourceProviding ?, ChatAttachmentViewer.AttachmentViewerZoomable ?, ChatAttachmentViewer.ZoomMorphCornerMaskDriver ?, NSObject, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$sSaySo6UIViewCG, _$sSi, _$sSo22UIViewPropertyAnimatorCSg, _$sSo36UIViewControllerContextTransitioning_pSg, _$sSo6UIViewCSg, __C.CACornerMask, __C.CGRect, __C.CGRect ?;
+@class ChatAttachmentViewer.AttachmentViewerSourceProviding ?, ChatAttachmentViewer.AttachmentViewerZoomable ?, ChatAttachmentViewer.ZoomMorphCornerMaskDriver ?, NSObject, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$sSaySo6UIViewCG, _$sSi, _$sSo22UIViewPropertyAnimatorCSg, _$sSo36UIViewControllerContextTransitioning_pSg, _$sSo6UIViewCSg, _$sSo6UIViewCSgXw, __C.CACornerMask, __C.CGRect, __C.CGRect ?;
 
 @interface ChatAttachmentViewer.AttachmentViewerZoomAnimator : NSObject <UIViewControllerAnimatedTransitioning, UIViewControllerInteractiveTransitioning> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     ChatAttachmentViewer.AttachmentViewerSourceProviding ? sourceProvider;
     __C.UIViewControllerContextTransitioning? transitionContext;
     ChatAttachmentViewer.AttachmentViewerZoomable ? viewer;
+    weak __C.UIView? presentedView;
     __C.UIView? snapshot;
     [__C.UIView] forwardOverlays;
     ChatAttachmentViewer.ZoomMorphCornerMaskDriver ? cornerMaskDriver;

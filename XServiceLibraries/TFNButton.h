@@ -29,6 +29,7 @@
 @property (nonatomic) double imageToTitlePadding;
 @property (readonly, nonatomic) _Bool imageTrailsLabel;
 @property (nonatomic) _Bool fontScalingEnabled;
+@property (nonatomic) long long titleWeight;
 @property (nonatomic) _Bool ignoreDefaultContentEdgeInsetUpdates;
 @property (retain, nonatomic) UIColor *borderColor;
 @property (nonatomic) _Bool shouldTriggerHapticFeedback;
@@ -70,6 +71,9 @@
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })titleEdgeInsetsForLayout:(long long)layout effectiveUserInterfaceLayoutDirection:(long long)direction imageToTitlePadding:(double)padding;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })imageEdgeInsetsForLayout:(long long)layout effectiveUserInterfaceLayoutDirection:(long long)direction imageToTitlePadding:(double)padding;
 + (id)fontForSizeClass:(long long)_class isFontScalingEnabled:(_Bool)enabled;
++ (id)fontForSizeClass:(long long)_class titleWeight:(long long)weight isFontScalingEnabled:(_Bool)enabled;
++ (id)_tfn_boldFontForSizeClass:(long long)_class isFontScalingEnabled:(_Bool)enabled;
++ (id)_tfn_mediumFontForSizeClass:(long long)_class isFontScalingEnabled:(_Bool)enabled;
 + (struct CGSize { double x0; double x1; })imageSizeForSizeClass:(long long)_class;
 + (double)imageToTitlePaddingForSizeClass:(long long)_class;
 + (id)_tfn_imageForImageNamed:(id)named withSize:(struct CGSize { double x0; double x1; })size imageRenderingMode:(long long)mode;

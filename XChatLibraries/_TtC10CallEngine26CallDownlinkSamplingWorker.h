@@ -3,14 +3,14 @@
 #define _TtC10CallEngine26CallDownlinkSamplingWorker_h
 @import Foundation;
 
-@class CallEngine.CallPeerReconnectingStream, CallMedia.CallDownlinkStream, CallMedia.CallMediaSessionControlling, CallMedia.CallMediaStatisticsStream, CallModels.CallConnectionStateStream, CallModels.CallPhaseStream, DispatchQueue, Swift.Bool, _$s11XFoundation11AsyncWorkerCN, _$s11XFoundation11TimerStreamCMn;
+@class CallEngine.CallPeerReconnectingStream, CallEngine.CallVisibleConnectionStateStream, CallMedia.CallDownlinkStream, CallMedia.CallMediaSessionControlling, CallMedia.CallMediaStatisticsStream, CallModels.CallPhaseStream, DispatchQueue, Swift.Bool, _$s11XFoundation11AsyncWorkerCN, _$s11XFoundation11TimerStreamCMn;
 
 @interface CallEngine.CallDownlinkSamplingWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
     CallMedia.CallMediaSessionControlling callMediaSessionStream;
     CallMedia.CallMediaStatisticsStream callMediaStatisticsStream;
     CallMedia.CallDownlinkStream callDownlinkStream;
-    CallModels.CallConnectionStateStream callConnectionStateStream;
+    CallEngine.CallVisibleConnectionStateStream callVisibleConnectionStateStream;
     CallEngine.CallPeerReconnectingStream callPeerReconnectingStream;
     CallModels.CallPhaseStream callPhaseStream;
     nominal type descriptor for XFoundation.TimerStream timerStream;

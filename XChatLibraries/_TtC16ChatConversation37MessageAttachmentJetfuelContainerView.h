@@ -3,10 +3,11 @@
 #define _TtC16ChatConversation37MessageAttachmentJetfuelContainerView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentJetfuelContainerView.CachedSize ?, ChatConversation.MessageAttachmentURLView, ChatModels.JetfuelAttachment ?, UIView, _$s10JetfuelSDK13EventsHandlerMp ?, _$s12CoreGraphics7CGFloatVMn, _$s8XJetfuel0A7RuntimeCMn ?, _$sSSSg, _$sSo16UIViewControllerCSgXw, _$sSo6UIViewCSg;
+@class ChatConversation.MessageAttachmentJetfuelContainerView.CachedSize ?, ChatConversation.MessageAttachmentURLView, ChatModels.JetfuelAttachment ?, ChatUI.MessageSurfaceStyle, UIView, _$s10JetfuelSDK13EventsHandlerMp ?, _$s12CoreGraphics7CGFloatVMn, _$s8XJetfuel0A7RuntimeCMn ?, _$sSSSg, _$sSo16UIViewControllerCSgXw, _$sSo6UIViewCSg;
 
 @interface ChatConversation.MessageAttachmentJetfuelContainerView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     __C.UIView? contentView;
     ChatConversation.MessageAttachmentURLView fallbackView;
     ChatModels.JetfuelAttachment ? attachment;

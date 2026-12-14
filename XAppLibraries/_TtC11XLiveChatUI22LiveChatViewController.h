@@ -42,6 +42,7 @@
     XLiveChatUI.LiveChatSurface surface;
     Swift.Bool suppressesErrorToasts;
     Swift.Bool showsLoadingShimmer;
+    Swift.Bool composerRestsOnWindowSafeArea;
     __C.NSCache<__C.NSString, __C.NSValue> cellSizeCache;
     nominal type descriptor for CoreGraphics.CGFloat ? cellSizeCacheWidth;
     Swift.Bool hasCompletedInitialContentLayout;

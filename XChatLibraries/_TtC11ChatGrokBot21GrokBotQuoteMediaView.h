@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot21GrokBotQuoteMediaView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotMessageViewModel.Attachment ?, ChatUI.PlayIconView, UIView, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC;
+@class ChatGrokBot.GrokBotMessageViewModel.Attachment ?, ChatUI.MediaFadeIn ?, ChatUI.PlayIconView, UIView, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC;
 
 @interface ChatGrokBot.GrokBotQuoteMediaView : UIView { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     ChatUI.PlayIconView playIconView;
     ChatGrokBot.GrokBotMessageViewModel.Attachment ? attachment;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? loadTask;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_mediaFadeIn;
 }
 
 /* instance methods */

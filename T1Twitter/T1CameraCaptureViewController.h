@@ -23,12 +23,11 @@
 #include "T1CameraServiceAuthorizationViewControllerDelegate-Protocol.h"
 #include "T1PeriscopeAccount.h"
 #include "TFNSwappingContainerViewControllerHelperDelegate-Protocol.h"
-#include "TFNTooltipDelegate-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
 @class NSArray, NSString, PTVAPIResponseErrorInfo, PTVTwitterCameraViewController, TFNSwappingContainerViewControllerHelper, TFNTwitterAccount, TFNViewController, TFSTimer, TFSTwitterScribeContext, UIButton, UILayoutGuide, UIPinchGestureRecognizer, UIStackView, UITapGestureRecognizer, UIView, UIViewController, XGoLiveBroadcasterEngine;
 
-@interface T1CameraCaptureViewController : TFNViewController <PTVTwitterCameraCommonDelegate, T1CameraAccountGeoDataProviderUpdaterDelegate, T1CameraEventHashtagsFetcherDelegate, T1CameraModeSelectorViewControllerDelegate, T1CameraPlacesFetcherDelegate, T1CameraServiceAuthorizationViewControllerDelegate, TFNSwappingContainerViewControllerHelperDelegate, TFNTooltipDelegate, UIGestureRecognizerDelegate> {
+@interface T1CameraCaptureViewController : TFNViewController <PTVTwitterCameraCommonDelegate, T1CameraAccountGeoDataProviderUpdaterDelegate, T1CameraEventHashtagsFetcherDelegate, T1CameraModeSelectorViewControllerDelegate, T1CameraPlacesFetcherDelegate, T1CameraServiceAuthorizationViewControllerDelegate, TFNSwappingContainerViewControllerHelperDelegate, UIGestureRecognizerDelegate> {
     /* instance variables */
     _Bool _cameraControlsHidden;
     _Bool _controlsHidden;
@@ -72,10 +71,7 @@
 @property (retain, nonatomic) UIStackView *controlsStackView;
 @property (retain, nonatomic) UIButton *backButton;
 @property (retain, nonatomic) UILayoutGuide *cameraButtonsLayoutGuide;
-@property (retain, nonatomic) UIButton *cameraGuestBroadcastingButton;
-@property (retain, nonatomic) UIButton *heartsEnabledButton;
 @property (retain, nonatomic) T1CameraControlButton *chatSettingsButton;
-@property (retain, nonatomic) UIButton *cameraAudioScopeButton;
 @property (retain, nonatomic) UIButton *cameraFlipButton;
 @property (retain, nonatomic) UIButton *cameraFlashButton;
 @property (nonatomic) unsigned long long selectedChatSetting;
@@ -100,6 +96,7 @@
 
 /* class methods */
 + (_Bool)canPresentWithTraitCollection:(id)collection;
++ (_Bool)supportsTraitCollection:(id)collection;
 + (void)loadCanPresentWithTraitCollection:(id)collection completion:(id /* block */)completion;
 + (id)configuredCameraForAttachments:(id)attachments attachmentTypes:(unsigned long long)types host:(unsigned long long)host account:(id)account enableLive:(_Bool)live presentationTraitCollection:(id)collection;
 
@@ -116,8 +113,6 @@
 - (id)_t1_main_loadLiveModeViewController;
 - (void)_t1_main_updateCameraSessionMode;
 - (void)_t1_main_updateBroadcastingFeatures;
-- (_Bool)usesXDSChrome;
-- (_Bool)usesLiveMediaGoLive;
 - (void)_t1_main_authenticatePeriscope;
 - (void)_t1_main_updateAccountGeoDataProviderUpdater;
 - (void)_t1_main_updatePlacesFetcher;
@@ -142,7 +137,6 @@
 - (void)setControlsHidden:(_Bool)hidden withAnimationOptions:(unsigned long long)options;
 - (void)_t1_main_updateControlsWithAnimationOptions:(unsigned long long)options;
 - (void)_t1_main_updateCameraControlsWithAnimationOptions:(unsigned long long)options;
-- (_Bool)isGuestBroadcastingEnabled;
 - (_Bool)isDismissable;
 - (void)setDisablesDismissal:(_Bool)dismissal;
 - (void)setCameraHidden:(_Bool)hidden;
@@ -163,17 +157,10 @@
 - (void)_t1_main_loadBackButtonWithConstraints:(id)constraints;
 - (void)_t1_main_updateBackButtonWithAnimationOptions:(unsigned long long)options;
 - (void)_t1_main_loadCameraButtonsLayoutGuideWithConstraints:(id)constraints;
-- (void)_t1_main_loadCameraGuestBroadcastingButton;
-- (void)_t1_main_loadHeartsEnabledButton;
 - (void)_t1_main_loadChatSettingsButton;
 - (void)buildChatSettingOptions;
-- (void)_t1_main_updateCameraGuestBroadcastingButtonWithAnimationOptions:(unsigned long long)options;
-- (void)_t1_main_loadCameraAudioScopeButton;
-- (void)_t1_main_updateCameraAudioScopeButtonWithAnimationOptions:(unsigned long long)options;
-- (void)_t1_main_updateCameraAudioScopeButtonDisplayWithAnimationOptions:(unsigned long long)options;
 - (void)_t1_main_loadCameraFlipButton;
 - (void)_t1_main_updateCameraFlipButtonWithAnimationOptions:(unsigned long long)options;
-- (void)_t1_main_updateHeartsEnabledButtonWithAnimationOptions:(unsigned long long)options;
 - (void)_t1_main_updateChatSettingsButtonWithAnimationOptions:(unsigned long long)options;
 - (void)_t1_main_loadCameraFlashButton;
 - (void)_t1_main_updateCameraFlashButtonWithAnimationOptions:(unsigned long long)options;
@@ -208,15 +195,9 @@
 - (void)viewControllerDidDismissAnimated:(_Bool)animated;
 - (void)_t1_action_backButtonDidTouchUpInside:(id)inside;
 - (void)dismissWithResult:(id)result;
-- (void)_t1_action_cameraGuestBroadcastingButtonDidTouchUpInside:(id)inside;
-- (void)_t1_action_heartsEnabledButtonDidTouchUpInside:(id)inside;
 - (id)chatSettingLabelForOption:(unsigned long long)option;
 - (id)chatSettingIconForOption:(unsigned long long)option;
 - (id)chatSettingMenuItemForChatSettingOption:(unsigned long long)option;
-- (void)_t1_main_updateForGuestBroadcastingButtonSelectedAnimated:(_Bool)animated;
-- (void)_t1_main_triggerGuestBroadcastingTooltipWithLabel:(id)label event:(id)event;
-- (void)_t1_action_cameraAudioScopeButtonDidTouchUpInside:(id)inside;
-- (void)_t1_main_updateForAudioButtonSelectedAnimated:(_Bool)animated;
 - (void)_t1_action_cameraFlipButtonDidTouchUpInside:(id)inside;
 - (void)_t1_main_flipCameraDevicePosition;
 - (void)_t1_main_updateCameraDevicePosition;
@@ -236,8 +217,6 @@
 - (void)setCameraZoomValue:(double)value;
 - (double)cameraZoomValue;
 - (void)didDoubleTapPreBroadcast;
-- (void)showInformationalChatMessage:(id)message;
-- (void)ingestLiveChatMessage:(id)message;
 - (_Bool)isCameraRecording;
 - (void)startVideoRecordingWithWorkingDirectory:(id)directory;
 - (void)stopVideoRecording;
@@ -265,7 +244,6 @@
 - (void)_t1_main_updateEventHashtags;
 - (void)cameraPlacesFetcher:(id)fetcher didFetchCurrentPlaces:(id)places error:(id)error;
 - (void)cameraEventHashtagsFetcher:(id)fetcher didFetchCurrentEventHashtags:(id)hashtags error:(id)error;
-- (void)tooltipDidTap:(id)tap;
 - (id)initialCompositionText;
 - (void)setInitialCompositionText:(id)text;
 - (_Bool)isCameraControlsHidden;

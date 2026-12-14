@@ -3,7 +3,7 @@
 #define _TtCC14T1TwitterSwift27URTTimelineNotificationCell9ViewModel_h
 @import Foundation;
 
-@class NSObject, Swift.Bool, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.DismissType, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.LuckyCharm, _$s14GraphQLScalars29TimelineNotificationMediaSizeOMn ?, _$sSSSg, _$sSa -> _$s10TwitterURT16HydratedFromUserVMn, _$sSo14TUCUnifiedCardCSg, _$sSo17T1StatusViewModel_pSg, _$sSo17TFNTwitterAccountC, _$sSo22TFNAttributedTextModelC, _$sSo22TFNAttributedTextModelCSg, _$sSo22TFNAttributedTextModelCyYaScMYccSg, _$sSo23TFSTwitterScribeContextC, __C.TTACoreStatusOptions;
+@class NSObject, Swift.Bool, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.DismissType, T1TwitterSwift.URTTimelineNotificationCell.ViewModel.LuckyCharm, _$s14GraphQLScalars29TimelineNotificationMediaSizeOMn ?, _$sSS, _$sSSSg, _$sSa -> _$s10TwitterURT16HydratedFromUserVMn, _$sSa -> _$ss5Int64VMn, _$sSo14TUCUnifiedCardCSg, _$sSo17T1StatusViewModel_pSg, _$sSo17TFNTwitterAccountC, _$sSo22TFNAttributedTextModelC, _$sSo22TFNAttributedTextModelCSg, _$sSo22TFNAttributedTextModelCyYaScMYccSg, _$sSo23TFSTwitterScribeContextC, __C.TTACoreStatusOptions;
 
 @interface T1TwitterSwift.URTTimelineNotificationCell.ViewModel : NSObject { // (Swift)
     /* instance variables */
@@ -28,6 +28,9 @@
     Swift.Bool showingAutoTranslation;
     Swift.Bool shouldDisplayInlineMediaThumbnail;
     Swift.String? inlineMediaThumbnailURL;
+    Swift.Bool measuresTitleAtDrawnWidth;
+    Swift.String titleText;
+    Swift.Array -> nominal type descriptor for Swift.Int64 targetStatusIDs;
 }
 
 /* instance methods */

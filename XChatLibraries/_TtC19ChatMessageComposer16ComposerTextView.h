@@ -7,7 +7,7 @@
 #include "UITextPasteDelegate-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
 
-@class ChatMessageComposer.ComposerTextView.Layout, ChatMessageComposer.MessageComposerTextViewModel ?, ChatUI.ChatColorProviding, NSArray, Swift.Bool, UIBezierPath, UITextView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s7Combine14AnyCancellableCMn ?, _$sSa -> ChatMessageComposer.ComposerTextView.FittingSizeKey key_ __C.CGSize sizet, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo7UILabelCSg, _$sySbcSg, _$syycSg;
+@class ChatMessageComposer.ComposerTextView.Layout, ChatMessageComposer.MessageComposerTextViewModel ?, ChatUI.ChatColorProviding, NSArray, Swift.Bool, UIBezierPath, UITextView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s7Combine14AnyCancellableCMn ?, _$sSa -> ChatMessageComposer.ComposerTextView.FittingSizeKey key_ __C.CGSize sizet, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo7UIColorCSg, _$sSo7UILabelCSg, _$sySbcSg, _$syycSg;
 
 @interface ChatMessageComposer.ComposerTextView : UITextView <UIGestureRecognizerDelegate, UITextPasteDelegate, UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     ChatMessageComposer.MessageComposerTextViewModel ? viewModel;
     Swift.Bool isSingleLine;
     ChatUI.ChatColorProviding colorProvider;
+    __C.UIColor? chatThemeTint;
     __C.UILabel? $__lazy_storage_$_placeholderLabel;
     __C.UITapGestureRecognizer? $__lazy_storage_$_tapGestureRecognizer;
     ChatMessageComposer.ComposerTextView.Layout layout;

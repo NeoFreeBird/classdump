@@ -5,10 +5,11 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatGrokBot.GrokBotSharedMarkdownRenders, ChatGrokBot.GrokBotSharedMarkdownTextDecoratorFactory, ChatGrokBot.GrokBotSharedMarkdownView.Configuration ?, ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotTextInteractionContext, ChatUI.ScrollViewAwarePressGestureRecognizer ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, GrokMarkdownUI.MarkdownContentView, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSaySo6UIViewCG, _$sSo19UIGestureRecognizerCSgXw;
+@class ChatGrokBot.GrokBotSharedMarkdownRenders, ChatGrokBot.GrokBotSharedMarkdownTextDecoratorFactory, ChatGrokBot.GrokBotSharedMarkdownView.Configuration ?, ChatGrokBot.GrokBotSharedMarkdownViewListener ?, ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotTextInteractionContext, ChatUI.ScrollViewAwarePressGestureRecognizer ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, GrokMarkdownUI.MarkdownContentView, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSaySo6UIViewCG, _$sSo19UIGestureRecognizerCSgXw;
 
 @interface ChatGrokBot.GrokBotSharedMarkdownView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
+    ChatGrokBot.GrokBotSharedMarkdownViewListener ? listener;
     ChatGrokBot.GrokBotTextEntityHit _$scSg -> onEntityLongPress;
     ChatGrokBot.GrokBotTextEntityHit _$scSg -> onEntityTap;
     ChatGrokBot.GrokBotTextInteractionContext interactionContext;
@@ -27,6 +28,7 @@
 - (_Bool)gestureRecognizer:(id)recognizer shouldRecognizeSimultaneouslyWithGestureRecognizer:(id)recognizer;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;
+- (id)hitTest:(struct CGPoint { double x0; double x1; })test withEvent:(id)event;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 - (void)traitCollectionDidChange:(id)change;
 - (void)handleTap:(id)tap;

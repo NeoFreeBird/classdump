@@ -3,11 +3,12 @@
 #define _TtC7XSports24SportsImpactWordmarkView_h
 @import Foundation;
 
-@class UIView, XSports.SportsImpactWordmarkView.Motion, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> XSports.SportsAnimationKeyframe, _$sSa -> XSports.SportsImpactWordmarkView.LetterStack, _$sSa -> __C.CGPoint, _$sSo7UIColorC;
+@class UIView, XSports.SportsImpactWordmarkView.Motion, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> XSports.SportsAnimationKeyframe, _$sSa -> XSports.SportsImpactWordmarkView.LetterStack, _$sSa -> __C.CGPoint, _$sSo6UIViewC, _$sSo7UIColorC;
 
 @interface XSports.SportsImpactWordmarkView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for CoreGraphics.CGFloat ? verticalFocus;
+    __C.UIView lettersView;
     Swift.Array -> XSports.SportsImpactWordmarkView.LetterStack letters;
     Swift.Array -> __C.CGPoint letterAnchors;
     __C.UIColor primaryColor;

@@ -9,7 +9,6 @@
     /* instance variables */
     XVideoEditor.MusicCatalog _catalog;
     nominal type descriptor for Combine.PassthroughSubject  empty-list () nominal type descriptor for Swift.Never _changes;
-    nominal type descriptor for Combine.PassthroughSubject  empty-list () nominal type descriptor for Swift.Never _failures;
     [Swift.String : Swift.Bool] _toggled;
     Swift.Dictionary empty-list Swift.String XVideoEditor.MusicBookmarks._Request _requests;
     Swift.Int _generation;

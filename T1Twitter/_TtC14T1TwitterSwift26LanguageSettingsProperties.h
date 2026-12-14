@@ -3,9 +3,12 @@
 #define _TtC14T1TwitterSwift26LanguageSettingsProperties_h
 @import Foundation;
 
-@class _TtCs12_SwiftObject;
+@class _$sSo17TFNTwitterAccountC, _TtCs12_SwiftObject;
 
-@interface T1TwitterSwift.LanguageSettingsProperties : Swift._SwiftObject // (Swift)
+@interface T1TwitterSwift.LanguageSettingsProperties : Swift._SwiftObject { // (Swift)
+    /* instance variables */
+    __C.TFNTwitterAccount account;
+}
 
 @end
 

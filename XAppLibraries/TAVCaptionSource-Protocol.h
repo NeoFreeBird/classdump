@@ -9,8 +9,9 @@
 
 @required
 
-@property (weak, nonatomic) id <TAVCaptionSink> captionSink;
+@property (nonatomic, weak) id <TAVCaptionSink> captionSink;
 @property (nonatomic) _Bool captionsEnabled;
+@property (nonatomic, copy) id /* block */ captionTextFilter;
 
 @optional
 

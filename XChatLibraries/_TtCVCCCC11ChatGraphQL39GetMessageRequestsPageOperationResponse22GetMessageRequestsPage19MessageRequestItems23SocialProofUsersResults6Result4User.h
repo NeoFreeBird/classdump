@@ -3,12 +3,13 @@
 #define _TtCVCCCC11ChatGraphQL39GetMessageRequestsPageOperationResponse22GetMessageRequestsPage19MessageRequestItems23SocialProofUsersResults6Result4User_h
 @import Foundation;
 
-@class ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Avatar ?, ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Core ?, _$s14GraphQLScalars13NumericStringVMn, _TtCs12_SwiftObject;
+@class ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Avatar ?, ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Core ?, ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.DarkAvatar ?, _$s14GraphQLScalars13NumericStringVMn, _TtCs12_SwiftObject;
 
 @interface ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Avatar ? avatar;
     ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.Core ? core;
+    ChatGraphQL.GetMessageRequestsPageOperationResponse.GetMessageRequestsPage.MessageRequestItems.SocialProofUsersResults.Result.User.DarkAvatar ? dark_avatar;
     nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 

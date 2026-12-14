@@ -15,6 +15,7 @@
     __C.UILabel fareLabel;
     ChatGrokBot.GrokBotFlightAirlineMarkView markView;
     __C.UILabel nameLabel;
+    __C.UILabel noteLabel;
     __C.UILabel priceLabel;
     __C.UIControl selectControl;
     __C.UIView tintView;

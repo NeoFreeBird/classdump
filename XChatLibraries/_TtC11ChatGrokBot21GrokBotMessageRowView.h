@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatConversationServices.MessageFooterView, ChatGrokBot.GrokBotAvatarHostView, ChatGrokBot.GrokBotBubbleView, ChatGrokBot.GrokBotFileAttachmentView, ChatGrokBot.GrokBotLinkListView, ChatGrokBot.GrokBotMediaGridView, ChatGrokBot.GrokBotMessageContextMenuInteraction ?, ChatGrokBot.GrokBotMessageSwipeHandler ?, ChatGrokBot.GrokBotPagePreviews ?, ChatGrokBot.GrokBotQuoteView, ChatGrokBot.GrokBotReactionsView, ChatGrokBot.GrokBotShoppingPicksView, ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotXPostCardView ?, ChatGrokBot.GrokBotXPostTap _$scSg ->, ChatModels.AudioPlaybackStream ?, ChatUI.MessageDoubleTapInteraction ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, Swift.Bool, UIView, _$s10Foundation3URLVMn ? ChatGrokBot.GrokBotMessageViewModel.Attachment _$sYacSg, _$sSDySS ChatGrokBot.GrokBotModelPreview, _$sSa -> ChatGrokBot.GrokBotFileAttachmentView, _$sSa -> ChatGrokBot.GrokBotMessageViewModel.Attachment, _$sSa -> ChatGrokBot.GrokBotVoiceAttachmentView, _$sSo11UIImageViewC, _$sSo12UIScrollViewCSgXw, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UIButtonC, _$sySSSgcSg, _$sySS_So6UIViewCtcSg, _$sySScSg, _$sySi_S2iSo6UIViewCtcSg, _$sySicSg, _$sySo6UIViewCcSg, _$syycSg;
+@class ChatConversationServices.MessageFooterView, ChatGrokBot.GrokBotAvatarHostView, ChatGrokBot.GrokBotBubbleView, ChatGrokBot.GrokBotFileAttachmentView, ChatGrokBot.GrokBotLinkListView, ChatGrokBot.GrokBotMediaGridView, ChatGrokBot.GrokBotMessageContextMenuInteraction ?, ChatGrokBot.GrokBotMessageSwipeAreaView, ChatGrokBot.GrokBotMessageSwipeHandler ?, ChatGrokBot.GrokBotPagePreviews ?, ChatGrokBot.GrokBotQuoteView, ChatGrokBot.GrokBotReactionsView, ChatGrokBot.GrokBotShoppingPicksView, ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotURLCardView ?, ChatGrokBot.GrokBotXPostCardView ?, ChatGrokBot.GrokBotXPostTap _$scSg ->, ChatModels.AudioPlaybackStream ?, ChatUI.MessageDoubleTapInteraction ?, ChatUI.ScrollViewAwareTapGestureRecognizer ?, Swift.Bool, UIView, _$s10Foundation3URLVMn ? ChatGrokBot.GrokBotMessageViewModel.Attachment _$sYacSg, _$sSDySS ChatGrokBot.GrokBotModelPreview, _$sSa -> ChatGrokBot.GrokBotFileAttachmentView, _$sSa -> ChatGrokBot.GrokBotMessageViewModel.Attachment, _$sSa -> ChatGrokBot.GrokBotVoiceAttachmentView, _$sSo11UIImageViewC, _$sSo12UIScrollViewCSgXw, _$sSo28UILongPressGestureRecognizerCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UIButtonC, _$sySSSgcSg, _$sySS_So6UIViewCtcSg, _$sySScSg, _$sySi_S2iSo6UIViewCtcSg, _$sySicSg, _$sySo6UIViewCcSg, _$syycSg;
 
 @interface ChatGrokBot.GrokBotMessageRowView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -45,6 +45,7 @@
     __C.UIButton replyCountButton;
     __C.UIImageView likeIconView;
     __C.UIImageView replyIconView;
+    ChatGrokBot.GrokBotMessageSwipeAreaView swipeAreaView;
     __C.UIView swipeContentView;
     ChatGrokBot.GrokBotMessageContextMenuInteraction ? $__lazy_storage_$_bubbleContextMenuInteraction;
     ChatUI.MessageDoubleTapInteraction ? $__lazy_storage_$_bubbleDoubleTapInteraction;
@@ -57,6 +58,7 @@
     Swift.Bool isFromUser;
     ChatGrokBot.GrokBotXPostCardView ? postCardView;
     Swift.Bool showsAvatarColumn;
+    ChatGrokBot.GrokBotURLCardView ? urlCardView;
     Swift.Array -> ChatGrokBot.GrokBotMessageViewModel.Attachment voiceAttachments;
     Swift.Array -> ChatGrokBot.GrokBotVoiceAttachmentView voiceViews;
 }
@@ -66,6 +68,7 @@
 - (_Bool)gestureRecognizer:(id)recognizer shouldRecognizeSimultaneouslyWithGestureRecognizer:(id)recognizer;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
+- (id)hitTest:(struct CGPoint { double x0; double x1; })test withEvent:(id)event;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 - (void)didTap;

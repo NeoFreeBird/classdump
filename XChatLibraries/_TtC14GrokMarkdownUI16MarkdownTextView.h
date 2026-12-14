@@ -5,7 +5,7 @@
 
 #include "UITextViewDelegate-Protocol.h"
 
-@class GrokMarkdownCore.CustomUITextView ?, GrokMarkdownRenderer.ViewHierarchy.ViewComponent, GrokMarkdownUI.MarkdownContentViewModel, GrokMarkdownUI.MarkdownTextDecorator ?, GrokMarkdownUI.MarkdownTextDecoratorFactory ?, Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn width_AA6heighttSg, _$sSo18NSAttributedStringCSg, _$sySa -> GrokCardsModels.CitationCard _$sGcSg, _$syycSg, __C.CGSize ?;
+@class GrokMarkdownCore.CustomUITextView ?, GrokMarkdownRenderer.ViewHierarchy.ViewComponent, GrokMarkdownUI.DetectedDataMarking ?, GrokMarkdownUI.MarkdownContentViewModel, GrokMarkdownUI.MarkdownTextDecorator ?, GrokMarkdownUI.MarkdownTextDecoratorFactory ?, Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn width_AA6heighttSg, _$sSo18NSAttributedStringCSg, _$sySa -> GrokCardsModels.CitationCard _$sGcSg, _$syycSg, __C.CGSize ?;
 
 @interface GrokMarkdownUI.MarkdownTextView : UIView <UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -22,11 +22,14 @@
     __C.NSAttributedString? lastAppliedText;
     GrokMarkdownUI.MarkdownTextDecorator ? textDecorator;
     GrokMarkdownUI.MarkdownTextDecoratorFactory ? textDecoratorFactory;
+    GrokMarkdownUI.DetectedDataMarking ? detectedDataMarking;
 }
 
 /* instance methods */
 - (_Bool)textView:(id)view shouldInteractWithURL:(id)url inRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range interaction:(long long)interaction;
 - (id)textView:(id)view menuConfigurationForTextItem:(id)item defaultMenu:(id)menu;
+- (id)textView:(id)view primaryActionForTextItem:(id)item defaultAction:(id)action;
+- (void)textView:(id)view textItemMenuWillDisplayForTextItem:(id)item animator:(id)animator;
 - (id)textView:(id)view editMenuForTextInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range suggestedActions:(id)actions;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;

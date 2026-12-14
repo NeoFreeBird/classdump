@@ -26,7 +26,6 @@
     Swift.Bool isControlChannelEnabled;
     CallMedia.CallAudioRedundancy audioRedundancy;
     CallSFU.RtcPollConfiguration pollConfiguration;
-    Swift.Bool closesForRebuild;
     Swift.String? http3Host;
     CallMedia.CallNetworkPreference _$syYbcSg networkPreference;
     CallMedia.CallIceCheckRate iceCheckRate;

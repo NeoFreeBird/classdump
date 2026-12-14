@@ -3,13 +3,11 @@
 #define _TtC19ChatMessageComposer47MessageRateLimitUpsellTrayContentViewController_h
 @import Foundation;
 
-@class ChatMessageComposer.MessageRateLimitUpsellRecipientHeroView, ChatModels.ComplatPlanNameProviding, ChatUI.ChatImageLoading, _$s10Foundation3URLVMn ?, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$sSo7UILabelC, _$syyc;
+@class ChatMessageComposer.MessageRateLimitUpsellRecipientHeroView, ChatModels.ComplatPlanNameProviding, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$sSo7UILabelC, _$syyc;
 
 @interface ChatMessageComposer.MessageRateLimitUpsellTrayContentViewController : type metadata for XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
-    nominal type descriptor for Foundation.URL ? avatarURL;
     ChatModels.ComplatPlanNameProviding complatPlanNames;
-    ChatUI.ChatImageLoading imageLoader;
     () -> () onUpgrade;
     ChatMessageComposer.MessageRateLimitUpsellRecipientHeroView heroView;
     __C.UILabel titleLabel;
@@ -18,7 +16,6 @@
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
-- (void)viewDidLoad;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

@@ -57,6 +57,8 @@
 - (id)accessibilityCustomUCActions;
 - (_Bool)hasURL;
 - (_Bool)openURL;
+- (id)currentDestination;
+- (id)_tuc_componentViewWithURL;
 - (id)accessibilityLabelForSuperview;
 - (id)previewConfigurationForLocation:(struct CGPoint { double x0; double x1; })location;
 - (id)_tuc_accessibilityDestinationsString:(id)string;

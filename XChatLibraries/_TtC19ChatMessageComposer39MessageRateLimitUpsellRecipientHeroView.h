@@ -3,11 +3,11 @@
 #define _TtC19ChatMessageComposer39MessageRateLimitUpsellRecipientHeroView_h
 @import Foundation;
 
-@class UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatUI.ChatRemoteImageView, UIView, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatMessageComposer.MessageRateLimitUpsellRecipientHeroView : UIView { // (Swift)
     /* instance variables */
-    __C.UIImageView avatarImageView;
+    ChatUI.ChatRemoteImageView avatarImageView;
     __C.UILabel nameLabel;
     __C.UILabel handleLabel;
     __C.UIImageView verifiedBadgeImageView;

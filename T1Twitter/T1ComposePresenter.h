@@ -32,6 +32,7 @@
 /* class methods */
 + (void)_configureTwitterTextForAccount:(id)account;
 + (id)preparedComposerViewControllerForSessionConfig:(id)config;
++ (_Bool)canRecordVideoForPendingSongWithTraitCollection:(id)collection;
 
 /* instance methods */
 - (id)init;
@@ -45,6 +46,7 @@
 - (void)_presentCamera;
 - (_Bool)_shouldPresentRedesignedVideoRecorder;
 - (_Bool)_shouldPresentComposerHostingMediaCapture;
+- (_Bool)_isPhoneWithCameraForPendingSong:(id)song;
 - (_Bool)_isOpenedPhoneWithCamera:(id)camera;
 - (_Bool)_shouldDeferCameraAuthorizationToRecorder;
 - (void)_presentComposerHostingMediaCapture;

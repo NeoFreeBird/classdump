@@ -20,7 +20,7 @@
     signed char _loadedStates[4];
     long long _loadedSources[4];
     _Bool _swipeActionsEnabled;
-    _Bool _didUnloadPicturesInReusePool;
+    signed char _picturesState;
 }
 
 @property (readonly, nonatomic) UIView<TTACoreLayoutableStatusView> *statusView;
@@ -62,6 +62,8 @@
 - (void)willDisplayInDataViewController:(id)controller atIndexPath:(id)path;
 - (void)didDisplayInDataViewController:(id)controller atIndexPath:(id)path visibleIntersection:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })intersection;
 - (void)didEndDisplayingInDataViewController:(id)controller reason:(unsigned long long)reason;
+- (void)_t1_unloadPicturesUnlessShownAgainThisPass;
+- (void)_t1_unloadPendingPictures;
 - (void)animateHighlightedFlash:(id /* block */)flash;
 - (void)_t1_accountUserDefaultsDidUpdate:(id)update;
 - (void)_handlePhotoLoadedEvent:(unsigned long long)event imageIndex:(id)index source:(long long)source error:(id)error;

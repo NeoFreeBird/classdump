@@ -3,7 +3,7 @@
 #define _TtC7XSports32SportsGameHighlightsCarouselCell_h
 @import Foundation;
 
-@class UICollectionViewCell, XDiffableCollection.DiffableView, XSports.SportsGameHighlightsCarouselCell.Content ?, XSports.SportsHorizontalEdgeFade, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession _$sSgSS_So6UIViewCSo12UIScrollViewCtcSg, _$s12CoreGraphics7CGFloatVMn ?, _$sSo11UIImageViewC, _$sSo12UIScrollViewCycSg, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sySScSg;
+@class Swift.Bool, UICollectionViewCell, XDiffableCollection.DiffableView, XSports.SportsGameHighlightsCarouselCell.Content ?, XSports.SportsHorizontalEdgeFade, XSports.SportsImageLoader ?, XSports.SportsInlineVideoSession _$sSgSS_So6UIViewCSo12UIScrollViewCtcSg, _$s12CoreGraphics7CGFloatVMn ?, _$sSo11UIImageViewC, _$sSo12UIScrollViewCycSg, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sySScSg;
 
 @interface XSports.SportsGameHighlightsCarouselCell : UICollectionViewCell { // (Swift)
     /* instance variables */
@@ -20,6 +20,7 @@
     XSports.SportsHorizontalEdgeFade edgeFade;
     XSports.SportsGameHighlightsCarouselCell.Content ? content;
     nominal type descriptor for CoreGraphics.CGFloat ? renderedCardWidth;
+    Swift.Bool areVideosOnScreen;
 }
 
 /* instance methods */

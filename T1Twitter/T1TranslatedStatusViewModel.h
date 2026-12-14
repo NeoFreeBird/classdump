@@ -324,6 +324,7 @@
 - (id)fullNoteTextDisplayTextModel;
 - (id)_t1_fullNoteTextDisplayTextModel;
 - (id)_t1_displayTextModel;
+- (id)_t1_trailingArticleEntityURL;
 - (id)socialBadgeName;
 - (id)socialContextBannerText;
 - (id)accessibilitySocialContextBannerText;

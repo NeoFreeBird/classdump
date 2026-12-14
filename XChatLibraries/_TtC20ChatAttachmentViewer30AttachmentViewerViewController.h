@@ -36,6 +36,7 @@
     Swift.Bool isKeyboardVisible;
     Swift.Bool isImmersive;
     Swift.Bool chromeWasVisibleBeforeZoom;
+    Swift.Bool isPresentationComplete;
     __C.UITapGestureRecognizer? $__lazy_storage_$_immersiveTapRecognizer;
 }
 
@@ -55,6 +56,7 @@
 - (void)traitCollectionDidChange:(id)change;
 - (void)viewDidLayoutSubviews;
 - (void)viewDidAppear:(_Bool)appear;
+- (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)dismissViewControllerAnimated:(_Bool)animated completion:(id /* block */)completion;
 - (void)handleImmersiveTap:(id)tap;

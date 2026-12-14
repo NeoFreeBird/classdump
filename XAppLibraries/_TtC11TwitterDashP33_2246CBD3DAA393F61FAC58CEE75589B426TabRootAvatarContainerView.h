@@ -12,6 +12,7 @@
     @40@0:8:16@24@32 liveRingView;
     @40@0:8:16@24@32 liveFaceBadgeView;
     @40@0:8:16@24@32 liveCohostUser;
+    @40@0:8:16@24@32 hostsCohostedLiveVideo;
     @40@0:8:16@24@32 isInVerticalColumn;
 }
 

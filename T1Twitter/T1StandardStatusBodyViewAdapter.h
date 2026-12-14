@@ -6,11 +6,12 @@
 #include "TTAStatusBodyTextViewDelegate-Protocol.h"
 #include "_TtP14T1TwitterSwift43T1StatusNoteTweetInlineMediaSupportDelegate_-Protocol.h"
 
-@class NSString, TFNComposableViewAdapter;
+@class NSString, TFNComposableViewAdapter, TFSTwitterGrokTranslation;
 
 @interface T1StandardStatusBodyViewAdapter : TFNComposableViewAdapter <TTAStatusBodyTextViewDelegate, T1TwitterSwift.T1StatusNoteTweetInlineMediaSupportDelegate> {
     /* instance variables */
     _Bool _isListeningForHashflagNotifications;
+    TFSTwitterGrokTranslation *_boundGrokTranslatedPost;
 }
 
 @property (readonly, nonatomic) _Bool hasURL;
@@ -40,6 +41,8 @@
 - (void)viewModel:(id)model didUpdateWithInfo:(id)info forView:(id)view;
 - (id)layoutStateForViewModel:(id)model layoutMetrics:(id)metrics;
 - (_Bool)isLayoutState:(id)state validForViewModel:(id)model layoutMetrics:(id)metrics;
+- (id)_t1_availableGrokTranslatedPostForViewModel:(id)model;
+- (_Bool)_t1_isGrokTranslatedPost:(id)post staleForViewModel:(id)model;
 - (unsigned long long)_t1_displayTextOptionsForViewModel:(id)model features:(id)features;
 - (void)_t1_hashflagImageDidDownload;
 - (void)bodyTextView:(id)view didTapActiveTextRange:(id)range;

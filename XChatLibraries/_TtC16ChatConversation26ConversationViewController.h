@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatConversation.ConversationFooterPlugin ?, ChatConversation.ConversationFooterPluginPoint, ChatConversation.ConversationHeaderPluginPoint, ChatConversation.ConversationNavigationBarBuilder, ChatConversation.ConversationNavigationBarDeclarationStream, ChatConversation.ConversationNavigationBarWorkerPluginPoint ?, ChatConversation.ConversationTargetMessageStream, ChatConversation.ConversationView ?, ChatConversation.ConversationViewVisibilityStream, ChatConversation.ConversationWorkerPluginPoint, ChatConversation.MessageListBuilder, ChatConversation.MessageListViewControllable _$s_So16UIViewControllerCXcSg, ChatConversationDetails.ConversationDetailsBuilder, ChatConversationServices.ConversationChatThemeTintStream, ChatConversationServices.TargetMessage ?, ChatCreateConversation.CreateConversationBuilder, ChatInboxServices.InboxActionTriggerStream, ChatUI.ChatNavigationStackFactory, ChatUI.UITraitCollectionStream, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg;
+@class ChatConversation.ConversationFooterPlugin ?, ChatConversation.ConversationFooterPluginPoint, ChatConversation.ConversationHeaderPluginPoint, ChatConversation.ConversationNavigationBarBuilder, ChatConversation.ConversationNavigationBarDeclarationStream, ChatConversation.ConversationNavigationBarWorkerPluginPoint ?, ChatConversation.ConversationTargetMessageStream, ChatConversation.ConversationView ?, ChatConversation.ConversationWorkerPluginPoint, ChatConversation.MessageListBuilder, ChatConversation.MessageListViewControllable _$s_So16UIViewControllerCXcSg, ChatConversationDetails.ConversationDetailsBuilding, ChatConversationServices.ConversationChatThemeTintStream, ChatConversationServices.TargetMessage ?, ChatCreateConversation.CreateConversationBuilder, ChatInboxServices.InboxActionTriggerStream, ChatUI.ChatNavigationStackFactory, ChatUI.UITraitCollectionStream, ChatUI.ViewControllerVisibilityStream, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UIViewControllerCSg;
 
 @interface ChatConversation.ConversationViewController : UIViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     __C.UIViewController? footerViewController;
     __C.UIViewController? headerViewController;
     ChatConversationServices.ConversationChatThemeTintStream conversationChatThemeTintStream;
-    ChatConversationDetails.ConversationDetailsBuilder conversationDetailsBuilder;
+    ChatConversationDetails.ConversationDetailsBuilding conversationDetailsBuilder;
     ChatConversation.ConversationFooterPluginPoint conversationFooterPluginPoint;
     ChatConversation.ConversationHeaderPluginPoint conversationHeaderPluginPoint;
     ChatConversation.ConversationNavigationBarBuilder conversationNavigationBarBuilder;
@@ -26,7 +26,7 @@
     ChatConversationServices.TargetMessage ? targetMessage;
     ChatConversation.ConversationTargetMessageStream targetMessageStream;
     ChatUI.UITraitCollectionStream traitCollectionStream;
-    ChatConversation.ConversationViewVisibilityStream viewVisibilityStream;
+    ChatUI.ViewControllerVisibilityStream viewVisibilityStream;
     ChatConversation.ConversationView ? $__lazy_storage_$_internalView;
     ChatConversation.ConversationNavigationBarWorkerPluginPoint ? conversationNavigationBarWorkerPluginPoint;
     ChatConversation.ConversationFooterPlugin ? footerPlugin;

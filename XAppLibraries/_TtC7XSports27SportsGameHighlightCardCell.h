@@ -3,7 +3,7 @@
 #define _TtC7XSports27SportsGameHighlightCardCell_h
 @import Foundation;
 
-@class UICollectionViewCell, XSports.SportsGameHighlightCardCell.Content ?, XSports.SportsInlineVideoSession ?, _$sSSSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class Swift.Bool, UICollectionViewCell, XSports.SportsGameHighlightCardCell.Content ?, XSports.SportsInlineVideoSession ?, _$sSSSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsGameHighlightCardCell : UICollectionViewCell { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     XSports.SportsGameHighlightCardCell.Content ? content;
     XSports.SportsInlineVideoSession ? videoSession;
     Swift.String? installedTweetID;
+    Swift.Bool isVideoOnScreen;
 }
 
 /* instance methods */

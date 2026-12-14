@@ -14,7 +14,6 @@
 
 @property (nonatomic, readonly) PTVBroadcast *broadcast;
 @property (nonatomic, readonly) _Bool broadcastIsOnline;
-@property (nonatomic) _Bool isAudioScopeSelected;
 @property (nonatomic, retain) CLLocation *twitterLocation;
 @property (nonatomic) _Bool isApplicationInBackground;
 
@@ -28,7 +27,6 @@
 - (void)flipCamera;
 - (void)associateTweetIDWithCurrentBroadcast:(id)broadcast amplifyProgramID:(id)id;
 - (void)associateTweetIDWithCurrentBroadcast:(id)broadcast amplifyProgramID:(id)id;
-- (void)showInformationalChatMessage:(id)message;
 
 @optional
 

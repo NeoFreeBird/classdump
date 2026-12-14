@@ -95,6 +95,7 @@
 - (void)_statusWasEdited:(id)edited;
 - (void)_dismissBottomOverlay;
 - (void)_t1_updateStatusCellsIfLayoutIsInvalidForViewModels:(id)models;
+- (void)_t1_setNeedsReloadIfNotVisibleAndShowingOtherCopiesOfViewModel:(id)model;
 - (id)tableViewController:(id)controller didSelectViewModel:(id)model withOptions:(id)options atIndexPath:(id)path scribeSection:(id)section scribeComponent:(id)component impressionParameters:(id)parameters;
 - (id)logScribesForController:(id)controller beforeSelectingViewModel:(id)model atIndexPath:(id)path scribeSection:(id)section scribeComponent:(id)component impressionParameters:(id)parameters clickLeakageParameters:(id)parameters;
 - (id)_zoomProviderForDataViewController:(id)controller account:(id)account;

@@ -55,11 +55,14 @@
     B24@0:8@"NSString"16 reduceTransparencyCancellable;
     B24@0:8@"NSString"16 appliedStatusBarStyle;
     B24@0:8@"NSString"16 appliedForegroundStatusBarStyle;
+    B24@0:8@"NSString"16 appliedStatusBarHidden;
     B24@0:8@"NSString"16 contentCoversBar;
     B24@0:8@"NSString"16 configurationApplications;
     B24@0:8@"NSString"16 appliedSearchController;
     B24@0:8@"NSString"16 searchPresentationRequest;
     B24@0:8@"NSString"16 restingPageInsets;
+    B24@0:8@"NSString"16 reportedItemFrames;
+    B24@0:8@"NSString"16 needsItemFramesReport;
     B24@0:8@"NSString"16 reportedDisablingVerticalBar;
 }
 

@@ -9,6 +9,7 @@
 #include "T1InlineMediaView.h"
 #include "T1InlineMediaViewDelegate-Protocol.h"
 #include "T1InlineVideoFacadeView.h"
+#include "T1InlineVideoView.h"
 #include "T1InlineVideoViewProtocol-Protocol.h"
 #include "T1PrerollCTAModel.h"
 #include "T1StatusAttachmentSensitiveContentRevealedContentStore.h"
@@ -58,6 +59,7 @@
 @property (nonatomic) _Bool showingAd;
 @property (retain, nonatomic) TAVPlaybackState *lastPlaybackState;
 @property (weak, nonatomic) UIView *inlineMediaViewHiddenForOverlay;
+@property (weak, nonatomic) T1InlineVideoView *inlineVideoViewWithControlsHiddenForImmersive;
 @property (readonly, nonatomic) TFSTwitterScribeContext *scribeContext;
 @property (readonly, nonatomic) id <TTACoreStatusViewModel> viewModel;
 @property (readonly, nonatomic) unsigned long long options;
@@ -112,6 +114,7 @@
 - (id)_t1_mediaOverlayViewAtIndex:(long long)index;
 - (id)mediaOriginViewForIndex:(long long)index;
 - (id)_t1_inlineVideoViewForMediaOriginAtIndex:(long long)index;
+- (id)_t1_inlineVideoViewFadingControlsAroundImmersiveAtIndex:(long long)index;
 - (id)mediaOriginTransitionViewForIndex:(long long)index;
 - (id)mediaOriginControlsTransitionViewForIndex:(long long)index;
 - (_Bool)mediaOriginControlsRideImmersiveMorphForIndex:(long long)index;

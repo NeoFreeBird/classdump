@@ -17,6 +17,7 @@
     NSNumber"16@0:8 *badgesGenerator;
     NSNumber"16@0:8 *makeProfileScreen;
     NSNumber"16@0:8 *isFetchingBadges;
+    NSNumber"16@0:8 *badgesThemeObserver;
     NSNumber"16@0:8 *subtitle;
 }
 

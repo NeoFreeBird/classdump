@@ -87,6 +87,7 @@
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
+- (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillDisappear:(_Bool)disappear;

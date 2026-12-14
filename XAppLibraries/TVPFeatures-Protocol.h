@@ -12,6 +12,8 @@
 @required
 
 @property (nonatomic, readonly) _Bool isAVRKitPreferredForAllVideos;
+@property (nonatomic, readonly) _Bool isSampleBufferDisplayLayerEnabledForLowResolutionVideos;
+@property (nonatomic, readonly) _Bool isVideoUpscalingToggleEnabled;
 @property (nonatomic, readonly) _Bool isAutoplayDuringAirPlayEnabled;
 @property (nonatomic, readonly) _Bool isAutoplayBackgroundAudioSuppressionEnabled;
 @property (nonatomic, readonly) unsigned long long contentRetryLimit;
@@ -74,16 +76,12 @@
 @property (nonatomic, readonly) _Bool isAnyStartBitrateCapEnabledNoImpression;
 @property (nonatomic, readonly) unsigned long long recentlyPlayedPlayerLimit;
 @property (nonatomic, readonly) _Bool pausesVideoAfterInteractivePop;
-@property (nonatomic, readonly) _Bool videoFeaturesUpsellEnabled;
-@property (nonatomic, readonly) double videoFeaturesUpsellDuration;
-@property (nonatomic, readonly) double videoFeaturesUpsellMaxTimeout;
 @property (nonatomic, readonly) double qualityViewThreshold;
 @property (nonatomic, readonly) double minimumDurationForQualityViewEvent;
 
 /* required instance methods */
 - (_Bool)isPromotedAudibleViewEnabled;
 - (_Bool)isShortFormCompleteEnabled;
-- (void)resetVideoFeaturesUpsellFatigueTS;
 
 @optional
 

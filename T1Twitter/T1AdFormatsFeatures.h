@@ -56,6 +56,7 @@
 @property (readonly, nonatomic) _Bool shouldScribeStorageSignals;
 @property (readonly, nonatomic) _Bool isSKAdNetwork22Enabled;
 @property (readonly, nonatomic) _Bool isSKAdNetwork4Enabled;
+@property (readonly, nonatomic) _Bool shouldRestartSKAdNetworkImpressionWhenListReappears;
 @property (readonly, nonatomic) unsigned long long skanEndImpressionTimingExperimentBucket;
 @property (readonly, nonatomic) unsigned long long skAdNetworkEndImpressionTimingExperimentBucket;
 @property (readonly, nonatomic) unsigned long long skanVTARefactoringExperimentBucket;

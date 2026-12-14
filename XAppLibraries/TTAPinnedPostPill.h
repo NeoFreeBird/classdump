@@ -8,6 +8,7 @@
 @interface TTAPinnedPostPill : NSObject // (Swift)
 
 /* class methods */
++ (_Bool)isEnabledForAccount:(id)account;
 + (_Bool)replacesSocialContextForViewModel:(id)model options:(unsigned long long)options account:(id)account;
 + (struct CGSize { double x0; double x1; })sizeWithTitle:(id)title;
 + (id)viewWithTitle:(id)title;

@@ -16,6 +16,9 @@
     __C.UIView? barTitleView;
     Swift.Bool usesVerticalColumn;
     __C.UIView? $__lazy_storage_$_hiddenTitleView;
+    Swift.Bool keepsFreshClaims;
+    Swift.Bool claimsSyncFinished;
+    Swift.Bool didRouteToPaywall;
     Swift.Bool afterPurchase;
 }
 
@@ -27,6 +30,7 @@
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
 - (void)viewDidLoad;
+- (void)viewDidAppear:(_Bool)appear;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.BaseballDiamondView, XSports.BaseballHitFieldView, XSports.MLBGameHeroLiveView, XSports.MLBGameHeroView.LayoutMetrics ?, XSports.MLBGameHeroView.Rendering, XSports.MLBGameHeroView.ResolvedCenter ?, XSports.MLBHeroDirector, XSports.MLBHeroScene, XSports.SportsGameHeroTeamColumn, XSports.SportsHeroHighlightsPill ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, __C.CGSize, __C.UIEdgeInsets;
+@class XSports.BaseballDiamondView, XSports.BaseballHitFieldView, XSports.MLBGameHeroLiveView, XSports.MLBGameHeroView.LayoutMetrics ?, XSports.MLBGameHeroView.Rendering, XSports.MLBGameHeroView.ResolvedCenter ?, XSports.MLBHeroDirector, XSports.MLBHeroScene, XSports.SportsGameHeroTeamColumn, XSports.SportsHeroHighlightsSlot ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, __C.CGSize, __C.UIEdgeInsets;
 
 @interface XSports.MLBGameHeroView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -32,7 +32,7 @@
     nominal type descriptor for CoreGraphics.CGFloat minimizeProgress;
     nominal type descriptor for CoreGraphics.CGFloat coverProgress;
     __C.UIEdgeInsets navigationBandInsets;
-    XSports.SportsHeroHighlightsPill ? highlights;
+    XSports.SportsHeroHighlightsSlot ? highlights;
     XSports.MLBHeroDirector director;
     XSports.MLBHeroScene scene;
     XSports.MLBGameHeroView.LayoutMetrics ? layoutMetrics;

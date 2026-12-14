@@ -7,6 +7,8 @@
 #include "PhotoEditorScribeManager.h"
 #include "T1AISignatureDetectionScribeSink-Protocol.h"
 #include "T1AltTextViewControllerDelegate-Protocol.h"
+#include "T1CameraCapturePresenter.h"
+#include "T1CameraCapturePresenterDelegate-Protocol.h"
 #include "T1CameraCaptureViewControllerDelegate-Protocol.h"
 #include "T1ComposeDropManager.h"
 #include "T1ComposeDropManagerDelegate-Protocol.h"

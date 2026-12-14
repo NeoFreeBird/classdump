@@ -3,12 +3,15 @@
 #define _TtC9ChatEmail15EmailThreadCell_h
 @import Foundation;
 
-@class ChatEmail.EmailThreadRowViewModel ?, ChatUI.AffiliateBadgeView, ChatUI.ConversationAvatarView, UITableViewCell, _$sSo6UIViewC, _$sSo7UILabelC;
+#include "_TtC20ChatConversationList29ConversationListPressableCell.h"
 
-@interface ChatEmail.EmailThreadCell : UITableViewCell { // (Swift)
+@class ChatEmail.EmailThreadLabelsView, ChatEmail.EmailThreadRowViewModel ?, ChatUI.AffiliateBadgeView, ChatUI.ConversationAvatarView, _$sSo6UIViewC, _$sSo7UILabelC;
+
+@interface ChatEmail.EmailThreadCell : ChatConversationList.ConversationListPressableCell { // (Swift)
     /* instance variables */
     ChatUI.ConversationAvatarView avatarView;
     ChatUI.AffiliateBadgeView badgeView;
+    ChatEmail.EmailThreadLabelsView labelsView;
     __C.UILabel nameLabel;
     __C.UILabel previewLabel;
     __C.UILabel subjectLabel;

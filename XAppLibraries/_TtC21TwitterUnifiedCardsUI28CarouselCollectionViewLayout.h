@@ -3,14 +3,17 @@
 #define _TtC21TwitterUnifiedCardsUI28CarouselCollectionViewLayout_h
 @import Foundation;
 
-@class UICollectionViewFlowLayout;
+@class Swift.Bool, UICollectionViewFlowLayout;
 
-@interface TwitterUnifiedCardsUI.CarouselCollectionViewLayout : UICollectionViewFlowLayout // (Swift)
+@interface TwitterUnifiedCardsUI.CarouselCollectionViewLayout : UICollectionViewFlowLayout { // (Swift)
+    /* instance variables */
+    Swift.Bool snapsToItems;
+}
 
 /* instance methods */
-- (id)init;
 - (id)initWithCoder:(id)coder;
 - (struct CGPoint { double x0; double x1; })targetContentOffsetForProposedContentOffset:(struct CGPoint { double x0; double x1; })offset withScrollingVelocity:(struct CGPoint { double x0; double x1; })velocity;
+- (id)init;
 
 @end
 

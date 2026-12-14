@@ -26,6 +26,7 @@
     nominal type descriptor for CoreGraphics.CGFloat lastLayoutRightGap;
     nominal type descriptor for CoreGraphics.CGFloat lastLayoutLeadingGutter;
     nominal type descriptor for CoreGraphics.CGFloat lastLayoutTrailingGutter;
+    Swift.Array -> nominal type descriptor for CoreGraphics.CGFloat lastLayoutMinimumItemWidths;
     nominal type descriptor for CoreGraphics.CGFloat trailingGapOutsideSafeArea;
     weak __C.UIScrollView? parentScrollView;
     nominal type descriptor for XVideo.AutoplayManager ? autoplayManager;
@@ -64,7 +65,8 @@
 + (double)carouselHeightFor:(double)_for heightRatio:(double)ratio maxItemWidthRatio:(double)ratio maxHeightRatio:(double)ratio mediaInfos:(id)infos;
 + (double)carouselHeightFor:(double)_for heightRatio:(double)ratio maxItemWidthRatio:(double)ratio maxHeightRatio:(double)ratio itemAspectRatios:(id)ratios;
 + (double)itemWidthForHeight:(double)height aspectRatio:(double)ratio availableWidth:(double)width maxItemWidthRatio:(double)ratio;
-+ (_Bool)carouselRequiresScrollingFor:(double)_for height:(double)height maxItemWidthRatio:(double)ratio trailingBleed:(double)bleed mediaInfos:(id)infos;
++ (double)maxItemWidthFor:(double)_for maxItemWidthRatio:(double)ratio;
++ (_Bool)carouselRequiresScrollingFor:(double)_for height:(double)height maxItemWidthRatio:(double)ratio trailingBleed:(double)bleed mediaInfos:(id)infos minimumItemWidths:(id)widths;
 
 /* instance methods */
 - (void)tui_fetchHelper:(id)helper didLoadInitialImageFromSource:(long long)source;

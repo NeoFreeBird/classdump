@@ -3,7 +3,7 @@
 #define _TtC15TwitterComposer40ReplyRecipientsTrayContentViewController_h
 @import Foundation;
 
-@class Swift.Bool, TwitterUISwift.UserBadger, _$s10TFNUISwift20BadgesImageGeneratorCMn, _$s13XDesignSystem29TrayListContentViewControllerCN, _$sSD -> _$ss5Int64VMn _$sSo11UIImageViewC, _$sSD -> _$ss5Int64VMn _$sSo14TFNTwitterUserC, _$sSD -> _$ss5Int64VMn _$sSo18TUIAvatarImageViewC, _$sSa -> _$s14TFSTwitterCore0A13UserReferenceCMn, _$sSh -> _$ss5Int64VMn, _$sShySa -> TwitterUISwift.UserBadge, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC, _$sSo28TFNTwitterMediaImagePipelineC, _$sSo30TCRReplyRecipientsTrayDelegate_pSgXw, _$syycSg;
+@class Swift.Bool, TwitterUISwift.UserBadger, _$s10TFNUISwift20BadgesImageGeneratorCMn, _$s10TFNUISwift24BadgesImageThemeObserverCMn ?, _$s13XDesignSystem29TrayListContentViewControllerCN, _$sSD -> _$ss5Int64VMn _$sSo11UIImageViewC, _$sSD -> _$ss5Int64VMn _$sSo14TFNTwitterUserC, _$sSD -> _$ss5Int64VMn _$sSo18TUIAvatarImageViewC, _$sSa -> _$s14TFSTwitterCore0A13UserReferenceCMn, _$sSh -> _$ss5Int64VMn, _$sShySa -> TwitterUISwift.UserBadge, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC, _$sSo28TFNTwitterMediaImagePipelineC, _$sSo30TCRReplyRecipientsTrayDelegate_pSgXw, _$syycSg;
 
 @interface TwitterComposer.ReplyRecipientsTrayContentViewController : type metadata for XDesignSystem.TrayListContentViewController { // (Swift)
     /* instance variables */
@@ -22,6 +22,7 @@
     Swift.Dictionary -> nominal type descriptor for Swift.Int64 __C.TUIAvatarImageView avatarViewsByID;
     Swift.Dictionary -> nominal type descriptor for Swift.Int64 __C.UIImageView lockViewsByID;
     Swift.Set empty-list Swift.Array -> TwitterUISwift.UserBadge requestedBadgeSets;
+    nominal type descriptor for TFNUISwift.BadgesImageThemeObserver ? badgesThemeObserver;
     Swift.Bool hasApplied;
 }
 

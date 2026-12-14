@@ -18,6 +18,7 @@
     Swift.Set<Swift.String> pendingIDs;
     Swift.Dictionary empty-list Swift.ObjectIdentifier XSports.SportsScheduleChatPresence.Client clients;
     Swift.Set<Swift.String> openGameIDs;
+    Swift.Set<Swift.String> checkedGameIDs;
     Swift.Dictionary empty-list Swift.String nominal type descriptor for Swift.Int64 authorCounts;
     Swift.Set<Swift.String> lastRefreshedGameIDs;
     nominal type descriptor for Foundation.Date lastRefreshDate;

@@ -12,7 +12,7 @@
 #include "TUIFollowControl.h"
 #include "TUIUserDesignatorView.h"
 
-@class NSArray, NSMutableDictionary, NSString, TFNBadgesImageView, TFNButton, TFNCustomScreenshotContainerView, TFNDismissButton, TFNIndicatorLabel, TFNLayoutableView, TFNTappableHighlightView, UILabel, UIView;
+@class NSArray, NSMutableDictionary, NSString, TFNBadgesImageView, TFNButton, TFNCustomScreenshotContainerView, TFNDismissButton, TFNIndicatorLabel, TFNLayoutableView, TFNMenuTouchAttemptObserver, TFNTappableHighlightView, UILabel, UIView;
 @protocol TTACoreDebugSettings, TTAStatusAuthorViewDelegate;
 
 @interface TTAStatusAuthorView : TFNLayoutableView <TFNPreviewable, TFNPreviewSuppressing> {
@@ -36,6 +36,8 @@
 @property (nonatomic) _Bool followControlSeparatorLabelHidden;
 @property (retain, nonatomic) TFNDismissButton *caretButton;
 @property (nonatomic) _Bool caretButtonArmsMenu;
+@property (nonatomic) _Bool caretButtonShowsPostAboutGlyph;
+@property (weak, nonatomic) TFNMenuTouchAttemptObserver *caretTouchObserver;
 @property (retain, nonatomic) TFNDismissButton *notInterestedButton;
 @property (retain, nonatomic) UILabel *viewCountTextView;
 @property (retain, nonatomic) UIView *viewCountBackgroundView;
@@ -111,6 +113,7 @@
 - (id)_t1_trailingGlyphColor;
 - (void)applyLabel:(id)label withText:(id)text font:(id)font color:(id)color;
 - (_Bool)_caretButtonArmingIsStaleWhenTrayEnabled:(_Bool)enabled;
+- (void)_caretTouchDidResolve:(id)resolve;
 - (void)_didTapCaret;
 - (void)didTapGrokAnalyze;
 - (id)_grokAnalyzeContextMenu;

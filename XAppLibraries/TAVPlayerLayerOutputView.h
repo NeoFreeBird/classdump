@@ -5,12 +5,12 @@
 
 #include "TAVCaptionSource-Protocol.h"
 #include "TAVKVOProxy.h"
+#include "TAVNativePictureInPictureOutputView-Protocol.h"
 #include "TAVPixelBufferSource-Protocol.h"
-#include "TAVPlayerOutputView-Protocol.h"
 
 @class AVPictureInPictureController, AVPlayerLayer, CALayer, UIView;
 
-@interface TAVPlayerLayerOutputView : UIView <TAVPlayerOutputView> {
+@interface TAVPlayerLayerOutputView : UIView <TAVNativePictureInPictureOutputView> {
     /* instance variables */
     CALayer *_lastFrameLayer;
     _Bool _didNotifyReady;
@@ -18,6 +18,7 @@
 
 @property (retain, nonatomic) TAVKVOProxy *kvoProxy;
 @property (readonly, nonatomic) AVPlayerLayer *playerLayer;
+@property (readonly, nonatomic) _Bool hasPictureInPictureContent;
 @property (retain, nonatomic) id <TAVPixelBufferSource> pixelBufferSource;
 @property (retain, nonatomic) id <TAVCaptionSource> captionSource;
 @property (retain, nonatomic) AVPictureInPictureController *avPictureInPictureController;
@@ -34,6 +35,8 @@
 - (void)dealloc;
 - (_Bool)accessibilityIgnoresInvertColors;
 - (void)keepCurrentlyDisplayedFrameUntilNextRender;
+- (_Bool)isPictureInPictureControllerCurrent:(id)current;
+- (id)makePictureInPictureControllerWithPlayback:(id)playback;
 - (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
 
 @end

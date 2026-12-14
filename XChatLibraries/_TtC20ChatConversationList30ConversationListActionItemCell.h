@@ -3,9 +3,11 @@
 #define _TtC20ChatConversationList30ConversationListActionItemCell_h
 @import Foundation;
 
-@class UITableViewCell, _$sSo23UIActivityIndicatorViewC, _$sSo7UILabelC;
+#include "_TtC20ChatConversationList29ConversationListPressableCell.h"
 
-@interface ChatConversationList.ConversationListActionItemCell : UITableViewCell { // (Swift)
+@class _$sSo23UIActivityIndicatorViewC, _$sSo7UILabelC;
+
+@interface ChatConversationList.ConversationListActionItemCell : ChatConversationList.ConversationListPressableCell { // (Swift)
     /* instance variables */
     __C.UILabel titleLabel;
     __C.UIActivityIndicatorView activityIndicator;

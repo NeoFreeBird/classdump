@@ -3,10 +3,10 @@
 #define T1FollowLiveFollowButtonsView_h
 @import Foundation;
 
-#include "T1FollowLiveFollowButtonsProtocol-Protocol.h"
 #include "TFSTwitterCanonicalUser-Protocol.h"
 
 @class TFNButton, UIActivityIndicatorView, UILabel, UIView;
+@protocol T1FollowLiveFollowButtonsProtocol;
 
 @interface T1FollowLiveFollowButtonsView : UIView
 

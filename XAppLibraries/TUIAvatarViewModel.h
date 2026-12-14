@@ -17,6 +17,7 @@
 - (id)initWithAvatarImage:(id)image shouldUse2DHeart:(_Bool)dheart;
 - (id)initWithMediaEntity:(id)entity;
 - (id)initWithMediaEntity:(id)entity accessibilityValue:(id)value;
+- (id)initWithMediaEntity:(id)entity darkMediaEntity:(id)entity accessibilityValue:(id)value;
 - (id)initWithAvatarImage:(id)image;
 
 @end

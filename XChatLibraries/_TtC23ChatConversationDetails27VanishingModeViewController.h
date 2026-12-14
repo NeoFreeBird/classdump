@@ -3,9 +3,9 @@
 #define _TtC23ChatConversationDetails27VanishingModeViewController_h
 @import Foundation;
 
-@class ChatUI.ChatPinnedHostingController _$s7SwiftUI7AnyViewVMn;
+@class ChatConversationDetails.ChatThemeHostingController;
 
-@interface ChatConversationDetails.VanishingModeViewController : ChatUI.ChatPinnedHostingController nominal type descriptor for SwiftUI.AnyView // (Swift)
+@interface ChatConversationDetails.VanishingModeViewController : ChatConversationDetails.ChatThemeHostingController // (Swift)
 
 @end
 

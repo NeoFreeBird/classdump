@@ -28,6 +28,7 @@
 - (void)dealloc;
 - (void)trackView:(id)view dataView:(id)view;
 - (void)stopTrackingView;
+- (void)resetAccumulatedFairViewTime;
 - (void)beginFullScreen;
 - (void)endFullScreen;
 - (double)_currentVisibleShare;

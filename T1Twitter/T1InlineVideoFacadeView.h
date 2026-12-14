@@ -9,7 +9,7 @@
     /* instance variables */
     NSNumber"16@0:8 *styleProvider;
     NSNumber"16@0:8 *previewImageComponent;
-    NSNumber"16@0:8 *playButtonComponent;
+    NSNumber"16@0:8 *playIconComponent;
     NSNumber"16@0:8 *videoDetailsComponent;
 }
 

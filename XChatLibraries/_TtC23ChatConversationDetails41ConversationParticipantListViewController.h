@@ -3,9 +3,9 @@
 #define _TtC23ChatConversationDetails41ConversationParticipantListViewController_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationParticipantListSearchBar ?, ChatConversationDetails.ConversationParticipantListViewModel, ChatModels.ConversationMetadataStream, ChatUI.ChatPinnedHostingController _$s7SwiftUI7AnyViewVMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo18UISearchControllerCSg;
+@class ChatConversationDetails.ChatThemeHostingController, ChatConversationDetails.ConversationParticipantListSearchBar ?, ChatConversationDetails.ConversationParticipantListViewModel, ChatModels.ConversationMetadataStream, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo18UISearchControllerCSg;
 
-@interface ChatConversationDetails.ConversationParticipantListViewController : ChatUI.ChatPinnedHostingController nominal type descriptor for SwiftUI.AnyView { // (Swift)
+@interface ChatConversationDetails.ConversationParticipantListViewController : ChatConversationDetails.ChatThemeHostingController { // (Swift)
     /* instance variables */
     ChatConversationDetails.ConversationParticipantListSearchBar ? $__lazy_storage_$_searchBar;
     __C.UISearchController? $__lazy_storage_$_searchController;

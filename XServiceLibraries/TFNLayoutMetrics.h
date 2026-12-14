@@ -59,6 +59,7 @@
 + (id)layoutMetricsWithCanvasWidth:(double)width window:(id)window traitCollection:(id)collection;
 + (id)layoutMetricsWithCanvasWidth:(double)width window:(id)window traitCollection:(id)collection metricsFont:(id)font;
 + (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_windowHorizontalSafeAreaInsetsForCanvasWidth:(double)width window:(id)window;
++ (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_horizontalFoldInsetsForCanvasWidth:(double)width window:(id)window;
 + (double)_visibleWindowHeightForMaximumMediaHeightInWindow:(id)window traitCollection:(id)collection;
 + (void)clearLayoutMetricsCache;
 + (id)_layoutMetricsForInputs:(id)inputs baseComputation:(id)computation;
@@ -84,6 +85,7 @@
 - (_Bool)isEqualToLayoutMetricsIgnoringTraitCollection:(id)collection;
 - (_Bool)areTraitsEqualToLayoutMetrics:(id)metrics;
 - (_Bool)isContentLayoutEqualToLayoutMetrics:(id)metrics;
+- (_Bool)isContentLayoutEqualToLayoutMetricsIgnoringTraitCollection:(id)collection;
 - (_Bool)isEmptyLayoutMetrics;
 - (_Bool)isExpired;
 - (_Bool)isExpiredForWindow:(id)window;

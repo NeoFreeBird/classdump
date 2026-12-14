@@ -23,6 +23,8 @@
     XVideoEditor.PillRowsView voiceoverRows;
     __C.UIView soundThreadRow;
     XVideoEditor.TextPillView soundThreadPill;
+    __C.UIView textThreadRow;
+    XVideoEditor.TextPillView textThreadPill;
     nominal type descriptor for CoreGraphics.CGFloat timelineOriginX;
     XVideoEditor.TracksVerticalLayout verticalLayout;
     Swift.Bool __C.CGPoint _$scSg allowsPan;

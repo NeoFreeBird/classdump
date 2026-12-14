@@ -3,21 +3,13 @@
 #define _TtC18XGoLiveBroadcaster15BroadcastEditor_h
 @import Foundation;
 
-#include "PTVBroadcastThumbnailManagerObserver-Protocol.h"
+@class XGoLiveBroadcaster.LiveMediaBroadcastClient, _$sSo21PTVBroadcastPublisherC, _TtCs12_SwiftObject;
 
-@class NSObject, XGoLiveBroadcaster.LiveMediaBroadcastClient ?, _$sSo21PTVBroadcastPublisherC, _$sySa -> XGoLive.GoLiveReplayFrame _$sGSgcSg;
-
-@interface XGoLiveBroadcaster.BroadcastEditor : NSObject <PTVBroadcastThumbnailManagerObserver> { // (Swift)
+@interface XGoLiveBroadcaster.BroadcastEditor : Swift._SwiftObject { // (Swift)
     /* instance variables */
     __C.PTVBroadcastPublisher publisher;
-    XGoLiveBroadcaster.LiveMediaBroadcastClient ? liveMediaSession;
-     empty-list Swift.Array -> XGoLive.GoLiveReplayFrame _$sGSgcSg framesCompletion;
+    XGoLiveBroadcaster.LiveMediaBroadcastClient liveMediaClient;
 }
-
-/* instance methods */
-- (void)broadcastThumbnailManagerDidLoadThumbnails:(id)thumbnails;
-- (void)broadcastThumbnailManagerDidFailToLoadThumbnails:(id)thumbnails;
-- (id)init;
 
 @end
 

@@ -40,6 +40,7 @@
     NSNumber"16@0:8 *listeningCount;
     NSNumber"16@0:8 *hasSentPresent;
     NSNumber"16@0:8 *hasRevealedContent;
+    NSNumber"16@0:8 *hasCompletedPurchase;
     NSNumber"16@0:8 *hasTornDown;
     NSNumber"16@0:8 *isShowingFailure;
     NSNumber"16@0:8 *isClosingAfterLoadFailure;

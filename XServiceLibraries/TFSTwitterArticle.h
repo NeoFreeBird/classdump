@@ -28,6 +28,7 @@
 @property (nonatomic, readonly) long long hash;
 
 /* instance methods */
+- (id)trailingLinkEntityInEntitySet:(id)set;
 - (_Bool)isEqual:(id)equal;
 - (id)copyWithZone:(void *)zone;
 - (void)encodeWithCoder:(id)coder;

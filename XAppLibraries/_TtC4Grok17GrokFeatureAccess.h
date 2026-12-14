@@ -20,6 +20,7 @@
     Swift.Bool? $__lazy_storage_$_imageSourceEnabledValue;
     Swift.Bool? $__lazy_storage_$_betterScrollingEnabledValue;
     Swift.Bool? $__lazy_storage_$_followUpSuggestionsEnabledValue;
+    Swift.Bool? $__lazy_storage_$_grokMarkdownWorkReducedEnabledValue;
     Swift.Bool? $__lazy_storage_$_addNotParsedLinksEnabledValue;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayLiveSyncEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyPersistedLeafEnabled;

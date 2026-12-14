@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot17GrokBotUsageStore_h
 @import Foundation;
 
-@class ChatFeatureSwitches.ChatFeatures, ChatGrokBot.GrokBotUsageMeter ?, ChatGrokBot.GrokBotUsageSendRefusal ?, ChatGrokBot.GrokBotUsageStore.ExhaustionBaseline, ChatUtilities.UnfairLock, GrokBotRelay.BotUsageResult ?, GrokBotRelay.GrokBotRepository ?, Swift.Bool, _$s10Foundation4DateVMn ?, _$s7Combine18PassthroughSubjectCMn _$syyt _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn ChatGrokBot.GrokBotUsageMeter ? _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn GrokBotRelay.BotUsageResult ? _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySb _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySbSg _$ss5NeverOMn, _$sSbSg, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
+@class ChatFeatureSwitches.ChatFeatures, ChatGrokBot.GrokBotUsageMeter ?, ChatGrokBot.GrokBotUsageSendRefusal ?, ChatGrokBot.GrokBotUsageStore.ExhaustionBaseline, ChatUtilities.UnfairLock, GrokBotRelay.BotUsageResult ?, GrokBotRelay.GrokBotRepository ?, Swift.Bool, _$s10Foundation4DateVMn ?, _$s7Combine18PassthroughSubjectCMn _$syyt _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn ChatGrokBot.GrokBotMonthlySpendLimitRead ? _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn ChatGrokBot.GrokBotUsageMeter ? _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn GrokBotRelay.BotUsageResult ? _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySb _$ss5NeverOMn, _$s7Combine19CurrentValueSubjectCMn _$sySbSg _$ss5NeverOMn, _$sSbSg, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotUsageStore : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     nominal type descriptor for Combine.PassthroughSubject  empty-list () nominal type descriptor for Swift.Never limitHitsSubject;
     ChatUtilities.UnfairLock lock;
     nominal type descriptor for Combine.CurrentValueSubject ChatGrokBot.GrokBotUsageMeter ? nominal type descriptor for Swift.Never meterSubject;
+    nominal type descriptor for Combine.CurrentValueSubject ChatGrokBot.GrokBotMonthlySpendLimitRead ? nominal type descriptor for Swift.Never monthlySpendLimitSubject;
     nominal type descriptor for Combine.CurrentValueSubject  empty-list Swift.Bool nominal type descriptor for Swift.Never refusesSendsSubject;
     nominal type descriptor for Combine.PassthroughSubject  empty-list () nominal type descriptor for Swift.Never restorationsSubject;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? admissionRereadTask;

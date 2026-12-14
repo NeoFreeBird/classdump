@@ -3,7 +3,7 @@
 #define _TtC9PostAbout34PostAboutTrayContentViewController_h
 @import Foundation;
 
-@class _$s13XDesignSystem30StackTrayContentViewControllerCN, _$sSDySS PostAbout.PostAboutDisclosureView, _$sSa -> PostAbout.PostAboutRowSource, _$sSa -> PostAbout.PostAboutTrayContentViewController.RowList, _$sSo7UILabelCSg, _$syycSg;
+@class _$s13XDesignSystem30StackTrayContentViewControllerCN, _$sSDySS PostAbout.PostAboutDisclosureView, _$sSa -> PostAbout.PostAboutRowSource, _$sSa -> PostAbout.PostAboutTrayContentViewController.RowList, _$sSo7UILabelCSg;
 
 @interface PostAbout.PostAboutTrayContentViewController : type metadata for XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
@@ -11,7 +11,6 @@
     Swift.Array -> PostAbout.PostAboutTrayContentViewController.RowList rowLists;
     Swift.Array -> PostAbout.PostAboutRowSource rowSources;
     Swift.Dictionary empty-list Swift.String PostAbout.PostAboutDisclosureView disclosures;
-    (() -> ())? onDidFinishPresenting;
 }
 
 /* instance methods */

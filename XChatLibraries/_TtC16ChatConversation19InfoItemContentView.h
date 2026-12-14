@@ -3,14 +3,15 @@
 #define _TtC16ChatConversation19InfoItemContentView_h
 @import Foundation;
 
-@class ChatConversation.InfoItem ?, ChatConversation.InfoItemAvatarFacepileView, UIView, _$s12CoreGraphics7CGFloatVMn ?, _$s13XDesignSystem6ButtonCMn, _$sSo7UILabelC;
+@class ChatConversation.InfoItem ?, ChatConversation.InfoItemAvatarFacepileView, ChatUI.MessageSurfaceStyle, ChatUI.MessageTextShadowLabel, UIView, _$s12CoreGraphics7CGFloatVMn ?, _$s13XDesignSystem6ButtonCMn;
 
 @interface ChatConversation.InfoItemContentView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for XDesignSystem.Button actionButton;
-    __C.UILabel label;
+    ChatUI.MessageTextShadowLabel label;
     ChatConversation.InfoItemAvatarFacepileView avatarFacepileView;
     ChatConversation.InfoItem ? infoItem;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     nominal type descriptor for CoreGraphics.CGFloat ? truncatedTitleWidth;
 }
 

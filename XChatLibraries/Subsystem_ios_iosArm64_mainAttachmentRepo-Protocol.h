@@ -16,14 +16,14 @@
 - (id)observeAttachments;
 - (void)resolveGrokResponseId:(id)id;
 - (void)resolveGrokResponseId:(id)id;
-- (void)resolveJetfuelCardIfNeededUrlCard:(id)card;
-- (void)resolveJetfuelCardIfNeededUrlCard:(id)card;
+- (void)resolveJetfuelCardIfNeededJetfuelCard:(id)card;
+- (void)resolveJetfuelCardIfNeededJetfuelCard:(id)card;
 - (void)resolveMediaIfNeededAttachment:(id)attachment;
 - (void)resolveMediaIfNeededAttachment:(id)attachment;
 - (id)resolveMediaImmediatelyAttachmentNeedsResolving:(id)resolving error:(id *)error;
 - (id)resolveMediaImmediatelyAttachmentNeedsResolving:(id)resolving error:(id *)error;
-- (void)resolveUnifiedCardIfNeededUrlCard:(id)card;
-- (void)resolveUnifiedCardIfNeededUrlCard:(id)card;
+- (void)resolveUnifiedCardIfNeededUnifiedCard:(id)card;
+- (void)resolveUnifiedCardIfNeededUnifiedCard:(id)card;
 - (void)resolveUrlCardIfNeededUrlCard:(id)card userTappedToLoad:(_Bool)load;
 - (void)resolveUrlCardIfNeededUrlCard:(id)card userTappedToLoad:(_Bool)load;
 - (void)retryAttachmentMessageId:(id)id attachment:(id)attachment;

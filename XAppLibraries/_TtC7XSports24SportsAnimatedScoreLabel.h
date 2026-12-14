@@ -3,13 +3,15 @@
 #define _TtC7XSports24SportsAnimatedScoreLabel_h
 @import Foundation;
 
-@class Swift.Bool, UIView, _$sSa -> XSports.SportsAnimatedScoreLabel.CharacterCell, _$sSi, _$sSo18NSAttributedStringCSg, _$sSo7UILabelC, __C.NSTextAlignment;
+@class Swift.Bool, UIView, _$sSa -> XSports.SportsAnimatedScoreLabel.CharacterCell, _$sSaySiG, _$sSi, _$sSo18NSAttributedStringCSg, _$sSo6UIViewC, _$sSo7UILabelC, __C.NSTextAlignment;
 
 @interface XSports.SportsAnimatedScoreLabel : UIView { // (Swift)
     /* instance variables */
     __C.UILabel measuringLabel;
+    __C.UIView charactersView;
     Swift.Array -> XSports.SportsAnimatedScoreLabel.CharacterCell cells;
     __C.NSAttributedString? text;
+    [Swift.Int] visualOrder;
     Swift.Bool isAnimating;
     Swift.Int animationToken;
     __C.NSTextAlignment textAlignment;

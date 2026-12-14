@@ -3,8 +3,11 @@
 #define PTVVideoProcessorContext_h
 @import Foundation;
 
+#include "MTLCommandQueue-Protocol.h"
+#include "MTLDevice-Protocol.h"
+
 @class CIContext, MTKTextureLoader, NSObject;
-@protocol MTLCommandQueue, MTLDevice, MTLLibrary, OS_dispatch_queue, OS_dispatch_semaphore;
+@protocol MTLLibrary, OS_dispatch_queue, OS_dispatch_semaphore;
 
 @interface PTVVideoProcessorContext : NSObject
 

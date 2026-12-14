@@ -3,11 +3,12 @@
 #define _TtC11ChatGrokBot26GrokBotNavigationTitleView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotAvatarUIView, ChatGrokBot.GrokBotBadgeRowView, Swift.Bool, UIView, _$sSo11UIImageViewC, _$sSo18UIVisualEffectViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg, __C.UIUserInterfaceStyle;
+@class ChatGrokBot.GrokBotAvatarUIView, ChatGrokBot.GrokBotBadgeRowView, ChatUI.AvatarTitlePillView.LayoutStyle, Swift.Bool, UIView, _$sSo11UIImageViewC, _$sSo18UIVisualEffectViewC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg, __C.UIUserInterfaceStyle;
 
 @interface ChatGrokBot.GrokBotNavigationTitleView : UIView { // (Swift)
     /* instance variables */
     __C.UIUserInterfaceStyle avatarUserInterfaceStyle;
+    ChatUI.AvatarTitlePillView.LayoutStyle layoutStyle;
     __C.UIView avatarContainerView;
     ChatGrokBot.GrokBotAvatarUIView avatarView;
     ChatGrokBot.GrokBotBadgeRowView badgeRowView;

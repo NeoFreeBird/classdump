@@ -3,7 +3,7 @@
 #define _TtC10CallEngine17CallScribeEmitter_h
 @import Foundation;
 
-@class CallEngine.CallMediaTopologyStream, CallEngine.CallScribing, CallMedia.CallAudioConcealment, CallMedia.CallNetEqDelayManagerConfig, CallMedia.CallVideoQualityScalingConfig, CallModels.CallConfiguration, CallModels.CallIDStream, CallModels.CallSessionOwner, Swift.Bool, _$s10Foundation4DateVMn, _$s10Foundation4UUIDVMn, _$ss5Int64VMn, _TtCs12_SwiftObject;
+@class CallEngine.CallMediaTopologyStream, CallEngine.CallScribing, CallMedia.CallAudioConcealment, CallMedia.CallNetEqDelayManagerConfig, CallMedia.CallVideoQualityScalingConfig, CallModels.CallConfiguration, CallModels.CallIDStream, CallModels.CallSessionOwner, _$s10Foundation4DateVMn, _$s10Foundation4UUIDVMn, _$ss5Int64VMn, _TtCs12_SwiftObject;
 
 @interface CallEngine.CallScribeEmitter : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,7 +15,6 @@
     CallModels.CallIDStream callIDStream;
     CallEngine.CallMediaTopologyStream callMediaTopologyStream;
     CallEngine.CallScribing callScriber;
-    Swift.Bool isFastConnectEnabled;
     CallMedia.CallAudioConcealment audioConcealment;
     CallMedia.CallNetEqDelayManagerConfig netEqDelayManagerConfig;
     CallMedia.CallVideoQualityScalingConfig videoQualityScalingConfig;

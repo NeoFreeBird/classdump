@@ -3,10 +3,11 @@
 #define _TtC16ChatConversation41MessageAttachmentUnifiedCardContainerView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentURLView, ChatUI.UnifiedCardAttachmentViewBuildable ?, ChatUI.UnifiedCardAttachmentViewConfiguration ?, ChatUI.UnifiedCardAttachmentViewable _$s_So6UIViewCXcSg, Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn;
+@class ChatConversation.MessageAttachmentURLView, ChatUI.MessageSurfaceStyle, ChatUI.UnifiedCardAttachmentViewBuildable ?, ChatUI.UnifiedCardAttachmentViewConfiguration ?, ChatUI.UnifiedCardAttachmentViewable _$s_So6UIViewCXcSg, Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn;
 
 @interface ChatConversation.MessageAttachmentUnifiedCardContainerView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatConversation.MessageAttachmentURLView fallbackView;
     ChatUI.UnifiedCardAttachmentViewBuildable ? builder;
     ChatUI.UnifiedCardAttachmentViewConfiguration ? configuration;

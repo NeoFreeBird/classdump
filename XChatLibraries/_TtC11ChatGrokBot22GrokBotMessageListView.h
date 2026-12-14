@@ -44,6 +44,7 @@
     Swift.Set<Swift.String> pendingHeightRefreshIDs;
     Swift.Dictionary empty-list Swift.String ChatGrokBot.GrokBotMessageListRow rowsByID;
     nominal type descriptor for Combine.AnyCancellable ? eventPosterFailureSubscription;
+    nominal type descriptor for Combine.AnyCancellable ? fontSizeSubscription;
     nominal type descriptor for Combine.AnyCancellable ? signatureImageSubscription;
 }
 

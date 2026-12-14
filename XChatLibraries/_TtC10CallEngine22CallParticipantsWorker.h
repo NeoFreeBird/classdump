@@ -3,7 +3,7 @@
 #define _TtC10CallEngine22CallParticipantsWorker_h
 @import Foundation;
 
-@class CallEngine.CallDisplayStatusStream, CallEngine.CallIdentityRosterStream, CallEngine.CallMediaTopologyStream, CallMedia.CallCaptureSessionStream, CallMedia.CallPeerStateStream, CallMedia.CallRemoteParticipantsStream, CallMedia.CallVideoTrackStream, CallModels.CallConnectionStateStream, CallModels.CallInviteesStream, CallModels.CallNicknameStream, CallModels.CallParticipantIdentity, CallModels.CallParticipantsStream, CallModels.LocalHandRaiseStream, CallModels.LocalMediaStateStream, _$s11XFoundation13CombineWorkerCN, _$sSi;
+@class CallEngine.CallDisplayStatusStream, CallEngine.CallIdentityRosterStream, CallEngine.CallMediaTopologyStream, CallEngine.CallVisibleConnectionStateStream, CallMedia.CallCaptureSessionStream, CallMedia.CallPeerStateStream, CallMedia.CallRemoteParticipantsStream, CallMedia.CallVideoTrackStream, CallModels.CallInviteesStream, CallModels.CallNicknameStream, CallModels.CallParticipantIdentity, CallModels.CallParticipantsStream, CallModels.LocalHandRaiseStream, CallModels.LocalMediaStateStream, _$s11XFoundation13CombineWorkerCN, _$sSi;
 
 @interface CallEngine.CallParticipantsWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
@@ -19,7 +19,7 @@
     CallModels.CallParticipantsStream callParticipantsStream;
     CallEngine.CallMediaTopologyStream callMediaTopologyStream;
     CallMedia.CallCaptureSessionStream callCaptureSessionStream;
-    CallModels.CallConnectionStateStream callConnectionStateStream;
+    CallEngine.CallVisibleConnectionStateStream callVisibleConnectionStateStream;
     CallEngine.CallDisplayStatusStream callDisplayStatusStream;
     Swift.Int fixedSlotCount;
 }

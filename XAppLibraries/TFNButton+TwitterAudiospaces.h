@@ -6,6 +6,7 @@
 @interface TFNButton (TwitterAudiospaces)
 
 /* instance methods */
+- (void)tas_applyVoiceRoomGlassWithTint:(id)tint;
 - (void)tas_setCardContentViewButtonState:(long long)state animated:(_Bool)animated;
 
 @end

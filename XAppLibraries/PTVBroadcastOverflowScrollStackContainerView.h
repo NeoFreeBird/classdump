@@ -4,10 +4,10 @@
 @import Foundation;
 
 #include "PTVBroadcastOverflowScrollContainerView.h"
-#include "PTVBroadcastOverflowScrollStackContainerViewDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
 @class NSLayoutConstraint, NSString, UIStackView, UIView;
+@protocol PTVBroadcastOverflowScrollStackContainerViewDelegate;
 
 @interface PTVBroadcastOverflowScrollStackContainerView : PTVBroadcastOverflowScrollContainerView <UIScrollViewDelegate> {
     /* instance variables */

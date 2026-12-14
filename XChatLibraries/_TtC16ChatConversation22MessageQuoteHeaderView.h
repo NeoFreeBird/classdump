@@ -3,13 +3,15 @@
 #define _TtC16ChatConversation22MessageQuoteHeaderView_h
 @import Foundation;
 
-@class ChatConversation.MessageQuoteHeaderView.Configuration ?, Swift.Bool, UIView, _$sSo7UILabelC;
+@class ChatConversation.MessageQuoteHeaderView.Configuration ?, ChatUI.MessageSurfaceStyle, ChatUI.MessageTextShadowLabel, Swift.Bool, UIView, _$sSSSg;
 
 @interface ChatConversation.MessageQuoteHeaderView : UIView { // (Swift)
     /* instance variables */
-    __C.UILabel label;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
+    ChatUI.MessageTextShadowLabel label;
     ChatConversation.MessageQuoteHeaderView.Configuration ? configuration;
     Swift.Bool isFromCurrentUser;
+    Swift.String? displayedText;
 }
 
 /* instance methods */

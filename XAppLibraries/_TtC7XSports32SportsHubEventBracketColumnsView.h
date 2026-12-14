@@ -6,11 +6,12 @@
 #include "UIScrollViewDelegate-Protocol.h"
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.SportsHubEventBracketChampionshipCardView, XSports.SportsHubEventBracketState ?, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.SportsHubEventBracketColumnsView.ColumnViews, _$sSi, _$sSo12CAShapeLayerC, _$sSo12UIScrollViewC, _$sSo16TIPImagePipelineCSg, _$sSo7UIColorCSg, _$sySScSg, _$syycSg;
+@class Swift.Bool, XSports.SportsHubEventBracketChampionshipCardView, XSports.SportsHubEventBracketState ?, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XSports.SportsHubEventBracketColumnsView.ColumnViews, _$sSi, _$sSo12CAShapeLayerC, _$sSo12UIScrollViewC, _$sSo16TIPImagePipelineCSg, _$sSo7UIColorCSg, _$sySS_ _$s10Foundation3URLVMn _$stcSg, _$sySScSg, _$syycSg;
 
 @interface XSports.SportsHubEventBracketColumnsView : XSports.MeasurableView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     ((Swift.String) -> ())? onSelectMatchup;
+     empty-list Swift.String first-element-marker  nominal type descriptor for Foundation.URL _$stcSg onWatch;
     (() -> ())? onPageChange;
     Swift.Int page;
     __C.TIPImagePipeline? imagePipeline;

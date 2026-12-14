@@ -5,7 +5,7 @@
 
 #include "T1URTGenericViewControllerCollectionDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.URTChromeViewController.Content, T1TwitterSwift.URTChromeViewController.DataSource ?, T1TwitterSwift.URTChromeViewController.Tab _$sScMYccSg ->, T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizations T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizationContext _$scSg, TFNViewController, UIScrollView, UIView, _$s10Foundation4DateVMn, _$s10TFNUISwift23EmptyStateConfigurationCMn ?, _$s10TwitterURT32URTViewControllerUXConfigurationC16TweetRenderStyleOMn, _$s10TwitterURT36URTPerformanceMetricScreenIdentifierOMn ?, _$sSSSg, _$sSa -> T1TwitterSwift.URTChromeViewController.Tab ?, _$sScTyyt _$ss5NeverOMn ?, _$sSdSg, _$sSo17TFNTwitterAccountC, _$sSo17TFNViewControllerCSg, _$sSo23TFSTwitterScribeContextC, __C.T1DashContentItemType;
+@class Swift.Bool, T1TwitterSwift.URTChromeViewController.Content, T1TwitterSwift.URTChromeViewController.DataSource ?, T1TwitterSwift.URTChromeViewController.Tab _$sScMYccSg ->, T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizations T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizationContext _$scSg, T1TwitterSwift.URTViewController _$s_ -> T1TwitterSwift.URTChromeViewController.Tab _$stcSg, TFNViewController, UIScrollView, UIView, _$s10Foundation4DateVMn, _$s10TFNUISwift23EmptyStateConfigurationCMn ?, _$s10TwitterURT32URTViewControllerUXConfigurationC16TweetRenderStyleOMn, _$s10TwitterURT36URTPerformanceMetricScreenIdentifierOMn ?, _$sSSSg, _$sSa -> T1TwitterSwift.URTChromeViewController.Tab ?, _$sScTyyt _$ss5NeverOMn ?, _$sSdSg, _$sSo17TFNTwitterAccountC, _$sSo17TFNViewControllerCSg, _$sSo23TFSTwitterScribeContextC, __C.T1DashContentItemType;
 
 @interface T1TwitterSwift.URTChromeViewController : TFNViewController <T1URTGenericViewControllerCollectionDelegate> { // (Swift)
     /* instance variables */
@@ -17,6 +17,7 @@
     Swift.Bool insetsPageContentToHorizontalSafeArea;
     Swift.Bool addsSpacingBelowTabStrip;
     T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizations T1TwitterSwift.URTGenericViewControllerFactory.TimelineCustomizationContext _$scSg timelineCustomizations;
+    T1TwitterSwift.URTViewController  first-element-marker  -> T1TwitterSwift.URTChromeViewController.Tab _$stcSg configurePageViewController;
     T1TwitterSwift.URTChromeViewController.Tab _$sScMYccSg -> onSelectedTabChange;
     T1TwitterSwift.URTChromeViewController.DataSource ? dataSource;
     Swift.Array -> T1TwitterSwift.URTChromeViewController.Tab ? contentTabs;

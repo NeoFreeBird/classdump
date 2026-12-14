@@ -10,7 +10,6 @@
 /* class methods */
 + (id)xorDeobfuscate:(id)deobfuscate key:(unsigned char)key;
 + (_Bool)isStampRallyEnabledFeatureSwitchValue:(id)value;
-+ (_Bool)isDummyTest1EnabledFeatureSwitchValue:(id)value;
 
 /* instance methods */
 - (id)init;

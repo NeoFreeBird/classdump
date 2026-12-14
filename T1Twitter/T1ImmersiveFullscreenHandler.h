@@ -34,6 +34,7 @@
 @property (nonatomic) long long initialMediaIndex;
 @property (retain, nonatomic) id <T1ImmersiveMediaOriginCoordinating> mediaOriginCoordinator;
 @property (nonatomic) _Bool resumesHeldImmersiveSession;
+@property (nonatomic) _Bool opensPromotedWebsiteSheet;
 @property (copy, nonatomic) NSString *rawSearchQuery;
 @property (nonatomic) _Bool defersPresentTransitionSettle;
 

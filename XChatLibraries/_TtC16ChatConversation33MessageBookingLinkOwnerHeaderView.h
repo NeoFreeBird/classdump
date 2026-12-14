@@ -3,15 +3,13 @@
 #define _TtC16ChatConversation33MessageBookingLinkOwnerHeaderView_h
 @import Foundation;
 
-@class UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo7UILabelC;
+@class ChatUI.ChatRemoteImageView, UIView, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageBookingLinkOwnerHeaderView : UIView { // (Swift)
     /* instance variables */
-    __C.UIImageView avatarView;
+    ChatUI.ChatRemoteImageView avatarView;
     __C.UILabel subtitleLabel;
     __C.UILabel titleLabel;
-    protocol descriptor for Combine.Cancellable ? avatarTask;
-    nominal type descriptor for Foundation.URL ? avatarURL;
 }
 
 /* instance methods */

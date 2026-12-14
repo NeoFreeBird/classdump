@@ -33,6 +33,7 @@
 + (_Bool)isLayoutMetricsChangeOnlyForLayoutTraitsEnabled;
 + (_Bool)isLayoutMetricsKeptWhenNoTraitChangedEnabled;
 + (_Bool)isLayoutMetricsDidChangeSentOnlyForChangedMetricsEnabled;
++ (_Bool)isCellLayoutsKeptWhenOnlyNonLayoutTraitsChangedEnabled;
 + (_Bool)isShowsVerticalScrollIndicatorEnabled;
 + (double)avatarHeightLHUnits;
 + (double)standardBarItemInset;

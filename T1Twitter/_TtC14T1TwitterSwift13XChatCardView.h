@@ -6,7 +6,7 @@
 #include "TUCComponentViewEventDelegate-Protocol.h"
 #include "TUICardViewDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.InlineVideoView ?, UIView, _$s6ChatUI38UnifiedCardAttachmentViewConfigurationCMn ?, _$sSSSg, _$sSo16TFNTwitterStatusCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUCUnifiedCardView_So6UIViewCXcSg, _$sSo19T1CardContainerViewCSg, _$sSo25TUCUnifiedCardViewFactory_p;
+@class Swift.Bool, T1TwitterSwift.InlineVideoView ?, UIView, _$s6ChatUI0A15RemoteImageViewCMn ?, _$s6ChatUI38UnifiedCardAttachmentViewConfigurationCMn ?, _$sSSSg, _$sSo16TFNTwitterStatusCSg, _$sSo17TFNTwitterAccountC, _$sSo18TUCUnifiedCardView_So6UIViewCXcSg, _$sSo19T1BroadcastPillViewCSg, _$sSo19T1CardContainerViewCSg, _$sSo25TUCUnifiedCardViewFactory_p, _$sSo7UILabelCSg;
 
 @interface T1TwitterSwift.XChatCardView : UIView <TUICardViewDelegate, TUCComponentViewEventDelegate> { // (Swift)
     /* instance variables */
@@ -17,6 +17,9 @@
     Swift.String? broadcastID;
     __C.TFNTwitterStatus? broadcastStatus;
     T1TwitterSwift.InlineVideoView ? broadcastVideoView;
+    __C.T1BroadcastPillView? $__lazy_storage_$_broadcastPillView;
+    nominal type descriptor for ChatUI.ChatRemoteImageView ? $__lazy_storage_$_broadcastThumbnailView;
+    __C.UILabel? $__lazy_storage_$_broadcastTitleLabel;
     (__C.UIView & __C.TUCUnifiedCardView)? $__lazy_storage_$_unifiedCardView;
     __C.T1CardContainerView? $__lazy_storage_$_legacyCardContainerView;
 }

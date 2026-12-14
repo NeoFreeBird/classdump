@@ -6,10 +6,11 @@
 #include "UIGestureRecognizerDelegate-Protocol.h"
 #include "UIInteraction-Protocol.h"
 
-@class ChatGrokBot.GrokBotMessageContextMenuInteraction.Feedback, NSObject, Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo25UIImpactFeedbackGeneratorC, _$sSo28UILongPressGestureRecognizerCSg, _$sSo31UINotificationFeedbackGeneratorC, _$sSo6UIViewCSg, _$sSo6UIViewCSgXw;
+@class ChatGrokBot.GrokBotMessageContextMenuInteraction.Feedback, NSObject, Swift.Bool, Swift.Bool __C.CGPoint _$scSg, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo25UIImpactFeedbackGeneratorC, _$sSo28UILongPressGestureRecognizerCSg, _$sSo31UINotificationFeedbackGeneratorC, _$sSo6UIViewCSg, _$sSo6UIViewCSgXw;
 
 @interface ChatGrokBot.GrokBotMessageContextMenuInteraction : NSObject <UIInteraction, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
+    Swift.Bool __C.CGPoint _$scSg declinesPress;
     __C.UILongPressGestureRecognizer? $__lazy_storage_$_longPressGestureRecognizer;
     Swift.Bool allowsScrollPassthrough;
     ChatGrokBot.GrokBotMessageContextMenuInteraction function type (escaping) didLongPressHandler;

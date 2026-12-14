@@ -23,7 +23,6 @@
 }
 
 @property (readonly, nonatomic) _Bool isCameraActive;
-@property (readonly, nonatomic) _Bool isAudioScopeSelected;
 @property (retain) PTVPublishingPipeline *sourcePipeline;
 @property (weak, nonatomic) id <PTVPipelineContainerViewControllerDelegate> delegate;
 @property (readonly) PTVPublishingPipeline *sourcePipelineIfLoaded;
@@ -41,10 +40,7 @@
 @property (readonly, copy) NSString *debugDescription;
 
 /* instance methods */
-- (void)setAudioScopeSelected:(_Bool)selected;
-- (void)setAudioVisualizerProfileImageURL:(id)url;
 - (void)flipCamera;
-- (void)captureThumbnail:(id /* block */)thumbnail;
 - (void)dealloc;
 - (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
 - (_Bool)_observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;

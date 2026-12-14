@@ -45,6 +45,7 @@
 - (id)autoplayableContainerView;
 - (_Bool)hasURL;
 - (_Bool)openURL;
+- (id)currentDestination;
 - (id)componentViewAtPoint:(struct CGPoint { double x0; double x1; })point;
 - (id)accessibilityLabelForSuperview;
 - (id)accessibilityCustomUCActions;

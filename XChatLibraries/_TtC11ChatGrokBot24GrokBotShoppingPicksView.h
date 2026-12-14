@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot24GrokBotShoppingPicksView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotCartStore ?, ChatGrokBot.GrokBotMessageContextMenuInteraction ?, ChatGrokBot.GrokBotShoppingSubscription ?, UIView, _$sSa -> ChatGrokBot.GrokBotShoppingCardView, _$sySScSg, _$sySi_S2iSo6UIViewCtcSg, _$sySicSg, _$syycSg, __C.UIEdgeInsets;
+@class ChatGrokBot.GrokBotCartStore ?, ChatGrokBot.GrokBotMessageContextMenuInteraction ?, ChatGrokBot.GrokBotShoppingSubscription ?, UIView, _$sSa -> ChatGrokBot.GrokBotShoppingCardView, _$sSa -> ChatGrokBot.GrokBotShoppingVerdictView, _$sSaySo6UIViewCG, _$sySScSg, _$sySi_S2iSo6UIViewCtcSg, _$sySicSg, _$syycSg, __C.UIEdgeInsets;
 
 @interface ChatGrokBot.GrokBotShoppingPicksView : UIView { // (Swift)
     /* instance variables */
@@ -15,6 +15,8 @@
     ((Swift.Int, Swift.Int, Swift.Int, __C.UIView) -> ())? onTapProduct;
     ChatGrokBot.GrokBotShoppingSubscription ? subscription;
     Swift.Array -> ChatGrokBot.GrokBotShoppingCardView cardViews;
+    [__C.UIView] stackedViews;
+    Swift.Array -> ChatGrokBot.GrokBotShoppingVerdictView verdictViews;
     ChatGrokBot.GrokBotMessageContextMenuInteraction ? $__lazy_storage_$_contextMenuInteraction;
 }
 

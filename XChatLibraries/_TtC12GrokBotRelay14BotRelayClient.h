@@ -3,7 +3,7 @@
 #define _TtC12GrokBotRelay14BotRelayClient_h
 @import Foundation;
 
-@class Builtin.DefaultActorStorage, GrokBotRelay.BotRelayClientConfiguration, GrokBotRelay.BotRelayClock.Instant ?, GrokBotRelay.BotRelayConnectionDiagnostic.Kind ?, GrokBotRelay.BotRelayRefusal ?, GrokBotRelay.BotRelayTransport ?, GrokBotRelay.BotRelayTransportFactory, Swift.Bool, _$sSD -> _$s10Foundation4UUIDVMn _$sScCyyt _$ss5ErrorMp _$sG, _$sSD -> _$s10Foundation4UUIDVMn _$sScS12ContinuationVMn GrokBotRelay.BotRelayClientEvent _$s_G ->, _$sSD -> _$ss5Int64VMn _$sScC -> GrokBotRelay.BotRelayJSONValue _$ss5ErrorMp _$sG, _$sSD -> _$ss5Int64VMn _$sScTyyt _$ss5NeverOMn, _$sSDySSSiG, _$sSSSg, _$sScTyyt _$ss5NeverOMn ?, _$sShySSG, _$sSi, _$ss5Int64VMn, _TtCs12_SwiftObject;
+@class Builtin.DefaultActorStorage, GrokBotRelay.BotRelayClientConfiguration, GrokBotRelay.BotRelayClock.Instant ?, GrokBotRelay.BotRelayConnectionDiagnostic.Kind ?, GrokBotRelay.BotRelayRefusal ?, GrokBotRelay.BotRelayTransport ?, GrokBotRelay.BotRelayTransportFactory, Swift.Bool, _$sSD -> _$s10Foundation4UUIDVMn _$sScCyyt _$ss5ErrorMp _$sG, _$sSD -> _$s10Foundation4UUIDVMn _$sScS12ContinuationVMn GrokBotRelay.BotRelayClientEvent _$s_G ->, _$sSD -> _$ss5Int64VMn _$sScC -> GrokBotRelay.BotRelayJSONValue _$ss5ErrorMp _$sG, _$sSD -> _$ss5Int64VMn _$sScTyyt _$ss5NeverOMn, _$sSDySSSiG, _$sSSSg, _$sScTyyt _$ss5NeverOMn ?, _$sShySSG, _$sShySSGSg, _$sSi, _$ss5Int64VMn, _TtCs12_SwiftObject;
 
 @interface GrokBotRelay.BotRelayClient : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     Swift.Bool isBackoffResetRequested;
     GrokBotRelay.BotRelayTransport ? activeTransport;
     Swift.Bool isConnected;
+    Swift.Set<Swift.String>? admittedCommandNames;
     Swift.Bool isAwaitingHeartbeatReply;
     GrokBotRelay.BotRelayRefusal ? standingRefusal;
     Swift.Bool isStopped;

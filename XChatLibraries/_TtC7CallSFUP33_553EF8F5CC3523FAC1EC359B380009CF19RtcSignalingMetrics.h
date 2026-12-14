@@ -15,7 +15,6 @@
     @40@0:8:16@24@32 queue;
     @40@0:8:16@24@32 lastKey;
     @40@0:8:16@24@32 hasReportedFirstCommand;
-    @40@0:8:16@24@32 smoothedRoundTrip;
 }
 
 /* instance methods */

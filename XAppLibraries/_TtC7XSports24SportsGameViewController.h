@@ -5,7 +5,7 @@
 
 #include "TFNJumpBackToHomeTimelineBehavior-Protocol.h"
 
-@class Swift.Bool, UIViewController, XSports.SportsColumnsView, XSports.SportsComposeAction ?, XSports.SportsGameChromeView, XSports.SportsGameIntegrating, XSports.SportsGameSegmentTabBarBehavior, XSports.SportsGameSideColumnView view_ XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID _$sG5pagertSg ->, XSports.SportsGameView, XSports.SportsSegmentBarView, XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID ?, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIViewC, _$syycSg;
+@class Swift.Bool, UIViewController, XSports.SportsColumnsView, XSports.SportsComposeAction ?, XSports.SportsGameChromeView, XSports.SportsGameIntegrating, XSports.SportsGameSegmentTabBarBehavior, XSports.SportsGameSheetBehavior, XSports.SportsGameSideColumnView view_ XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID _$sG5pagertSg ->, XSports.SportsGameView, XSports.SportsSegmentBarView, XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID ?, _$s12CoreGraphics7CGFloatVMn, _$sSo6UIViewC, _$syycSg;
 
 @interface XSports.SportsGameViewController : UIViewController <TFNJumpBackToHomeTimelineBehavior> { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     Swift.Bool allowsInteractivePop;
     XSports.SportsGameIntegrating integration;
     XSports.SportsGameView gameView;
+    XSports.SportsGameSheetBehavior sheetBehavior;
     XSports.SportsSegmentBarView segmentBarView;
     XSports.SportsSegmentPagerViewController XSports.SportsGameSegmentID ? $__lazy_storage_$_pager;
     XSports.SportsColumnsView columnsView;
@@ -45,6 +46,8 @@
 - (void)viewIsAppearing:(_Bool)appearing;
 - (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;
 - (void)viewDidLayoutSubviews;
+- (void)keyboardWillShow;
+- (void)keyboardWillHide;
 - (void)applicationDidEnterBackground;
 - (void)applicationWillEnterForeground;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

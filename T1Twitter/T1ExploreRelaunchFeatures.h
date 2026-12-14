@@ -32,6 +32,7 @@
 @property (readonly, nonatomic) _Bool isLiveChatPerformanceImprovements1Enabled;
 @property (readonly, nonatomic) _Bool isLiveChatFrequentEmojisEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatReportMessageEnabled;
+@property (readonly, nonatomic) _Bool isLiveChatStreamUserInfoEnabled;
 @property (readonly, nonatomic) long long liveChatInputMaxCharLimit;
 @property (readonly, nonatomic) double liveChatUserBatchWindowSeconds;
 @property (readonly, nonatomic) _Bool isLiveChatLiveEdgeDisplayEnabled;
@@ -43,8 +44,6 @@
 @property (readonly, nonatomic) _Bool isLiveChatAutoOpenEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatEngagementOverlayEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatEngagementOverlayEnabledNoImpression;
-@property (readonly, nonatomic) _Bool isVideoEngagementOverlayEnabled;
-@property (readonly, nonatomic) _Bool isVideoEngagementOverlayEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isRepliesSheetMuteOnlyWhileMutedEnabledNoImpression;
 @property (readonly, copy, nonatomic) NSString *immersiveSprintChromeLayout;
 @property (readonly, copy, nonatomic) NSString *immersiveSprintChromeLayoutNoImpression;
@@ -79,8 +78,12 @@
 @property (readonly, nonatomic) _Bool isImmersiveMenuAuthorRowOpensProfileEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveSessionRestoreEnabled;
 @property (readonly, nonatomic) double immersiveSessionRestoreWindowSeconds;
+@property (readonly, nonatomic) _Bool isImmersiveSessionRestoreFloatingButtonEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveLandscapeOnlyFeedEnabled;
 @property (readonly, nonatomic) _Bool isImmersivePostPlaylistEnabled;
+@property (readonly, nonatomic) _Bool isImmersivePhotoTextSelectionEnabled;
+@property (readonly, nonatomic) _Bool isImmersivePhotoTextTranslationEnabled;
+@property (readonly, nonatomic) _Bool isImmersivePhotoTextTranslationEnabledNoImpression;
 
 /* instance methods */
 - (id)initWithFeatureSwitches:(id)switches;

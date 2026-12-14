@@ -17,7 +17,7 @@
 #include "TAVPlaybackObserver-Protocol.h"
 #include "TAVUIAutoplayable-Protocol.h"
 
-@class NSArray, NSLayoutConstraint, NSString, PTVBroadcastTimelineGuestsView, T1DockedPlaybackOverlayView, TAVPlaybackState, TAVPlayer, TAVPlayerView, TAVPlayerViewConfiguration, TFNButton, TFSTimer, UIActivityIndicatorView, UIButton, UIImageView, UILayoutGuide, UITapGestureRecognizer, UIView;
+@class NSArray, NSLayoutConstraint, NSString, PTVBroadcastTimelineGuestsView, T1DockedPlaybackOverlayView, TAVPlaybackState, TAVPlayer, TAVPlayerView, TAVPlayerViewConfiguration, TAVUIBroadcastCaptionsNotice, TFNButton, TFSTimer, UIActivityIndicatorView, UIButton, UIImageView, UILayoutGuide, UITapGestureRecognizer, UIView;
 
 @interface T1BroadcastContainerView : UIView <T1BroadcastContainerViewModelDelegate, TAVPlaybackObserver, T1VideoCaptionsViewDelegate, T1LiveEventControlBarDelegate, T1BroadcastContainerErrorViewDelegate, TAVUIAutoplayable>
 
@@ -40,6 +40,8 @@
 @property (retain, nonatomic) T1BroadcastContainerErrorView *errorView;
 @property (retain, nonatomic) T1VideoCaptionsView *captionsView;
 @property (retain, nonatomic) NSLayoutConstraint *captionsTopConstraint;
+@property (retain, nonatomic) TAVUIBroadcastCaptionsNotice *captionsNotice;
+@property (nonatomic) _Bool hasReadCaptionsNoticeSwitch;
 @property (retain, nonatomic) T1VideoBackgroundBlurView *blurView;
 @property (retain, nonatomic) PTVBroadcastTimelineGuestsView *guestsView;
 @property (retain, nonatomic) T1DockedPlaybackOverlayView *dockedPlaybackOverlayView;

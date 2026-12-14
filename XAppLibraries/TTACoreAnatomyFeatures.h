@@ -18,6 +18,8 @@
 @property (readonly, nonatomic) _Bool tweetDetailMediaTitleDescriptionEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isPostAboutTrayEnabled;
 @property (readonly, nonatomic) _Bool postAboutTrayEnabledNoImpression;
+@property (readonly, nonatomic) _Bool isPostAboutGlyphEnabled;
+@property (readonly, nonatomic) _Bool postAboutCaretFunnelScribesEnabledNoImpression;
 @property (readonly, nonatomic) _Bool isPostAboutGrokFeaturesEnabled;
 @property (readonly, nonatomic) _Bool isPostAboutHideGrokPillsEnabled;
 @property (readonly, nonatomic) _Bool isGrokBackendControlledAnalyzeButtonEnabled;
@@ -123,6 +125,7 @@
 - (_Bool)isTweetDetailMediaTitleDescriptionEnabled;
 - (_Bool)isTweetDetailMediaTitleDescriptionEnabledNoImpression;
 - (_Bool)isPostAboutTrayEnabledNoImpression;
+- (_Bool)isPostAboutCaretFunnelScribesEnabledNoImpression;
 - (_Bool)isUnifiedCardEnabled;
 - (_Bool)isProfileAboutTabEnabled;
 - (_Bool)isProfileAboutTabTooltipEnabled;

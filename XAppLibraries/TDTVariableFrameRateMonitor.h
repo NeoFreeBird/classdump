@@ -21,11 +21,15 @@
     _Bool _isStackTraceRecordingEnabled;
     _Bool _frameDropEventReportingEnabled;
     _Bool _armed;
+    _Bool _touchIsDown;
+    _Bool _runLoopIsTracking;
+    struct __CFRunLoopObserver * _runLoopEntryObserver;
     _Atomic int _cumulativeFrameRefreshDelay;
 }
 
 @property (readonly, nonatomic) long long currentRefreshRate;
 @property (nonatomic) _Bool idlesWhenNotReportingFrameDrops;
+@property (nonatomic) _Bool staysAwakeWhileTouchedOrTracking;
 
 /* class methods */
 + (id)sharedMonitor;
@@ -38,6 +42,9 @@
 - (void)pauseStackTraceRecording;
 - (void)startReportingFrameDropEvents;
 - (void)pauseReportingFrameDropEvents;
+- (void)touchesDidChange:(_Bool)change;
+- (void)_tdt_runLoopDidEnterMode;
+- (void)_tdt_wakeOrRestForTouchOrTracking;
 - (void)addObserver:(id)observer;
 - (void)removeObserver:(id)observer;
 - (double)cumulativeFrameRefreshDelay;

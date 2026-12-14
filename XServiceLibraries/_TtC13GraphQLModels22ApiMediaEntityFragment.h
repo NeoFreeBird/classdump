@@ -3,13 +3,14 @@
 #define _TtC13GraphQLModels22ApiMediaEntityFragment_h
 @import Foundation;
 
-@class GraphQLModels.ApiMediaEntityColorPaletteFragment ?, GraphQLModels.ApiMediaEntityFeaturesFragment ?, GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo ?, GraphQLModels.ApiMediaEntityFragment.AllowDownloadStatus ?, GraphQLModels.ApiMediaEntityFragment.ExtMediaAvailability ?, GraphQLModels.ApiMediaEntityFragment.ExtMediaRestrictions ?, GraphQLModels.ApiMediaEntityFragment.ExtMediaStats ?, GraphQLModels.ApiMediaEntityFragment.ExtStickerInfo ?, GraphQLModels.ApiMediaEntityFragment.MediaResults ?, GraphQLModels.ApiMediaEntityFragment.NativeEditorInfo ?, GraphQLModels.ApiMediaEntityFragment.OriginalInfo ?, GraphQLModels.ApiMediaEntitySizesFragment ?, GraphQLModels.ApiMediaEntityVideoInfoFragment ?, GraphQLModels.SensitiveMediaWarningFragment ?, GraphQLModels.UserResultsFragment ?, _$sSSSg, _$sSa -> GraphQLModels.ApiMediaPlaylistEntryFragment ?, _$sSa -> _$ss5Int64VMn ?, _TtCs12_SwiftObject;
+@class GraphQLModels.ApiMediaEntityColorPaletteFragment ?, GraphQLModels.ApiMediaEntityFeaturesFragment ?, GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo ?, GraphQLModels.ApiMediaEntityFragment.AllowDownloadStatus ?, GraphQLModels.ApiMediaEntityFragment.EditorAudio ?, GraphQLModels.ApiMediaEntityFragment.ExtMediaAvailability ?, GraphQLModels.ApiMediaEntityFragment.ExtMediaRestrictions ?, GraphQLModels.ApiMediaEntityFragment.ExtMediaStats ?, GraphQLModels.ApiMediaEntityFragment.ExtStickerInfo ?, GraphQLModels.ApiMediaEntityFragment.MediaResults ?, GraphQLModels.ApiMediaEntityFragment.NativeEditorInfo ?, GraphQLModels.ApiMediaEntityFragment.OriginalInfo ?, GraphQLModels.ApiMediaEntitySizesFragment ?, GraphQLModels.ApiMediaEntityVideoInfoFragment ?, GraphQLModels.SensitiveMediaWarningFragment ?, GraphQLModels.UserResultsFragment ?, _$sSSSg, _$sSa -> GraphQLModels.ApiMediaPlaylistEntryFragment ?, _$sSa -> _$ss5Int64VMn ?, _TtCs12_SwiftObject;
 
 @interface GraphQLModels.ApiMediaEntityFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.ApiMediaEntityFragment.AdditionalMediaInfo ? additional_media_info;
     GraphQLModels.ApiMediaEntityFragment.AllowDownloadStatus ? allow_download_status;
     Swift.String? display_url;
+    GraphQLModels.ApiMediaEntityFragment.EditorAudio ? editor_audio;
     Swift.String? expanded_url;
     Swift.String? ext_alt_text;
     Swift.Array -> GraphQLModels.ApiMediaPlaylistEntryFragment ? ext_master_playlist_only;

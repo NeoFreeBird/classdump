@@ -6,6 +6,8 @@
 @interface type metadata for TweetMediaAttachments.MultiMediaCarouselView (T1TwitterSwift) <T1AutoplayableContainer>
 
 /* class methods */
++ (double)sensitiveOverlayMinimumHeightFor:(id)_for account:(id)account itemCount:(long long)count availableWidth:(double)width maxItemWidthRatio:(double)ratio;
++ (id)sensitiveOverlayMinimumItemWidthsFor:(id)_for account:(id)account itemCount:(long long)count;
 + (id)displayableMixedMediaInfosFor:(id)_for;
 
 /* instance methods */

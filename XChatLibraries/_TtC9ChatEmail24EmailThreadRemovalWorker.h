@@ -3,7 +3,7 @@
 #define _TtC9ChatEmail24EmailThreadRemovalWorker_h
 @import Foundation;
 
-@class ChatEmail.EmailActionTriggerStream, ChatEmail.EmailInboxStateStream, ChatEmail.EmailRelayProviding, ChatEmail.EmailRemovedThreadsStream, ChatEmail.EmailThreadRemovals, ChatModels.ChatToastActionTriggerStream, _$s11XFoundation11AsyncWorkerCN;
+@class ChatEmail.EmailActionTriggerStream, ChatEmail.EmailInboxStateStream, ChatEmail.EmailRelayProviding, ChatEmail.EmailRemovedThreadsStream, ChatEmail.EmailScribing, ChatEmail.EmailThreadRemovals, ChatModels.ChatToastActionTriggerStream, _$s11XFoundation11AsyncWorkerCN;
 
 @interface ChatEmail.EmailThreadRemovalWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     ChatEmail.EmailInboxStateStream inboxStateStream;
     ChatEmail.EmailRelayProviding relayProvider;
     ChatEmail.EmailRemovedThreadsStream removedThreadsStream;
+    ChatEmail.EmailScribing scriber;
     ChatModels.ChatToastActionTriggerStream toastActionTriggerStream;
     ChatEmail.EmailThreadRemovals removals;
 }

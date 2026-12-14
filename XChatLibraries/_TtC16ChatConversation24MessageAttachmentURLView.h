@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation24MessageAttachmentURLView_h
 @import Foundation;
 
-@class ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.MediaFadeIn ?, ChatUI.MessageSurfaceStyle, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentURLView : UIView { // (Swift)
     /* instance variables */
@@ -16,7 +16,9 @@
     __C.UIView iconContainerView;
     __C.UIImageView faviconView;
     __C.UIImageView iconView;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatModelsCore.AttachmentID ? attachmentID;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_bannerFadeIn;
     protocol descriptor for Combine.Cancellable ? bannerRequest;
     nominal type descriptor for Foundation.URL ? bannerURL;
     protocol descriptor for Combine.Cancellable ? faviconRequest;

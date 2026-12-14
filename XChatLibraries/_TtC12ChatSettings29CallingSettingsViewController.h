@@ -3,10 +3,11 @@
 #define _TtC12ChatSettings29CallingSettingsViewController_h
 @import Foundation;
 
-@class ChatSettings.CallingContactsProviderStream, ChatSettings.CallingSettingsListItemPluginPoint, ChatSettings.CallingSettingsStream, ChatSettings.CallingSettingsWorkerPluginPoint, UIViewController, _$s13XDesignSystem9ListItemsCMn, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatSettings.CallingAddressBookStream, ChatSettings.CallingContactsProviderStream, ChatSettings.CallingSettingsListItemPluginPoint, ChatSettings.CallingSettingsStream, ChatSettings.CallingSettingsWorkerPluginPoint, UIViewController, _$s13XDesignSystem9ListItemsCMn, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatSettings.CallingSettingsViewController : UIViewController { // (Swift)
     /* instance variables */
+    ChatSettings.CallingAddressBookStream addressBookStream;
     ChatSettings.CallingSettingsStream callingSettingsStream;
     ChatSettings.CallingContactsProviderStream contactsProviderStream;
     ChatSettings.CallingSettingsListItemPluginPoint listItemPluginPoint;

@@ -6,8 +6,7 @@
 @interface UIViewController (XNavigationObjC2)
 
 /* instance methods */
-- (id)xnav_modalTransition;
-- (void)setXnav_modalTransition:(id)transition;
+- (id /* block */)xnav_hideHorizontalTabBarTemporarily;
 
 @end
 

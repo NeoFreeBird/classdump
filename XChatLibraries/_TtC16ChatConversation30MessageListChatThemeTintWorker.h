@@ -3,11 +3,11 @@
 #define _TtC16ChatConversation30MessageListChatThemeTintWorker_h
 @import Foundation;
 
-@class ChatConversation.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, _$s11XFoundation13CombineWorkerCN;
+@class ChatConversationDetails.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, _$s11XFoundation13CombineWorkerCN;
 
 @interface ChatConversation.MessageListChatThemeTintWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
-    ChatConversation.ConversationChatThemeStream conversationChatThemeStream;
+    ChatConversationDetails.ConversationChatThemeStream conversationChatThemeStream;
     ChatConversationServices.ConversationChatThemeTintStream conversationChatThemeTintStream;
 }
 

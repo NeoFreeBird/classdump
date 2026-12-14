@@ -10,7 +10,7 @@
 /* class methods */
 + (id)makeEmbeddedViewControllerWithAccount:(id)account reactToStatusID:(long long)id startsWithPostMediaOnly:(_Bool)only didCapture:(id /* block */)capture didCancel:(id /* block */)cancel;
 + (id)makeRegularVideoRecorderWithAccount:(id)account startingCaptureMode:(long long)mode didCapture:(id /* block */)capture didCaptureReaction:(id /* block */)reaction didCancel:(id /* block */)cancel;
-+ (id)makeEmbeddedRegularVideoRecorderWithAccount:(id)account startingCaptureMode:(long long)mode didCapture:(id /* block */)capture didCaptureReaction:(id /* block */)reaction didCancel:(id /* block */)cancel;
++ (id)makeEmbeddedRegularVideoRecorderWithAccount:(id)account startingCaptureMode:(long long)mode pendingSong:(id)song didCapture:(id /* block */)capture didCaptureReaction:(id /* block */)reaction didCancel:(id /* block */)cancel;
 
 /* instance methods */
 - (id)init;

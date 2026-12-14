@@ -15,7 +15,7 @@
 + (id)shared;
 
 /* instance methods */
-- (void)registerRecentUsedAccountWithHandle:(NSString *)handle userID:(NSString *)id fullName:(NSString *)name isBlueVerified:(_Bool)verified oAuthToken:(NSString *)token avatarURL:(NSString *)url affiliateBadgeURL:(NSString *)url completion:(id /* block */)completion;
+- (void)registerRecentUsedAccountWithHandle:(NSString *)handle userID:(NSString *)id fullName:(NSString *)name isBlueVerified:(_Bool)verified oAuthToken:(NSString *)token avatarURL:(NSString *)url affiliateBadgeURL:(NSString *)url darkAffiliateBadgeURL:(NSString *)url completion:(id /* block */)completion;
 - (void)removeAccountWithUserID:(long long)id completion:(id /* block */)completion;
 - (id)init;
 

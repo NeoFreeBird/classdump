@@ -6,10 +6,10 @@
 #include "PTVBroadcastController.h"
 #include "PTVGuestCoordinator-Protocol.h"
 #include "PTVGuestCoordinatorDelegate-Protocol.h"
-#include "PTVGuestPublishingViewControllerDelegate-Protocol.h"
 #include "PTVGuestPublishingViewDelegate-Protocol.h"
 
 @class NSMutableDictionary, NSObject, NSString, UIViewController;
+@protocol PTVGuestPublishingViewControllerDelegate;
 
 @interface PTVGuestPublishingViewController : UIViewController <PTVGuestPublishingViewDelegate, PTVGuestCoordinatorDelegate> {
     /* instance variables */

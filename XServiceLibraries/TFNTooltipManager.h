@@ -5,7 +5,7 @@
 
 #include "TFNTooltipViewDelegate-Protocol.h"
 
-@class NSMapTable, NSMutableDictionary, NSMutableSet, NSObject, NSString, UIView;
+@class NSHashTable, NSMapTable, NSMutableDictionary, NSMutableSet, NSObject, NSString, UIView;
 @protocol TFNTooltipManagerDataSource;
 
 @interface TFNTooltipManager : NSObject <TFNTooltipViewDelegate>
@@ -13,6 +13,7 @@
 @property (nonatomic) _Bool isSharedManager;
 @property (retain, nonatomic) NSMutableSet *visibleTooltips;
 @property (retain, nonatomic) NSMapTable *visibleTooltipsForTooltipViews;
+@property (retain, nonatomic) NSHashTable *inlineTooltips;
 @property (retain, nonatomic) NSMutableDictionary *eventTooltips;
 @property (retain, nonatomic) NSMutableDictionary *eventPresentationCount;
 @property (retain, nonatomic) NSMutableDictionary *eventLastTriggered;
@@ -35,6 +36,9 @@
 - (_Bool)tooltipIsAnimating:(id)animating;
 - (_Bool)tooltipIsShowing:(id)showing;
 - (_Bool)anyTooltipIsShowing;
+- (_Bool)anyTooltipIsShowingAlongsideView:(id)view;
+- (void)registerInlineTooltip:(id)tooltip;
+- (_Bool)_inlineTooltipIsDisplayingAlongsideView:(id)view;
 - (void)presentTooltip:(id)tooltip targetView:(id)view;
 - (void)presentTooltip:(id)tooltip target:(id)target;
 - (void)presentTooltip:(id)tooltip inView:(id)view target:(id)target;

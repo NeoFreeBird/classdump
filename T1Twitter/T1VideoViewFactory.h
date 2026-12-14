@@ -9,7 +9,7 @@
 
 /* class methods */
 + (id)createVideoViewFor:(id)_for account:(id)account scribeContext:(id)context imageFetchHelper:(id)helper gestureResponder:(id)responder displayContext:(long long)context adDisplayLocation:(id)location isMixedMediaGrid:(_Bool)grid;
-+ (id)createVideoViewFor:(id)_for mediaEntityIndex:(long long)index mediaInfo:(id)info account:(id)account scribeContext:(id)context imageFetchHelper:(id)helper gestureResponder:(id)responder displayContext:(long long)context adDisplayLocation:(id)location isMixedMediaGrid:(_Bool)grid isMultiMediaCarousel:(_Bool)carousel hidesAttributionOverlay:(_Bool)overlay rendersAsStaticThumbnail:(_Bool)thumbnail;
++ (id)createVideoViewFor:(id)_for mediaEntityIndex:(long long)index mediaInfo:(id)info account:(id)account scribeContext:(id)context imageFetchHelper:(id)helper gestureResponder:(id)responder displayContext:(long long)context adDisplayLocation:(id)location isMixedMediaGrid:(_Bool)grid isMultiMediaCarousel:(_Bool)carousel hidesAttributionOverlay:(_Bool)overlay rendersAsStaticThumbnail:(_Bool)thumbnail audioToggleBottomInset:(double)inset;
 
 /* instance methods */
 - (id)init;

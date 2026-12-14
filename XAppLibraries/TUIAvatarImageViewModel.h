@@ -23,8 +23,6 @@
 - (id)initWithMediaEntity:(id)entity;
 - (id)initWithMediaEntity:(id)entity accessibilityValue:(id)value;
 - (id)initWithMediaEntity:(id)entity accessibilityValue:(id)value accessibilityIdentifier:(id)identifier;
-- (id)initWithUserReference:(id)reference mediaEntity:(id)entity;
-- (id)initWithUserReference:(id)reference identityType:(long long)type mediaEntity:(id)entity;
 - (id)init;
 - (_Bool)isEqual:(id)equal;
 - (_Bool)isEqualToViewModel:(id)model;

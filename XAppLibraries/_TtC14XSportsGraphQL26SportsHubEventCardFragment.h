@@ -3,7 +3,7 @@
 #define _TtC14XSportsGraphQL26SportsHubEventCardFragment_h
 @import Foundation;
 
-@class _$s13GraphQLModels11EnumerationOMn _$s14GraphQLScalars18SportsHubGameStateOMn, _$s14GraphQLScalars13NumericStringVMn, _$sSS, _$sSSSg, _$sSa -> XSportsGraphQL.SportsHubCompetitorFragment, _TtCs12_SwiftObject;
+@class XSportsGraphQL.SportsHubEventCardFragment.WatchLink ?, _$s13GraphQLModels11EnumerationOMn _$s14GraphQLScalars18SportsHubGameStateOMn, _$s14GraphQLScalars13NumericStringVMn, _$sSS, _$sSSSg, _$sSa -> XSportsGraphQL.SportsHubCompetitorFragment, _TtCs12_SwiftObject;
 
 @interface XSportsGraphQL.SportsHubEventCardFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -17,6 +17,7 @@
     Swift.String? status_text;
     Swift.String? title;
     Swift.String url;
+    XSportsGraphQL.SportsHubEventCardFragment.WatchLink ? watch_link;
 }
 
 @end

@@ -138,8 +138,10 @@
 - (void)dealloc;
 - (void)ptv_updatePreviewRotationCoordinator;
 - (void)ptv_stopObservingPreviewRotation;
+- (void)ptv_removeVideoPreviewLayer;
 - (void)observeValueForKeyPath:(id)path ofObject:(id)object change:(id)change context:(void *)context;
 - (void)ptv_applyPreviewRotationAngle:(double)angle;
+- (double)ptv_videoConnectionRotationAngle;
 - (_Bool)shouldCaptureAudio;
 - (_Bool)addAudioOutput;
 - (void)addPhotoOutput;

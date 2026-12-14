@@ -12,12 +12,13 @@
 #include "TUCFeatures-Protocol.h"
 #include "TUCUnifiedCardView-Protocol.h"
 
-@class NSArray, NSString, NSValue, TFNLayoutableView, TFNTwitterAccount, TFSTwitterScribeContext, TIPImagePipeline, TUCLayoutContext, TUCUnifiedCard, TUCViewLayoutState, UIView;
+@class NSArray, NSNumber, NSString, NSValue, TFNLayoutableView, TFNTwitterAccount, TFSTwitterScribeContext, TIPImagePipeline, TUCLayoutContext, TUCUnifiedCard, TUCViewLayoutState, UIView;
 @protocol TUCComponentContainerView, TUCViewRegistryProtocol;
 
 @interface T1UnifiedCardView : UIView <TUCComponentViewEventDelegate, T1StatusPhotoVideoDetailsViewDelegate, T1UnifiedCardVanityViewDelegate, TFNLayoutMetricsEnvironment, TUCUnifiedCardView, TTACoreStatusViewInlineMedia> {
     /* instance variables */
     TFNTwitterAccount *_account;
+    NSNumber *_carouselRoundedFreeScrollEnabled;
 }
 
 @property (readonly) unsigned long long hash;
@@ -73,12 +74,14 @@
 - (id)accessibilityCustomUCActions;
 - (void)setUnifiedCard:(id)card viewRegistry:(id)registry layoutContext:(id)context scribeContext:(id)context;
 - (_Bool)openURL;
+- (id)currentDestination;
 - (id)filterComponentViewsByClass:(Class)_class;
 - (void)injectViewControllerForCarousel:(id)carousel;
 - (void)layoutSubviews;
 - (id)hitTest:(struct CGPoint { double x0; double x1; })test withEvent:(id)event;
 - (id)previewConfigurationForLocation:(struct CGPoint { double x0; double x1; })location;
 - (void)_t1_updateContainerViewAndReuseComponentViews:(_Bool)views;
+- (_Bool)_t1_isCarouselRoundedFreeScrollEnabled;
 - (unsigned long long)_t1_webCardRedesignVariant;
 - (unsigned long long)_t1_computeFooterType;
 - (id)_t1_footerTypeStringForFooterType:(unsigned long long)type;

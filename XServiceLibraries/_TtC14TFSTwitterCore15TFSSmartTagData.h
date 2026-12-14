@@ -17,6 +17,7 @@
 @property (nonatomic, readonly) NSString *topTimelineId;
 @property (nonatomic, readonly) NSNumber *infoActive;
 @property (nonatomic, readonly) NSString *infoThemeOverrideRawValue;
+@property (nonatomic, readonly) NSString *infoTradeSponsoredLabel;
 
 /* instance methods */
 - (id)initWithTagRestId:(id)id infoSupportsOhlc:(id)ohlc infoTicker:(id)ticker latestTimelineId:(id)id topTimelineId:(id)id infoActive:(id)active infoThemeOverrideRawValue:(id)value;

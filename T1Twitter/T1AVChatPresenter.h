@@ -10,6 +10,7 @@
 /* class methods */
 + (void)prepareAVChat;
 + (void)startAppCallServices;
++ (void)startAppCallServicesWhenCallBegins:(id /* block */)begins;
 + (void)joinCallWithCallID:(id)id accountID:(id)id userID:(long long)id;
 + (_Bool)turnOnVideoForLiveCallWithHandleValue:(id)value;
 + (void)endCallsWithAccountID:(id)id completion:(id /* block */)completion;

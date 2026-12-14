@@ -3,11 +3,13 @@
 #define TweetBackgroundFrameProcessor_h
 @import Foundation;
 
+#include "MTLCommandQueue-Protocol.h"
+#include "MTLDevice-Protocol.h"
 #include "TweetBackgroundFrameProcessorTransform.h"
 #include "TweetBackgroundGaussianBlur.h"
 
 @class NSObject, UIColor, UIImage;
-@protocol MTLBuffer, MTLCommandQueue, MTLDevice, MTLRenderPipelineState, MTLTexture;
+@protocol MTLBuffer, MTLRenderPipelineState, MTLTexture;
 
 @interface TweetBackgroundFrameProcessor : NSObject {
     /* instance variables */

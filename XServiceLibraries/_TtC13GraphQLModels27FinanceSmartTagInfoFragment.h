@@ -17,6 +17,7 @@
     GraphQLModels.Enumeration GraphQLScalars.FinanceThemeOverride ? theme_override;
     Swift.String ticker;
     Swift.Array -> GraphQLModels.FinanceSmartTagInfoFragment.TradablePlatforms tradable_platforms;
+    Swift.String? trade_sponsored_label;
     Swift.String? url;
 }
 

@@ -5,7 +5,7 @@
 
 #include "_TtC15XAppAttestation37AttestationTokenProviderConfiguration.h"
 
-@class NSData, NSObject, NSString, NSURL, Swift.Bool, XAppAttestation.AttestationKeyGenerator, XAppAttestation.AttestationServiceProxy, XAppAttestation.AttestationTokenProviderConfiguration ?, XUtilities.Atomic Swift.Bool, XUtilities.Atomic XAppAttestation.AttestationTokenProvider.TokenGenerationState, XUtilities.Atomic _$sySD -> _$ss5Int64VMn XAppAttestation.AttestationToken, XUtilities.Atomic _$sySD -> _$ss5Int64VMn _$sSiG, _$s2os6LoggerVMn, _$sSo14NSUserDefaultsC, _$ss5Int64VMn;
+@class NSData, NSObject, NSString, NSURL, XAppAttestation.AttestationKeyGenerator, XAppAttestation.AttestationServiceProxy, XAppAttestation.AttestationTokenProviderConfiguration ?, XUtilities.Atomic Swift.Bool, XUtilities.Atomic XAppAttestation.AttestationTokenProvider.TokenGenerationState, XUtilities.Atomic _$sySD -> _$ss5Int64VMn XAppAttestation.AttestationToken, XUtilities.Atomic _$sySD -> _$ss5Int64VMn _$sSiG, _$s2os6LoggerVMn, _$sSo14NSUserDefaultsC, _$ss5Int64VMn;
 
 @interface XAppAttestation.AttestationTokenProvider : NSObject { // (Swift)
     /* instance variables */
@@ -18,7 +18,6 @@
     XUtilities.Atomic  empty-list Swift.Dictionary -> nominal type descriptor for Swift.Int64 _$sSiG assertionFailureCounts;
     XUtilities.Atomic Swift.Bool deviceSupportsAttestation;
     nominal type descriptor for os.Logger logger;
-    Swift.Bool shouldDisableAttestation;
 }
 
 @property (nonatomic, retain) XAppAttestation.AttestationTokenProviderConfiguration *configuration;

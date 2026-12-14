@@ -4,10 +4,10 @@
 @import Foundation;
 
 #include "PTVSketchColorSwatch.h"
-#include "PTVSketchInputViewDelegate-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
 @class NSArray, NSLayoutConstraint, NSMutableArray, NSString, UIButton, UIColor, UIPinchGestureRecognizer, UITapGestureRecognizer, UIView;
+@protocol PTVSketchInputViewDelegate;
 
 @interface PTVSketchInputView : UIView <UIGestureRecognizerDelegate>
 

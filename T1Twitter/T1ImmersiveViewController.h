@@ -37,7 +37,6 @@
     NSNumber"16@0:8 *$__lazy_storage_$_panRecognizer;
     NSNumber"16@0:8 *$__lazy_storage_$_tapRecognizer;
     NSNumber"16@0:8 *bottomBarControls;
-    NSNumber"16@0:8 *playlistTitleOverlayView;
     NSNumber"16@0:8 *swipeNudge;
     NSNumber"16@0:8 *$__lazy_storage_$_broadcastNotificationPromptCoordinator;
     NSNumber"16@0:8 *errorView;
@@ -48,10 +47,14 @@
     NSNumber"16@0:8 *lastCardControlState;
     NSNumber"16@0:8 *usesColumnItems;
     NSNumber"16@0:8 *verticalColumnItems;
+    NSNumber"16@0:8 *verticalColumnInsets;
+    NSNumber"16@0:8 *systemNavigationBarItemRoom;
+    NSNumber"16@0:8 *isTransitioningSize;
     NSNumber"16@0:8 *hingeDivisions;
     NSNumber"16@0:8 *showsSystemNavigationBarItemsAlone;
     NSNumber"16@0:8 *systemNavigationBarItemMinimumMargin;
     NSNumber"16@0:8 *clipButtonLabelSession;
+    NSNumber"16@0:8 *$__lazy_storage_$_songLookup;
     NSNumber"16@0:8 *systemNavigationBarActionItems;
     NSNumber"16@0:8 *systemNavigationBarPlayPauseItem;
     NSNumber"16@0:8 *$__lazy_storage_$_systemNavigationBarRepliesControlsSpace;
@@ -67,12 +70,14 @@
     NSNumber"16@0:8 *lingerFlushInterval;
     NSNumber"16@0:8 *lingerFlushTimer;
     NSNumber"16@0:8 *isLingerSuspendedWhileInactive;
+    NSNumber"16@0:8 *$__lazy_storage_$_postReplyBar;
     NSNumber"16@0:8 *isDismissing;
 }
 
 @property (nonatomic, readonly) _Bool isCurrentCardDockEligible;
 @property (nonatomic, weak) id <T1ImmersiveViewControllerDelegate> delegate;
 @property (nonatomic, retain) UIImage *initialPreviewImage;
+@property (nonatomic) _Bool opensPromotedWebsiteSheet;
 @property (nonatomic) _Bool usesSystemNavigationBar;
 @property (nonatomic) _Bool hidesSystemNavigationBarForReplies;
 @property (nonatomic) _Bool isActivePane;

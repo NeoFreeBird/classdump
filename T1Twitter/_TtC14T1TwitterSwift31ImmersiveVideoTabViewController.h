@@ -14,6 +14,8 @@
     T1TwitterSwift.ImmersiveViewController ? refreshedImmersive;
 }
 
+@property (nonatomic, readonly) _Bool prefersStatusBarHidden;
+
 /* instance methods */
 - (void)immersiveViewControllerDockVideo:(id)video;
 - (void)closeAction;
@@ -27,6 +29,7 @@
 - (void)applicationWillEnterForegroundFromBackground:(id)background;
 - (id)scribePage;
 - (id)scribeSection;
+- (_Bool)scribesScreenshots;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

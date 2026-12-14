@@ -114,6 +114,7 @@
 - (void)applicationDidEnterBackground;
 - (void)_t1_configureSharedViewCacheForAccount:(id)account;
 - (void)_t1_configureTimelineCellWorkReductionForAccount:(id)account;
+- (void)_t1_configureLingerScribingForAccount:(id)account;
 - (id)scribe;
 - (id)scribeSection;
 

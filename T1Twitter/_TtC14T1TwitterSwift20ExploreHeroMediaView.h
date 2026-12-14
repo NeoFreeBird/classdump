@@ -10,7 +10,7 @@
 #include "TUIImageViewFetchHelperDelegate-Protocol.h"
 #include "TVPPlayerSessionSource-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.BroadcastServiceProviding, T1TwitterSwift.ExploreHeroMediaViewModel ?, UIImage, UIView, _$sSo11UIImageViewC, _$sSo13TAVPlayerViewCSg, _$sSo16TIPImagePipelineCSg, _$sSo23TUIImageViewFetchHelperCSg, _$sSo9TFNButtonCSgXw;
+@class Swift.Bool, T1TwitterSwift.BroadcastServiceProviding, T1TwitterSwift.ExploreHeroMediaViewModel ?, UIImage, UIView, _$s5TAVUI23BroadcastCaptionsNoticeCMn ?, _$sSo11UIImageViewC, _$sSo13TAVPlayerViewCSg, _$sSo16TIPImagePipelineCSg, _$sSo23TUIImageViewFetchHelperCSg, _$sSo9TFNButtonCSgXw;
 
 @interface T1TwitterSwift.ExploreHeroMediaView : UIView <TAVPlaybackObserver, TUIImageViewFetchHelperDelegate, TAVUIAutoplayable, T1AutoplayableContainer, TAVAutoplayViewContainer> { // (Swift)
     /* instance variables */
@@ -23,6 +23,7 @@
     T1TwitterSwift.ExploreHeroMediaViewModel ? viewModel;
     __C.UIImageView imageView;
     __C.TAVPlayerView? playerView;
+    nominal type descriptor for TAVUI.BroadcastCaptionsNotice ? captionsNotice;
 }
 
 @property (nonatomic, readonly) id <TVPPlayerSessionSource> playerSessionSource;

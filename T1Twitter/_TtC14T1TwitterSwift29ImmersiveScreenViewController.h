@@ -26,11 +26,11 @@
 }
 
 @property (nonatomic, readonly) _Bool isDismissGestureActive;
-@property (nonatomic, readonly) _Bool hostsPlayerOnStack;
 @property (nonatomic, readonly) _Bool isPlayerLeavingStack;
 @property (nonatomic) _Bool isDockingToPictureInPicture;
 @property (nonatomic) _Bool defersPresentTransitionSettle;
 @property (nonatomic, retain) id <T1ImmersivePinnedBar> pinnedBar;
+@property (nonatomic) _Bool opensPromotedWebsiteSheet;
 @property (nonatomic, readonly) UIView *currentCardPlayerView;
 @property (nonatomic, readonly) unsigned long long tfn_supportedInterfaceOrientations;
 @property (nonatomic, readonly) long long preferredStatusBarStyle;
@@ -41,8 +41,8 @@
 - (void)immersiveViewControllerDockVideo:(id)video;
 - (void)closeAction;
 - (_Bool)sourceSupportsWithOrientationMask:(unsigned long long)mask;
-- (void)immersiveViewControllerHostBottomChromeVisibilityDidChange:(id)change;
 - (id)initWithCoder:(id)coder;
+- (id)currentCardStatus;
 - (void)settleDeferredPresentTransition;
 - (void)setRawSearchQueryForNewSession:(id)session;
 - (void)presentTaggedUserListView;
@@ -60,6 +60,7 @@
 - (void)applicationWillEnterForegroundFromBackground:(id)background;
 - (id)scribePage;
 - (id)scribeSection;
+- (_Bool)scribesScreenshots;
 - (void)handleDismissGesture:(id)gesture;
 - (_Bool)gestureRecognizerShouldBegin:(id)begin;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

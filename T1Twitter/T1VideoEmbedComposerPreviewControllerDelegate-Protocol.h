@@ -9,6 +9,7 @@
 
 /* required instance methods */
 - (void)videoEmbedComposerPreviewControllerDidShowPreview:(id)preview;
+- (void)videoEmbedComposerPreviewControllerDidFinishLoadingPhoto:(id)photo;
 - (void)videoEmbedComposerPreviewControllerDidRemovePreview:(id)preview;
 - (void)videoEmbedComposerPreviewController:(id)controller didDeclineURL:(id)url;
 

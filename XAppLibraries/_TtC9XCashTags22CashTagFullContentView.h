@@ -3,7 +3,7 @@
 #define _TtC9XCashTags22CashTagFullContentView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XCashTags.CashTagAssetData ?, XCashTags.CashTagAssetView ?, XCashTags.CashTagChartView, XCashTags.CashTagContentViewDelegate ?, XCashTags.CashTagTradeView ?, _$s12CoreGraphics7CGFloatVMn;
+@class Swift.Bool, UIView, XCashTags.CashTagAssetData ?, XCashTags.CashTagAssetView ?, XCashTags.CashTagCardLayout.FullTrade, XCashTags.CashTagCardLayout.MetricsCache, XCashTags.CashTagChartView, XCashTags.CashTagContentViewDelegate ?, XCashTags.CashTagTradeView ?, _$s12CoreGraphics7CGFloatVMn;
 
 @interface XCashTags.CashTagFullContentView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,8 @@
     Swift.Bool isActive;
     Swift.Bool contractAddressTapEnabled;
     nominal type descriptor for CoreGraphics.CGFloat topPadding;
+    XCashTags.CashTagCardLayout.FullTrade trade;
+    XCashTags.CashTagCardLayout.MetricsCache layoutMetricsCache;
     XCashTags.CashTagAssetData ? currentAssetData;
     Swift.Bool didScribeChartInspect;
     XCashTags.CashTagAssetView ? $__lazy_storage_$_assetView;

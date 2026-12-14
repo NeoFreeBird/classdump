@@ -10,6 +10,7 @@
 
 /* instance methods */
 - (id)tfn_customizeLayoutMetrics:(id)metrics forChildViewController:(id)controller;
+- (void)tfn_layoutMetricsWereKeptAfterTraitCollectionChange;
 - (void)tfn_invalidateLayoutMetrics;
 - (_Bool)tfn_viewIsLayoutMetricsCanvas;
 - (void)setTfn_viewIsLayoutMetricsCanvas:(_Bool)canvas;

@@ -3,7 +3,7 @@
 #define _TtC7Profile31MiniProfileScreenViewController_h
 @import Foundation;
 
-@class Profile.BadgedNameLabel, Profile.MiniProfileBioView, Profile.MiniProfileBodyPlaceholderView ?, Profile.MiniProfileCountsRowView ?, Profile.MiniProfileDashedSeparatorView ?, Profile.MiniProfileHandleRowView, Profile.MiniProfileHeroView, Profile.MiniProfilePressableRowView ?, Profile.MiniProfileScreenViewController.ContentGate, Profile.MiniProfileScreenViewController.DisplayState, Profile.MiniProfileScreenViewControllerDelegate ?, Profile.MiniProfileSocialProofRowView, Profile.MiniProfileTabBarSkeletonView, Swift.Bool, _$s13XDesignSystem10LinkedTextCMn ?, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s13XDesignSystem9ListItemsCMn ?, _$sSbycSg, _$sSo16TIPImagePipelineCSg, _$sSo6UIMenuCSgSo6UIViewCcSg, _$sSo6UIViewCSgXw, _$sSo7UILabelC, _$sSo7UILabelCSg, _$syycSg, __C._NSRange ?;
+@class Profile.BadgedNameLabel, Profile.MiniProfileBioView, Profile.MiniProfileBodyPlaceholderView ?, Profile.MiniProfileCountsRowView ?, Profile.MiniProfileDashedSeparatorView ?, Profile.MiniProfileHandleRowView, Profile.MiniProfileHeroView, Profile.MiniProfilePressableRowView ?, Profile.MiniProfileScreenViewController.ContentGate, Profile.MiniProfileScreenViewController.DisplayState, Profile.MiniProfileScreenViewControllerDelegate ?, Profile.MiniProfileSocialProofRowView, Profile.MiniProfileTabBarSkeletonView, Swift.Bool, _$s13XDesignSystem10LinkedTextCMn ?, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s13XDesignSystem34TrayActionButtonStripConfigurationVMn ?, _$s13XDesignSystem9ListItemsCMn ?, _$sSbycSg, _$sSo16TIPImagePipelineCSg, _$sSo6UIMenuCSgSo6UIViewCcSg, _$sSo6UIViewCSgXw, _$sSo7UILabelC, _$sSo7UILabelCSg, _$syycSg, __C.CGSize ?, __C._NSRange ?;
 
 @interface Profile.MiniProfileScreenViewController : type metadata for XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
@@ -40,6 +40,8 @@
     Profile.MiniProfileScreenViewController.ContentGate contentGate;
     __C._NSRange ? joinedSegmentRange;
     Swift.Bool isShowingSkeleton;
+    nominal type descriptor for XDesignSystem.TrayActionButtonStripConfiguration ? appliedStripConfiguration;
+    __C.CGSize ? appliedContentSize;
     weak __C.UIView? extendedSpacingRow;
 }
 

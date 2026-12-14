@@ -17,6 +17,7 @@
 - (void)layoutSubviewsForLayoutableView:(id)view;
 - (_Bool)isLayoutState:(id)state validForUnifiedCard:(id)card container:(id)container componentViewRegistry:(id)registry cardWidth:(double)width layoutContext:(id)context;
 - (id)layoutStateForUnifiedCard:(id)card container:(id)container componentViewRegistry:(id)registry layoutContext:(id)context cardWidth:(double)width previousLayoutState:(id)state;
+- (double)childWidthForContainer:(id)container layoutContext:(id)context;
 
 @end
 

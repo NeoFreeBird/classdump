@@ -3,7 +3,7 @@
 #define _TtC13GraphQLModels31FinanceTradablePlatformFragment_h
 @import Foundation;
 
-@class _$sSS, _$sSSSg, _$sSbSg, _TtCs12_SwiftObject;
+@class GraphQLModels.FinanceTradablePlatformFragment.Promotion ?, _$sSS, _$sSSSg, _$sSbSg, _TtCs12_SwiftObject;
 
 @interface GraphQLModels.FinanceTradablePlatformFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     Swift.String? logo_url;
     Swift.String name;
     Swift.Bool? prefer_deeplink;
+    GraphQLModels.FinanceTradablePlatformFragment.Promotion ? promotion;
     Swift.String url;
 }
 

@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor15PreviewLiveText_h
 @import Foundation;
 
-@class Swift.Bool, XVideoEditor.PixelBufferPool, XVideoEditor.PreviewLiveText._Edit ?, XVideoEditor.PreviewLiveText._Phase, XVideoEditor.PreviewMeasurement ?, XVideoEditor.PreviewPlayer ?, XVideoEditor.PreviewPlayer _$sSgyc, XVideoEditor.RefreshTicking, _$sSbyc, _$sSd, _TtCs12_SwiftObject;
+@class Swift.Bool, XVideoEditor.PixelBufferPool, XVideoEditor.PreviewLiveText._Edit ?, XVideoEditor.PreviewLiveText._Phase, XVideoEditor.PreviewMeasurement ?, XVideoEditor.PreviewPlayer ?, XVideoEditor.PreviewPlayer _$sSgyc, XVideoEditor.RefreshTicking, _$sSayyycG, _$sSbyc, _$sSd, _TtCs12_SwiftObject;
 
 @interface XVideoEditor.PreviewLiveText : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -19,6 +19,7 @@
     XVideoEditor.PreviewPlayer ? _restoresOnForeground;
     XVideoEditor.PreviewLiveText._Edit ? _edit;
     Swift.Bool _editReturnsOnForeground;
+    [() -> ()] _whenCommittedShows;
 }
 
 @end

@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation25MessageAttachmentPostView_h
 @import Foundation;
 
-@class ChatConversation.MessageAttachmentPostContentView, ChatConversation.MessageAttachmentPostLoadingView ?, ChatConversation.MessageAttachmentPostVideoContentView ?, ChatConversation.MessageAttachmentPostView.Configuration ?, ChatConversation.MessageAttachmentURLView ?, ChatModels.PostAttachmentState, ChatUI.ChatImageLoading ?, Swift.Bool, UIView, _$sSo6UIViewC;
+@class ChatConversation.MessageAttachmentPostContentView, ChatConversation.MessageAttachmentPostLoadingView ?, ChatConversation.MessageAttachmentPostVideoContentView ?, ChatConversation.MessageAttachmentPostView.Configuration ?, ChatConversation.MessageAttachmentURLView ?, ChatModels.PostAttachmentState, ChatUI.ChatImageLoading ?, ChatUI.MessageSurfaceStyle, Swift.Bool, UIView, _$sSo6UIViewC;
 
 @interface ChatConversation.MessageAttachmentPostView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     ChatConversation.MessageAttachmentPostLoadingView ? loadingView;
     ChatConversation.MessageAttachmentURLView ? urlFallbackView;
     ChatConversation.MessageAttachmentPostVideoContentView ? videoContentView;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatConversation.MessageAttachmentPostView.Configuration ? configuration;
     ChatUI.ChatImageLoading ? imageLoader;
     ChatModels.PostAttachmentState attachmentState;

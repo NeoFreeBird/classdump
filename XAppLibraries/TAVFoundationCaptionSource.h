@@ -20,6 +20,7 @@
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
 @property (weak, nonatomic) id <TAVCaptionSink> captionSink;
+@property (copy, nonatomic) id /* block */ captionTextFilter;
 
 /* instance methods */
 - (id)init;

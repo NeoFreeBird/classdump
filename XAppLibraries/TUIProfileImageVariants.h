@@ -19,6 +19,7 @@
 
 /* instance methods */
 - (id)init;
+- (_Bool)isDarkSurfaceForInterfaceStyle:(long long)style;
 - (_Bool)hasDarkImageFailedToLoad:(id)load;
 - (void)noteDarkImageFailedToLoad:(id)load;
 - (void)resetFailedDarkImages;

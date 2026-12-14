@@ -11,6 +11,7 @@
 
 @interface T1URTGenericViewControllerCollection : NSObject <TFNUISwift.LegacySegmentedViewControllerDataSource, TFNUISwift.LegacySegmentedViewControllerDelegate> { // (Swift)
     /* instance variables */
+    NSNumber"16@0:8 *tabVariantGroups;
     NSNumber"16@0:8 *workQueue;
     NSNumber"16@0:8 *displayLocation;
     NSNumber"16@0:8 *viewControllers;
@@ -24,9 +25,11 @@
 
 /* instance methods */
 - (id)initWithAccount:(id)account entries:(id)entries priorityQueueActions:(_Bool)actions displayLocation:(long long)location isViewControllerCachingEnabled:(_Bool)enabled;
+- (id)initWithAccount:(id)account entries:(id)entries tabVariantGroups:(id)groups priorityQueueActions:(_Bool)actions displayLocation:(long long)location isViewControllerCachingEnabled:(_Bool)enabled;
 - (long long)numberOfTabsIn:(id)in;
 - (id)segmentedViewController:(id)controller pageViewControllerAtIndex:(long long)index;
 - (id)segmentedViewController:(id)controller descriptorAtIndex:(long long)index;
+- (id)segmentedViewController:(id)controller menuForTabAtIndex:(long long)index;
 - (id)cachedPageViewControllersIn:(id)in;
 - (void)segmentedViewController:(id)controller didSelectViewController:(id)controller atIndex:(long long)index previousIndex:(long long)index trigger:(long long)trigger;
 - (id)init;

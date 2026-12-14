@@ -66,6 +66,7 @@
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;
+- (_Bool)_t1_forwardsPresenterAppearance;
 - (void)_t1_main_loadContentView;
 - (void)_t1_main_updateHingeReveal;
 - (id)childViewControllerForStatusBarStyle;

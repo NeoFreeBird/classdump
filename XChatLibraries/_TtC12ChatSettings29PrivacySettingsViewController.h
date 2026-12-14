@@ -3,14 +3,12 @@
 #define _TtC12ChatSettings29PrivacySettingsViewController_h
 @import Foundation;
 
-@class ChatSettings.PrivacyDisappearingMessagesStream, ChatSettings.PrivacyReadReceiptsStream, ChatSettings.PrivacyScreenshotBlockingStream, ChatSettings.PrivacySettingsListItemPluginPoint, ChatSettings.PrivacySettingsWorkerPluginPoint, UIViewController, _$s13XDesignSystem9ListItemsCMn, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatSettings.PrivacyReadReceiptsStream, ChatSettings.PrivacySettingsListItemPluginPoint, ChatSettings.PrivacySettingsWorkerPluginPoint, UIViewController, _$s13XDesignSystem9ListItemsCMn, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatSettings.PrivacySettingsViewController : UIViewController { // (Swift)
     /* instance variables */
-    ChatSettings.PrivacyDisappearingMessagesStream disappearingMessagesStream;
     ChatSettings.PrivacySettingsListItemPluginPoint listItemPluginPoint;
     ChatSettings.PrivacyReadReceiptsStream readReceiptsStream;
-    ChatSettings.PrivacyScreenshotBlockingStream screenshotBlockingStream;
     ChatSettings.PrivacySettingsWorkerPluginPoint workerPluginPoint;
     nominal type descriptor for XDesignSystem.ListItems list;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;

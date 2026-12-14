@@ -10,6 +10,7 @@
 @interface T1TwitterSwift.PremiumHubNavigationController : T1TabNavigationController { // (Swift)
     /* instance variables */
     (() -> ())? onDidDisappear;
+    (() -> ())? onRootNeedsRebuild;
 }
 
 /* class methods */

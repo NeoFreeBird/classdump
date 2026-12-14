@@ -15,7 +15,6 @@
 - (_Bool)isNewsCameraVideoRecorderLibraryPickerEnabled;
 - (_Bool)isNewsCameraVideoRecorderControlsBelowViewportEnabled;
 - (_Bool)isNewsCameraVideoRecorderInlinePermissionDisabled;
-- (_Bool)isNewsCameraXDSChromeEnabled;
 - (_Bool)isNewsCameraLiveMediaGoLiveEnabled;
 - (_Bool)isNewsCameraLiveChatLoadingShimmerDisabled;
 - (id)goLiveMinimumFollowers;
@@ -61,6 +60,7 @@
 - (id)videoEditorTextFillContrastTint;
 - (id)videoEditorTextFillOpacity;
 - (_Bool)isVideoEditorV2Enabled;
+- (id)videoEditorV2MusicChips;
 - (_Bool)isPhotoEditorEditedOnXLabelEnabled;
 - (_Bool)isComposerPhotoAltBadgeEnabled;
 - (_Bool)isEditedOnXPostingEnabled;
@@ -107,6 +107,8 @@
 - (double)unifiedCardLimitWidthForLowAspectRatio;
 - (double)unifiedCardLimitWidthStandardRatio;
 - (double)unifiedCardLimitWidthTweetDetailRatio;
+- (double)unifiedCardLimitWidthForLowAspectRatioForSingleVideo:(_Bool)video;
+- (double)unifiedCardLimitWidthRatioForSingleVideo:(_Bool)video tweetDetails:(_Bool)details;
 - (_Bool)birdwatchConsumptionIsEnabled;
 - (_Bool)birdwatchContributionIsEnabled;
 - (_Bool)birdwatchNoteRequestIsEnabled;
@@ -178,6 +180,8 @@
 - (double)playthroughTarget;
 - (double)userWaitingLatencyOverride;
 - (_Bool)isAVRKitPreferredForAllVideos;
+- (_Bool)isSampleBufferDisplayLayerEnabledForLowResolutionVideos;
+- (_Bool)isVideoUpscalingToggleEnabled;
 - (_Bool)isAutoplayDuringAirPlayEnabled;
 - (_Bool)isAutoplayBackgroundAudioSuppressionEnabled;
 - (unsigned long long)contentRetryLimit;
@@ -244,11 +248,6 @@
 - (_Bool)isAnyStartBitrateCapEnabledNoImpression;
 - (unsigned long long)recentlyPlayedPlayerLimit;
 - (_Bool)pausesVideoAfterInteractivePop;
-- (_Bool)videoFeaturesUpsellEnabled;
-- (double)videoFeaturesUpsellDuration;
-- (double)videoFeaturesUpsellFatigueTimeout;
-- (double)videoFeaturesUpsellMaxTimeout;
-- (void)resetVideoFeaturesUpsellFatigueTS;
 - (double)qualityViewThreshold;
 - (double)minimumDurationForQualityViewEvent;
 - (_Bool)isCustomScreenshotsEnabled;

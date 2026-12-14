@@ -4,11 +4,10 @@
 @import Foundation;
 
 #include "AVCaptureFileOutputRecordingDelegate-Protocol.h"
-#include "AVCapturePhotoCaptureDelegate-Protocol.h"
 
-@class DispatchQueue, NSObject, Swift.Bool, _$s10Foundation3URLVMn _$sSgcSg ->, _$sSo16AVCaptureSessionC, _$sSo20AVCaptureDeviceInputCSg, _$sSo20AVCapturePhotoOutputC, _$sSo24AVCaptureMovieFileOutputC, _$sySo7UIImageCSgcSg;
+@class ChatControlMenu.MessageComposerCameraPhotoCapture ?, DispatchQueue, NSObject, Swift.Bool, _$s10Foundation3URLVMn _$sSgcSg ->, _$sSo16AVCaptureSessionC, _$sSo20AVCaptureDeviceInputCSg, _$sSo20AVCapturePhotoOutputC, _$sSo24AVCaptureMovieFileOutputC;
 
-@interface ChatControlMenu.MessageComposerCameraCaptureSession : NSObject <AVCaptureFileOutputRecordingDelegate, AVCapturePhotoCaptureDelegate> { // (Swift)
+@interface ChatControlMenu.MessageComposerCameraCaptureSession : NSObject <AVCaptureFileOutputRecordingDelegate> { // (Swift)
     /* instance variables */
     __C.AVCaptureSession session;
     __C.AVCaptureMovieFileOutput movieOutput;
@@ -16,14 +15,14 @@
     DispatchQueue queue;
     __C.AVCaptureDeviceInput? audioInput;
     Swift.Bool isConfigured;
+    Swift.Bool isStopRequested;
     nominal type descriptor for Foundation.URL _$sSgcSg -> movieCompletion;
-    ((__C.UIImage?) -> ())? photoCompletion;
+    ChatControlMenu.MessageComposerCameraPhotoCapture ? photoCapture;
     __C.AVCaptureDeviceInput? videoInput;
 }
 
 /* instance methods */
 - (void)captureOutput:(id)output didFinishRecordingToOutputFileAtURL:(id)url fromConnections:(id)connections error:(id)error;
-- (void)captureOutput:(id)output didFinishProcessingPhoto:(id)photo error:(id)error;
 - (id)init;
 
 @end

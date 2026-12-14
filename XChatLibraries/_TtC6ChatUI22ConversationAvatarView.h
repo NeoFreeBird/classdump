@@ -3,17 +3,16 @@
 #define _TtC6ChatUI22ConversationAvatarView_h
 @import Foundation;
 
-@class ChatUI.ChatImageLoading ?, ChatUI.ConversationAvatarStyle, UIView, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo12CAShapeLayerC, __C.CGSize;
+@class ChatUI.ChatImageLoading ?, ChatUI.ConversationAvatarStyle, ChatUI.ConversationAvatarView.Face, ChatUI.MessageSurfaceStyle, UIView, _$sSo12CAShapeLayerC, __C.CGSize;
 
 @interface ChatUI.ConversationAvatarView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     __C.CGSize avatarSize;
-    protocol descriptor for Combine.Cancellable ? firstImageLoadCancellable;
+    ChatUI.ConversationAvatarView.Face firstFace;
     ChatUI.ChatImageLoading ? imageLoader;
-    protocol descriptor for Combine.Cancellable ? secondImageLoadCancellable;
+    ChatUI.ConversationAvatarView.Face secondFace;
     ChatUI.ConversationAvatarStyle style;
-    __C.UIImageView firstImageView;
-    __C.UIImageView secondImageView;
     __C.CAShapeLayer cutoutMaskLayer;
 }
 
@@ -21,6 +20,8 @@
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

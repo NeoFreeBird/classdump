@@ -14,7 +14,6 @@
 /* optional instance methods */
 - (void)broadcastThumbnailManagerDidLoadThumbnails:(id)thumbnails;
 - (void)broadcastThumbnailManagerDidFailToLoadThumbnails:(id)thumbnails;
-- (void)broadcastThumbnailManagerDidFailToLoadThumbnails:(id)thumbnails;
 
 @end
 

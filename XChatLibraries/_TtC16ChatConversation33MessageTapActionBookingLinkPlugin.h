@@ -7,13 +7,13 @@
 
 @interface ChatConversation.MessageTapActionBookingLinkPlugin : Swift._SwiftObject { // (Swift)
     /* instance variables */
+    ChatSyncState.ChatActionStream actionStream;
     ChatConversation.MessageBookingLinkMoreTimesTrayBuilder bookingLinkMoreTimesTrayBuilder;
     ChatConversation.MessageBookingLinkResolving bookingLinkResolver;
     ChatConversation.MessageBookingLinkSelectionStream bookingLinkSelectionStream;
     ChatConversation.MessageTapActionPluginContext context;
     ChatConversationServices.ConversationNavigation conversationNavigation;
     ChatConversation.MessageEntityTapHandler messageEntityTapHandler;
-    ChatSyncState.ChatActionStream actionStream;
 }
 
 @end

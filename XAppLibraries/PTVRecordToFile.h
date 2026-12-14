@@ -3,10 +3,8 @@
 #define PTVRecordToFile_h
 @import Foundation;
 
-#include "PTVFileRecordDelegate-Protocol.h"
-
 @class AVAssetWriter, AVAssetWriterInput, NSDate, NSMutableArray, NSObject, NSURL;
-@protocol OS_dispatch_queue;
+@protocol OS_dispatch_queue, PTVFileRecordDelegate;
 
 @interface PTVRecordToFile : NSObject {
     /* instance variables */

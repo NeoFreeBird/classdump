@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot20GrokBotMediaCellView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotMessageViewModel.Attachment ?, ChatUI.AttachmentBorderView, ChatUI.AttachmentLoadingIndicatorView, ChatUI.MessageAttachmentErrorView, ChatUI.PlayIconView, Swift.Bool, UIView, _$s4XGif26DisplayLinkAnimatedGifViewCMn, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC, _$sSo7UIImageCSg, _$sSo7UIImageCSgSS_ __C.CGSize _$stYacSg, __C.CGSize;
+@class ChatGrokBot.GrokBotMessageViewModel.Attachment ?, ChatUI.AttachmentBorderView, ChatUI.AttachmentLoadingIndicatorView, ChatUI.MediaFadeIn ?, ChatUI.MessageAttachmentErrorView, ChatUI.PlayIconView, Swift.Bool, UIView, _$s4XGif26DisplayLinkAnimatedGifViewCMn, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC, _$sSo7UIImageCSg, _$sSo7UIImageCSgSS_ __C.CGSize _$stYacSg, __C.CGSize;
 
 @interface ChatGrokBot.GrokBotMediaCellView : UIView { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     ChatUI.PlayIconView playIconView;
     __C.UIImage?Swift.String first-element-marker  __C.CGSize _$stYacSg load;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? loadTask;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_mediaFadeIn;
     __C.CGSize targetSize;
 }
 

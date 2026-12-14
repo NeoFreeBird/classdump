@@ -3,15 +3,13 @@
 #define _TtC13GraphQLModels24TimelineSmartTagFragment_h
 @import Foundation;
 
-@class GraphQLModels.Enumeration GraphQLScalars.TimelineSmartTagThemeOverride ?, _$sSS, _$sSa -> GraphQLModels.TimelineSmartTagFragment.TradablePlatforms ?, _$sSbSg, _TtCs12_SwiftObject;
+@class GraphQLModels.Enumeration GraphQLScalars.TimelineSmartTagDisplayType ?, GraphQLModels.TimelineSmartTagFragment.SmartTag ?, _$sSS, _TtCs12_SwiftObject;
 
 @interface GraphQLModels.TimelineSmartTagFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Bool? active;
     Swift.String rest_id;
-    Swift.Bool? supports_ohlc;
-    GraphQLModels.Enumeration GraphQLScalars.TimelineSmartTagThemeOverride ? theme_override;
-    Swift.Array -> GraphQLModels.TimelineSmartTagFragment.TradablePlatforms ? tradable_platforms;
+    GraphQLModels.TimelineSmartTagFragment.SmartTag ? smart_tag;
+    GraphQLModels.Enumeration GraphQLScalars.TimelineSmartTagDisplayType ? smart_tag_display_type;
 }
 
 @end

@@ -5,13 +5,14 @@
 
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class ChatGrokBot.GrokBotPlace _$s_ -> ChatGrokBot.GrokBotPlaces _$stcSg, ChatGrokBot.GrokBotPlaces, Swift.Bool, UIView, _$sSa -> ChatGrokBot.GrokBotPlaceStripCardView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo10CLLocationCSg, _$sSo11UIImageViewC, _$sSo12UIScrollViewC, _$syycSg, __C.UIEdgeInsets;
+@class ChatGrokBot.GrokBotPlace _$s_ -> ChatGrokBot.GrokBotPlaces _$stcSg, ChatGrokBot.GrokBotPlaces, ChatGrokBot.GrokBotPlacesSourceCreditView, Swift.Bool, UIView, _$sSa -> ChatGrokBot.GrokBotPlaceStripCardView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo10CLLocationCSg, _$sSo11UIImageViewC, _$sSo12UIScrollViewC, _$syycSg, __C.UIEdgeInsets;
 
 @interface ChatGrokBot.GrokBotPlacesCarouselCardView : UIView <UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     __C.UIEdgeInsets horizontalBleed;
     __C.UIImageView logoView;
     __C.UIScrollView scrollView;
+    ChatGrokBot.GrokBotPlacesSourceCreditView sourceCreditView;
     Swift.Array -> ChatGrokBot.GrokBotPlaceStripCardView cardViews;
     Swift.Bool didLongPressCard;
     Swift.Bool needsScrollToStart;

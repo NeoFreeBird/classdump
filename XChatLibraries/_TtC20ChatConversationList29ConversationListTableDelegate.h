@@ -21,6 +21,8 @@
 - (void)tableView:(id)view didEndEditingRowAtIndexPath:(id)path;
 - (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;
 - (void)scrollViewDidEndDecelerating:(id)decelerating;
+- (void)scrollViewDidEndScrollingAnimation:(id)animation;
+- (void)scrollViewDidScrollToTop:(id)top;
 - (id)tableView:(id)view leadingSwipeActionsConfigurationForRowAtIndexPath:(id)path;
 - (id)tableView:(id)view trailingSwipeActionsConfigurationForRowAtIndexPath:(id)path;
 - (id)tableView:(id)view contextMenuConfigurationForRowAtIndexPath:(id)path point:(struct CGPoint { double x0; double x1; })point;

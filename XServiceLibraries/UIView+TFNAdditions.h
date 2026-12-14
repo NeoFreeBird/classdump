@@ -36,6 +36,7 @@
 - (id)tfn_snapshotAfterAnimations;
 - (long long)tfn_overrideUserInterfaceStyle;
 - (void)setTfn_overrideUserInterfaceStyle:(long long)style;
+- (long long)tfn_attachedUserInterfaceStyle;
 - (void)tfn_applyShadow;
 - (void)tfn_applyShadowWithOffset:(struct CGSize { double x0; double x1; })offset radius:(double)radius opacity:(double)opacity;
 - (void)tfn_removeShadow;

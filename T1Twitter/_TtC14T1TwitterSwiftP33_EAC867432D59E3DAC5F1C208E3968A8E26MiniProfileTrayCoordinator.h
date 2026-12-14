@@ -26,6 +26,10 @@
     NSNumber"16@0:8 *didFollowDuringSession;
     NSNumber"16@0:8 *wasFollowingAtLastRender;
     NSNumber"16@0:8 *isPushedScreen;
+    NSNumber"16@0:8 *isHandleUnavailable;
+    NSNumber"16@0:8 *presentedAt;
+    NSNumber"16@0:8 *didFinishPresenting;
+    NSNumber"16@0:8 *ownerAwaitingPresentation;
     NSNumber"16@0:8 *hostedActionIdentifiers;
     NSNumber"16@0:8 *pendingDismissReason;
     NSNumber"16@0:8 *pendingRevealGates;

@@ -69,11 +69,13 @@
 - (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })_tfn_columnInsetsForLayoutMetrics:(id)metrics;
 - (void)private_setNeedsUpdate;
 - (void)private_updateIfNeeded;
+- (void)private_rebuildPrimaryTextView;
 - (void)private_updateSubviewItems;
 - (id)private_imageItem;
 - (id)private_contentViewItem;
 - (id)private_textItemWithAlignment:(long long)alignment textView:(id)view;
 - (_Bool)private_usesLeftAlignedLargeStyle;
+- (_Bool)private_hasPrimaryFilledButton;
 - (id)private_dismissButtonItem;
 - (id)private_dismissBackgroundItem;
 - (long long)private_textAlignmentForTextSpec:(id)spec defaultValue:(long long)value;

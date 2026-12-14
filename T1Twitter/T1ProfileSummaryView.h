@@ -30,6 +30,8 @@
 @property (retain, nonatomic) NSArray *userBadges;
 @property (readonly, nonatomic) NSArray *bottomPositionBadgeTextAttachmentStrings;
 @property (readonly, nonatomic) TFNBadgesImageGeneratorToken *userBadgesImageGeneratorToken;
+@property (copy, nonatomic) NSString *userBadgesColorStateIdentifier;
+@property (nonatomic) _Bool userBadgesOnDarkSurface;
 @property (retain, nonatomic) NSMutableDictionary *textMeasurements;
 @property (retain, nonatomic) TFNTwitterAccount *account;
 @property (retain, nonatomic) TFNTwitterUserDataSource *userDataSource;
@@ -100,6 +102,11 @@
 - (void)setHeaderSubtitle:(id)subtitle animated:(_Bool)animated;
 - (id)_t1_attributedStringsWithBadgesImage:(id)image fullNameLabel:(id)label;
 - (void)_t1_updateBottomPositionBadgeTextAttachmentStrings;
+- (void)_t1_applyBottomPositionBadgeTextAttachmentStrings;
+- (void)_t1_dynamicColorsDidReload:(id)reload;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
+- (void)_t1_reloadUserBadgesIfSurfaceChanged;
 - (void)_t1_userDataSourceDidUpdate;
 - (void)profileHeaderUserPresenceViewDidUpdateWithDisplayType:(long long)type;
 - (_Bool)isAccessibilityElement;

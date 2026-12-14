@@ -3,10 +3,11 @@
 #define _TtC16ChatConversation35MessageAttachmentPaymentReceiptView_h
 @import Foundation;
 
-@class ChatUI.PaymentReceiptView, UIView;
+@class ChatUI.MessageSurfaceStyle, ChatUI.PaymentReceiptView, UIView;
 
 @interface ChatConversation.MessageAttachmentPaymentReceiptView : UIView { // (Swift)
     /* instance variables */
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatUI.PaymentReceiptView paymentReceiptView;
 }
 

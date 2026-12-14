@@ -5,13 +5,14 @@
 
 #include "TFNImageColorExtractorDelegate-Protocol.h"
 
-@class UIView, XVideoEditor.EditorStrings.Music, XVideoEditor.MusicArtworkView, _$s13XDesignSystem6ButtonCMn, _$sSDySS XVideoEditor.MusicMiniPlayerView._CoverColor, _$sSSSg, _$sSo22TFNImageColorExtractorC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class UIView, XVideoEditor.EditorStrings.Music, XVideoEditor.MusicArtworkView, _$s13XDesignSystem6ButtonCMn, _$sSDySS XVideoEditor.MusicMiniPlayerView._CoverColor, _$sSSSg, _$sSo22TFNImageColorExtractorC, _$sSo25UIImpactFeedbackGeneratorC, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XVideoEditor.MusicMiniPlayerView : UIView <TFNImageColorExtractorDelegate> { // (Swift)
     /* instance variables */
     (() -> ())? onToggle;
     (() -> ())? onUse;
     XVideoEditor.EditorStrings.Music _strings;
+    __C.UIImpactFeedbackGenerator _tapHaptic;
     XVideoEditor.MusicArtworkView _artwork;
     __C.UILabel _titleLabel;
     __C.UILabel _artistsLabel;

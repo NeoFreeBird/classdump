@@ -18,6 +18,8 @@
 @property (retain, nonatomic) TFNAttributedTextView *titleLabel;
 @property (retain, nonatomic) TFNAttributedTextView *detailsLabel;
 @property (retain, nonatomic) TFNDismissButton *caretButton;
+@property (nonatomic) _Bool caretOpensPostAboutTray;
+@property (nonatomic) _Bool caretShowsPostAboutGlyph;
 @property (readonly, nonatomic) id <T1InfoTextLayoutSpec> layoutSpec;
 @property (copy, nonatomic) id /* block */ urlClickActionBlock;
 @property (copy, nonatomic) id /* block */ titleClickActionBlock;
@@ -35,6 +37,8 @@
 - (_Bool)updateWithLayoutSpecIfNeeded:(id)needed;
 - (void)updateAccessibility;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+- (id)_t1_makeCaretButton;
+- (void)setCaretOpensPostAboutTray:(_Bool)tray showsPostAboutGlyph:(_Bool)glyph;
 - (void)setBackgroundColor:(id)color;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;

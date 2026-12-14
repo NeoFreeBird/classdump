@@ -29,6 +29,7 @@
 - (void)setCurrentSourceBackingVisible:(_Bool)visible;
 - (_Bool)hasMediaOriginCoordinator;
 - (_Bool)restoreHiddenSources;
+- (_Bool)mediaOriginShowsStatusWithID:(long long)id;
 - (void)notifyWillReceivePlayerHandoff;
 - (void)notifyDidReceivePlayerHandoff;
 - (void)notifyDismissDidComplete;

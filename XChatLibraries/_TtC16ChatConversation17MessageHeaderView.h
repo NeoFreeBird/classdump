@@ -3,12 +3,12 @@
 #define _TtC16ChatConversation17MessageHeaderView_h
 @import Foundation;
 
-@class ChatConversation.MessageHeaderView.Configuration ?, UIView, _$sSo11UIImageViewC, _$sSo7UILabelC;
+@class ChatConversation.MessageHeaderView.Configuration ?, ChatUI.MessageTextShadowLabel, UIView, _$sSo11UIImageViewC;
 
 @interface ChatConversation.MessageHeaderView : UIView { // (Swift)
     /* instance variables */
     __C.UIImageView iconImageView;
-    __C.UILabel label;
+    ChatUI.MessageTextShadowLabel label;
     ChatConversation.MessageHeaderView.Configuration ? configuration;
 }
 

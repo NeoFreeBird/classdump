@@ -3,10 +3,11 @@
 #define _TtC13XFaceLiveness26CognitoCredentialsProvider_h
 @import Foundation;
 
-@class XFaceLiveness.CognitoTemporaryCredentials ?, _$sSS, _$sSSSg, _TtCs12_SwiftObject;
+@class Builtin.DefaultActorStorage, XFaceLiveness.CognitoTemporaryCredentials ?, _$sSS, _$sSSSg, _TtCs12_SwiftObject;
 
 @interface XFaceLiveness.CognitoCredentialsProvider : Swift._SwiftObject { // (Swift)
     /* instance variables */
+    Builtin.DefaultActorStorage $defaultActor;
     Swift.String identityPoolId;
     Swift.String region;
     XFaceLiveness.CognitoTemporaryCredentials ? cachedCredentials;

@@ -3,13 +3,9 @@
 #define _TtC13ChatUtilities21ChatDefaultDmSettings_h
 @import Foundation;
 
-@class _$sSS, _$sSo14NSUserDefaultsC, _TtCs12_SwiftObject;
+@class _TtCs12_SwiftObject;
 
-@interface ChatUtilities.ChatDefaultDmSettings : Swift._SwiftObject { // (Swift)
-    /* instance variables */
-    Swift.String keyPrefix;
-    __C.NSUserDefaults userDefaults;
-}
+@interface ChatUtilities.ChatDefaultDmSettings : Swift._SwiftObject // (Swift)
 
 @end
 

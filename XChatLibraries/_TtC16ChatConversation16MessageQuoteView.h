@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation16MessageQuoteView_h
 @import Foundation;
 
-@class ChatConversation.MessageQuoteBodyView, ChatConversation.MessageQuoteBookingLinkPreviewView, ChatConversation.MessageQuoteHeaderView, ChatConversation.MessageQuotePostPreviewView, ChatConversation.MessageQuoteView.Configuration ?, ChatConversation.MessageQuoteViewDelegate ?, ChatConversation.MessageTextView, ChatUI.ChatColorProviding ?, ChatUI.ChatRemoteImageView, ChatUI.PlayIconView, ChatUtilities.VideoImageLoader, Swift.Bool, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo12UIScrollViewCSgXw;
+@class ChatConversation.MessageQuoteBodyView, ChatConversation.MessageQuoteBookingLinkPreviewView, ChatConversation.MessageQuoteHeaderView, ChatConversation.MessageQuotePostPreviewView, ChatConversation.MessageQuoteView.Configuration ?, ChatConversation.MessageQuoteViewDelegate ?, ChatConversation.MessageTextView, ChatUI.ChatColorProviding ?, ChatUI.ChatRemoteImageView, ChatUI.MediaFadeIn ?, ChatUI.PlayIconView, ChatUtilities.VideoImageLoader, Swift.Bool, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo12UIScrollViewCSgXw;
 
 @interface ChatConversation.MessageQuoteView : UIView { // (Swift)
     /* instance variables */
@@ -22,6 +22,7 @@
     Swift.Bool isLoadingVideoThumbnail;
     ChatUtilities.VideoImageLoader videoImageLoader;
     protocol descriptor for Combine.Cancellable ? videoThumbnailCancellable;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_videoThumbnailFadeIn;
     nominal type descriptor for Foundation.URL ? videoThumbnailURL;
 }
 

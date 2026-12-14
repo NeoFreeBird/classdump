@@ -33,6 +33,7 @@
 - (_Bool)isLayoutState:(id)state validForViewModel:(id)model layoutMetrics:(id)metrics;
 - (_Bool)_t1_hidesAdLabelForViewModel:(id)model;
 - (void)authorView:(id)view didTapCaretView:(id)view withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
+- (void)authorView:(id)view didResolveCaretTouch:(id)touch caretOpensMenu:(_Bool)menu showsPostAboutGlyph:(_Bool)glyph;
 - (void)authorView:(id)view didTapGrokAnalyze:(id)analyze withPrompt:(id)prompt menuItem:(long long)item withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (void)authorView:(id)view didTapNotInterested:(id)interested withFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (void)authorView:(id)view didTapDesignatorBadgeWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

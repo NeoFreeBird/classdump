@@ -63,6 +63,7 @@
 + (id)profileWithHandle:(id)handle;
 + (id)profileDeeplinkWithHandle:(id)handle;
 + (id)articleWithHandle:(id)handle articleID:(id)id;
++ (id)articleWithRestID:(id)id;
 + (id)accountAnalytics;
 + (id)communities;
 + (id)communitiesWithPathComponents:(id)components;

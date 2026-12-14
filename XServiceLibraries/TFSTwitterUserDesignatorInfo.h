@@ -15,12 +15,14 @@
     TFSURTRichText *longDescription;
     void * /* unknown */ url;
     void * /* unknown */ badgeURL;
+    void * /* unknown */ darkBadgeURL;
 }
 
 @property (nonatomic, readonly) NSString *descriptionString;
 @property (nonatomic, readonly) TFSURTRichText *longDescriptionRichText;
 @property (nonatomic, readonly) NSString *urlString;
 @property (nonatomic, readonly) NSString *badgeUrlString;
+@property (nonatomic, readonly) NSString *darkBadgeUrlString;
 @property (nonatomic, readonly) long long iconType;
 @property (nonatomic, readonly) long long labelType;
 @property (nonatomic, readonly) long long labelDisplayType;
@@ -34,6 +36,7 @@
 /* instance methods */
 - (id)init;
 - (id)initWithDescriptionString:(id)string longDescriptionRichText:(id)text urlString:(id)string badgeUrlString:(id)string iconType:(long long)type labelType:(long long)type labelDisplayType:(long long)type auxiliaryDesignatorInfos:(id)infos;
+- (id)initWithDescriptionString:(id)string longDescriptionRichText:(id)text urlString:(id)string badgeUrlString:(id)string darkBadgeUrlString:(id)string iconType:(long long)type labelType:(long long)type labelDisplayType:(long long)type auxiliaryDesignatorInfos:(id)infos;
 - (_Bool)isEqual:(id)equal;
 - (id)copyWithZone:(void *)zone;
 - (id)initWithCoder:(id)coder;

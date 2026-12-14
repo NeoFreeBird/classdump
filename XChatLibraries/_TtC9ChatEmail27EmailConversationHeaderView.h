@@ -3,11 +3,12 @@
 #define _TtC9ChatEmail27EmailConversationHeaderView_h
 @import Foundation;
 
-@class UIView, _$sSo7UILabelC;
+@class ChatEmail.EmailThreadLabelsView, UIView, _$sSo7UILabelC;
 
 @interface ChatEmail.EmailConversationHeaderView : UIView { // (Swift)
     /* instance variables */
     __C.UILabel addressLabel;
+    ChatEmail.EmailThreadLabelsView labelsView;
 }
 
 /* instance methods */

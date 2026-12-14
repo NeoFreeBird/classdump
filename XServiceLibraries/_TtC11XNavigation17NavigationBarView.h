@@ -18,6 +18,7 @@
     Swift.Array -> nominal type descriptor for CoreGraphics.CGFloat _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg arrivingCoverageMeasure;
     nominal type descriptor for CoreGraphics.CGFloat _$scSg -> onBarCoverageChange;
     (() -> ())? onScrollProgressChange;
+    (() -> ())? onRestingItemFramesMayChange;
     XNavigation.NavigationBarState state;
     XNavigation.NavigationBarMetrics ? metrics;
     nominal type descriptor for CoreGraphics.CGFloat barCoverage;

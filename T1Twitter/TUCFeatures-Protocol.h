@@ -49,6 +49,7 @@
 @property (nonatomic, readonly) _Bool isChromeVanityTitleLabelEnabled;
 @property (nonatomic, readonly) NSArray *vanityURLSupportedTypes;
 @property (nonatomic, readonly) _Bool ignoreForceLegacyCardFormat;
+@property (nonatomic, readonly) _Bool isVanityURLForOverrideCardsEnabled;
 @property (nonatomic, readonly) _Bool isNeutralGrayPaletteEnabled;
 @property (nonatomic, readonly) _Bool isInstallButtonRedesignEnabled;
 @property (nonatomic, readonly) _Bool isAppStoreDownloadBarEnabled;
@@ -93,7 +94,10 @@
 @property (nonatomic, readonly) _Bool isXLinksURLPillShareEnabled;
 @property (nonatomic, readonly) _Bool isMediaExpandEnabled;
 @property (nonatomic, readonly) _Bool isVideoExpandEnabled;
+@property (nonatomic, readonly) _Bool isVideoExpandWebsiteSheetEnabled;
+@property (nonatomic, readonly) NSArray *videoExpandWebsiteSheetExcludedDomains;
 @property (nonatomic, readonly) _Bool isVideoStartOnTapEnabled;
+@property (nonatomic, readonly) _Bool isCarouselRoundedFreeScrollEnabled;
 @property (nonatomic, readonly) _Bool isSafariViewControllerDisabledForPromotedWebsiteClicks;
 @property (nonatomic, readonly) _Bool prefetchPromotedContentWithDisabledJSEnabled;
 @property (nonatomic, readonly) _Bool likelyOpenLinkPrefetchEnabled;

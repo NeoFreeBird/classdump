@@ -11,6 +11,7 @@
     __C.TFNTwitterAccount account;
     Swift.Double liveBatchInterval;
     Swift.Bool isPerformanceImprovements1Enabled;
+    Swift.Bool isStreamUserInfoEnabled;
     Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable _$sypGSg scribeParameters;
     XLiveChatUI.LiveChatEmojiKeywordProviding ? emojiKeywordProvider;
     XLiveChatUI.XLiveChatSession ? session;

@@ -3,18 +3,20 @@
 #define _TtC9XCashTags24CashTagMediumContentView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XCashTags.CashTagAssetData ?, XCashTags.CashTagAssetView ?, XCashTags.CashTagChartView, XCashTags.CashTagContentViewDelegate ?, XCashTags.CashTagTradeChin ?;
+@class Swift.Bool, UIView, XCashTags.CashTagAssetData ?, XCashTags.CashTagAssetView ?, XCashTags.CashTagCardLayout.Chin, XCashTags.CashTagCardLayout.MetricsCache, XCashTags.CashTagChartView, XCashTags.CashTagContentViewDelegate ?, XCashTags.CashTagTradeChinView ?;
 
 @interface XCashTags.CashTagMediumContentView : UIView { // (Swift)
     /* instance variables */
     XCashTags.CashTagContentViewDelegate ? contentDelegate;
     Swift.Bool isActive;
     Swift.Bool contractAddressTapEnabled;
+    XCashTags.CashTagCardLayout.Chin chin;
+    XCashTags.CashTagCardLayout.MetricsCache layoutMetricsCache;
     XCashTags.CashTagAssetData ? currentAssetData;
     Swift.Bool didScribeChartInspect;
     XCashTags.CashTagAssetView ? $__lazy_storage_$_assetView;
     XCashTags.CashTagChartView chartView;
-    XCashTags.CashTagTradeChin ? tradeChin;
+    XCashTags.CashTagTradeChinView ? tradeChin;
 }
 
 /* instance methods */

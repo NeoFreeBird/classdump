@@ -12,6 +12,8 @@
     /* instance variables */
     NSNumber"16@0:8 *onTap;
     NSNumber"16@0:8 *onFinish;
+    NSNumber"16@0:8 *backingView;
+    NSNumber"16@0:8 *prewarmsPlayer;
     NSNumber"16@0:8 *container;
     NSNumber"16@0:8 *scrollView;
     NSNumber"16@0:8 *account;
@@ -30,6 +32,7 @@
     NSNumber"16@0:8 *finishObservation;
     NSNumber"16@0:8 *loopObserver;
     NSNumber"16@0:8 *hiddenMediaOriginAlphas;
+    NSNumber"16@0:8 *openPlayer;
 }
 
 @property (nonatomic, readonly) UIView *autoplayableView;

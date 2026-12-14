@@ -6,7 +6,7 @@
 #include "TIPImageViewFetchHelperDataSource-Protocol.h"
 #include "TIPImageViewFetchHelperDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.CashTagViewDelegate ?, UIView, _$s10Foundation3URLVMn ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s9XCashTags18CashTagContentViewMp, _$s9XCashTags19CashTagDataProviderCMn, _$s9XCashTags20CashTagScribeContextVMn, _$s9XCashTags23CashTagViewDisplayStyleOMn, _$s9XCashTags36CashTagAttachmentCustomTimeframeDataVMn ?, _$sSS, _$sSa -> _$s14TFSTwitterCore23CashTagTradablePlatformVMn, _$sSo11UIImageViewC, _$sSo15CAGradientLayerC, _$sSo16TIPImagePipelineC, _$sSo17TFNTwitterAccountC, _$sSo6UIViewC, _$sSo8NSObject_pSg;
+@class Swift.Bool, T1TwitterSwift.CashTagViewDelegate ?, UIView, _$s10Foundation3URLVMn ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s12CoreGraphics7CGFloatVMn width_AA6heighttSg, _$s9XCashTags17CashTagCardLayoutO5StyleOMn, _$s9XCashTags18CashTagContentViewMp, _$s9XCashTags19CashTagDataProviderCMn, _$s9XCashTags20CashTagScribeContextVMn, _$s9XCashTags23CashTagViewDisplayStyleOMn, _$s9XCashTags36CashTagAttachmentCustomTimeframeDataVMn ?, _$sSS, _$sSa -> _$s14TFSTwitterCore23CashTagTradablePlatformVMn, _$sSo11UIImageViewC, _$sSo15CAGradientLayerC, _$sSo16TIPImagePipelineC, _$sSo17TFNTwitterAccountC, _$sSo6UIViewC, _$sSo8NSObject_pSg;
 
 @interface T1TwitterSwift.CashTagView : UIView <TIPImageViewFetchHelperDelegate, TIPImageViewFetchHelperDataSource> { // (Swift)
     /* instance variables */
@@ -16,6 +16,8 @@
     Swift.Bool supportsOhlc;
     Swift.Bool isActive;
     Swift.Array -> nominal type descriptor for TFSTwitterCore.CashTagTradablePlatform tradablePlatforms;
+    nominal type descriptor for XCashTags.CashTagCardLayout.Style layoutStyle;
+    nominal type descriptor for CoreGraphics.CGFloat width_AA6heighttSg contentHeightCache;
     __C.TFNTwitterAccount account;
     nominal type descriptor for XCashTags.CashTagScribeContext scribeContext;
     nominal type descriptor for XCashTags.CashTagDataProvider dataProvider;

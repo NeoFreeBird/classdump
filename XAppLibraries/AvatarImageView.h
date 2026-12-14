@@ -4,16 +4,18 @@
 @import Foundation;
 
 #include "TFNLayoutMetricsEnvironment-Protocol.h"
+#include "TUIImageViewFetchHelperDelegate-Protocol.h"
 
 @class TFNTappableImageView, TIPImagePipeline, UIColor, UIImage;
 
-@interface AvatarImageView : TFNTappableImageView <TFNLayoutMetricsEnvironment> { // (Swift)
+@interface AvatarImageView : TFNTappableImageView <TUIImageViewFetchHelperDelegate, TFNLayoutMetricsEnvironment> { // (Swift)
     /* instance variables */
     @40@0:8:16@24@32 representedObject;
     @40@0:8:16@24@32 avatarStyle;
     @40@0:8:16@24@32 overlayColor;
     @40@0:8:16@24@32 customSize;
     @40@0:8:16@24@32 scale;
+    @40@0:8:16@24@32 avatarImageURLResolver;
     @40@0:8:16@24@32 badgeView;
     @40@0:8:16@24@32 imageIsUnclipped;
     @40@0:8:16@24@32 fetchHelper;
@@ -35,12 +37,14 @@
 
 /* instance methods */
 - (void)setEditedAvatarImage:(id)image;
+- (void)tui_fetchHelper:(id)helper didFailToLoadImageWithError:(id)error;
 - (void)setAvatarImageURL:(id)url originalDimensions:(struct CGSize { double x0; double x1; })dimensions loadingSources:(long long)sources;
 - (id)init;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (_Bool)isPressed;
 - (void)traitCollectionDidChange:(id)change;
+- (void)didMoveToWindow;
 - (void)layoutSubviews;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (id)initWithImage:(id)image;

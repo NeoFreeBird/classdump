@@ -9,6 +9,7 @@
 
 @interface T1BlockMediaOriginCoordinator : NSObject <T1ImmersiveMediaOriginCoordinating> { // (Swift)
     /* instance variables */
+    NSNumber"16@0:8 *showsStatusWithID;
     NSNumber"16@0:8 *viewForIndex;
     NSNumber"16@0:8 *playerViewForIndex;
     NSNumber"16@0:8 *playerForIndex;

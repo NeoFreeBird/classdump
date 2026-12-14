@@ -3,12 +3,9 @@
 #define PTVTwitterCameraViewController_h
 @import Foundation;
 
-#include "PTVBroadcastViewController.h"
-#include "PTVBroadcastViewControllerDelegate-Protocol.h"
 #include "PTVBroadcasterEngine-Protocol.h"
 #include "PTVBroadcasterEngineDelegate-Protocol.h"
 #include "PTVCameraGridView.h"
-#include "PTVCustomTwitterViewDelegate-Protocol.h"
 #include "PTVFocusIndicator.h"
 #include "PTVFocusIndicatorDelegate-Protocol.h"
 #include "PTVMotionDelegate-Protocol.h"
@@ -21,13 +18,12 @@
 @class NSArray, NSOperationQueue, NSString, UIImage, UIViewController;
 @protocol PTVTwitterCameraCaptureDelegate, PTVTwitterCameraCommonDelegate, PTVTwitterCameraLiveDelegate;
 
-@interface PTVTwitterCameraViewController : UIViewController <PTVTwitterIntegrationDelegate, PTVCustomTwitterViewDelegate, PTVTwitterCameraBroadcastStateDelegate, PTVMotionDelegate, PTVFocusIndicatorDelegate, PTVBroadcastViewControllerDelegate, PTVBroadcasterEngineDelegate, PTVPipelineContainerViewControllerDelegate> {
+@interface PTVTwitterCameraViewController : UIViewController <PTVTwitterIntegrationDelegate, PTVTwitterCameraBroadcastStateDelegate, PTVMotionDelegate, PTVFocusIndicatorDelegate, PTVBroadcasterEngineDelegate, PTVPipelineContainerViewControllerDelegate> {
     /* instance variables */
     id _weakSelf;
 }
 
 @property (retain, nonatomic) PTVPipelineContainerViewController *pipelineContainerViewController;
-@property (retain, nonatomic) PTVBroadcastViewController *broadcastViewController;
 @property (retain, nonatomic) id <PTVBroadcasterEngine> broadcaster;
 @property (retain, nonatomic) PTVPublishingViewController *publishingViewController;
 @property (nonatomic) double videoDuration;
@@ -45,8 +41,6 @@
 @property (retain, nonatomic) id idleTimerToken;
 @property (retain, nonatomic) PTVCameraGridView *cameraGridView;
 @property (retain, nonatomic) PTVFocusIndicator *focusIndicator;
-@property (nonatomic) _Bool internalAudioScopeEnabledState;
-@property (nonatomic) _Bool internalGuestBroadcastingEnabledState;
 @property (retain, nonatomic) UIImage *snapshotTransitionImage;
 @property (readonly, nonatomic) _Bool customPreviewEnabled;
 @property (nonatomic) int frameRate;
@@ -73,8 +67,6 @@
 @property (readonly, nonatomic) NSArray *recordedClipURLs;
 @property (readonly, nonatomic) double totalRecordedDuration;
 @property (readonly, nonatomic) _Bool pausedRecording;
-@property (nonatomic) _Bool audioScopeEnabled;
-@property (nonatomic) _Bool guestBroadcastingEnabled;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
@@ -105,7 +97,6 @@
 - (_Bool)hasCaptureSessionAccess;
 - (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })captureRect;
 - (void)startCaptureSession;
-- (void)ptv_synchronizeInternalBroadcastState;
 - (void)ptv_startCaptureSession;
 - (void)ptv_startCaptureSessionFinal;
 - (void)stopCaptureSession;
@@ -159,17 +150,13 @@
 - (void)ptv_tearDownBroadcastingCameraController;
 - (void)startBroadcastingSessionWithAccount:(id)account;
 - (void)ptv_startBroadcastingSessionWithAccount:(id)account;
-- (void)ptv_startHeadlessBroadcastingSessionWithPublisher:(id)publisher;
-- (void)ptv_startLegacyBroadcastingSessionWithPublisher:(id)publisher;
+- (void)ptv_startBroadcastingSessionWithPublisher:(id)publisher;
 - (void)ptv_didStartBroadcastingSession;
 - (void)startBroadcastWithParams:(id)params;
 - (void)stopBroadcast;
 - (void)cleanupPostBroadcastIfNeeded;
-- (void)deleteBroadcastID:(id)id account:(id)account completion:(id /* block */)completion;
 - (void)didDoubleTapPreBroadcast;
 - (void)associateTweetIDWithCurrentBroadcast:(id)broadcast amplifyProgramID:(id)id;
-- (void)showInformationalChatMessage:(id)message;
-- (void)ingestLiveChatMessage:(id)message;
 - (_Bool)shouldHideOverflowMenu;
 - (_Bool)shouldHidePostBroadcast;
 - (void)broadcastCameraDidStart;
@@ -188,10 +175,8 @@
 - (void)processVisualFrame:(struct opaqueCMSampleBuffer *)frame captureOrientation:(long long)orientation completionBlock:(id /* block */)block;
 - (id)blockedTwitterIDs;
 - (void)didStartBroadcast:(id)broadcast;
-- (void)didSendChatMessage:(id)message;
 - (void)didStopBroadcast:(id)broadcast;
 - (void)deleteBroadcast:(id)broadcast;
-- (id)viewControllerForProfileFollow:(id)follow;
 - (void)didDetectCopyrightViolation;
 - (id)copyrightViolationLearnMoreURL;
 - (void)didObserveAuthErrorWithInfo:(id)info;

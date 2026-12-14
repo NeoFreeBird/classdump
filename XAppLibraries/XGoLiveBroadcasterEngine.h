@@ -7,14 +7,13 @@
 #include "PTVBroadcast.h"
 #include "PTVBroadcastPublisherDelegate-Protocol.h"
 #include "PTVBroadcasterEngine-Protocol.h"
-#include "PTVChatControllerObserver-Protocol.h"
 #include "PTVPhoneCallObserver-Protocol.h"
 #include "PTVPipelineContainerViewControllerDelegate-Protocol.h"
 #include "PTVPublishingViewControllerDelegate-Protocol.h"
 
 @class CLLocation, NSObject;
 
-@interface XGoLiveBroadcasterEngine : NSObject <LHLSLogListener, PTVPhoneCallObserver, PTVChatControllerObserver, PTVBroadcastPublisherDelegate, PTVPublishingViewControllerDelegate, PTVPipelineContainerViewControllerDelegate, PTVBroadcasterEngine> { // (Swift)
+@interface XGoLiveBroadcasterEngine : NSObject <LHLSLogListener, PTVPhoneCallObserver, PTVBroadcastPublisherDelegate, PTVPublishingViewControllerDelegate, PTVPipelineContainerViewControllerDelegate, PTVBroadcasterEngine> { // (Swift)
     /* instance variables */
     @40@0:8:16@24@32 delegate;
     @40@0:8:16@24@32 publisher;
@@ -39,15 +38,12 @@
     @40@0:8:16@24@32 speedTestDuration;
     @40@0:8:16@24@32 creationAttemptDate;
     @40@0:8:16@24@32 rtmpBeginConnectDate;
-    @40@0:8:16@24@32 rtmpConnectTimeMS;
-    @40@0:8:16@24@32 rtmpConnectSuccess;
     @40@0:8:16@24@32 stopBroadcastFromBackgroundTimer;
     @40@0:8:16@24@32 liveMediaStateTimer;
 }
 
 @property (nonatomic, readonly) PTVBroadcast *broadcast;
 @property (nonatomic) _Bool broadcastIsOnline;
-@property (nonatomic) _Bool isAudioScopeSelected;
 @property (nonatomic, retain) CLLocation *twitterLocation;
 @property (nonatomic) _Bool isApplicationInBackground;
 
@@ -56,7 +52,6 @@
 - (void)phoneCallMonitorDidReceiveIncomingPhoneCall:(id)call;
 - (void)phoneCallMonitorDidAcceptIncomingPhoneCall:(id)call;
 - (void)phoneCallMonitorDidDisconnectIncomingPhoneCall:(id)call;
-- (void)chatController:(id)controller didReceiveBroadcastViewersAndStats:(id)stats;
 - (unsigned long long)broadcastControllerNTPForCurrentFrame:(id)frame;
 - (unsigned long long)broadcastControllerNTPForNow:(id)now;
 - (id)broadcastControllerProgramDateTime:(id)time;
@@ -67,7 +62,6 @@
 - (void)broadcastControllerDidDetectCopyrightViolation:(id)violation;
 - (_Bool)broadcastControllerShouldFetchBroadcastRegularly:(id)regularly;
 - (void)broadcastController:(id)controller didObserveAuthErrorWithInfo:(id)info;
-- (_Bool)broadcastPublisherShouldUploadLogs:(id)logs;
 - (void)onConnectionFailure;
 - (void)didStartBroadcastCamera;
 - (void)publishingViewControllerWillProcessVisualFrame:(struct opaqueCMSampleBuffer *)frame captureOrientation:(long long)orientation completionBlock:(id /* block */)block;
@@ -83,7 +77,6 @@
 - (void)releasePublishingViewController;
 - (void)flipCamera;
 - (void)associateTweetIDWithCurrentBroadcast:(id)broadcast amplifyProgramID:(id)id;
-- (void)showInformationalChatMessage:(id)message;
 - (id)init;
 
 @end

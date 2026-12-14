@@ -3,12 +3,13 @@
 #define _TtCVCCCCCC11ChatGraphQL37GetGroupJoinRequestsOperationResponse20ChatByConversationId12Conversation20GetGroupJoinRequests11SocialProof23SocialProofUsersResults6Result4User_h
 @import Foundation;
 
-@class ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Avatar ?, ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Core ?, _$s14GraphQLScalars13NumericStringVMn, _TtCs12_SwiftObject;
+@class ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Avatar ?, ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Core ?, ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.DarkAvatar ?, _$s14GraphQLScalars13NumericStringVMn, _TtCs12_SwiftObject;
 
 @interface ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Avatar ? avatar;
     ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.Core ? core;
+    ChatGraphQL.GetGroupJoinRequestsOperationResponse.ChatByConversationId.Conversation.GetGroupJoinRequests.SocialProof.SocialProofUsersResults.Result.User.DarkAvatar ? dark_avatar;
     nominal type descriptor for GraphQLScalars.NumericString rest_id;
 }
 

@@ -3,8 +3,9 @@
 #define PTVBlurContext_h
 @import Foundation;
 
+#include "MTLDevice-Protocol.h"
+
 @class CIContext, NSObject;
-@protocol MTLDevice;
 
 @interface PTVBlurContext : NSObject
 

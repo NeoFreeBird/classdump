@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class T1ResizableHeaderView, TwitterListsFeatureImplementation.ListDetailsResizableHeaderView.ViewModel ?, TwitterListsFeatureImplementation.ListDetailsResizableHeaderViewDelegate ?, UIImage, _$s10TFNUISwift25BadgesImageGeneratorTokenCMn ?, _$s12TwitterLists12ListFeaturesCMn, _$s14TwitterUISwift10UserBadgerVMn ?, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo18TUIAvatarImageViewC, _$sSo21TFNAttributedTextViewC, _$sSo23TUIImageViewFetchHelperC, _$sSo24TFNTappableHighlightViewC, _$sSo6UIViewC, _$sSo7UIImageCSg, _$sSo7UILabelC, _$sSo9TFNButtonC;
+@class T1ResizableHeaderView, TwitterListsFeatureImplementation.ListDetailsResizableHeaderView.ViewModel ?, TwitterListsFeatureImplementation.ListDetailsResizableHeaderViewDelegate ?, UIImage, _$s10TFNUISwift24BadgesImageThemeObserverCMn ?, _$s10TFNUISwift25BadgesImageGeneratorTokenCMn ?, _$s12TwitterLists12ListFeaturesCMn, _$s14TwitterUISwift10UserBadgerVMn ?, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo18TUIAvatarImageViewC, _$sSo21TFNAttributedTextViewC, _$sSo23TUIImageViewFetchHelperC, _$sSo24TFNTappableHighlightViewC, _$sSo6UIViewC, _$sSo7UIImageCSg, _$sSo7UILabelC, _$sSo9TFNButtonC;
 
 @interface TwitterListsFeatureImplementation.ListDetailsResizableHeaderView : T1ResizableHeaderView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -29,6 +29,7 @@
     nominal type descriptor for TwitterUISwift.UserBadger ? userBadger;
     nominal type descriptor for TFNUISwift.BadgesImageGeneratorToken ? userBadgesImageGeneratorToken;
     __C.UIImage? userBadgesImage;
+    nominal type descriptor for TFNUISwift.BadgesImageThemeObserver ? userBadgesThemeObserver;
     nominal type descriptor for TwitterLists.ListFeatures listFeatures;
     __C.UIImage? $__lazy_storage_$_placeholderBannerImage;
 }

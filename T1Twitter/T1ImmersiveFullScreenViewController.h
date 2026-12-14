@@ -49,10 +49,10 @@
 @property (readonly, nonatomic) TFNTwitterAccount *account;
 @property (retain, nonatomic) id <T1ImmersivePinnedBar> pinnedBar;
 @property (nonatomic) _Bool defersPresentTransitionSettle;
+@property (nonatomic) _Bool opensPromotedWebsiteSheet;
 @property (readonly, nonatomic) UIView *currentCardPlayerView;
 @property (readonly, nonatomic) _Bool isDockingToPictureInPicture;
 @property (readonly, nonatomic) _Bool isDismissGestureActive;
-@property (readonly, nonatomic) _Bool hostsPlayerOnStack;
 @property (readonly, nonatomic) _Bool isPlayerLeavingStack;
 @property (readonly, nonatomic) UIView *containerView;
 @property (readonly, nonatomic) T1ImmersiveViewController *immersive;
@@ -106,6 +106,7 @@
 - (id)dismissCoveringView;
 - (_Bool)transitionOverlaysScaleWithMorph;
 - (void)setSourceBackingVisible:(_Bool)visible;
+- (_Bool)sourceShowsMediaOfCardView:(id)view;
 - (_Bool)shouldUseFallbackSourceVisibility;
 - (_Bool)restoreHiddenSources;
 - (void)didDropOnDockZone;

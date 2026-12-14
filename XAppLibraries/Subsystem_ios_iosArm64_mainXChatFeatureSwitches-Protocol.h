@@ -12,17 +12,16 @@
 - (_Bool)attachmentViewerEnabled;
 - (_Bool)autoEnrollManagedEnabled;
 - (_Bool)autoRotateOnRecipientKeyChanged;
+- (_Bool)automaticallyResolvePosts;
 - (_Bool)bookingLinkCardPinEnabled;
 - (_Bool)bookingLinkShareEnabled;
-- (_Bool)cKeyRecoveryEnabled;
+- (_Bool)callTabEnabled;
 - (_Bool)chatThemesEnabled;
 - (_Bool)ckceSignatureVersionFloorEnabled;
-- (_Bool)coldInboxFindFriendsEnabled;
 - (_Bool)coldInboxInviteFriendsEnabled;
 - (_Bool)coldInboxInviteMutualsEnabled;
 - (_Bool)coldInboxShareSheetEnabled;
 - (int)coldInboxSuggestionsCount;
-- (_Bool)coldInboxSuggestionsEnabled;
 - (int)coldInboxSuggestionsMaxConvos;
 - (_Bool)coldInboxSuggestionsRefreshNextSession;
 - (_Bool)conversationDetailsMediaTabsEnabled;
@@ -32,19 +31,12 @@
 - (int)dmMediaUploadParallelismGreat;
 - (long long)dropSigsAfterSeqNum;
 - (_Bool)earlyAttachmentProcessingEnabled;
-- (_Bool)emptyChatWaveEnabled;
 - (_Bool)enableDebugLoggingByDefault;
 - (_Bool)enableMediaHashEnforcement;
 - (_Bool)enableNumbers;
-- (_Bool)enableNumbersCompose;
-- (_Bool)enableNumbersCopying;
 - (_Bool)enableNumbersGeneration;
-- (_Bool)enableNumbersPremium;
-- (_Bool)enableUndecryptableTombstones;
 - (_Bool)enableVideoAutoplay;
-- (_Bool)externalAppIntegrationsEnabled;
 - (_Bool)failClosedPlaintextSends;
-- (_Bool)failClosedUnsignedSends;
 - (_Bool)fetchMissingFanoutEvents;
 - (int)forwardMediaMaxConversations;
 - (double)forwardMediaMaxSizeMb;
@@ -55,9 +47,7 @@
 - (_Bool)grokBotsRequiresAccountLinkEnabled;
 - (int)grokBotsTranscriptPageSize;
 - (_Bool)groupSeenCountsEnabled;
-- (_Bool)historyDownloadEnabled;
 - (_Bool)imageAlphaMatteEnabled;
-- (_Bool)inboxChecksumScribingEnabled;
 - (int)inboxConversationEventLimit;
 - (int)inboxConversationLimit;
 - (int)inboxConversationLimitSubsequent;
@@ -76,7 +66,6 @@
 - (_Bool)largeScreensDmSplitEnabled;
 - (int)latestMessageNotificationIntervalMinutes;
 - (_Bool)latestMessagesNotificationEnabled;
-- (_Bool)linkWarningEnabled;
 - (id)linkWarningTrustedDomains;
 - (_Bool)liquidGlassConvoHeaderEnabled;
 - (int)localPaginationPageSize;
@@ -108,14 +97,10 @@
 - (_Bool)passcodeSingleFieldInputEnabled;
 - (int)peekColdInboxSuggestionsMaxConvos;
 - (_Bool)phoneInviteEnabled;
-- (_Bool)pinnedMessagesEnabled;
-- (_Bool)plaintextGrokEnabled;
-- (id)plaintextGrokMinimumTier;
 - (_Bool)readReceiptsSettingEnabled;
 - (_Bool)realmMigrationLocalKeyFallbackEnabled;
 - (int)recentUsernameChangeDays;
 - (_Bool)rotateCKeyBeforeSendAfterDeparture;
-- (_Bool)rotateCKeyOnGroupMemberRemove;
 - (int)sampleObservationQueries;
 - (float)searchFrequencyWeight;
 - (float)searchRecencyWeight;
@@ -123,7 +108,7 @@
 - (int)sendContentsEncryptionVersion;
 - (_Bool)sendGifsAsVideos;
 - (int)sendSignatureProtocolVersion;
-- (_Bool)shareSheetBackendRankingEnabled;
+- (int)shareSheetLinkPartnerPercent;
 - (_Bool)shouldSendAdditionalReplyPreviewValidation;
 - (long long)signatureRequiredAfterSeqNum;
 - (_Bool)thirdPartyAppEnforceBindingSignature;
@@ -131,11 +116,9 @@
 - (_Bool)unifiedTypeaheadEnabled;
 - (_Bool)useServerXChatBadgeCount;
 - (int)userEventLimit;
-- (_Bool)usernameChangeWarningEnabled;
 - (_Bool)validatePrivPubOnLoad;
 - (_Bool)verifiedToPremiumEnabled;
 - (_Bool)voiceMessagesTranscriptionEnabled;
-- (_Bool)xNumberSearchResultsEnabled;
 
 @optional
 

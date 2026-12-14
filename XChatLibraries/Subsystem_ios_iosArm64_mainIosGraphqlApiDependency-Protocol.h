@@ -6,6 +6,7 @@
 #include "Subsystem_ios_iosArm64_mainApiAppConfig-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainDarwinChallengeHandler-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainGraphqlAttestationProvider-Protocol.h"
+#include "Subsystem_ios_iosArm64_mainImplXchatGraphqlFeatureSwitches-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainMainMainGraphqlFeatureSwitches-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainPostdetailPostdetailGraphqlFeatureSwitches-Protocol.h"
 
@@ -24,6 +25,7 @@
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainMainMainGraphqlFeatureSwitches> mainGraphqlFeatureSwitches;
 @property (nonatomic, readonly) Subsystem_ios_iosArm64_mainUserUserIdentifier *owner;
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainPostdetailPostdetailGraphqlFeatureSwitches> postDetailGraphqlFeatureSwitches;
+@property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainImplXchatGraphqlFeatureSwitches> xChatGraphqlFeatureSwitches;
 
 @optional
 

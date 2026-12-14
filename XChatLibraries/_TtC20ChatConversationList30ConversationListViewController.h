@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatConversationList.ConversationListDataSource ?, ChatConversationList.ConversationListListener ?, ChatConversationList.ConversationListShimmerView ?, ChatConversationList.ConversationListState ?, ChatConversationList.ConversationListStateStream, ChatConversationList.ConversationListTableDelegate ?, ChatConversationList.ConversationListViewController.Visibility, ChatConversationList.ConversationPreviewBuildable, ChatConversationServices.ConversationConfiguration ?, ChatUI.ChatColorProviding, ChatUI.ChatEmptyStateView ?, ChatUI.ChatImageLoading, Swift.Bool, UITableViewController, _$s11XFoundation11TimerStreamCMn, _$s7Combine12AnyPublisherVMn ChatConversationServices.ConversationConfiguration ? _$ss5NeverOMn ?, _$s7Combine12AnyPublisherVMn _$sySSSg _$ss5NeverOMn ?, _$sSSSg, _$sSa -> ChatConversationList.ConversationListItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatConversationList.ConversationListDataSource ?, ChatConversationList.ConversationListListener ?, ChatConversationList.ConversationListShimmerView ?, ChatConversationList.ConversationListState ?, ChatConversationList.ConversationListStateStream, ChatConversationList.ConversationListTableDelegate ?, ChatConversationList.ConversationListViewController.Visibility, ChatConversationList.ConversationPreviewBuildable, ChatConversationServices.ConversationConfiguration ?, ChatUI.ChatColorProviding, ChatUI.ChatEmptyStateView ?, ChatUI.ChatImageLoading, Swift.Bool, UITableViewController, _$s11XFoundation11TimerStreamCMn, _$s7Combine12AnyPublisherVMn ChatConversationServices.ConversationConfiguration ? _$ss5NeverOMn ?, _$s7Combine12AnyPublisherVMn _$sySSSg _$ss5NeverOMn ?, _$sSSSg, _$sSa -> ChatConversationList.ConversationListItem ?, _$sSh -> ChatModelsCore.ConversationID ?, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatConversationList.ConversationListViewController : UITableViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -26,6 +26,8 @@
     Swift.Bool wasLastApplyOnScreen;
     Swift.Bool hasDisplayedConversations;
     Swift.Bool hasScheduledUpdate;
+    Swift.Set -> ChatModelsCore.ConversationID ? publishedVisibleConversationIDs;
+    Swift.Bool isPublishingVisibleConversationIDsSuspended;
     Swift.String? currentSelectedBotID;
     ChatConversationServices.ConversationConfiguration ? currentSelectedConversation;
     ChatConversationList.ConversationListShimmerView ? loadingShimmerView;

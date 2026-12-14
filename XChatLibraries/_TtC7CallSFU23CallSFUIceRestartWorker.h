@@ -7,7 +7,6 @@
 
 @interface CallSFU.CallSFUIceRestartWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
-    Swift.Bool isRestartEnabled;
     Swift.Bool recoversInPlace;
     Swift.Double confirmationWindow;
     CallSFU.SFUTCPEscapeConfiguration ? tcpEscape;

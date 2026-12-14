@@ -48,6 +48,7 @@
 + (id)scribeDataLossSampleRateOnOutOfSpace;
 + (_Bool)isFlushLingerOnBackgroundEnabled;
 + (_Bool)isScribeCoveredTimelineLingerFixDisabled;
++ (_Bool)isScribeActionEventsOnSuccessDisabled;
 + (_Bool)isScribeLingerFairViewTimeEnabled;
 + (double)scribeLingerFairViewTimeUpperBound;
 + (double)scribeLingerFairViewTimeLowerBound;
@@ -67,6 +68,7 @@
 + (long long)backgroundTaskExpirationReportingThreshold;
 + (_Bool)isDeferingAccountAndUserUpdateNotificationEnabled;
 + (_Bool)isMonitoringMemoryPressureChangesEnabled;
++ (_Bool)isSavedPostsStartFixesEnabled;
 + (_Bool)disableWatchdogDetection;
 + (_Bool)isMetricKitDurationSecondsDisabled;
 + (_Bool)isMetricKitLastUsedAccountScribeEnabled;

@@ -32,6 +32,9 @@
 @property (nonatomic, readonly) _Bool emptyStateUsesQueryFreeTextEnabled;
 @property (nonatomic, readonly) _Bool removeBlockedMutedFilterEnabled;
 @property (nonatomic, readonly) _Bool filtersTrayDirtyActionsEnabled;
+@property (nonatomic, readonly) _Bool latestTabSortDropdownEnabled;
+@property (nonatomic, readonly) _Bool latestTabSortDefaultRelevant;
+@property (nonatomic, readonly) _Bool latestTabSortPersistSelection;
 
 @optional
 

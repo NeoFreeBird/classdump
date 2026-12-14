@@ -7,9 +7,7 @@
 
 @interface XGifPicker.(DownloadToken in _B6B4E99654FF4CDA6348B82ECA3B58CC) : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    B24@0:8@"NSString"16 cancelled;
-    B24@0:8@"NSString"16 lock;
-    B24@0:8@"NSString"16 task;
+    B24@0:8@"NSString"16 state;
 }
 
 @end

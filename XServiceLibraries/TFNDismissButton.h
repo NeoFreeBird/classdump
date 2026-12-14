@@ -20,6 +20,7 @@
 
 /* instance methods */
 - (id)init;
+- (void)resetAppearanceForType;
 
 @end
 

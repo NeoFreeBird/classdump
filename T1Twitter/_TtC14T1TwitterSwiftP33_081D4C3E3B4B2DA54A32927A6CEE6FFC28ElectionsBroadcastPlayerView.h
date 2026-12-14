@@ -21,6 +21,7 @@
     NSNumber"16@0:8 *timelineView;
     NSNumber"16@0:8 *$__lazy_storage_$_scrubber;
     NSNumber"16@0:8 *playerView;
+    NSNumber"16@0:8 *captionsNotice;
     NSNumber"16@0:8 *player;
     NSNumber"16@0:8 *broadcast;
     NSNumber"16@0:8 *isOnScreen;

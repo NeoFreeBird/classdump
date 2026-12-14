@@ -6,19 +6,24 @@
 #include "UITextFieldDelegate-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
 
-@class ChatEmail.EmailComposeViewListener ?, Swift.Bool, UIView, _$sSo10UITextViewC, _$sSo11UIStackViewC, _$sSo11UITextFieldC, _$sSo7UILabelC;
+@class ChatEmail.EmailComposeViewListener ?, ChatEmail.EmailRecipientField, Swift.Bool, UIView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo10UITextViewC, _$sSo11UIStackViewC, _$sSo11UITextFieldC, _$sSo6UIViewC;
 
 @interface ChatEmail.EmailComposeView : UIView <UITextViewDelegate, UITextFieldDelegate> { // (Swift)
     /* instance variables */
     ChatEmail.EmailComposeViewListener ? listener;
     Swift.Bool isEditingEnabled;
+    ChatEmail.EmailRecipientField bccField;
+    __C.UIView bccSeparator;
     __C.UITextView bodyTextView;
-    __C.UITextField recipientsField;
-    __C.UILabel recipientsLabel;
-    __C.UIStackView recipientsStackView;
+    ChatEmail.EmailRecipientField ccBccField;
+    __C.UIView ccBccSeparator;
+    ChatEmail.EmailRecipientField ccField;
+    __C.UIView ccSeparator;
     __C.UIStackView stackView;
     __C.UITextField subjectField;
     __C.UIStackView subjectStackView;
+    ChatEmail.EmailRecipientField toField;
+    Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }
 
 /* instance methods */

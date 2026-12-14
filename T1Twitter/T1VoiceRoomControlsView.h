@@ -47,6 +47,7 @@
 @property (readonly, nonatomic) long long largeButtonSizeClass;
 @property (readonly, nonatomic) long long buttonSizeClass;
 @property (readonly, nonatomic) struct CGSize { double x0; double x1; } buttonImageSize;
+@property (readonly, nonatomic) _Bool usesGlass;
 @property (nonatomic) long long replyCountDuringLastUserInteraction;
 @property (retain, nonatomic) T1VoiceRoomIncognitoBannerView *incognitoBannerView;
 @property (weak, nonatomic) id <T1VoiceRoomControlsViewDelegate> delegate;
@@ -66,6 +67,7 @@
 - (void)_t1_updateClippingButtonEnabled:(_Bool)enabled;
 - (void)_t1_updateJoinState;
 - (void)_t1_updateTweetButton;
+- (void)_t1_applyTweetButtonGlassIfNeeded;
 - (void)updateWithDidAppear;
 - (void)_t1_scribeReplyEntityImpressionIfNeeded;
 - (void)_t1_didTapOnPlaySpaceButton:(id)button;

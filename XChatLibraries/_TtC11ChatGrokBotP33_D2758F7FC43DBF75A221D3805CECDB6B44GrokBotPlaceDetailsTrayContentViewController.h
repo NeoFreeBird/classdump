@@ -17,6 +17,7 @@
     @40@0:8:16@24@32 photosView;
     @40@0:8:16@24@32 place;
     @40@0:8:16@24@32 reserve;
+    @40@0:8:16@24@32 sourceCreditView;
     @40@0:8:16@24@32 statsView;
     @40@0:8:16@24@32 titleView;
     @40@0:8:16@24@32 yelpView;

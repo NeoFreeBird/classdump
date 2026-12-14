@@ -1,0 +1,21 @@
+//
+#ifndef _TtC23ChatConversationDetails45ConversationDetailsV2ScreenshotBlockingWorker_h
+#define _TtC23ChatConversationDetails45ConversationDetailsV2ScreenshotBlockingWorker_h
+@import Foundation;
+
+@class ChatConversationDetails.ConversationDetailsActionSending, ChatConversationDetails.ConversationDetailsV2ActionTriggerStream, ChatConversationDetails.ConversationDetailsV2PresentationTriggerStream, ChatConversationDetails.ConversationDetailsV2ScreenshotBlockingStream, ChatConversationDetails.ConversationDetailsV2StateStream, ChatModels.ChatToastActionTriggerStream, ChatModelsCore.ConversationID, _$s11XFoundation11AsyncWorkerCN;
+
+@interface ChatConversationDetails.ConversationDetailsV2ScreenshotBlockingWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
+    /* instance variables */
+    ChatConversationDetails.ConversationDetailsActionSending actionSender;
+    ChatConversationDetails.ConversationDetailsV2ActionTriggerStream actionTriggerStream;
+    ChatModelsCore.ConversationID conversationID;
+    ChatConversationDetails.ConversationDetailsV2PresentationTriggerStream presentationTriggerStream;
+    ChatConversationDetails.ConversationDetailsV2ScreenshotBlockingStream screenshotBlockingStream;
+    ChatConversationDetails.ConversationDetailsV2StateStream stateStream;
+    ChatModels.ChatToastActionTriggerStream toastActionTriggerStream;
+}
+
+@end
+
+#endif /* _TtC23ChatConversationDetails45ConversationDetailsV2ScreenshotBlockingWorker_h */

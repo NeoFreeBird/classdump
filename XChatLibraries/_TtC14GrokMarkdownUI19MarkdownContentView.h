@@ -12,6 +12,7 @@
     Swift.Array -> GrokMarkdownRenderer.ViewHierarchy.ViewComponent components;
     Swift.Array -> GrokMarkdownUI.MarkdownContent componentViews;
     nominal type descriptor for Combine.AnyCancellable ? isStreamingCancellable;
+    nominal type descriptor for Combine.AnyCancellable ? streamingEndedCancellable;
     nominal type descriptor for Combine.AnyCancellable ? wrapsCodeBlockLinesCancellable;
     GrokMarkdownUI.MarkdownStreamingTextUpdater ? $__lazy_storage_$_streamingTextUpdater;
     Swift.Bool hasRenderedText;

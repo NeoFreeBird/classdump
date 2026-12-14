@@ -5,9 +5,9 @@
 
 #include "PTVExtendedButton.h"
 #include "PTVTooltip.h"
-#include "PTVTooltipButtonGroup-Protocol.h"
 
 @class NSTimer, UIActivityIndicatorView;
+@protocol PTVTooltipButtonGroup;
 
 @interface PTVTooltipButton : PTVExtendedButton {
     /* instance variables */

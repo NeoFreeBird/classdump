@@ -7,11 +7,12 @@
 #include "_TtP10TFNUISwift37LegacySegmentedViewControllerDelegate_-Protocol.h"
 #include "_TtP10TFNUISwift39LegacySegmentedViewControllerDataSource_-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCardViewModel.LiveChatAvailability ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveDisplayMode, T1TwitterSwift.ImmersivePluginViewDelegate ?, UIView, _$s13XDesignSystem16SheetSurfaceViewCMn, _$sSaySo16UIViewControllerCGSg, _$sSiSg, _$sSo15CAGradientLayerC, _$sSo16UIViewControllerCSgXw, _$sSo17TFNTwitterAccountC, _$sSo22UIPanGestureRecognizerC, _$sSo6UIViewC, __C.CGPoint ?;
+@class Swift.Bool, T1TwitterSwift.ImmersiveBroadcastCardViewModel.LiveChatAvailability ?, T1TwitterSwift.ImmersiveCardState ?, T1TwitterSwift.ImmersiveCardViewModelProtocol ?, T1TwitterSwift.ImmersiveDisplayMode, T1TwitterSwift.ImmersivePluginViewDelegate ?, T1TwitterSwift.ImmersiveSheetContent ?, UIView, _$s13XDesignSystem16SheetSurfaceViewCMn, _$sSaySo16UIViewControllerCGSg, _$sSbSg, _$sSiSg, _$sSo15CAGradientLayerC, _$sSo16UIViewControllerCSgXw, _$sSo17TFNTwitterAccountC, _$sSo22UIPanGestureRecognizerC, _$sSo6UIViewC, __C.CGPoint ?;
 
 @interface T1TwitterSwift.ImmersiveRepliesPluginView : UIView <TFNUISwift.LegacySegmentedViewControllerDelegate, TFNUISwift.LegacySegmentedViewControllerDataSource, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
+    Swift.Bool chatInputIgnoresHiddenTabBar;
     T1TwitterSwift.ImmersivePluginViewDelegate ? delegate;
     T1TwitterSwift.ImmersiveCardViewModelProtocol ? viewModel;
     T1TwitterSwift.ImmersiveCardState ? state;
@@ -21,11 +22,13 @@
     Swift.Int? chatTabIndex;
     T1TwitterSwift.ImmersiveBroadcastCardViewModel.LiveChatAvailability ? containerLiveChatAvailability;
     Swift.Bool containerShowsRepliesOnly;
+    T1TwitterSwift.ImmersiveSheetContent ? containerSheetContent;
     __C.UIView topGradientView;
     __C.CAGradientLayer topGradientLayer;
     __C.UIView tabBarDividerView;
     __C.UIPanGestureRecognizer panGestureRecognizer;
     __C.CGPoint ? panGestureStartPoint;
+    Swift.Bool? panGesturePageIsScrolledToTop;
     T1TwitterSwift.ImmersiveDisplayMode stateAtStartOfDrag;
     Swift.Bool hasScheduledAutoOpenReplies;
     Swift.Bool didPauseFocalVideoForInlineUnmute;
@@ -39,6 +42,7 @@
 - (id)segmentedViewController:(id)controller pageViewControllerAtIndex:(long long)index;
 - (id)segmentedViewController:(id)controller descriptorAtIndex:(long long)index;
 - (_Bool)gestureRecognizer:(id)recognizer shouldReceiveTouch:(id)touch;
+- (_Bool)gestureRecognizer:(id)recognizer shouldBeRequiredToFailByGestureRecognizer:(id)recognizer;
 - (_Bool)gestureRecognizerShouldBegin:(id)begin;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;

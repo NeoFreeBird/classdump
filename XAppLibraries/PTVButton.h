@@ -19,12 +19,6 @@
 @property (nonatomic) struct UIEdgeInsets { double x0; double x1; double x2; double x3; } trailingImageEdgeInsets;
 @property (nonatomic) double minimumWidth;
 
-/* class methods */
-+ (id)ptv_chatBarButton;
-+ (id)ptv_chatBarButtonWithVectorImageNamed:(id)named;
-+ (id)ptv_chatBarButtonWithImage:(id)image;
-+ (id)ptv_chatBarButtonWithImage:(id)image highlightedImage:(id)image;
-
 /* instance methods */
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (void)layoutSubviews;

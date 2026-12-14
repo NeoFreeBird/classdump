@@ -3,13 +3,13 @@
 #define _TtC16ChatConversation33MessageListChatThemePreviewWorker_h
 @import Foundation;
 
-@class ChatConversation.ConversationChatThemeStream, ChatConversation.MessageListChatThemeViewportStream, ChatModelsCore.ChatTheme ?, _$s11XFoundation13CombineWorkerCN;
+@class ChatConversation.MessageListChatThemeViewportStream, ChatConversationDetails.ConversationChatThemeStream, ChatModelsCore.ChatTheme ?, _$s11XFoundation13CombineWorkerCN;
 
 @interface ChatConversation.MessageListChatThemePreviewWorker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
     ChatModelsCore.ChatTheme ? chatTheme;
     ChatConversation.MessageListChatThemeViewportStream chatThemeViewportStream;
-    ChatConversation.ConversationChatThemeStream conversationChatThemeStream;
+    ChatConversationDetails.ConversationChatThemeStream conversationChatThemeStream;
 }
 
 @end

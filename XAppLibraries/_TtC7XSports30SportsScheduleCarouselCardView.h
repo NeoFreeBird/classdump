@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.SportsScheduleCarouselCardView.FooterAction, XSports.SportsScheduleCarouselCardView.PillPlan, XSports.SportsScheduleCarouselCardView.TeamRow, XSports.SportsScorecard ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem6ButtonCMn, _$sSa -> XSports.SportsScheduleCarouselCardView.SkeletonRow, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
+@class XSports.SportsScheduleCarouselCardView.FooterAction, XSports.SportsScheduleCarouselCardView.PillPlan, XSports.SportsScheduleCarouselCardView.TeamRow, XSports.SportsScorecard ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$s10TFNUISwift11ShimmerViewCMn _$s4view_So6UIViewC5shapetSg, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem6ButtonCMn, _$sSa -> XSports.SportsScheduleCarouselCardView.SkeletonRow, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$syycSg;
 
 @interface XSports.SportsScheduleCarouselCardView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -27,6 +27,7 @@
     __C.UIView skeletonStatus;
     Swift.Array -> XSports.SportsScheduleCarouselCardView.SkeletonRow skeletonRows;
     nominal type descriptor for TFNUISwift.ShimmerView ? skeletonView;
+    nominal type descriptor for TFNUISwift.ShimmerView _$s4view_So6UIViewC5shapetSg footerSkeleton;
     XSports.SportsScorecard ? scorecard;
     __C.TIPImagePipeline? imagePipeline;
     XSports.SportsScheduleCarouselCardView.FooterAction footerAction;

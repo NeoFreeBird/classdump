@@ -3,11 +3,11 @@
 #define _TtC10CallEngine28CallReconnectingToneV2Worker_h
 @import Foundation;
 
-@class CallEngine.CallPeerReconnectingStream, CallEngine.CallReconnectingAudioPlaying, CallEngine.CallReconnectingToneGate.Configuration, CallEngine.CallReconnectingToneStream, CallMedia.CallDownlinkStream, CallModels.CallAudioSessionStateStream, CallModels.CallConnectionStateStream, CallModels.CallPhaseStream, _$s11XFoundation13CombineWorkerCN;
+@class CallEngine.CallPeerReconnectingStream, CallEngine.CallReconnectingAudioPlaying, CallEngine.CallReconnectingToneGate.Configuration, CallEngine.CallReconnectingToneStream, CallEngine.CallVisibleConnectionStateStream, CallMedia.CallDownlinkStream, CallModels.CallAudioSessionStateStream, CallModels.CallPhaseStream, _$s11XFoundation13CombineWorkerCN;
 
 @interface CallEngine.CallReconnectingToneV2Worker : type metadata for XFoundation.CombineWorker { // (Swift)
     /* instance variables */
-    CallModels.CallConnectionStateStream callConnectionStateStream;
+    CallEngine.CallVisibleConnectionStateStream callVisibleConnectionStateStream;
     CallModels.CallPhaseStream callPhaseStream;
     CallModels.CallAudioSessionStateStream callAudioSessionStateStream;
     CallMedia.CallDownlinkStream callDownlinkStream;

@@ -5,25 +5,33 @@
 
 #include "UITableViewDelegate-Protocol.h"
 
-@class ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationBuilder, ChatEmail.EmailInboxContent ?, ChatEmail.EmailInboxStateStream, ChatEmail.EmailInboxView ?, ChatEmail.EmailInboxWorkerPluginPoint, ChatEmail.EmailReadStateStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRemovedThreadsStream, ChatUI.ChatColorProviding, UIViewController, _$s5UIKit29UITableViewDiffableDataSourceCMn ChatEmail.EmailInboxSection ChatEmail.EmailInboxItem ?, _$sSD -> ChatEmail.EmailInboxItem ChatEmail.EmailThreadRowViewModel, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatEmail.EmailAccountFilterStream, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationBuilder, ChatEmail.EmailGrokBotNavigation, ChatEmail.EmailInboxContent ?, ChatEmail.EmailInboxStateStream, ChatEmail.EmailInboxView ?, ChatEmail.EmailInboxVisibilityStream, ChatEmail.EmailReadStateStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRemovedThreadsStream, ChatEmail.EmailScribing, ChatEmail.EmailSearchStream, ChatUI.ChatColorProviding, Swift.Bool, UIViewController, _$s11XFoundation17WorkerPluginPointCMn _$syt, _$s5UIKit29UITableViewDiffableDataSourceCMn ChatEmail.EmailInboxSection ChatEmail.EmailInboxItem ?, _$sSD -> ChatEmail.EmailInboxItem ChatEmail.EmailThreadRowViewModel, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatEmail.EmailInboxViewController : UIViewController <UITableViewDelegate> { // (Swift)
     /* instance variables */
+    Swift.Bool isShown;
     ChatEmail.EmailInboxView ? $__lazy_storage_$_internalView;
     nominal type descriptor for UIKit.UITableViewDiffableDataSource ChatEmail.EmailInboxSection ChatEmail.EmailInboxItem ? $__lazy_storage_$_dataSource;
+    ChatEmail.EmailAccountFilterStream accountFilterStream;
     ChatEmail.EmailActionTriggerStream actionTriggerStream;
     ChatEmail.EmailAvatarImageLoader avatarImageLoader;
     ChatUI.ChatColorProviding colorProvider;
     ChatEmail.EmailConnectService connectService;
     ChatEmail.EmailConnectionStream connectionStream;
     ChatEmail.EmailConversationBuilder conversationBuilder;
+    ChatEmail.EmailGrokBotNavigation grokBotNavigation;
+    Swift.Bool highlightsRowsOnLongPress;
     ChatEmail.EmailInboxStateStream inboxStateStream;
-    ChatEmail.EmailInboxWorkerPluginPoint inboxWorkerPluginPoint;
     ChatEmail.EmailReadStateStream readStateStream;
     ChatEmail.EmailRefreshTriggerStream refreshTriggerStream;
     ChatEmail.EmailRemovedThreadsStream removedThreadsStream;
+    ChatEmail.EmailScribing scriber;
+    ChatEmail.EmailSearchStream searchStream;
+    ChatEmail.EmailInboxVisibilityStream visibilityStream;
+    nominal type descriptor for XFoundation.WorkerPluginPoint () workerPluginPoint;
     ChatEmail.EmailInboxContent ? content;
     Swift.Dictionary -> ChatEmail.EmailInboxItem ChatEmail.EmailThreadRowViewModel rowsByItem;
+    Swift.String? shownSearchQuery;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }
 

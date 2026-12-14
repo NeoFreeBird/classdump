@@ -28,6 +28,7 @@
 + (id)additionalQueryParametersForHLSURLWithFeatures:(id)features forceHighestQualityAudio:(_Bool)audio;
 + (id)_tfn_amplifyVideoCardMediaPlaylistURLForSessionSource:(id)source account:(id)account;
 + (id)_tfn_playerTechnologyBuilderWithURL:(id)url cookies:(id)cookies downloader:(id)downloader hlsPlaylistLoadingPolicy:(long long)policy hlsPlaylists:(id)playlists startsOnFirstEligibleVariant:(_Bool)variant disableVideoRendering:(_Bool)rendering features:(id)features configuration:(id)configuration outputViewFactory:(id)factory account:(id)account;
++ (id)_tfn_outputViewFactoryForMediaEntity:(id)entity videoType:(id)type features:(id)features configuration:(id)configuration account:(id)account initialScribeContext:(id)context scribeElement:(id)element baseScribeItem:(id)item;
 + (id)_tfn_defaultOutputViewFactoryWithFeatures:(id)features configuration:(id)configuration;
 
 @end

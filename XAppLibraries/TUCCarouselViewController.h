@@ -15,6 +15,8 @@
     /* instance variables */
     @40@0:8:16@24@32 container;
     @40@0:8:16@24@32 factory;
+    @40@0:8:16@24@32 isRoundedFreeScrollEnabled;
+    @40@0:8:16@24@32 hasUserDragged;
     @40@0:8:16@24@32 autoplayDeactivationPolicy;
     @40@0:8:16@24@32 autoplayScrollPolicy;
     @40@0:8:16@24@32 adapter;
@@ -40,12 +42,13 @@
 - (id)containerView:(id)view didFireViewEvent:(id)event;
 - (void)videoDidPlayToEndWithCurrentPlaybackState:(id)state componentView:(id)view;
 - (void)willDisplayCell:(id)cell forItem:(id)item atIndexPath:(id)path;
+- (void)scrollViewWillBeginDragging:(id)dragging;
 - (void)scrollViewWillEndDragging:(id)dragging withVelocity:(struct CGPoint { double x0; double x1; })velocity targetContentOffset:(struct CGPoint { double x0; double x1; } *)offset;
 - (void)scrollViewDidEndDecelerating:(id)decelerating;
 - (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;
 - (void)didBecomeActiveAutoplayableWithManager:(id)manager;
 - (void)willResignAsActiveAutoplayableWithManager:(id)manager;
-- (id)initWithContainer:(id)container containerViewFactory:(id)factory eventDelegate:(id)delegate;
+- (id)initWithContainer:(id)container containerViewFactory:(id)factory eventDelegate:(id)delegate isRoundedFreeScrollEnabled:(_Bool)enabled;
 - (id)initWithCollectionViewLayout:(id)layout;
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;

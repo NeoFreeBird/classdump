@@ -14,6 +14,7 @@
     @40@0:8:16@24@32 color;
     @40@0:8:16@24@32 mentionTargets;
     @40@0:8:16@24@32 rowViews;
+    @40@0:8:16@24@32 urlDisplay;
     @40@0:8:16@24@32 columnWidthRanges;
 }
 

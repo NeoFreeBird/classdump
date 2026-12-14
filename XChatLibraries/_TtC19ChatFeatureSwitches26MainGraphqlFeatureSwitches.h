@@ -13,6 +13,7 @@
 }
 
 /* instance methods */
+- (_Bool)androidImmersiveMediaPlayerPlaylistEnabled;
 - (_Bool)androidUiNestedQuoteTweetPreviewEnabled;
 - (_Bool)grokEditWithGrokButtonUnderPostIncludeGrokImageAnnotationInGraphql;
 - (_Bool)grokTranslationsAndroidBioAutoTranslationIsEnabled;
@@ -22,6 +23,7 @@
 - (_Bool)immersiveVideoStatusLinkableTimestamps;
 - (_Bool)subscriptionsFeatureCanGiftPremium;
 - (_Bool)unifiedCardsDestinationUrlParamsEnabled;
+- (_Bool)xAndroidConversationQuickReplyBarEnabled;
 - (_Bool)xElectionsPostContextEnabled;
 - (_Bool)xLiteProfileRedirectEnabled;
 - (_Bool)xLiteProfileWorkExperienceEnabled;

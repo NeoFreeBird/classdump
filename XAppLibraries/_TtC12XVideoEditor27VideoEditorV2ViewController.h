@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor27VideoEditorV2ViewController_h
 @import Foundation;
 
-@class Swift.Bool, TFNViewController, XVideoEditor.CanvasAnimationStep ?, XVideoEditor.ControlsRowView ?, XVideoEditor.EditorMetrics.QuickEditSlide ?, XVideoEditor.EditorOutsideTap ?, XVideoEditor.EditorStrings, XVideoEditor.EditorToolChrome ?, XVideoEditor.FullScreenBarView ?, XVideoEditor.PreviewCaptionsGestureHost ?, XVideoEditor.PreviewTextGestureHost ?, XVideoEditor.ProjectPreviewView, XVideoEditor.TextColorToolsPresenter.Views, XVideoEditor.ToolRowView ?, XVideoEditor.TracksAreaView ?, XVideoEditor.VideoEditorV2CaptionsHost ?, XVideoEditor.VideoEditorV2CaptionsHost.Environment, XVideoEditor.VideoEditorV2CaptionsStatusPresenter ?, XVideoEditor.VideoEditorV2CaptionsStatusPresenter.Environment, XVideoEditor.VideoEditorV2CoverHost ?, XVideoEditor.VideoEditorV2CropHost ?, XVideoEditor.VideoEditorV2QuickEditHost ?, XVideoEditor.VideoEditorV2TextHost ?, XVideoEditor.VideoEditorV2TooltipPresenter ?, XVideoEditor.VideoEditorV2ViewController._CanvasStepPlacement ?, XVideoEditor.VideoEditorV2ViewController._LoadFailureAlert, XVideoEditor.VideoEditorV2ViewController._RowModels, XVideoEditor.VideoEditorV2ViewModel, XVideoEditor.VideoProjectAsset ?, XVideoEditor.VoiceoverRecordBarView ?, _$s12CoreGraphics7CGFloatVMn, _$sSbSo16UIViewControllerC_ XVideoEditor.VideoEditorCloseConfirmation _$syyYbScMYccyyctScMYcc, _$sSbSo16UIViewControllerC_ XVideoEditor.VideoEditorV2Launch.Host _$syyctScMYcc, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo15UIBarButtonItemCSg, _$sSo15UIBarButtonItemCyp_ _$s10ObjectiveC8SelectorVMn _$stScMYcc, _$sSo26XVEVideoEditorHostDelegate_pSgXw, _$sySSc, _$sySo16UIViewControllerC_yyctScMYcc, __C.CGRect;
+@class Swift.Bool, TFNViewController, XVideoEditor.CanvasAnimationStep ?, XVideoEditor.ControlsRowView ?, XVideoEditor.EditorMetrics.QuickEditSlide ?, XVideoEditor.EditorOutsideTap ?, XVideoEditor.EditorStrings, XVideoEditor.EditorToolChrome ?, XVideoEditor.FullScreenBarView ?, XVideoEditor.PreviewCaptionsGestureHost ?, XVideoEditor.PreviewTextGestureHost ?, XVideoEditor.ProjectPreviewView, XVideoEditor.TextColorToolsPresenter.Views, XVideoEditor.ToolRowView ?, XVideoEditor.TracksAreaView ?, XVideoEditor.VideoEditorV2CaptionsHost ?, XVideoEditor.VideoEditorV2CaptionsHost.Environment, XVideoEditor.VideoEditorV2CaptionsStatusPresenter ?, XVideoEditor.VideoEditorV2CaptionsStatusPresenter.Environment, XVideoEditor.VideoEditorV2CoverHost ?, XVideoEditor.VideoEditorV2CropHost ?, XVideoEditor.VideoEditorV2QuickEditHost ?, XVideoEditor.VideoEditorV2TextHost ?, XVideoEditor.VideoEditorV2TooltipPresenter ?, XVideoEditor.VideoEditorV2ViewController._CanvasStepPlacement ?, XVideoEditor.VideoEditorV2ViewController._LoadFailureAlert, XVideoEditor.VideoEditorV2ViewController._RowModels, XVideoEditor.VideoEditorV2ViewModel, XVideoEditor.VideoProjectAsset ?, XVideoEditor.VoiceoverRecordBarView ?, _$s12CoreGraphics7CGFloatVMn, _$sSbSo16UIViewControllerC_ XVideoEditor.VideoEditorCloseConfirmation _$syyYbScMYccyyScMYccyyctScMYcc, _$sSbSo16UIViewControllerC_ XVideoEditor.VideoEditorV2Launch.Host _$syyctScMYcc, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo15UIBarButtonItemCSg, _$sSo15UIBarButtonItemCyp_ _$s10ObjectiveC8SelectorVMn _$stScMYcc, _$sSo26XVEVideoEditorHostDelegate_pSgXw, _$sySSc, _$sySo16UIViewControllerC_yyctScMYcc, __C.CGRect;
 
 @interface XVideoEditor.VideoEditorV2ViewController : TFNViewController { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     XVideoEditor.EditorMetrics.QuickEditSlide ? quickEditSlide;
     nominal type descriptor for CoreGraphics.CGFloat quickEditRise;
     nominal type descriptor for CoreGraphics.CGFloat _quickEditCanvasCornerRadius;
+    __C.CGRect _quickEditCanvas;
     XVideoEditor.CanvasAnimationStep ? _canvasStep;
     XVideoEditor.VideoEditorV2ViewController._CanvasStepPlacement ? _canvasStepPlacement;
     XVideoEditor.VideoEditorV2TextHost ? $__lazy_storage_$_textHost;
@@ -29,7 +30,7 @@
     XVideoEditor.PreviewCaptionsGestureHost ? $__lazy_storage_$_previewCaptionsGestureHost;
     XVideoEditor.EditorOutsideTap ? $__lazy_storage_$__outsideTap;
     XVideoEditor.FullScreenBarView ? $__lazy_storage_$_fullScreenBar;
-    XVideoEditor.VideoEditorV2QuickEditHost ? quickEditHost;
+    XVideoEditor.VideoEditorV2QuickEditHost ? $__lazy_storage_$_quickEditHost;
     XVideoEditor.VoiceoverRecordBarView ? $__lazy_storage_$_voiceoverBar;
     XVideoEditor.TextColorToolsPresenter.Views colorToolViews;
     XVideoEditor.VideoEditorV2CaptionsStatusPresenter.Environment captionsStatusEnvironment;
@@ -42,7 +43,7 @@
     XVideoEditor.EditorStrings _strings;
     __C.UIBarButtonItemAny first-element-marker  nominal type descriptor for ObjectiveC.Selector _$stScMYcc _makeCloseItem;
     __C.UIBarButtonItemAny first-element-marker  nominal type descriptor for ObjectiveC.Selector _$stScMYcc _makeDoneItem;
-    Swift.Bool__C.UIViewController first-element-marker  XVideoEditor.VideoEditorCloseConfirmation _$syyYbScMYccyyctScMYcc _presentDiscardChangesPrompt;
+    Swift.Bool__C.UIViewController first-element-marker  XVideoEditor.VideoEditorCloseConfirmation _$syyYbScMYccyyScMYccyyctScMYcc _presentDiscardChangesPrompt;
     Swift.Bool__C.UIViewController first-element-marker  XVideoEditor.VideoEditorV2Launch.Host _$syyctScMYcc _presentLoadFailureAlert;
     @Swift.MainActor (__C.UIViewController, () -> ()) -> () _dismissPresented;
     (Swift.String) -> () reportMisuse;
@@ -53,6 +54,7 @@
     __C.UIBarButtonItem? _closeItem;
     __C.UIBarButtonItem? _nextItem;
     __C.UIBarButtonItem? _toolDoneItem;
+    __C.UIBarButtonItem? _toolNextItem;
     __C.UIBarButtonItem? _toolCancelItem;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable _cancellables;
 }

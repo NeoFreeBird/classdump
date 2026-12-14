@@ -53,6 +53,7 @@
 @property (nonatomic, readonly) NSString *grokPostID;
 @property (nonatomic, readonly) NSString *mangaTranslatedImageURLString;
 @property (nonatomic, readonly) _Bool isEditedWithNativeEditor;
+@property (nonatomic, readonly) NSString *editorSoundtrackAudioID;
 @property (nonatomic, readonly) TFSTwitterEntityMediaFeatureSet *imageFeatures;
 @property (nonatomic, readonly) _Bool hasAltText;
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } imageDimensions;

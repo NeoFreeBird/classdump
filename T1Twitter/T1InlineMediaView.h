@@ -27,6 +27,7 @@
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;
 @property (readonly, copy) NSString *debugDescription;
+@property (nonatomic, readonly) UIImage *t1_playIconImage;
 @property (retain, nonatomic) UIView *shadedOverlayContainerView;
 @property (readonly, nonatomic) TFNSolidColorView *shadedOverlayColorView;
 @property (readonly, nonatomic) UIView *overlayChromesContainerView;

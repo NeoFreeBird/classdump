@@ -3,11 +3,11 @@
 #define _TtC20ChatConversationList27ConversationListLoadingCell_h
 @import Foundation;
 
-@class UITableViewCell, _$sSo23UIActivityIndicatorViewC;
+@class ChatConversationList.ConversationListShimmerRowView, UITableViewCell;
 
 @interface ChatConversationList.ConversationListLoadingCell : UITableViewCell { // (Swift)
     /* instance variables */
-    __C.UIActivityIndicatorView activityIndicator;
+    ChatConversationList.ConversationListShimmerRowView shimmerRowView;
 }
 
 /* instance methods */

@@ -37,7 +37,10 @@
 /* class methods */
 + (id)deeplinkConfigurationForTimelineID:(id)id title:(id)title subtitle:(id)subtitle cacheID:(id)id;
 + (id)promotableTweetsTimelineConfigurationWithAccount:(id)account scribeContext:(id)context;
++ (long long)persistedSearchLatestSortModeForAccountID:(id)id defaultMode:(long long)mode;
++ (void)persistSearchLatestSortMode:(long long)mode forAccountID:(id)id;
 + (id)searchConfigurationForParameters:(id)parameters resultFilter:(long long)filter tweetSearchMode:(long long)mode title:(id)title emptyStateConfiguration:(id)configuration restoreScrollPositionType:(long long)type scribeContext:(id)context geoDataProvider:(id)provider enableSpaceAvatarPresence:(_Bool)presence topCursorLoadType:(long long)type addGrokSummaryInjectionListener:(_Bool)listener account:(id)account initialChartTimeframe:(id)timeframe;
++ (id)searchConfigurationForParameters:(id)parameters resultFilter:(long long)filter tweetSearchMode:(long long)mode latestSortMode:(long long)mode title:(id)title emptyStateConfiguration:(id)configuration restoreScrollPositionType:(long long)type scribeContext:(id)context geoDataProvider:(id)provider enableSpaceAvatarPresence:(_Bool)presence topCursorLoadType:(long long)type addGrokSummaryInjectionListener:(_Bool)listener account:(id)account initialChartTimeframe:(id)timeframe;
 + (id)searchConfigurationForCommunityId:(id)id query:(id)query timelineRankingMode:(long long)mode hashtags:(id)hashtags title:(id)title emptyStateConfiguration:(id)configuration scribeContext:(id)context enableSpaceAvatarPresence:(_Bool)presence topCursorLoadType:(long long)type;
 + (id)quoteTweetConfigurationForQuotedStatusID:(long long)id title:(id)title geoDataProvider:(id)provider useMediaFirstQuoteStyle:(_Bool)style useTopTimeline:(_Bool)timeline includeVideoEmbeds:(_Bool)embeds;
 + (id)searchConfigurationForBookmarksWithQuery:(id)query title:(id)title emptyStateConfiguration:(id)configuration scribeContext:(id)context enableSpaceAvatarPresence:(_Bool)presence topCursorLoadType:(long long)type account:(id)account;

@@ -61,9 +61,9 @@
 - (id)t1_openActiveRangeInMessageConversation:(id)conversation account:(id)account;
 - (id)t1_openActiveRange:(id)range scribeContext:(id)context account:(id)account profileModalEnabled:(_Bool)enabled;
 - (id)_t1_openActiveRange:(id)range status:(id)status user:(id)user scribeContext:(id)context account:(id)account profileModalEnabled:(_Bool)enabled communityId:(id)id;
-- (id)_t1_cashTagOpenHandlerWithSmartTagData:(id)data query:(id)query account:(id)account;
+- (id)t1_cashTagOpenHandlerWithSmartTagData:(id)data query:(id)query account:(id)account;
 - (id)_t1_cashTagInfoOpenHandlerWithSmartTagData:(id)data account:(id)account;
-- (id)t1_cashTagSearchOpenHandlerWithQuery:(id)query account:(id)account;
+- (id)_t1_cashTagSearchOpenHandlerWithQuery:(id)query account:(id)account;
 - (id)_t1_modalSheetForSearchController:(id)controller;
 - (id)_t1_externalOpenHandlerForURL:(id)url;
 - (_Bool)_isCommunityHashtagsEnabledForAccount:(id)account communityId:(id)id;
@@ -118,7 +118,9 @@
 - (void)_t1_pushFollowConfirmationToastWithMessage:(id)message userReference:(id)reference;
 - (id)t1_followActionItemForUser:(id)user userContext:(id)context account:(id)account associatedStatus:(id)status showConfirmation:(_Bool)confirmation includeUsername:(_Bool)username;
 - (void)t1_followUserReference:(id)reference promotedContent:(id)content account:(id)account scribeContext:(id)context showConfirmation:(_Bool)confirmation;
+- (void)_t1_followUserReference:(id)reference promotedContent:(id)content account:(id)account scribeContext:(id)context showConfirmation:(_Bool)confirmation successHandler:(id /* block */)handler;
 - (void)t1_unfollowUserReference:(id)reference promotedContent:(id)content account:(id)account scribeContext:(id)context associatedStatus:(id)status showConfirmation:(_Bool)confirmation;
+- (void)_t1_unfollowUserReference:(id)reference promotedContent:(id)content account:(id)account scribeContext:(id)context associatedStatus:(id)status showConfirmation:(_Bool)confirmation successHandler:(id /* block */)handler;
 - (void)t1_followAttemptFailedForAccount:(id)account withError:(id)error;
 - (void)t1_presentAgeGatingAlertViewWithTitle:(id)title message:(id)message;
 - (void)t1_showSuspendedAlertForAccount:(id)account;
@@ -130,8 +132,6 @@
 - (id)t1_menuSheetForElectionLabelWithURL:(id)url account:(id)account indexPath:(id)path source:(id)source doneBlock:(id /* block */)block;
 - (id)t1_scribeSectionForFollowAction;
 - (void)t1_setScribeSectionForFollowAction:(id)action;
-- (_Bool)t1_scribesBlockClickOnSuccess;
-- (void)t1_setScribesBlockClickOnSuccess:(_Bool)success;
 - (id)t1_scribeParametersForUserReference:(id)reference context:(id)context associatedStatus:(id)status account:(id)account;
 - (id)t1_dockedBarContainer;
 - (id)t1_activityViewControllerForActiveRange:(id)range inStatus:(id)status source:(id)source account:(id)account;
@@ -219,7 +219,9 @@
 - (id)_t1_actionItemsForStatus:(id)status account:(id)account shareableEntity:(id)entity entityURL:(id)url source:(id)source options:(unsigned long long)options scribeComponent:(id)component doneBlock:(inout id /* block */ *)block;
 - (id)_t1_actionItemsForStatus:(id)status account:(id)account shareableEntity:(id)entity entityURL:(id)url source:(id)source options:(unsigned long long)options scribeComponent:(id)component shareLinkSession:(id)session doneBlock:(inout id /* block */ *)block;
 - (id)_t1_analyticsMenuForStatus:(id)status fromUser:(id)user account:(id)account restrictedActions:(unsigned long long)actions scribeContext:(id)context;
-- (id)_t1_adActionsForStatus:(id)status account:(id)account scribeContext:(id)context;
+- (id)_t1_adActionsForStatus:(id)status account:(id)account scribeContext:(id)context source:(id)source;
+- (id)_t1_buyWithBotActionItemForStatus:(id)status account:(id)account scribeContext:(id)context source:(id)source;
+- (id)_t1_unifiedCardViewForSourceView:(id)view;
 - (id)_t1_userActionsForStatus:(id)status fromUser:(id)user account:(id)account restrictedActions:(unsigned long long)actions options:(unsigned long long)options source:(id)source scribeContext:(id)context;
 - (id)_t1_primaryActionItemsForStatus:(id)status account:(id)account source:(id)source;
 - (void)_t1_performShareActionForStatus:(id)status account:(id)account scribeContext:(id)context scribeElement:(id)element parameters:(id)parameters source:(id)source;

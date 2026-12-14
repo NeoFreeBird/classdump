@@ -5,7 +5,7 @@
 
 #include "SFSafariViewControllerDelegate-Protocol.h"
 
-@class ChatEmail.EmailConnectionState, ChatEmail.EmailConnectionStream, ChatEmail.EmailOAuthCallback ?, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRelayProviding, ChatEmail.EmailSignInSession ?, ChatUtilities.UnfairLock, NSObject, _$s10Foundation4UUIDVMn ?, _$s10Foundation4UUIDVMn connectID_ ChatEmail.EmailConnectionState statetSg, _$sScTyyt _$ss5NeverOMn ?, _$sSo16UIViewControllerCSgXw;
+@class ChatEmail.EmailConnectionState, ChatEmail.EmailConnectionStream, ChatEmail.EmailOAuthCallback ?, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRelayProviding, ChatEmail.EmailScribing, ChatEmail.EmailSignInSession ?, ChatUtilities.UnfairLock, NSObject, _$s10Foundation4UUIDVMn ?, _$s10Foundation4UUIDVMn connectID_ ChatEmail.EmailConnectionState statetSg, _$sScTyyt _$ss5NeverOMn ?, _$sSo16UIViewControllerCSgXw;
 
 @interface ChatEmail.EmailConnectService : NSObject <SFSafariViewControllerDelegate> { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     ChatUtilities.UnfairLock lock;
     ChatEmail.EmailRefreshTriggerStream refreshTriggerStream;
     ChatEmail.EmailRelayProviding relayProvider;
+    ChatEmail.EmailScribing scriber;
     weak __C.UIViewController? browser;
     ChatEmail.EmailSignInSession ? $__lazy_storage_$_signInSession;
     weak __C.UIViewController? presenter;

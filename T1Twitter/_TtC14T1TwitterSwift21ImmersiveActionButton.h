@@ -5,7 +5,7 @@
 
 #include "TTAStatusInlineActionButtonDelegate-Protocol.h"
 
-@class T1TwitterSwift.ImmersiveActionButtonDelegate ?, T1TwitterSwift.ImmersiveActionButtonType, T1TwitterSwift.ImmersiveActionViewVariant, UIView, _$sSo17AVRoutePickerViewCSg, _$sSo17TFNTwitterAccountC, _$sSo27TTAStatusInlineActionButtonCSg, _$sSo6UIViewCSg;
+@class T1TwitterSwift.ImmersiveActionButtonDelegate ?, T1TwitterSwift.ImmersiveActionButtonType, T1TwitterSwift.ImmersiveActionViewVariant, UIView, _$sSo11UIImageViewCSg, _$sSo17AVRoutePickerViewCSg, _$sSo17TFNTwitterAccountC, _$sSo27TTAStatusInlineActionButtonCSg, _$sSo6UIViewCSg;
 
 @interface T1TwitterSwift.ImmersiveActionButton : UIView <TTAStatusInlineActionButtonDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     __C.TTAStatusInlineActionButton? inlineActionButton;
     __C.UIView? buttonView;
     __C.AVRoutePickerView? routePickerView;
+    __C.UIImageView? shareGlyphView;
 }
 
 /* instance methods */

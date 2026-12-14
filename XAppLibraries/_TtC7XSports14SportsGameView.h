@@ -5,11 +5,13 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.SportsGameHeroType ?, XSports.SportsGameSegmentAccessory ?, XSports.SportsSegmentBarView ?, _$sSo12UIScrollViewCSg, _$sSo6UIViewC, _$sSo6UIViewCSg;
+@class Swift.Bool, XSports.SportsGameHeroType ?, XSports.SportsGameSegmentAccessory ?, XSports.SportsGameSheetTravel ?, XSports.SportsSegmentBarView ?, _$sSo12UIScrollViewCSg, _$sSo6UIViewC, _$sSo6UIViewCSg;
 
 @interface XSports.SportsGameView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     __C.UIView sheetSurfaceView;
+    XSports.SportsGameSheetTravel ? sheetTravel;
+    Swift.Bool showsSecondaryBand;
     XSports.SportsGameHeroType ? hero;
     XSports.SportsSegmentBarView ? segmentBarView;
     __C.UIView? segmentContentView;
@@ -19,7 +21,6 @@
 }
 
 /* instance methods */
-- (id)init;
 - (id)initWithCoder:(id)coder;
 - (void)safeAreaInsetsDidChange;
 - (void)traitCollectionDidChange:(id)change;

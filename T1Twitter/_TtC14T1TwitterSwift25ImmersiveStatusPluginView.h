@@ -34,6 +34,8 @@
     T1TwitterSwift.ImmersiveBroadcastNotificationsBellView ? notificationsBell;
     __C.TUIUserFacepileView? cohostFacepile;
     Swift.Array -> nominal type descriptor for Swift.Int64 cohostFaceUserIDs;
+    Swift.Int drawnCohostFaceCount;
+    __C.UILabel? cohostOthersLabel;
     Swift.Bool didApplyCohostFaces;
     Swift.Int cohostFacesTransitionCount;
     Swift.Bool isHidingCohostFaces;

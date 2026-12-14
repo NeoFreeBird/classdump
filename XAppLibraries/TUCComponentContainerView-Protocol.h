@@ -30,6 +30,7 @@
 - (id)accessibilityCustomUCActions;
 - (_Bool)hasURL;
 - (_Bool)openURL;
+- (id)currentDestination;
 - (id)componentViewAtPoint:(struct CGPoint { double x0; double x1; })point;
 - (id)accessibilityLabelForSuperview;
 - (id)allComponentViews;

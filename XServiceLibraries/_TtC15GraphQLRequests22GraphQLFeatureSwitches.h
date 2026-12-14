@@ -26,6 +26,7 @@
 + (id)iosTweetDetailAlwaysLoadIsTranslatable;
 + (id)iosUiNestedQuoteTweetPreviewEnabled;
 + (id)mediaUploadVideoEditorEditedOnXLabelEnabled;
++ (id)mediaUploadVideoEditorV2Enabled;
 + (id)photoPermalinkShareEnabled;
 + (id)sspAdsPrerollEnabled;
 + (id)subscriptionsAdvancedCommerceAPIForSuperFollowEnabled;

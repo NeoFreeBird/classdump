@@ -56,6 +56,7 @@
 @property (nonatomic) _Bool shouldHideSecuredIcon;
 @property (nonatomic) _Bool shouldDisableExternalLinks;
 @property (nonatomic) _Bool shouldHideNavigationIcons;
+@property (nonatomic) _Bool shouldHideCloseIcon;
 @property (nonatomic) _Bool shouldDisplayWebviewHTMLTitle;
 @property (nonatomic) _Bool shouldRefetchAccountSettingsOnDismiss;
 @property (readonly, nonatomic) _Bool shouldHideShareSheetIcon;

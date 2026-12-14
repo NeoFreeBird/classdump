@@ -12,6 +12,7 @@
     @40@0:8:16@24@32 pendingUserId;
     @40@0:8:16@24@32 pendingDeviceToken;
     @40@0:8:16@24@32 pendingAttributes;
+    @40@0:8:16@24@32 pendingNotificationResponses;
 }
 
 /* class methods */

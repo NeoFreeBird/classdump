@@ -5,7 +5,7 @@
 
 #include "UITextViewDelegate-Protocol.h"
 
-@class NSObject, T1TwitterSwift.ImmersiveChatReplyBarContent.Appearance, T1TwitterSwift.ImmersiveChatReplyCaptionView, T1TwitterSwift.ImmersiveChatReplyQuickReactionsView, T1TwitterSwift.ImmersiveChatReplySendButton, T1TwitterSwift.ImmersiveChatReplyTextView, _$s13QuickComposer0aB7ContextCMn ?, _$s13QuickComposer0aB9ContentIDVMn, _$s6ChatUI0A12ImageLoadingMp ?, _$s6ChatUI22ConversationAvatarViewCMn, _$sSbSScSg, _$sySScSg, _$sySbcSg, _$syycSg;
+@class NSObject, T1TwitterSwift.ImmersiveChatReplyBarContent.Appearance, T1TwitterSwift.ImmersiveChatReplyQuickReactionsView, T1TwitterSwift.ImmersiveChatReplySendButton, T1TwitterSwift.ImmersiveChatReplyTextView, _$s13QuickComposer0aB7ContextCMn ?, _$s13QuickComposer0aB9ContentIDVMn, _$s6ChatUI0A12ImageLoadingMp ?, _$s6ChatUI22ConversationAvatarViewCMn, _$sSbSScSg, _$sySScSg, _$sySbcSg, _$syycSg;
 
 @interface T1TwitterSwift.ImmersiveChatReplyBarContent : NSObject <UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -16,7 +16,6 @@
     (() -> ())? onRequestMoreReactions;
     ((Swift.Bool) -> ())? onEditingChange;
     (() -> ())? onBindingChange;
-    T1TwitterSwift.ImmersiveChatReplyCaptionView captionView;
     nominal type descriptor for ChatUI.ConversationAvatarView editingAvatarView;
     protocol descriptor for ChatUI.ChatImageLoading ? imageLoader;
     T1TwitterSwift.ImmersiveChatReplyQuickReactionsView quickReactionsView;

@@ -36,6 +36,7 @@
 - (id)sourceTransitionView;
 - (id)transitionTopOverlayViews;
 - (_Bool)hideCurrentSourceForMorph;
+- (_Bool)sourceShowsMediaOfCardView:(id)view;
 - (void)setSourceBackingVisible:(_Bool)visible;
 - (_Bool)shouldUseFallbackSourceVisibility;
 - (_Bool)restoreHiddenSources;

@@ -12,6 +12,9 @@
     /* instance variables */
     B24@0:8@"NSString"16 imageGenerator;
     B24@0:8@"NSString"16 token;
+    B24@0:8@"NSString"16 colorStateIdentifier;
+    B24@0:8@"NSString"16 isObservingDynamicColors;
+    B24@0:8@"NSString"16 resolvedImageURLs;
 }
 
 @property (nonatomic, retain) TIPImagePipeline *imagePipeline;
@@ -19,6 +22,9 @@
 @property (nonatomic, copy) NSArray *badges;
 
 /* instance methods */
+- (void)dynamicColorsDidReload:(id)reload;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
 - (id)initWithImage:(id)image;
 - (id)initWithImage:(id)image highlightedImage:(id)image;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;

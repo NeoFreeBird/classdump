@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift28GuideContainerViewController_h
 @import Foundation;
 
-@class NSString, T1TwitterSwift.ComposeActionButton.SpaceCreationGate, T1TwitterSwift.URTChromeViewController, T1TwitterSwift.URTChromeViewController.Tab ?, TFNViewController, UIScrollView, UIView, _$sSay -> T1TwitterSwift.GuideContainerViewController _$s_ T1TwitterSwift.URTChromeViewController.Tab _$sSgtScMYcc, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg, _$sSo17T1ExploreFeaturesC, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC;
+@class NSString, T1TwitterSwift.ComposeActionButton.SpaceCreationGate, T1TwitterSwift.URTChromeViewController, T1TwitterSwift.URTChromeViewController.Tab ?, TFNViewController, UIScrollView, UIView, _$sSSSg, _$sSay -> T1TwitterSwift.GuideContainerViewController _$s_ T1TwitterSwift.URTChromeViewController.Tab _$sSgtScMYcc, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo10NSMapTableCySo8NSStringCSo20TFNSurfaceUASTrackerCG, _$sSo15UIBarButtonItemCSg, _$sSo17T1ExploreFeaturesC, _$sSo17TFNTwitterAccountC, _$sSo23TFSTwitterScribeContextC;
 
 @interface T1TwitterSwift.GuideContainerViewController : TFNViewController { // (Swift)
     /* instance variables */
@@ -14,6 +14,8 @@
     T1TwitterSwift.URTChromeViewController urtChromeViewController;
     Swift.Array empty-list  -> T1TwitterSwift.GuideContainerViewController  first-element-marker  T1TwitterSwift.URTChromeViewController.Tab _$sSgtScMYcc tabChangeHooks;
     T1TwitterSwift.URTChromeViewController.Tab ? activeTab;
+    __C.NSMapTable<__C.NSString, __C.TFNSurfaceUASTracker> tabSurfaceUASTrackers;
+    Swift.String? settledTabID;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable disposeBag;
     __C.UIBarButtonItem? $__lazy_storage_$_settingsButton;
 }

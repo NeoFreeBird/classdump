@@ -3,7 +3,7 @@
 #define _TtC13GraphQLModels20FinanceAssetFragment_h
 @import Foundation;
 
-@class GraphQLModels.FinanceCryptoAssetFragment ?, GraphQLModels.FinanceQuoteFragment ?, GraphQLModels.FinanceStockAssetFragment ?, Swift.Bool, _$sSS, _$sSSSg, _TtCs12_SwiftObject;
+@class GraphQLModels.Enumeration GraphQLScalars.FinanceTradeDisclaimerPlacement ?, GraphQLModels.FinanceCryptoAssetFragment ?, GraphQLModels.FinanceQuoteFragment ?, GraphQLModels.FinanceStockAssetFragment ?, Swift.Bool, _$sSS, _$sSSSg, _TtCs12_SwiftObject;
 
 @interface GraphQLModels.FinanceAssetFragment : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -17,7 +17,7 @@
     GraphQLModels.FinanceStockAssetFragment ? stock;
     Swift.String ticker;
     Swift.String? trade_disclaimer;
-    Swift.String? trade_sponsored_label;
+    GraphQLModels.Enumeration GraphQLScalars.FinanceTradeDisclaimerPlacement ? trade_disclaimer_placement;
     Swift.Bool verified;
 }
 
