@@ -8,8 +8,16 @@
 @interface T1PaymentsNavigation : NSObject { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *account;
+    NSNumber"16@0:8 *isRewriteEnabled;
+    NSNumber"16@0:8 *canRunRewrite;
+    NSNumber"16@0:8 *givenFeatures;
     NSNumber"16@0:8 *choiceLock;
     NSNumber"16@0:8 *madeChoice;
+    NSNumber"16@0:8 *unsupportedHomes;
+    NSNumber"16@0:8 *rewriteFlow;
+    NSNumber"16@0:8 *screenUnderRewriteFlow;
+    NSNumber"16@0:8 *openSendFlow;
+    NSNumber"16@0:8 *wasSendFlowPresented;
     NSNumber"16@0:8 *$__lazy_storage_$_userBadger;
 }
 

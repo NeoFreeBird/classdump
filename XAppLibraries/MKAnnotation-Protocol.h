@@ -11,12 +11,11 @@
 
 @required
 
-@property (readonly, nonatomic) struct CLLocationCoordinate2D { double x0; double x1; } coordinate;
+@property (nonatomic, readonly) struct CLLocationCoordinate2D { double x0; double x1; } coordinate;
+@property (nonatomic, readonly) NSString *title;
+@property (nonatomic, readonly) NSString *subtitle;
 
 @optional
-
-@property (readonly, copy, nonatomic) NSString *title;
-@property (readonly, copy, nonatomic) NSString *subtitle;
 
 @end
 

@@ -9,12 +9,12 @@
 #include "WKScriptMessageHandler-Protocol.h"
 #include "WKUIDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.XLinkControllerDisplayState ?, T1TwitterSwift.XLinkIdentity ?, T1TwitterSwift.XLinkNavigationHelper, T1TwitterSwift.XLinkOAuthConsentInterceptor ?, T1TwitterSwift.XLinkReaderModeView, T1TwitterSwift.XLinkWebView.LoadState, T1TwitterSwift.XLinkWebViewDelegate ?, T1TwitterSwift.XNativeBridge ?, TFNViewController, WKNavigationAction, WKWebView, WKWebpagePreferences, _$s10Foundation21NSKeyValueObservationCMn ?, _$s12CoreGraphics7CGFloatVMn, _$s14TFSTwitterCore16TwitterEntityURLCMn ?, _$s4Grok0A14DeeplinkOpenerCMn ??, _$sSaySSG, _$sSd, _$sSo14UIProgressViewC, _$sSo17TFNTwitterAccountC, _$sSo6UIViewC, _$sSo7NSTimerCSg, _$sSo7UIColorCSg, _$sSo9WKWebViewC;
+@class Swift.Bool, T1TwitterSwift.XLinkControllerDisplayState ?, T1TwitterSwift.XLinkIdentity ?, T1TwitterSwift.XLinkNavigationHelper, T1TwitterSwift.XLinkOAuthConsentInterceptor ?, T1TwitterSwift.XLinkReaderModeView, T1TwitterSwift.XLinkWebContentView, T1TwitterSwift.XLinkWebView.LoadState, T1TwitterSwift.XLinkWebViewDelegate ?, T1TwitterSwift.XNativeBridge ?, TFNViewController, WKNavigationAction, WKWebView, WKWebpagePreferences, _$s10Foundation21NSKeyValueObservationCMn ?, _$s12CoreGraphics7CGFloatVMn, _$s14TFSTwitterCore16TwitterEntityURLCMn ?, _$s4Grok0A14DeeplinkOpenerCMn ??, _$sSS, _$sSaySSG, _$sSd, _$sSo14UIProgressViewC, _$sSo17TFNTwitterAccountC, _$sSo7NSTimerCSg, _$sSo7UIColorCSg, _$sSo9WKWebViewC;
 
 @interface T1TwitterSwift.XLinkWebView : TFNViewController <WKScriptMessageHandler, SFSafariViewControllerDelegate, WKUIDelegate, WKNavigationDelegate, UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     __C.WKWebView webView;
-    __C.UIView webviewContainer;
+    T1TwitterSwift.XLinkWebContentView webviewContainer;
     T1TwitterSwift.XNativeBridge ? nativeBridge;
     __C.TFNTwitterAccount account;
     T1TwitterSwift.XLinkIdentity ? identity;
@@ -45,6 +45,8 @@
     nominal type descriptor for Foundation.NSKeyValueObservation ? canGoBackObservation;
     T1TwitterSwift.XLinkWebViewDelegate ? delegate;
     T1TwitterSwift.XLinkControllerDisplayState ? currentState;
+    Swift.String webAudioGateKey;
+    Swift.Bool isMediaPlaybackSuspended;
     Swift.Bool hasEnabledJavaScript;
     Swift.Bool hasRefreshedIdentity;
     Swift.Bool isPresentingSafariViewController;
@@ -70,6 +72,7 @@
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
 - (void)traitCollectionDidChange:(id)change;
+- (void)updateMediaPlaybackSuspension;
 - (id)initWithNibName:(id)name bundle:(id)bundle;
 
 @end

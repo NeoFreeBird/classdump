@@ -21,6 +21,7 @@
 - (id)invalidationContextForBoundsChange:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })change;
 - (void)prepareLayout;
 - (struct CGSize { double x0; double x1; })collectionViewContentSize;
+- (_Bool)flipsHorizontallyInOppositeLayoutDirection;
 - (id)layoutAttributesForItemAtIndexPath:(id)path;
 - (id)layoutAttributesForElementsInRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;
 - (id)layoutAttributesForSupplementaryViewOfKind:(id)kind atIndexPath:(id)path;

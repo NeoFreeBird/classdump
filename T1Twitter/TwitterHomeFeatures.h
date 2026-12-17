@@ -73,6 +73,7 @@
 @property (nonatomic, readonly) _Bool coldStartAllowNilTimelineWithTopCursorEnabled;
 @property (nonatomic, readonly) _Bool isHomeTimelineShimmerWhenEmptyAndFetchingEnabled;
 @property (nonatomic, readonly) _Bool isForYouRewriteEnabled;
+@property (nonatomic, readonly) long long homeRankerSessionMaxBackgroundMinutes;
 @property (nonatomic, readonly) _Bool isGlobalSeenIdsCacheEnabled;
 @property (nonatomic, readonly) _Bool isBottomBackoffNetworkFailureFastRetryEnabled;
 @property (nonatomic, readonly) long long bottomBackoffNetworkFailureRetryIntervalMilliseconds;

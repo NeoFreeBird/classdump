@@ -9,7 +9,7 @@
 
 /* class methods */
 + (_Bool)areDarkVariantsEnabled;
-+ (void)setAreDarkVariantsEnabled:(_Bool)enabled;
++ (void)setDarkVariantsEnabled:(_Bool)enabled;
 
 /* instance methods */
 - (id)init;

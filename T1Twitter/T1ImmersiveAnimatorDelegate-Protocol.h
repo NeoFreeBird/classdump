@@ -33,6 +33,7 @@
 
 /* required instance methods */
 - (void)prepareSourceForDismissal;
+- (_Bool)resumeSourcePlaybackForDismissal;
 - (id)sourceTransitionView;
 - (id)transitionTopOverlayViews;
 - (_Bool)hideCurrentSourceForMorph;

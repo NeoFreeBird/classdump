@@ -1,0 +1,38 @@
+//
+#ifndef NSXMLParserDelegate_Protocol_h
+#define NSXMLParserDelegate_Protocol_h
+@import Foundation;
+
+#include "NSObject-Protocol.h"
+
+@protocol NSXMLParserDelegate <NSObject>
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)parserDidStartDocument:(id)document;
+- (void)parserDidEndDocument:(id)document;
+- (void)parser:(id)parser foundNotationDeclarationWithName:(id)name publicID:(id)id systemID:(id)id;
+- (void)parser:(id)parser foundUnparsedEntityDeclarationWithName:(id)name publicID:(id)id systemID:(id)id notationName:(id)name;
+- (void)parser:(id)parser foundAttributeDeclarationWithName:(id)name forElement:(id)element type:(id)type defaultValue:(id)value;
+- (void)parser:(id)parser foundElementDeclarationWithName:(id)name model:(id)model;
+- (void)parser:(id)parser foundInternalEntityDeclarationWithName:(id)name value:(id)value;
+- (void)parser:(id)parser foundExternalEntityDeclarationWithName:(id)name publicID:(id)id systemID:(id)id;
+- (void)parser:(id)parser didStartElement:(id)element namespaceURI:(id)uri qualifiedName:(id)name attributes:(id)attributes;
+- (void)parser:(id)parser didEndElement:(id)element namespaceURI:(id)uri qualifiedName:(id)name;
+- (void)parser:(id)parser didStartMappingPrefix:(id)prefix toURI:(id)uri;
+- (void)parser:(id)parser didEndMappingPrefix:(id)prefix;
+- (void)parser:(id)parser foundCharacters:(id)characters;
+- (void)parser:(id)parser foundIgnorableWhitespace:(id)whitespace;
+- (void)parser:(id)parser foundProcessingInstructionWithTarget:(id)target data:(id)data;
+- (void)parser:(id)parser foundComment:(id)comment;
+- (void)parser:(id)parser foundCDATA:(id)cdata;
+- (id)parser:(id)parser resolveExternalEntityName:(id)name systemID:(id)id;
+- (void)parser:(id)parser parseErrorOccurred:(id)occurred;
+- (void)parser:(id)parser validationErrorOccurred:(id)occurred;
+
+@end
+
+#endif /* NSXMLParserDelegate_Protocol_h */

@@ -26,6 +26,7 @@
 - (_Bool)isGrokBotsShareBotEnabled;
 - (_Bool)isGrokBotEntryPointAvailable;
 - (void)registerXChatImageCaches;
+- (void)registerXChatUnreadSharedPostSenders;
 - (void)setupXChatRootComponentIfNeeded;
 - (_Bool)isAgeAssuranceAgeVerificationFlowEnabled;
 - (void)debugRandomizeTabBarItems;
@@ -96,6 +97,7 @@
 - (unsigned long long)videoPrefetchRange;
 - (unsigned long long)videoPrefetchVideosKeptInCache;
 - (_Bool)isVideoPrefetchSkipInitialWaitEnabled;
+- (_Bool)isVideoPrefetchRerunEnabled;
 - (id)adaptiveMediaParameters;
 - (id)spacesContext;
 - (id)spacesNavigation;
@@ -144,6 +146,7 @@
 - (_Bool)isPCTZipkinMetadataEnabled;
 - (_Bool)isDynamicContentUpdateReloadsOtherRowsOfPostEnabled;
 - (_Bool)isGrokAutoTranslationRebindsBoundStatusBodyEnabled;
+- (_Bool)isScreenshotWatermarkRestoredAfterMediaLongPressEnabled;
 - (_Bool)isProfileBirthdayBalloonOverridesEnabled;
 - (id)profileBirthdayBalloonOverrides;
 - (_Bool)isProfileBirthdayDelightV2Enabled;
@@ -218,6 +221,7 @@
 - (_Bool)isImageOverlayShapesEnabled;
 - (_Bool)isTextInputTrayEnabled;
 - (_Bool)isGrokImagineEnabled;
+- (id)textFontList;
 - (id)complatPlanNameForSuperGrok;
 - (id)complatPlanNameForSuperGrokPlus;
 - (id)complatPlanNameForSuperGrokHeavy;
@@ -343,7 +347,6 @@
 - (_Bool)isSettingsHideLocationInUKEnabled;
 - (_Bool)isPreciseLocationSettingHidden;
 - (_Bool)isSettingsForYouRecommendationEnabled;
-- (_Bool)isSensitiveMediaSettingsEnabled;
 - (_Bool)isSensitiveContentWebSettingsRowEnabled;
 - (_Bool)isDontMentionMeEnabled;
 - (_Bool)isGlobalMentionSettingsEnabled;
@@ -430,6 +433,7 @@
 - (_Bool)isSubscriptionsGiftingPremiumPollingEnabled;
 - (_Bool)isInAppPurchaseEnabled;
 - (_Bool)isInAppPurchaseOnTestFlightEnabled;
+- (_Bool)isInAppPurchaseAppAccountTokenCacheEnabled;
 - (id)globalTransactionExpiryTime;
 - (id)interruptedTransactionExpiryTime;
 - (_Bool)canRetweetStatus:(id)status;

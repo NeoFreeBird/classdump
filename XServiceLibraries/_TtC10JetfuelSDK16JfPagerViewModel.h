@@ -5,7 +5,7 @@
 
 #include "UICollectionViewDataSourcePrefetching-Protocol.h"
 
-@class JetfuelSDK.JFEnvironmentValues _$sz_SitcSg ->, JetfuelSDK.PagerComponent ?, JetfuelSDK.PagerDataDelegate ?, JetfuelSDK.PagerModel, JetfuelSDK.PaginationController, JetfuelSDK.VDOMRendererStore, JetfuelSDK.ViewContext, NSObject, Swift.Bool, _$s10Foundation3URLVMn ?, _$s10Foundation4DateVMn ?, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySi JetfuelSDK.ScrollerItemId ?, _$s7Combine9PublishedVMn _$sySa -> JetfuelSDK.PagerItem, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UICollectionViewC, _$sSo16UICollectionViewC5UIKitE16CellRegistrationVMn _$sy_ JetfuelSDK.PagerCell JetfuelSDK.ScrollerItemId ?;
+@class JetfuelSDK.ConditionAtomObserver, JetfuelSDK.JFEnvironmentValues _$sz_SitcSg ->, JetfuelSDK.PagerComponent ?, JetfuelSDK.PagerDataDelegate ?, JetfuelSDK.PagerModel, JetfuelSDK.PaginationController, JetfuelSDK.SnapshotCoalescer, JetfuelSDK.VDOMRendererStore, JetfuelSDK.ViewContext, NSObject, Swift.Bool, _$s10Foundation3URLVMn ?, _$s10Foundation4DateVMn ?, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySi JetfuelSDK.ScrollerItemId ?, _$s7Combine9PublishedVMn _$sySa -> JetfuelSDK.PagerItem, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16UICollectionViewC, _$sSo16UICollectionViewC5UIKitE16CellRegistrationVMn _$sy_ JetfuelSDK.PagerCell JetfuelSDK.ScrollerItemId ?;
 
 @interface JetfuelSDK.JfPagerViewModel : NSObject <UICollectionViewDataSourcePrefetching> { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     JetfuelSDK.PaginationController pagination;
     JetfuelSDK.VDOMRendererStore rendererStore;
     JetfuelSDK.ViewContext context;
-    Swift.Bool isSnapshotting;
+    JetfuelSDK.SnapshotCoalescer snapshotCoalescer;
     __C.UICollectionView collectionView;
     JetfuelSDK.PagerComponent ? pagerView;
     nominal type descriptor for Combine.Published  empty-list Swift.Array -> JetfuelSDK.PagerItem _items;
@@ -22,6 +22,7 @@
     JetfuelSDK.PagerModel pagerModel;
     nominal type descriptor for Foundation.Date ? lastUpdate;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
+    JetfuelSDK.ConditionAtomObserver pageConditionAtoms;
     nominal type descriptor for Foundation.URL ? feedURL;
     Swift.Bool isError;
     Swift.Bool isLoadingMore;

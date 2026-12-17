@@ -17,6 +17,7 @@
     B24@0:8@"NSString"16 fullName;
     B24@0:8@"NSString"16 username;
     B24@0:8@"NSString"16 avatarImageURLString;
+    B24@0:8@"NSString"16 darkAvatarImageURLString;
 }
 
 @property (nonatomic, readonly) _Bool verified;
@@ -25,6 +26,7 @@
 @property (nonatomic, readonly) TFSTwitterUserReference *userReference;
 @property (nonatomic, readonly) TFSTwitterUserDesignatorInfo *highlightedDesignatorInfo;
 @property (nonatomic, readonly) TFSTwitterEntityMedia *profileImageMediaEntity;
+@property (nonatomic, readonly) TFSTwitterEntityMedia *darkProfileImageMediaEntity;
 @property (nonatomic, readonly) long long hash;
 @property (nonatomic, readonly) NSString *description;
 

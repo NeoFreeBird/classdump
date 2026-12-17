@@ -23,6 +23,7 @@
 
 /* instance methods */
 - (void)dynamicColorsDidReload:(id)reload;
+- (void)imageVariantsDidChange:(id)change;
 - (void)didMoveToWindow;
 - (void)traitCollectionDidChange:(id)change;
 - (id)initWithImage:(id)image;

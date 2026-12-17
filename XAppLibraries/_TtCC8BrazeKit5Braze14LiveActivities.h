@@ -8,7 +8,7 @@
 @interface BrazeKit.Braze.LiveActivities : NSObject { // (Swift)
     /* instance variables */
     BrazeKit.BrazeViewStore viewStore;
-    union accessor function sub_73b1668 _subscribers;
+    union accessor function sub_82c88a8 _subscribers;
 }
 
 /* instance methods */

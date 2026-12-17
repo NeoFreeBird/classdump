@@ -36,6 +36,7 @@
     DMConversation.ConversationView ? $__lazy_storage_$_internalView;
     DMConversation.ConversationNavigationBarWorkerPluginPoint ? conversationNavigationBarWorkerPluginPoint;
     DMConversation.ConversationFooterPlugin ? footerPlugin;
+    Swift.Bool isChromeHiddenByThreadOverlay;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
     __C.CGRect ? quickComposerFrame;
 }
@@ -50,6 +51,7 @@
 - (void)loadView;
 - (void)viewDidLoad;
 - (void)viewWillAppear:(_Bool)appear;
+- (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)viewDidLayoutSubviews;

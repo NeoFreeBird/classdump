@@ -21,16 +21,9 @@
     @40@0:8:16@24@32 lastSourceSampleBuffer;
     @40@0:8:16@24@32 lastPresentedSizes;
     @40@0:8:16@24@32 lastPresentedScale;
-    @40@0:8:16@24@32 lastLoggedStages;
     @40@0:8:16@24@32 awaitsPipeline;
     @40@0:8:16@24@32 warmUpRetries;
     @40@0:8:16@24@32 presentationGeneration;
-    @40@0:8:16@24@32 submitDuration;
-    @40@0:8:16@24@32 timingMainThreadTotal;
-    @40@0:8:16@24@32 timingLatencyTotal;
-    @40@0:8:16@24@32 timingLatencyMaximum;
-    @40@0:8:16@24@32 timingDropped;
-    @40@0:8:16@24@32 timingCount;
     @40@0:8:16@24@32 keepsDisplayedFrame;
     @40@0:8:16@24@32 playback;
     @40@0:8:16@24@32 isPictureInPictureActive;

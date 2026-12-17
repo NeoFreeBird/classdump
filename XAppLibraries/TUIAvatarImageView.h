@@ -14,6 +14,7 @@
 @interface TUIAvatarImageView : TFNAvatarImageView <TUIImageViewFetchHelperDelegate> {
     /* instance variables */
     TUIProfileImageVariantResolver *_variantResolver;
+    _Bool _observesDarkVariantsEnabled;
 }
 
 @property (retain, nonatomic) TUIAvatarImageViewModel *viewModel;
@@ -23,6 +24,8 @@
 @property (readonly, nonatomic) TUIAvatarImageViewModel *currentViewModel;
 @property (readonly, nonatomic) TFSTwitterEntityMedia *displayedMediaEntity;
 @property (copy, nonatomic) id /* block */ displayedMediaEntityDidChange;
+@property (copy, nonatomic) id /* block */ finalImageDidLoad;
+@property (nonatomic) long long profileImageVariantSurfaceStyle;
 @property (nonatomic) _Bool shouldDeriveStyleFromViewModel;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
@@ -41,8 +44,12 @@
 - (void)updateImageFromViewModel;
 - (void)_tui_updateImageAfterAppearanceChange:(_Bool)change;
 - (id)_tui_resolvedMediaEntityAfterAppearanceChange:(_Bool)change;
+- (id)mediaEntityToDisplayForViewModel:(id)model;
+- (void)_tui_observeDarkVariantsEnabledIfNeeded;
+- (void)_tui_darkVariantsEnabledDidChange:(id)change;
 - (void)traitCollectionDidChange:(id)change;
 - (void)didMoveToWindow;
+- (void)tui_fetchHelper:(id)helper didUpdateImageFromSource:(long long)source isFinal:(_Bool)final;
 - (void)tui_fetchHelper:(id)helper didFailToLoadImageWithError:(id)error;
 - (void)_tui_didSetStyle:(long long)style oldStyleOrNil:(id)nil;
 - (void)setStyle:(long long)style;

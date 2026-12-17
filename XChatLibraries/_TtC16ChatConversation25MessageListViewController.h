@@ -6,7 +6,7 @@
 #include "UICollectionViewDelegate-Protocol.h"
 #include "UICollectionViewDelegateFlowLayout-Protocol.h"
 
-@class CallSharedUI.MessageListLayout, CallSharedUI.MessageListScrollCoordinator _$sySSGSg, ChatConversation.ChatFetchMoreItemsInfo ?, ChatConversation.ChatSpanScriber, ChatConversation.ConversationMessageListItemStream, ChatConversation.MessageCellActionHandler, ChatConversation.MessageLinkResolveDeciding, ChatConversation.MessageListActionTriggerStream, ChatConversation.MessageListAutoplayController ?, ChatConversation.MessageListChatThemeViewportStream, ChatConversation.MessageListContent, ChatConversation.MessageListItemSizeCache, ChatConversation.MessageListReadBoundaryStream, ChatConversation.MessageListSequenceNumberStream, ChatConversation.MessageListViewController.InitialRender, ChatConversation.MessageListViewController.NewMessagesDividerReveal, ChatConversation.MessageListViewController.SnapshotUpdateState, ChatConversation.MessageListVisibilityStream, ChatConversation.ScreenshotProtectionView ?, ChatConversationDetails.ChatThemeBackgroundView, ChatConversationDetails.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, ChatConversationServices.ConversationSource, ChatConversationServices.TargetMessage ?, ChatConversationServices.TargetMessage message_Sb9isInitialtSg, ChatModels.ConversationMetadataStream, ChatModels.ConversationSendInitiatedStream, ChatModelsCore.ConversationID, ChatModelsCore.SequenceNumber ?, ChatUI.ChatImageLoading, ChatUI.MessageListScrollToBottomButtonView ?, ChatUI.MessageSurfaceBackdrop, Swift.Bool, UIViewController, _$s11XFoundation17WorkerPluginPointCMn ChatConversation.MessageListWorkerPluginContext, _$s12CoreGraphics7CGFloatVMn, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatConversation.MessageListItem, _$sSSSg, _$sSa -> ChatConversation.MessageListItem, _$sSa -> ChatConversation.MessageListItem ?, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo13UILayoutGuideCSg, _$sSo16UICollectionViewCSg, _$sSo16UIViewControllerCSgXw, _$sSo7NSTimerCSg, __C.CGSize, __C.UIEdgeInsets;
+@class CallSharedUI.MessageListLayout, CallSharedUI.MessageListScrollCoordinator _$sySSGSg, ChatConversation.ChatFetchMoreItemsInfo ?, ChatConversation.ChatSpanScriber, ChatConversation.ConversationMessageListItemStream, ChatConversation.MessageCellActionHandler, ChatConversation.MessageLinkResolveDeciding, ChatConversation.MessageListActionTriggerStream, ChatConversation.MessageListAutoplayController ?, ChatConversation.MessageListChatThemeViewportStream, ChatConversation.MessageListContent, ChatConversation.MessageListItemSizeCache, ChatConversation.MessageListReadBoundaryStream, ChatConversation.MessageListSequenceNumberStream, ChatConversation.MessageListViewController.InitialRender, ChatConversation.MessageListViewController.NewMessagesDividerReveal, ChatConversation.MessageListViewController.SnapshotUpdateState, ChatConversation.MessageListVisibilityStream, ChatConversation.ScreenshotProtectionView ?, ChatConversation.ThreadOverlayChromeHosting ?, ChatConversation.ThreadOverlayViewController ?, ChatConversationDetails.ChatThemeBackgroundView, ChatConversationDetails.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, ChatConversationServices.ConversationSource, ChatConversationServices.TargetMessage ?, ChatConversationServices.TargetMessage message_Sb9isInitialtSg, ChatModels.ConversationMetadataStream, ChatModels.ConversationSendInitiatedStream, ChatModelsCore.ConversationID, ChatModelsCore.SequenceNumber ?, ChatUI.ChatImageLoading, ChatUI.MessageListScrollToBottomButtonView ?, ChatUI.MessageSurfaceBackdrop, Swift.Bool, UIViewController, _$s11XFoundation17WorkerPluginPointCMn ChatConversation.MessageListWorkerPluginContext, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySiSSGSg, _$sSDySS ChatConversation.MessageListItem, _$sSDySSSiG, _$sSa -> ChatConversation.MessageListItem, _$sSa -> ChatConversation.MessageListItem ?, _$sScTyyt _$ss5NeverOMn ?, _$sSd7endTime_Si5curvetSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo13UILayoutGuideCSg, _$sSo16UICollectionViewCSg, _$sSo7NSTimerCSg, __C.CGSize, __C.UIEdgeInsets;
 
 @interface ChatConversation.MessageListViewController : UIViewController <UICollectionViewDelegateFlowLayout, UICollectionViewDelegate> { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     nominal type descriptor for CoreGraphics.CGFloat bottomSafeAreaInset;
     Swift.Bool isPreview;
     ChatConversationServices.ConversationSource conversationSource;
+    ChatConversation.ThreadOverlayChromeHosting ? threadOverlayChromeHost;
     ChatConversation.MessageListContent content;
     ChatModelsCore.ConversationID conversationID;
     ChatUI.ChatImageLoading imageLoader;
@@ -67,8 +68,11 @@
     Swift.Bool isScreenCaptureBlockingEnabled;
     __C.NSTimer? updateTimer;
     ChatConversation.MessageListAutoplayController ? autoplayController;
-    weak __C.UIViewController? threadOverlayViewController;
-    Swift.String? pendingAccessibilityFocusMessageID;
+    ChatConversation.ThreadOverlayViewController ? threadOverlayViewController;
+    [Swift.String : Swift.Int] hiddenMessageIDCounts;
+    (endTime: Swift.Double, curve: Swift.Int)? keyboardFrameAnimation;
+    nominal type descriptor for CoreGraphics.CGFloat ? heldKeyboardHeight;
+    Swift.Bool holdsLayoutForThreadOverlay;
 }
 
 /* instance methods */

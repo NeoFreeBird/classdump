@@ -7,7 +7,7 @@
 #include "UITextPasteDelegate-Protocol.h"
 #include "UITextViewDelegate-Protocol.h"
 
-@class ChatMessageComposer.ComposerTextView.Layout, ChatMessageComposer.MessageComposerTextViewModel ?, ChatUI.ChatColorProviding, NSArray, Swift.Bool, UIBezierPath, UITextView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s7Combine14AnyCancellableCMn ?, _$sSa -> ChatMessageComposer.ComposerTextView.FittingSizeKey key_ __C.CGSize sizet, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo7UIColorCSg, _$sSo7UILabelCSg, _$sySbcSg, _$syycSg;
+@class ChatMessageComposer.ComposerTextView.Layout, ChatMessageComposer.MessageComposerTextViewModel ?, ChatUI.ChatColorProviding, NSArray, Swift.Bool, UIBezierPath, UITextView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> ChatMessageComposer.ComposerTextView.FittingSizeKey key_ __C.CGSize sizet, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo7UIColorCSg, _$sSo7UILabelCSg, _$sySbcSg, _$syycSg;
 
 @interface ChatMessageComposer.ComposerTextView : UITextView <UIGestureRecognizerDelegate, UITextPasteDelegate, UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -30,7 +30,6 @@
     nominal type descriptor for CoreGraphics.CGFloat ? layoutTextHeight;
     Swift.Array -> ChatMessageComposer.ComposerTextView.FittingSizeKey key_ __C.CGSize sizet fittingSizes;
     Swift.Int refusesFocusDepth;
-    nominal type descriptor for Combine.AnyCancellable ? fontSizeSubscription;
 }
 
 @property (nonatomic, readonly) _Bool xnav_ownsHorizontalPans;
@@ -56,6 +55,7 @@
 - (void)handleSendKeyCommand;
 - (void)handleNewlineKeyCommand;
 - (_Bool)canPerformAction:(SEL)action withSender:(id)sender;
+- (void)fontSizeDidChange;
 - (void)didTap:(id)tap;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame textContainer:(id)container;
 

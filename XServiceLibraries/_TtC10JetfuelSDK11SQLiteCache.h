@@ -9,7 +9,9 @@
     /* instance variables */
     Builtin.DefaultActorStorage $defaultActor;
     Swift.Int compressionThreshold;
+    Swift.Int maxEntries;
     nominal type descriptor for Swift.OpaquePointer ? db;
+    Swift.Int writesSinceTrim;
 }
 
 @end

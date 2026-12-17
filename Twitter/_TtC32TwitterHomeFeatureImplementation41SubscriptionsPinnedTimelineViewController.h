@@ -28,6 +28,7 @@
 @property (nonatomic, readonly) _Bool hasUnreadContent;
 
 /* instance methods */
+- (_Bool)scrollsBackOnJumpToTopTapFrom:(long long)from;
 - (id)initWithCoder:(id)coder;
 - (void)viewDidLoad;
 - (_Bool)becomeFirstResponder;

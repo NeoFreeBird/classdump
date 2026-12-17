@@ -4,16 +4,14 @@
 @import Foundation;
 
 #include "TFNPreviewSuppressing-Protocol.h"
-#include "TUIImageViewFetchHelperDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.MediaAttributionPillView.Layout ?, UIControl, _$s10TFNUISwift15BadgesImageViewCMn, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSa -> _$s14TwitterUISwift9UserBadgeOMn, _$sSo11UIImageViewC, _$sSo18TUIAvatarImageViewC, _$sSo34TUIAvatarImageViewStaticDataSourceCSg, _$sSo7UILabelC, _$sSo7UILabelCSg, _$sSo8NSStringCSg, _$ss5Int64VMn ?, _$syycSg, __C.UIEdgeInsets;
+@class Swift.Bool, T1TwitterSwift.MediaAttributionPillView.Layout ?, UIControl, _$s10TFNUISwift15BadgesImageViewCMn, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSa -> _$s14TwitterUISwift9UserBadgeOMn, _$sSo11UIImageViewC, _$sSo18TUIAvatarImageViewC, _$sSo34TUIAvatarImageViewStaticDataSourceCSg, _$sSo7UILabelC, _$sSo7UILabelCSg, _$ss5Int64VMn ?, _$syycSg, __C.UIEdgeInsets;
 
-@interface T1TwitterSwift.MediaAttributionPillView : UIControl <TFNPreviewSuppressing, TUIImageViewFetchHelperDelegate> { // (Swift)
+@interface T1TwitterSwift.MediaAttributionPillView : UIControl <TFNPreviewSuppressing> { // (Swift)
     /* instance variables */
     (() -> ())? tapHandler;
     (() -> ())? longPressHandler;
     __C.TUIAvatarImageViewStaticDataSource? avatarDataSource;
-    __C.NSString? avatarCacheKey;
     nominal type descriptor for Swift.Int64 ? avatarUserID;
     Swift.Array -> nominal type descriptor for TwitterUISwift.UserBadge badges;
     Swift.Bool showsFromPrefix;
@@ -36,7 +34,6 @@
 
 /* instance methods */
 - (_Bool)suppressesPreviewingAtLocation:(struct CGPoint { double x0; double x1; })location;
-- (void)tui_fetchHelper:(id)helper didUpdateImageFromSource:(long long)source isFinal:(_Bool)final;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;

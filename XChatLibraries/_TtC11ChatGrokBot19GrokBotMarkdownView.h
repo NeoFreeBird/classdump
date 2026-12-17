@@ -3,7 +3,7 @@
 #define _TtC11ChatGrokBot19GrokBotMarkdownView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatGrokBot.GrokBotURLDisplay, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSa -> ChatGrokBot.GrokBotMarkdown.Block, _$sSa -> ChatGrokBot.GrokBotMentionTarget, _$sSa -> ChatGrokBot.GrokBotMessageViewerTextRunView, _$sSaySo6UIViewCG, _$sSo7UIColorC;
+@class ChatGrokBot.GrokBotTextEntityHit _$scSg ->, ChatUI.MessageURLDisplay, UIView, _$s12CoreGraphics7CGFloatVMn, _$sSa -> ChatGrokBot.GrokBotMarkdown.Block, _$sSa -> ChatGrokBot.GrokBotMentionTarget, _$sSa -> ChatGrokBot.GrokBotMessageViewerTextRunView, _$sSaySo6UIViewCG, _$sSo7UIColorC;
 
 @interface ChatGrokBot.GrokBotMarkdownView : UIView { // (Swift)
     /* instance variables */
@@ -15,7 +15,7 @@
     Swift.Array -> ChatGrokBot.GrokBotMentionTarget mentionTargets;
     [__C.UIView] segmentViews;
     Swift.Array -> ChatGrokBot.GrokBotMessageViewerTextRunView textRunViewPool;
-    ChatGrokBot.GrokBotURLDisplay urlDisplay;
+    ChatUI.MessageURLDisplay urlDisplay;
 }
 
 /* instance methods */

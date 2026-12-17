@@ -16,6 +16,7 @@
 
 /* instance methods */
 - (id)initWithCoder:(id)coder;
+- (void)viewSafeAreaInsetsDidChange;
 
 @end
 

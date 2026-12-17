@@ -56,7 +56,6 @@
 @property (retain, nonatomic) TCRComposeAccountAvatarImageView *avatarImageView;
 @property (retain, nonatomic) UIView *connectorView;
 @property (retain, nonatomic) T1TweetComposeTextEditorView *textEditorView;
-@property (nonatomic) long long firstBaseWritingDirection;
 @property (retain, nonatomic) id tweetAudienceSelectionModelObserver;
 @property (readonly, nonatomic) TUISelectedTweetAudienceViewController *selectedAudienceViewController;
 @property (retain, nonatomic) UIView *selectedAudienceSeparator;
@@ -231,7 +230,6 @@
 - (_Bool)isMixedMediaAllowed;
 - (void)tweetComposeTextEditorViewDidPasteText:(id)text;
 - (void)tweetComposeTextEditorViewDidChange:(id)change;
-- (void)tweetComposeTextEditorView:(id)view didChangeFirstBaseWritingDirection:(long long)direction;
 - (_Bool)tweetComposeTextEditorViewShouldUpdateEditing:(id)editing;
 - (void)tweetComposeTextEditorViewDidUpdateMarkupTypesSelection:(id)selection markupTypes:(id)types;
 - (void)tweetComposeTextEditorViewDidToggleMarkupTypes:(id)types markupTypes:(id)types;

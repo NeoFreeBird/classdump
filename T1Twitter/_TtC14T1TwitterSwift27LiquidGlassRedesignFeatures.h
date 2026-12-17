@@ -3,9 +3,12 @@
 #define _TtC14T1TwitterSwift27LiquidGlassRedesignFeatures_h
 @import Foundation;
 
-@class NSObject, Swift.Bool;
+@class NSObject, Swift.Bool, _$s11XNavigation25NavigationCoverageCadenceOMn;
 
-@interface T1TwitterSwift.LiquidGlassRedesignFeatures : NSObject // (Swift)
+@interface T1TwitterSwift.LiquidGlassRedesignFeatures : NSObject { // (Swift)
+    /* instance variables */
+    nominal type descriptor for XNavigation.NavigationCoverageCadence navigationCoverageCadence;
+}
 
 @property (nonatomic, readonly) _Bool isRedesignEnabled;
 

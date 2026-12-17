@@ -27,6 +27,7 @@
     @40@0:8:16@24@32 _cashbackRateBasisPoints;
     @40@0:8:16@24@32 _captureMode;
     @40@0:8:16@24@32 _origin;
+    @40@0:8:16@24@32 _lineItemDisplay;
 }
 
 @end

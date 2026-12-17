@@ -5,7 +5,7 @@
 
 #include "UITableViewDelegate-Protocol.h"
 
-@class JetfuelSDK.ListModel, JetfuelSDK.PaginationController, JetfuelSDK.VDOMRendererStore, JetfuelSDK.ViewContext, NSObject, Swift.Bool, _$s10Foundation4DateVMn ?, _$s5UIKit29UITableViewDiffableDataSourceCMn _$sySi JetfuelSDK.ListItemId ?, _$sSa -> JetfuelSDK.ListViewSection, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo11UITableViewC, _$syycSg;
+@class JetfuelSDK.ConditionAtomObserver, JetfuelSDK.ListModel, JetfuelSDK.PaginationController, JetfuelSDK.SnapshotCoalescer, JetfuelSDK.VDOMRendererStore, JetfuelSDK.ViewContext, NSObject, Swift.Bool, _$s10Foundation4DateVMn ?, _$s5UIKit29UITableViewDiffableDataSourceCMn _$sySi JetfuelSDK.ListItemId ?, _$sSa -> JetfuelSDK.ListViewSection, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo11UITableViewC, _$syycSg;
 
 @interface JetfuelSDK.JfListViewModel : NSObject <UITableViewDelegate> { // (Swift)
     /* instance variables */
@@ -23,7 +23,10 @@
     JetfuelSDK.ListModel model;
     nominal type descriptor for Foundation.Date ? lastUpdate;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
-    Swift.Bool isSnapshotting;
+    JetfuelSDK.ConditionAtomObserver pageConditionAtoms;
+    JetfuelSDK.SnapshotCoalescer snapshotCoalescer;
+    Swift.Bool needsSectionsUpdate;
+    Swift.Bool isSnapshotScheduled;
 }
 
 /* instance methods */

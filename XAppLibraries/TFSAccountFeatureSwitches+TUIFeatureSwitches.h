@@ -46,13 +46,6 @@
 - (_Bool)isVideoEditorEditedOnXLabelEnabled;
 - (_Bool)isVideoEditorColorEyedropperEnabled;
 - (_Bool)isVideoEditorCaptionsHighlightColorEnabled;
-- (_Bool)isVideoEditorCaptionsYellowKaraokeEnabled;
-- (_Bool)isVideoEditorCaptionsWordKaraokeEnabled;
-- (_Bool)isVideoEditorCaptionsFatKaraokeEnabled;
-- (_Bool)isVideoEditorComicStyleEnabled;
-- (_Bool)isVideoEditorTallahasseeStyleEnabled;
-- (_Bool)isVideoEditorSignatureStyleEnabled;
-- (_Bool)isVideoEditorBubbleStyleEnabled;
 - (_Bool)isVideoEditorPreviewOverlayGesturesEnabled;
 - (_Bool)isVideoEditorStyleTrayEnabled;
 - (_Bool)isVideoEditorStyleTrayAnimatedPreviewsEnabled;
@@ -60,7 +53,10 @@
 - (id)videoEditorTextFillContrastTint;
 - (id)videoEditorTextFillOpacity;
 - (_Bool)isVideoEditorV2Enabled;
+- (_Bool)isVideoEditorV2SongPillEnabled;
 - (id)videoEditorV2MusicChips;
+- (id)videoEditorV2TextFonts;
+- (id)videoEditorV2KaraokeFonts;
 - (_Bool)isPhotoEditorEditedOnXLabelEnabled;
 - (_Bool)isComposerPhotoAltBadgeEnabled;
 - (_Bool)isEditedOnXPostingEnabled;
@@ -247,6 +243,9 @@
 - (_Bool)isStartBitrateCapInlineEnabled;
 - (_Bool)isAnyStartBitrateCapEnabledNoImpression;
 - (unsigned long long)recentlyPlayedPlayerLimit;
+- (_Bool)isImmersiveSeekCoalescingEnabled;
+- (double)immersiveSeekStartForwardBufferDuration;
+- (_Bool)isImmersiveSeekStartForwardBufferEnabledNoImpression;
 - (_Bool)pausesVideoAfterInteractivePop;
 - (double)qualityViewThreshold;
 - (double)minimumDurationForQualityViewEvent;

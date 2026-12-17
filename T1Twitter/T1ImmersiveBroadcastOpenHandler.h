@@ -12,7 +12,10 @@
 }
 
 /* class methods */
-+ (void)didOpenLinkToBroadcastID:(id)id account:(id)account;
++ (_Bool)didOpenLinkToBroadcastID:(id)id account:(id)account;
++ (_Bool)isCohostInviteNotification:(id)notification;
++ (_Bool)isCohostInvitePush:(id)push;
++ (void)askAboutCohostInviteForBroadcastID:(id)id account:(id)account scribeContext:(id)context pushPayload:(id)payload presenter:(id /* block */)presenter open:(id /* block */)open completion:(id /* block */)completion;
 
 /* instance methods */
 - (id)initWithInitialBroadcastID:(id)id account:(id)account scribeContext:(id)context;

@@ -7,12 +7,13 @@
 #include "TFNCellVisibilityBroadcasterDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class T1TwitterSwift.URTCarouselModuleTweetItemScriber, TFNItemsDataViewAdapter, _$s6XVideo15AutoplayManagerCMn ?, _$sSo10NSMapTableCySo11NSIndexPathC T1TwitterSwift.CarouselMediaTweetView, _$sSo11NSHashTableC T1TwitterSwift.CarouselMediaTweetView, _$sSo17TFNTwitterAccountC;
+@class Swift.Bool, T1TwitterSwift.URTCarouselModuleTweetItemScriber, TFNItemsDataViewAdapter, _$s6XVideo15AutoplayManagerCMn ?, _$sSo10NSMapTableCySo11NSIndexPathC T1TwitterSwift.CarouselMediaTweetView, _$sSo11NSHashTableC T1TwitterSwift.CarouselMediaTweetView, _$sSo17TFNTwitterAccountC;
 
 @interface T1TwitterSwift.URTTimelineCarouselMediaTweetViewAdapter : TFNItemsDataViewAdapter <T1TimelinesCarouselCollectionViewItemSizeProvider, TFNCellVisibilityBroadcasterDelegate, UIScrollViewDelegate> { // (Swift)
     /* instance variables */
     __C.TFNTwitterAccount account;
     T1TwitterSwift.URTCarouselModuleTweetItemScriber scribeHelper;
+    Swift.Bool loopsVideoPreviews;
     nominal type descriptor for TwitterURT.URTTimelineStatusItemViewModel function type (escaping) revealInterstitialedTweet;
     nominal type descriptor for XVideo.AutoplayManager ? autoplayManager;
     __C.NSHashTable T1TwitterSwift.CarouselMediaTweetView mediaTweetViews;

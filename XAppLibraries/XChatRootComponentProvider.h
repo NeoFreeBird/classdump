@@ -11,6 +11,7 @@
     /* instance variables */
     @40@0:8:16@24@32 appPresenterRegistry;
     @40@0:8:16@24@32 chatSessionStream;
+    @40@0:8:16@24@32 unreadSharedPostsStream;
     @40@0:8:16@24@32 rootComponentHolder;
 }
 

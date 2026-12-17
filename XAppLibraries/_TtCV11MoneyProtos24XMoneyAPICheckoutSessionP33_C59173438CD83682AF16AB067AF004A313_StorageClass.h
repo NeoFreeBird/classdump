@@ -32,6 +32,7 @@
     @40@0:8:16@24@32 _accountExchangeID;
     @40@0:8:16@24@32 _accountExchangeConfig;
     @40@0:8:16@24@32 _captureMode;
+    @40@0:8:16@24@32 _lineItemDisplay;
 }
 
 @end

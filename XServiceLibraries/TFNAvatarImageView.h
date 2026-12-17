@@ -14,6 +14,7 @@
 @interface TFNAvatarImageView : TFNTappableImageView <TFNLayoutMetricsEnvironment, TFNPreviewSuppressing, TFNIntrinsicContentSizeErasable, TFNPreviewable> {
     /* instance variables */
     UIImage *_image;
+    NSString *_shownImageIdentifier;
     _Bool _imageIsUnclipped;
     struct CGSize { double width; double height; } _lastLayoutSize;
     CALayer *_circularShadowLayer;

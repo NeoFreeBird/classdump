@@ -15,7 +15,7 @@
     NSNumber"16@0:8 *profileViewModel;
     NSNumber"16@0:8 *givenPaymentsNavigation;
     NSNumber"16@0:8 *balanceSource;
-    NSNumber"16@0:8 *waitingBalanceModel;
+    NSNumber"16@0:8 *teaser;
     NSNumber"16@0:8 *button;
     NSNumber"16@0:8 *revealHaptic;
     NSNumber"16@0:8 *display;

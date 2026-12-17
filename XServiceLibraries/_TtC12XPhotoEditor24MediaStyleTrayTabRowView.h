@@ -3,13 +3,13 @@
 #define _TtC12XPhotoEditor24MediaStyleTrayTabRowView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XPhotoEditor.MediaStyleTrayFillStyle, XPhotoEditor.MediaStyleTrayMode ?, XPhotoEditor.MediaStyleTrayMode _$scSg ->, XPhotoEditor.MediaStyleTrayTabCell, _$sSa -> XPhotoEditor.MediaStyleTrayMode mode_ XPhotoEditor.MediaStyleTrayTabCell cellt, _$sSa -> XPhotoEditor.MediaStyleTrayTabCell, _$sSo11UIImageViewC, _$sSo28UISelectionFeedbackGeneratorC, _$sSo31UINotificationFeedbackGeneratorC, _$sSo6UIViewC, _$syycSg, __C.CGSize;
+@class Swift.Bool, UIView, XPhotoEditor.MediaStyleTrayFillButtonAppearance, XPhotoEditor.MediaStyleTrayMode ?, XPhotoEditor.MediaStyleTrayMode _$scSg ->, XPhotoEditor.MediaStyleTrayTabCell, _$sSa -> XPhotoEditor.MediaStyleTrayMode mode_ XPhotoEditor.MediaStyleTrayTabCell cellt, _$sSa -> XPhotoEditor.MediaStyleTrayTabCell, _$sSo11UIImageViewC, _$sSo28UISelectionFeedbackGeneratorC, _$sSo31UINotificationFeedbackGeneratorC, _$sSo6UIViewC, _$syycSg, __C.CGSize;
 
 @interface XPhotoEditor.MediaStyleTrayTabRowView : UIView { // (Swift)
     /* instance variables */
     XPhotoEditor.MediaStyleTrayMode ? selectedMode;
     Swift.Bool isColorsAvailable;
-    XPhotoEditor.MediaStyleTrayFillStyle fillStyle;
+    XPhotoEditor.MediaStyleTrayFillButtonAppearance fillButtonAppearance;
     Swift.Bool isFillStyleAvailable;
     XPhotoEditor.MediaStyleTrayMode _$scSg -> onSelect;
     (() -> ())? onCycleFillStyle;

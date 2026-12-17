@@ -18,6 +18,7 @@
 - (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits;
 - (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
 - (_Bool)accessibilityActivate;
+- (void)fontSizeDidChange;
 
 @end
 

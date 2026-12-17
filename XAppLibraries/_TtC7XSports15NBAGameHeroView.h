@@ -16,9 +16,10 @@
     XSports.BasketballCourtView courtView;
     XSports.SportsLastPlayBarView lastPlayBarView;
     XSports.SportsHeroHighlightsSlot ? highlights;
-    nominal type descriptor for CoreGraphics.CGFloat minimizeProgress;
+    nominal type descriptor for CoreGraphics.CGFloat coverProgress;
     Swift.String? lastPlayID;
     Swift.Bool isGameClockRunning;
+    Swift.Bool isGameInProgress;
     __C.CADisplayLink? clockLink;
 }
 

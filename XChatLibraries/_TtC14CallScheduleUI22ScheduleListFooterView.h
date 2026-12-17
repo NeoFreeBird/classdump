@@ -3,13 +3,14 @@
 #define _TtC14CallScheduleUI22ScheduleListFooterView_h
 @import Foundation;
 
-@class UICollectionReusableView, _$s13XDesignSystem6ButtonCMn, _$sSo23UIActivityIndicatorViewC, _$syycSg;
+@class CallScheduleUI.ScheduleListFooterView.State, UICollectionReusableView, _$s13XDesignSystem6ButtonCMn, _$sSo6UIViewCSg, _$syycSg;
 
 @interface CallScheduleUI.ScheduleListFooterView : UICollectionReusableView { // (Swift)
     /* instance variables */
     (() -> ())? onRetry;
-    __C.UIActivityIndicatorView activityIndicator;
+    __C.UIView? skeletonRowView;
     nominal type descriptor for XDesignSystem.Button retryButton;
+    CallScheduleUI.ScheduleListFooterView.State state;
 }
 
 /* instance methods */

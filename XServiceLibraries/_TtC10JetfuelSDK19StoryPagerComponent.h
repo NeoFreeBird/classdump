@@ -13,9 +13,11 @@
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
     Swift.Bool suppressNextProgrammaticScrollAnimation;
     Swift.Int expectedStoryCount;
+    Swift.Bool isDisappeared;
 }
 
 /* instance methods */
+- (void)dealloc;
 - (void)scrollViewDidEndDecelerating:(id)decelerating;
 - (void)scrollViewDidScroll:(id)scroll;
 

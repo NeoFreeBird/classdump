@@ -27,6 +27,7 @@
 - (void)traitCollectionDidChange:(id)change;
 - (id)hitTest:(struct CGPoint { double x0; double x1; })test withEvent:(id)event;
 - (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
+- (void)fontSizeDidChange;
 - (void)handleBodyTap:(id)tap;
 - (void)handleStatusTap;
 

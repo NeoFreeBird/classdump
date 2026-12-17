@@ -3,7 +3,7 @@
 #define _TtC12XPhotoEditor26MediaStyleTrayFontListView_h
 @import Foundation;
 
-@class Swift.Bool, UIView, XPhotoEditor.MediaStyleTrayFonts, XPhotoEditor.MediaStyleTrayPaneScrollView, _$sSa -> XDesignSystem.Button, _$sSa -> XPhotoEditor.MediaStyleTrayFontPreviewContent ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo28UISelectionFeedbackGeneratorC;
+@class Swift.Bool, UIView, XPhotoEditor.MediaStyleTrayFonts, XPhotoEditor.MediaStyleTrayPaneScrollView, _$s12CoreGraphics7CGFloatVMn, _$sSa -> XDesignSystem.Button, _$sSa -> XPhotoEditor.MediaStyleTrayFontPreviewContent ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo28UISelectionFeedbackGeneratorC;
 
 @interface XPhotoEditor.MediaStyleTrayFontListView : UIView { // (Swift)
     /* instance variables */
@@ -15,7 +15,8 @@
     __C.UISelectionFeedbackGenerator _selectionFeedback;
     Swift.Int _selectedIndex;
     Swift.Bool _isHandlingTap;
-    Swift.Bool _didScrollToInitialSelection;
+    Swift.Bool _followsSelection;
+    nominal type descriptor for CoreGraphics.CGFloat _followedVisibleHeight;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable _cancellables;
 }
 
@@ -24,6 +25,7 @@
 - (void)layoutSubviews;
 - (void)safeAreaInsetsDidChange;
 - (void)_prepareSelectionFeedback;
+- (void)_didPanList;
 - (void)_didTapFontButton:(id)button;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 

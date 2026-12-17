@@ -5,7 +5,7 @@
 
 #include "UIAdaptivePresentationControllerDelegate-Protocol.h"
 
-@class ChatEmail.EmailComposeActionTriggerStream, ChatEmail.EmailComposeSendStateStream, ChatEmail.EmailComposeView ?, ChatEmail.EmailComposeWorkerPluginPoint, Swift.Bool, UIViewController, _$sSS, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg;
+@class ChatEmail.EmailComposeActionTriggerStream, ChatEmail.EmailComposeFields, ChatEmail.EmailComposeSendStateStream, ChatEmail.EmailComposeView ?, ChatEmail.EmailComposeWorkerPluginPoint, Swift.Bool, UIViewController, _$sSS, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg;
 
 @interface ChatEmail.EmailComposeViewController : UIViewController <UIAdaptivePresentationControllerDelegate> { // (Swift)
     /* instance variables */
@@ -13,9 +13,10 @@
     __C.UIBarButtonItem? $__lazy_storage_$_sendButton;
     ChatEmail.EmailComposeActionTriggerStream actionTriggerStream;
     ChatEmail.EmailComposeWorkerPluginPoint composeWorkerPluginPoint;
+    ChatEmail.EmailComposeFields initialFields;
     ChatEmail.EmailComposeSendStateStream sendStateStream;
     Swift.String draftID;
-    Swift.Bool hasFocusedRecipients;
+    Swift.Bool hasFocusedInitialField;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }
 

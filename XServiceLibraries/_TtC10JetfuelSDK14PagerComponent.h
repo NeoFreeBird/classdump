@@ -6,7 +6,7 @@
 #include "UICollectionViewDelegate-Protocol.h"
 #include "UIScrollViewDelegate-Protocol.h"
 
-@class JetfuelSDK.JfPagerViewModel ?, JetfuelSDK.PagerComponent.PagerProps ?, JetfuelSDK.ViewContext, NSObject, _$sSi, _$sSo16UICollectionViewCSg;
+@class JetfuelSDK.JfPagerViewModel ?, JetfuelSDK.PagerComponent.PagerProps ?, JetfuelSDK.ScrollerItemId ?, JetfuelSDK.ViewContext, NSObject, _$sSi, _$sSiSg, _$sSo16UICollectionViewCSg;
 
 @interface JetfuelSDK.PagerComponent : NSObject <UIScrollViewDelegate, UICollectionViewDelegate> { // (Swift)
     /* instance variables */
@@ -15,6 +15,9 @@
     __C.UICollectionView? $__lazy_storage_$_collectionView;
     JetfuelSDK.PagerComponent.PagerProps ? props;
     Swift.Int activePage;
+    Swift.Int lastActivePageProp;
+    Swift.Int? pendingTransitionEndPage;
+    JetfuelSDK.ScrollerItemId ? transitionEndedItemId;
 }
 
 /* instance methods */

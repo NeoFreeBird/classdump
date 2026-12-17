@@ -5,7 +5,7 @@
 
 #include "UITextViewDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XPhotoEditor.TextPlacementView _$scSg ->, XPhotoEditor.TextPlacementView.EditingState, _$s10Foundation4UUIDVMn, _$s12CoreGraphics7CGFloatVMn, _$sSo10UITextViewC, _$sSo12CAShapeLayerC, _$sSo6UIViewC;
+@class Swift.Bool, UIView, XPhotoEditor.TextPlacementTypography ?, XPhotoEditor.TextPlacementView _$scSg ->, XPhotoEditor.TextPlacementView.EditingState, _$s10Foundation4UUIDVMn, _$s12CoreGraphics7CGFloatVMn, _$sSo10UITextViewC, _$sSo12CAShapeLayerC, _$sSo6UIViewC;
 
 @interface XPhotoEditor.TextPlacementView : UIView <UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     Swift.Bool isDragging;
     XPhotoEditor.TextPlacementView.EditingState editingState;
     Swift.Bool hasElementFocus;
+    XPhotoEditor.TextPlacementTypography ? typography;
     XPhotoEditor.TextPlacementView _$scSg -> onTextChanged;
     XPhotoEditor.TextPlacementView _$scSg -> onEditingBegan;
     XPhotoEditor.TextPlacementView _$scSg -> onEditingEnded;

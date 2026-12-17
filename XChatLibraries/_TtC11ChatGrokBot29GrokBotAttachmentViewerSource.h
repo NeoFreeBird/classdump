@@ -3,12 +3,12 @@
 #define _TtC11ChatGrokBot29GrokBotAttachmentViewerSource_h
 @import Foundation;
 
-@class _$sSi, _$sSo6UIViewCSgXw, _TtCs12_SwiftObject;
+@class _$sSaySSG, _$sSo6UIViewCSgSSc, _TtCs12_SwiftObject;
 
 @interface ChatGrokBot.GrokBotAttachmentViewerSource : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    Swift.Int itemIndex;
-    weak __C.UIView? sourceView;
+    [Swift.String] paths;
+    (Swift.String) -> __C.UIView? sourceViewResolver;
 }
 
 @end

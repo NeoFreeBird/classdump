@@ -6,7 +6,7 @@
 #include "TAVUIAutoplayable-Protocol.h"
 #include "TUIImageViewFetchHelperDelegate-Protocol.h"
 
-@class Swift.Bool, T1TwitterSwift.CarouselDisabledCaptionSink, T1TwitterSwift.MediaAttributionPillView ?, TFNCollectionViewCell, UIView, _$s10TwitterURT30URTTimelineStatusItemViewModelCMn ?, _$sSo11UIImageViewCSg, _$sSo13TAVPlayerViewCSg, _$sSo17TFNTwitterAccountCSg, _$sSo23TFSTwitterScribeContextCSg, _$sSo23UIActivityIndicatorViewCSg, _$sSo24TFNTappableHighlightViewCSg, _$sSo28TFNTwitterMediaImagePipelineCSg, _$sSo6UIViewCSg, _$sSo9TAVPlayerCSg, _$syycSg;
+@class Swift.Bool, T1TwitterSwift.CarouselDisabledCaptionSink, T1TwitterSwift.ImmersivePresentation, T1TwitterSwift.MediaAttributionPillView ?, TFNCollectionViewCell, UIView, _$s10TwitterURT30URTTimelineStatusItemViewModelCMn ?, _$sSo11UIImageViewCSg, _$sSo13TAVPlayerViewCSg, _$sSo17TFNTwitterAccountCSg, _$sSo23TFSTwitterScribeContextCSg, _$sSo23UIActivityIndicatorViewCSg, _$sSo24TFNTappableHighlightViewCSg, _$sSo28TFNTwitterMediaImagePipelineCSg, _$sSo6UIViewCSg, _$sSo9TAVPlayerCSg, _$syycSg;
 
 @interface T1TwitterSwift.CarouselMediaTweetView : TFNCollectionViewCell <TAVUIAutoplayable, TUIImageViewFetchHelperDelegate> { // (Swift)
     /* instance variables */
@@ -16,10 +16,11 @@
     __C.TFNTwitterAccount? account;
     (() -> ())? resumeImmersiveSessionHandler;
     Swift.Bool isNearVisibleBounds;
+    Swift.Bool loopsVideoPreview;
     (() -> ())? windowDidChangeHandler;
     __C.TAVPlayerView? playerView;
     __C.TAVPlayer? playbackStrongReference;
-    Swift.Bool isPresentingImmersive;
+    T1TwitterSwift.ImmersivePresentation immersivePresentation;
     Swift.Bool isActiveAutoplayable;
     T1TwitterSwift.CarouselDisabledCaptionSink captionSink;
     T1TwitterSwift.MediaAttributionPillView ? immersiveResumePill;

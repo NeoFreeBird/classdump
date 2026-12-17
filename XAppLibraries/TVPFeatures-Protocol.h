@@ -75,6 +75,9 @@
 @property (nonatomic, readonly) _Bool isStartBitrateCapInlineEnabled;
 @property (nonatomic, readonly) _Bool isAnyStartBitrateCapEnabledNoImpression;
 @property (nonatomic, readonly) unsigned long long recentlyPlayedPlayerLimit;
+@property (nonatomic, readonly) _Bool isImmersiveSeekCoalescingEnabled;
+@property (nonatomic, readonly) double immersiveSeekStartForwardBufferDuration;
+@property (nonatomic, readonly) _Bool isImmersiveSeekStartForwardBufferEnabledNoImpression;
 @property (nonatomic, readonly) _Bool pausesVideoAfterInteractivePop;
 @property (nonatomic, readonly) double qualityViewThreshold;
 @property (nonatomic, readonly) double minimumDurationForQualityViewEvent;

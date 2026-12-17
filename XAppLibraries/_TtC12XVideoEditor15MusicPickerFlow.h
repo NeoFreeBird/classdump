@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor15MusicPickerFlow_h
 @import Foundation;
 
-@class XVideoEditor.EditorScribe _$sScMYcc ->, XVideoEditor.EditorStrings.Music, XVideoEditor.MusicBookmarks, XVideoEditor.MusicCatalog, XVideoEditor.MusicFileDownloader, XVideoEditor.MusicMiniPlayerView, XVideoEditor.MusicPickerKind, XVideoEditor.MusicPickerOutcome ?, XVideoEditor.MusicPreviewPlayer, XVideoEditor.ProjectTimeRange, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$sSa -> XVideoEditor.CatalogSong _$sGSgyYaYbScMYccSg, _$sSa -> XVideoEditor.MusicPickerModel.Chip, _$sSa -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineC, _$sSo17TTMAssetVideoFileCSgSSScMYcc, _$sSo25UIImpactFeedbackGeneratorC, _TtCs12_SwiftObject;
+@class XVideoEditor.EditorScribe _$sScMYcc ->, XVideoEditor.EditorStrings.Music, XVideoEditor.MusicBookmarks, XVideoEditor.MusicCatalog, XVideoEditor.MusicCoverLoader, XVideoEditor.MusicFileDownloader, XVideoEditor.MusicMiniPlayerView, XVideoEditor.MusicPickerKind, XVideoEditor.MusicPickerOutcome ?, XVideoEditor.MusicPreviewPlayer, XVideoEditor.ProjectTimeRange, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$sSa -> XVideoEditor.CatalogSong _$sGSgyYaYbScMYccSg, _$sSa -> XVideoEditor.MusicPickerModel.Chip, _$sSa -> _$s7Combine14AnyCancellableCMn, _$sSo17TTMAssetVideoFileCSgSSScMYcc, _$sSo25UIImpactFeedbackGeneratorC, _TtCs12_SwiftObject;
 
 @interface XVideoEditor.MusicPickerFlow : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -12,7 +12,7 @@
     XVideoEditor.MusicCatalog catalog;
     Swift.Array -> XVideoEditor.CatalogSong _$sGSgyYaYbScMYccSg suggestions;
     XVideoEditor.EditorStrings.Music strings;
-    __C.TIPImagePipeline artwork;
+    XVideoEditor.MusicCoverLoader covers;
     XVideoEditor.MusicPreviewPlayer preview;
     XVideoEditor.MusicBookmarks bookmarks;
     XVideoEditor.MusicMiniPlayerView miniPlayer;

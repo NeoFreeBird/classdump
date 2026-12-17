@@ -11,7 +11,7 @@
     B24@0:8@"NSString"16 cachedGuestId;
 }
 
-@property (nonatomic) _Bool isRestoredFromDifferentDevice;
+@property (nonatomic, readonly) _Bool isRestoredFromDifferentDevice;
 
 /* class methods */
 + (id)currentDevice;

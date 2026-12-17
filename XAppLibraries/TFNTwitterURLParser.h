@@ -20,6 +20,13 @@
 + (_Bool)isMoneyAppStorePageDeepLinkURL:(id)url;
 + (_Bool)isMoneyPaymentLinkURL:(id)url;
 + (id)dualOnboardingJetfuelPagePathForMoneyPath:(id)path;
++ (_Bool)_isValidChatInviteID:(id)id;
++ (id)_chatInviteIDFromUniversalLink:(id)link segments:(id)segments;
++ (id)_chatInviteIDFromCustomSchemeURL:(id)url segments:(id)segments;
++ (id)chatInviteIDForURL:(id)url;
++ (_Bool)isChatInviteAppStorePageDeepLinkURL:(id)url;
++ (_Bool)isChatInviteLinkURL:(id)url;
++ (id)dualOnboardingJetfuelPagePathForChatInviteID:(id)id;
 + (id)redactedMoneyDeepLinkURLString:(id)urlstring;
 + (id)_jetfuelPagePathForURL:(id)url;
 + (long long)jetfuelDeepLinkModeForURL:(id)url;
@@ -118,6 +125,7 @@
 + (id)_tfn_parsePatternMatchingBroadcastLinkWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingConferenceLinkWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_nativeURLString:(id)urlstring appendingEntryFromSourceURL:(id)url;
++ (id)_tfn_nativeURLString:(id)urlstring appendingSourceFromSourceURL:(id)url;
 + (id)_tfn_parsePatternMatchingSportsGameLinkWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingSportsHubLinkWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
 + (id)_tfn_parsePatternMatchingElectionLinkWithSourceURL:(id)url path:(id)path wholePathRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;

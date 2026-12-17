@@ -5,11 +5,12 @@
 
 #include "_TtC13XDesignSystem30StackTrayContentViewController.h"
 
-@class Swift.Bool, XDesignSystem.PasscodeInputViewController, XDesignSystem.TrayBodyLabel, XDesignSystem.TrayHeaderConfiguration ?;
+@class Swift.Bool, XDesignSystem.PasscodeInputViewController, XDesignSystem.TrayBodyLabel, XDesignSystem.TrayHeaderConfiguration ?, _$s12CoreGraphics7CGFloatVMn;
 
 @interface XDesignSystem.TrayPasscodeContentViewController : XDesignSystem.StackTrayContentViewController { // (Swift)
     /* instance variables */
     Swift.Bool locksTrayWhileSubmitting;
+    nominal type descriptor for CoreGraphics.CGFloat bodySpacing;
     XDesignSystem.TrayHeaderConfiguration ? header;
     XDesignSystem.TrayBodyLabel bodyLabel;
     XDesignSystem.PasscodeInputViewController input;

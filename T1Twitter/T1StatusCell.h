@@ -64,6 +64,7 @@
 - (void)didEndDisplayingInDataViewController:(id)controller reason:(unsigned long long)reason;
 - (void)_t1_unloadPicturesUnlessShownAgainThisPass;
 - (void)_t1_unloadPendingPictures;
+- (void)refreshRelativeTimestamps;
 - (void)animateHighlightedFlash:(id /* block */)flash;
 - (void)_t1_accountUserDefaultsDidUpdate:(id)update;
 - (void)_handlePhotoLoadedEvent:(unsigned long long)event imageIndex:(id)index source:(long long)source error:(id)error;

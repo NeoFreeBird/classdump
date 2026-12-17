@@ -5,7 +5,7 @@
 
 #include "UITableViewDelegate-Protocol.h"
 
-@class ChatEmail.EmailAccountFilterStream, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationBuilder, ChatEmail.EmailGrokBotNavigation, ChatEmail.EmailInboxContent ?, ChatEmail.EmailInboxStateStream, ChatEmail.EmailInboxView ?, ChatEmail.EmailInboxVisibilityStream, ChatEmail.EmailReadStateStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRemovedThreadsStream, ChatEmail.EmailScribing, ChatEmail.EmailSearchStream, ChatUI.ChatColorProviding, Swift.Bool, UIViewController, _$s11XFoundation17WorkerPluginPointCMn _$syt, _$s5UIKit29UITableViewDiffableDataSourceCMn ChatEmail.EmailInboxSection ChatEmail.EmailInboxItem ?, _$sSD -> ChatEmail.EmailInboxItem ChatEmail.EmailThreadRowViewModel, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class ChatEmail.EmailAccountFilterStream, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailAvatarImageLoader, ChatEmail.EmailConnectService, ChatEmail.EmailConnectionStream, ChatEmail.EmailConversationBuilder, ChatEmail.EmailGrokBotNavigation, ChatEmail.EmailInboxContent ?, ChatEmail.EmailInboxStateStream, ChatEmail.EmailInboxView ?, ChatEmail.EmailInboxVisibilityStream, ChatEmail.EmailReadStateStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRemovedThreadsStream, ChatEmail.EmailScribing, ChatEmail.EmailSearchStream, ChatEmail.EmailXUserStream, ChatUI.ChatColorProviding, Swift.Bool, UIViewController, _$s11XFoundation17WorkerPluginPointCMn _$syt, _$s5UIKit29UITableViewDiffableDataSourceCMn ChatEmail.EmailInboxSection ChatEmail.EmailInboxItem ?, _$sSD -> ChatEmail.EmailInboxItem ChatEmail.EmailThreadRowViewModel, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface ChatEmail.EmailInboxViewController : UIViewController <UITableViewDelegate> { // (Swift)
     /* instance variables */
@@ -29,6 +29,7 @@
     ChatEmail.EmailSearchStream searchStream;
     ChatEmail.EmailInboxVisibilityStream visibilityStream;
     nominal type descriptor for XFoundation.WorkerPluginPoint () workerPluginPoint;
+    ChatEmail.EmailXUserStream xUserStream;
     ChatEmail.EmailInboxContent ? content;
     Swift.Dictionary -> ChatEmail.EmailInboxItem ChatEmail.EmailThreadRowViewModel rowsByItem;
     Swift.String? shownSearchQuery;

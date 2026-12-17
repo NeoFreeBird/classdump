@@ -3,17 +3,13 @@
 #define _TtC22TwitterNotificationsUI31NotificationsDisabledBannerView_h
 @import Foundation;
 
-@class UIView, _$s13XDesignSystem6ButtonCMn, _$sSo6UIViewC, _$sSo7UILabelC, _$sSo8UISwitchC, _$syycSg;
+@class UIView, _$s13XDesignSystem10PromptCardCMn, _$syycSg;
 
 @interface TwitterNotificationsUI.NotificationsDisabledBannerView : UIView { // (Swift)
     /* instance variables */
     (() -> ())? onTurnOn;
     (() -> ())? onDismiss;
-    __C.UIView cardView;
-    __C.UILabel titleLabel;
-    __C.UILabel descriptionLabel;
-    nominal type descriptor for XDesignSystem.Button closeButton;
-    __C.UISwitch toggleSwitch;
+    nominal type descriptor for XDesignSystem.PromptCard card;
 }
 
 @property (nonatomic, readonly) struct CGSize { double x0; double x1; } intrinsicContentSize;

@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation26MessageAttachmentImageView_h
 @import Foundation;
 
-@class ChatConversation.AttachmentMediaStateObserver, ChatConversation.MediaAttachmentNeedsResolvingView, ChatConversation.MessageAttachmentLoadingView, ChatUI.AttachmentBorderView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MessageAttachmentErrorView, ChatUI.MessageSurfaceStyle, ChatUtilities.AttachmentMediaLoadCoordinator, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC, _$sSo7UIColorC;
+@class ChatConversation.AttachmentMediaStateObserver, ChatConversation.MediaAttachmentNeedsResolvingView, ChatUI.AttachmentBorderView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MediaLoadingView, ChatUI.MessageAttachmentErrorView, ChatUI.MessageSurfaceStyle, ChatUtilities.AttachmentMediaLoadCoordinator, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC, _$sSo7UIColorC;
 
 @interface ChatConversation.MessageAttachmentImageView : UIView { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     ChatUI.AttachmentBorderView borderView;
     ChatUI.MessageAttachmentErrorView errorView;
     ChatConversation.MediaAttachmentNeedsResolvingView needsResolvingView;
-    ChatConversation.MessageAttachmentLoadingView loadingView;
+    ChatUI.MediaLoadingView loadingView;
     ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatUI.AttachmentMediaService ? attachmentMediaService;
     __C.UIColor imagePlaceholderColor;

@@ -54,6 +54,7 @@
     Swift.Int? tileLevel;
     [Swift.Double : Swift.String] _speedBadgeTexts;
     nominal type descriptor for Combine.AnyCancellable ? _localeSubscription;
+    nominal type descriptor for Combine.AnyCancellable ? _coverColorLoads;
     XVideoEditor.TimelineScale.Pinch ? pinchScale;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? pendingRebucket;
     XVideoEditor.DisplayLinkTicker follower;

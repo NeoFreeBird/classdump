@@ -77,6 +77,7 @@
 - (void)openURL;
 - (void)layoutSubviews;
 - (struct CGSize { double x0; double x1; })intrinsicContentSize;
+- (_Bool)pointInside:(struct CGPoint { double x0; double x1; })inside withEvent:(id)event;
 - (void)invalidateIntrinsicContentSize;
 - (_Bool)tfn_terminatesInvalidateIntrinsicContentSizeRecursion;
 - (id)calculatedLayoutMetrics;

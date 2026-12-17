@@ -3,12 +3,12 @@
 #define _TtC13XDesignSystem18ScrollEdgeFadeView_h
 @import Foundation;
 
-@class UIView, XDesignSystem.Blur.Falloff, XDesignSystem.ScrollEdgeTreatment.Side, _$s12CoreGraphics7CGFloatVMn, _$sSo15CAGradientLayerC, _$sSo7UIColorC;
+@class UIView, XDesignSystem.Blur.Falloff, XDesignSystem.ScrollEdgeTreatment.Placement, _$s12CoreGraphics7CGFloatVMn, _$sSo15CAGradientLayerC, _$sSo7UIColorC;
 
 @interface XDesignSystem.ScrollEdgeFadeView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for CoreGraphics.CGFloat plateauFraction;
-    XDesignSystem.ScrollEdgeTreatment.Side side;
+    XDesignSystem.ScrollEdgeTreatment.Placement placement;
     __C.UIColor color;
     XDesignSystem.Blur.Falloff curve;
     __C.CAGradientLayer gradientLayer;

@@ -12,7 +12,6 @@
     @40@0:8:16@24@32 metalFX;
     @40@0:8:16@24@32 superResolution;
     @40@0:8:16@24@32 noiseFilter;
-    @40@0:8:16@24@32 probeCount;
 }
 
 @end

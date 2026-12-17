@@ -9,6 +9,7 @@
     /* instance variables */
     nominal type descriptor for TFSTwitterCore.TFSTwitterUserReference userReference;
     Swift.String? profileImageURL;
+    Swift.String? darkProfileImageURL;
     Swift.Array -> TwitterUISwift.UserBadge badges;
     __C.TFSTwitterUserIdentityType identityType;
     Swift.Bool isFollowed;

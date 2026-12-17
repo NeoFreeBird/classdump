@@ -67,6 +67,7 @@
 /* instance methods */
 - (void)statusUpdatedWithNotification:(id)notification;
 - (void)userUpdatedWithNotification:(id)notification;
+- (void)sharedPostSendersDidChange;
 - (void)dealloc;
 - (_Bool)isEqual:(id)equal;
 - (id)init;

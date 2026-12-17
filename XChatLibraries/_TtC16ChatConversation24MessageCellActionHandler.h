@@ -27,7 +27,6 @@
     Swift.Bool hidesInlineVideoPlayButton;
     ChatUtilities.ChatSettingsProvider settingsProvider;
     ChatUI.ChatColorProviding colorProvider;
-    Swift.Bool usesVideoLinkPostCard;
     ChatConversation.MessageBookingLinkResolving bookingLinkResolver;
     Swift.Double forwardMediaMaxSizeMB;
     Swift.Int maxAttachmentsPerMessage;

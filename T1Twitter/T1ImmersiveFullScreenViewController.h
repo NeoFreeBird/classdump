@@ -96,6 +96,7 @@
 - (id)currentMediaOriginView;
 - (void)prepareMediaOriginForDismissal;
 - (void)prepareSourceForDismissal;
+- (_Bool)resumeSourcePlaybackForDismissal;
 - (void)dismissAnimationCancelled;
 - (void)_t1_animateStatusBarAppearanceUpdate;
 - (_Bool)hideCurrentSourceForMorph;

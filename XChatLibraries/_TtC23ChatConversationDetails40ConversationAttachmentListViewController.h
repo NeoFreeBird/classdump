@@ -6,7 +6,7 @@
 #include "UICollectionViewDataSourcePrefetching-Protocol.h"
 #include "UICollectionViewDelegateFlowLayout-Protocol.h"
 
-@class ChatConversationDetails.AttachmentListCellActionHandler ?, ChatConversationDetails.AttachmentListTapActionPluginPoint, ChatConversationDetails.ConversationAttachmentCurrentTabStream, ChatConversationDetails.ConversationAttachmentListMediaStream, ChatConversationDetails.ConversationAttachmentLoadMoreStream, ChatConversationDetails.ConversationAttachmentMediaDownloadStream, ChatConversationDetails.ConversationAttachmentPaginationStream, ChatMessageComposer.MessageComposerSendCoordinating, ChatUI.AttachmentMediaService, ChatUI.ChatImageLoading, Swift.Bool, UICollectionViewController, _$s11XFoundation17WorkerPluginPointCMn ChatConversationDetails.ConversationAttachmentListWorkerPluginContext, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySi ChatConversationDetails.ConversationAttachmentListItem.ID ?, _$sSD -> ChatConversationDetails.ConversationAttachmentListItem.ID ChatConversationDetails.ConversationAttachmentListItem, _$sSa -> ChatConversationDetails.ConversationAttachmentListItem, _$sSa -> ChatConversationDetails.ConversationAttachmentListItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo7NSTimerCSg;
+@class ChatConversationDetails.AttachmentListCellActionHandler ?, ChatConversationDetails.AttachmentListTapActionPluginPoint, ChatConversationDetails.ConversationAttachmentCurrentTabStream, ChatConversationDetails.ConversationAttachmentListMediaStream, ChatConversationDetails.ConversationAttachmentLoadMoreStream, ChatConversationDetails.ConversationAttachmentMediaDownloadStream, ChatConversationDetails.ConversationAttachmentPaginationStream, ChatMessageComposer.MessageComposerSendCoordinating, ChatUI.AttachmentMediaService, ChatUI.ChatImageLoading, Swift.Bool, UICollectionViewController, _$s11XFoundation17WorkerPluginPointCMn ChatConversationDetails.ConversationAttachmentListWorkerPluginContext, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$sySi ChatConversationDetails.ConversationAttachmentListGridItem ?, _$sSD -> ChatConversationDetails.ConversationAttachmentListItem.ID ChatConversationDetails.ConversationAttachmentListItem, _$sSa -> ChatConversationDetails.ConversationAttachmentListItem, _$sSa -> ChatConversationDetails.ConversationAttachmentListItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo7NSTimerCSg;
 
 @interface ChatConversationDetails.ConversationAttachmentListViewController : UICollectionViewController <UICollectionViewDataSourcePrefetching, UICollectionViewDelegateFlowLayout> { // (Swift)
     /* instance variables */
@@ -21,7 +21,7 @@
     ChatConversationDetails.AttachmentListTapActionPluginPoint tapActionPluginPoint;
     nominal type descriptor for XFoundation.WorkerPluginPoint ChatConversationDetails.ConversationAttachmentListWorkerPluginContext workerPluginPoint;
     ChatConversationDetails.AttachmentListCellActionHandler ? $__lazy_storage_$_cellActionHandler;
-    nominal type descriptor for UIKit.UICollectionViewDiffableDataSource  empty-list Swift.Int ChatConversationDetails.ConversationAttachmentListItem.ID ? dataSource;
+    nominal type descriptor for UIKit.UICollectionViewDiffableDataSource  empty-list Swift.Int ChatConversationDetails.ConversationAttachmentListGridItem ? dataSource;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
     Swift.Bool hasMore;
     Swift.Array -> ChatConversationDetails.ConversationAttachmentListItem items;

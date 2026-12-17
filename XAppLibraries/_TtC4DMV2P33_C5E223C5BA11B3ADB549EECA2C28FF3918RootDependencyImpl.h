@@ -29,6 +29,7 @@
     @40@0:8:16@24@32 requestAuthenticator;
     @40@0:8:16@24@32 rootBadger;
     @40@0:8:16@24@32 rootNavigation;
+    @40@0:8:16@24@32 unreadSharedPostsStream;
     @40@0:8:16@24@32 userID;
 }
 

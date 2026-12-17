@@ -74,6 +74,7 @@
 - (void)userImageDataSourceDidUpdateBannerImageViewModel:(id)model;
 - (void)traitCollectionDidChange:(id)change;
 - (void)didMoveToWindow;
+- (void)_t1_darkVariantsEnabledDidChange:(id)change;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (id)tip_fetchedImage;
 - (void)setTip_fetchedImage:(id)image;

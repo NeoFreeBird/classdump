@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class ChatAttachmentViewer.AttachmentMediaSaver, ChatAttachmentViewer.AttachmentViewerBuilder, ChatConversationServices.ConversationNavigation, ChatGrokBot.GrokBotApprovalPagePresenter, ChatGrokBot.GrokBotAttachmentFileStore, ChatGrokBot.GrokBotAttachmentViewerSource ?, ChatGrokBot.GrokBotAutoReviewApprovalTrayContentViewController ?, ChatGrokBot.GrokBotAutoReviewRuleEditorBuilder, ChatGrokBot.GrokBotAutoReviewRulesBuilder, ChatGrokBot.GrokBotAutoReviewStore, ChatGrokBot.GrokBotAvatarTitleButton ?, ChatGrokBot.GrokBotBackBadgeStream, ChatGrokBot.GrokBotCallRecordingLoading, ChatGrokBot.GrokBotCardFocusOverlayView ?, ChatGrokBot.GrokBotCartStore ??, ChatGrokBot.GrokBotCartSubscriptionGate, ChatGrokBot.GrokBotConnectConsentPresenter ?, ChatGrokBot.GrokBotConnectDataCenterPresenter, ChatGrokBot.GrokBotConnectorBrowser, ChatGrokBot.GrokBotConnectorPendingDetail ?, ChatGrokBot.GrokBotConnectorSignInSession, ChatGrokBot.GrokBotConnectorSupport, ChatGrokBot.GrokBotConnectorXAccountSignIn, ChatGrokBot.GrokBotConversationBuilder, ChatGrokBot.GrokBotConversationContainer, ChatGrokBot.GrokBotConversationDetailsBuilder, ChatGrokBot.GrokBotConversationListener ?, ChatGrokBot.GrokBotConversationView ?, ChatGrokBot.GrokBotConversationViewModel, ChatGrokBot.GrokBotConversationWorkerPluginPoint, ChatGrokBot.GrokBotExchangeTitleView ?, ChatGrokBot.GrokBotGroupChatNoticeViewController ?, ChatGrokBot.GrokBotGroupChatsPhase, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotMentionAutocompleteService, ChatGrokBot.GrokBotMessageActionPluginPoint ?, ChatGrokBot.GrokBotMessageActionSheetBuilder, ChatGrokBot.GrokBotMessageAttachmentFileResolver ?, ChatGrokBot.GrokBotMessageComposerBuilder, ChatGrokBot.GrokBotMessageForwardSheetBuildable, ChatGrokBot.GrokBotMessageListViewController ?, ChatGrokBot.GrokBotMessagingGroupChatLogViewController ?, ChatGrokBot.GrokBotNavigation, ChatGrokBot.GrokBotNavigationTitleView, ChatGrokBot.GrokBotPagePreviews ??, ChatGrokBot.GrokBotPageStore ?, ChatGrokBot.GrokBotPostViewBuilding ?, ChatGrokBot.GrokBotReactionsSheetBuilder, ChatGrokBot.GrokBotReadOnlyConversationFooterViewController ?, ChatGrokBot.GrokBotReplyQuoteMediaLoader ?, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotShoppingSubscription ??, ChatGrokBot.GrokBotTrainingOptInPresenter, ChatGrokBot.GrokBotTranscriptReveal ?, ChatGrokBot.GrokBotUsageWarningBannerViewController ?, ChatGrokBot.GrokBotVaultBuilder, ChatGrokBot.GrokBotVaultEditorBuilder, ChatGrokBot.GrokBotVaultItemBuilder, ChatGrokBot.GrokBotVoiceCallActionTriggerStream, ChatGrokUpsell.PremiumUpsellNavigation, ChatMessageComposer.MessageComposerActionTriggerStream, ChatMessageComposer.MessageComposerSource, ChatModels.AudioPlaybackStream, ChatModels.ChatToastActionTriggerStream, ChatModels.MessageDateInfoStream, ChatModels.PremiumSubscriptionTierStream, ChatUI.ChatNavigationStackFactory, ChatUI.ChatProviders, ChatUtilities.ChatDateFormatter, ChatUtilities.ChatSettingsProvider, GrokBotMark.GrokBotIdentityColor ?, Swift.Bool, UIViewController, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$s7Combine14AnyCancellableCMn ?, _$s7Combine9PublishedVMn GrokBotRelay.SandAgentSummary, _$sSSSg, _$sSaySSG, _$sSaySo16UIViewControllerCG, _$sScTyyt _$ss5NeverOMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg, _$sSo16UINavigationItemCSg, _$sSo16UIViewControllerCSg, _$sSo25UIImpactFeedbackGeneratorC, _$sSo31UINotificationFeedbackGeneratorC, __C.CGRect ?;
+@class ChatAttachmentViewer.AttachmentMediaSaver, ChatAttachmentViewer.AttachmentViewerBuilder, ChatConversationServices.ConversationNavigation, ChatGrokBot.GrokBotApprovalPagePresenter, ChatGrokBot.GrokBotAttachmentFileStore, ChatGrokBot.GrokBotAttachmentViewerSource ?, ChatGrokBot.GrokBotAutoReviewApprovalTrayContentViewController ?, ChatGrokBot.GrokBotAutoReviewRuleEditorBuilder, ChatGrokBot.GrokBotAutoReviewRulesBuilder, ChatGrokBot.GrokBotAutoReviewStore, ChatGrokBot.GrokBotAvatarTitleButton ?, ChatGrokBot.GrokBotBackBadgeStream, ChatGrokBot.GrokBotCallRecordingLoading, ChatGrokBot.GrokBotCardFocusOverlayView ?, ChatGrokBot.GrokBotCartStore ??, ChatGrokBot.GrokBotCartSubscriptionGate, ChatGrokBot.GrokBotConnectConsentPresenter ?, ChatGrokBot.GrokBotConnectDataCenterPresenter, ChatGrokBot.GrokBotConnectorBrowser, ChatGrokBot.GrokBotConnectorPendingDetail ?, ChatGrokBot.GrokBotConnectorSignInSession, ChatGrokBot.GrokBotConnectorSupport, ChatGrokBot.GrokBotConnectorXAccountSignIn, ChatGrokBot.GrokBotConversationBuilder, ChatGrokBot.GrokBotConversationContainer, ChatGrokBot.GrokBotConversationDetailsBuilding, ChatGrokBot.GrokBotConversationListener ?, ChatGrokBot.GrokBotConversationView ?, ChatGrokBot.GrokBotConversationViewModel, ChatGrokBot.GrokBotConversationWorkerPluginPoint, ChatGrokBot.GrokBotExchangeTitleView ?, ChatGrokBot.GrokBotGroupChatNoticeViewController ?, ChatGrokBot.GrokBotGroupChatsPhase, ChatGrokBot.GrokBotHostSettingsStore, ChatGrokBot.GrokBotMentionAutocompleteService, ChatGrokBot.GrokBotMessageActionPluginPoint ?, ChatGrokBot.GrokBotMessageActionSheetBuilder, ChatGrokBot.GrokBotMessageAttachmentFileResolver ?, ChatGrokBot.GrokBotMessageComposerBuilder, ChatGrokBot.GrokBotMessageForwardSheetBuildable, ChatGrokBot.GrokBotMessageListViewController ?, ChatGrokBot.GrokBotMessagingGroupChatLogViewController ?, ChatGrokBot.GrokBotNavigation, ChatGrokBot.GrokBotNavigationTitleView, ChatGrokBot.GrokBotPagePreviews ??, ChatGrokBot.GrokBotPageStore ?, ChatGrokBot.GrokBotPostViewBuilding ?, ChatGrokBot.GrokBotReactionsSheetBuilder, ChatGrokBot.GrokBotReadOnlyConversationFooterViewController ?, ChatGrokBot.GrokBotReplyQuoteMediaLoader ?, ChatGrokBot.GrokBotScribing, ChatGrokBot.GrokBotSession, ChatGrokBot.GrokBotShoppingSubscription ??, ChatGrokBot.GrokBotThreadOverlayViewController ?, ChatGrokBot.GrokBotTrainingOptInPresenter, ChatGrokBot.GrokBotTranscriptReveal ?, ChatGrokBot.GrokBotUsageWarningBannerViewController ?, ChatGrokBot.GrokBotVaultBuilder, ChatGrokBot.GrokBotVaultEditorBuilder, ChatGrokBot.GrokBotVaultItemBuilder, ChatGrokBot.GrokBotVoiceCallActionTriggerStream, ChatGrokUpsell.PremiumUpsellNavigation, ChatMessageComposer.MessageComposerActionTriggerStream, ChatMessageComposer.MessageComposerSource, ChatModels.AudioPlaybackStream, ChatModels.ChatToastActionTriggerStream, ChatModels.MessageDateInfoStream, ChatModels.PremiumSubscriptionTierStream, ChatUI.ChatNavigationStackFactory, ChatUI.ChatProviders, ChatUtilities.ChatDateFormatter, ChatUtilities.ChatSettingsProvider, GrokBotMark.GrokBotIdentityColor ?, Swift.Bool, UIViewController, _$s13XDesignSystem25TrayManagerViewControllerCMn ?, _$s7Combine14AnyCancellableCMn ?, _$s7Combine9PublishedVMn GrokBotRelay.SandAgentSummary, _$sSSSg, _$sSaySSG, _$sSaySo16UIViewControllerCG, _$sScTyyt _$ss5NeverOMn ?, _$sSd7endTime_Si5curvetSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo15UIBarButtonItemCSg, _$sSo16UINavigationItemCSg, _$sSo16UIViewControllerCSg, _$sSo25UIImpactFeedbackGeneratorC, _$sSo31UINotificationFeedbackGeneratorC, __C.CGRect ?;
 
 @interface ChatGrokBot.GrokBotConversationViewController : UIViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -27,7 +27,7 @@
     ChatGrokBot.GrokBotConnectorSupport connectorSupport;
     ChatGrokBot.GrokBotConversationContainer container;
     ChatGrokBot.GrokBotConversationBuilder conversationBuilder;
-    ChatGrokBot.GrokBotConversationDetailsBuilder conversationDetailsBuilder;
+    ChatGrokBot.GrokBotConversationDetailsBuilding conversationDetailsBuilder;
     ChatConversationServices.ConversationNavigation conversationNavigation;
     ChatGrokBot.GrokBotConversationWorkerPluginPoint conversationWorkerPluginPoint;
     ChatUtilities.ChatDateFormatter dateFormatter;
@@ -35,6 +35,7 @@
     ChatGrokBot.GrokBotGroupChatsPhase groupChatsPhase;
     ChatGrokBot.GrokBotHostSettingsStore hostSettingsStore;
     Swift.Bool isAttentionPillEnabled;
+    Swift.Bool isThreadOverlayEnabled;
     Swift.Bool isVoiceCallAvailable;
     ChatGrokBot.GrokBotMentionAutocompleteService mentionAutocompleteService;
     ChatGrokBot.GrokBotMessageActionSheetBuilder messageActionSheetBuilder;
@@ -106,6 +107,12 @@
     nominal type descriptor for XDesignSystem.TrayManagerViewController ? userFormTray;
     __C.CGRect ? quickComposerFrame;
     ChatGrokBot.GrokBotTranscriptReveal ? $__lazy_storage_$_transcriptReveal;
+    Swift.Bool isChromeHiddenByThreadOverlay;
+    Swift.Bool isKeyboardVisible;
+    (endTime: Swift.Double, curve: Swift.Int)? keyboardFrameAnimation;
+    Swift.String? pendingThreadOverlayRootID;
+    __C.CGRect ? pendingThreadOverlayVisibleFrame;
+    ChatGrokBot.GrokBotThreadOverlayViewController ? threadOverlayViewController;
 }
 
 @property (nonatomic, readonly) _Bool tfn_prefersTabBarShadowHidden;
@@ -122,7 +129,7 @@
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;
-- (void)keyboardWillChangeFrame;
+- (void)keyboardWillChangeFrame:(id)frame;
 - (void)didTapClose;
 - (void)didTapVoiceCallButton;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

@@ -9,6 +9,7 @@
 - (void)scribeViewImpressionWithParameters:(id)parameters;
 - (id)scribe;
 - (_Bool)scribesScreenshots;
+- (_Bool)scribesPageEvents;
 - (id)scribeParameters;
 - (id)scribeImpressionParameters;
 - (id)scribeItemForIndexPath:(id)path;

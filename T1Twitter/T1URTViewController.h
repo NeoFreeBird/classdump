@@ -39,6 +39,7 @@
     NSNumber"16@0:8 *facepileAvatarIDsByEntryID;
     NSNumber"16@0:8 *notificationContentByEntryID;
     NSNumber"16@0:8 *pendingNotificationChangeByEntryID;
+    NSNumber"16@0:8 *pendingFacepileInsertionByEntryID;
     NSNumber"16@0:8 *sectionTransformer;
     NSNumber"16@0:8 *timelineInjectionListeners;
     NSNumber"16@0:8 *timelineUpdater;

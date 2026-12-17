@@ -3,13 +3,14 @@
 #define _TtCVCCCCC13GraphQLModels37CalendarSearchPeopleOperationResponse16SearchByRawQuery19XChatUsersTypeahead13TypeaheadUser11UserResults6Result4User_h
 @import Foundation;
 
-@class GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Avatar ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.ChatPermissions ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Core ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.IdentityProfileLabelsHighlightedLabel ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Verification ?, GraphQLScalars.NumericString, _TtCs12_SwiftObject;
+@class GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Avatar ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.ChatPermissions ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Core ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.DarkAvatar ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.IdentityProfileLabelsHighlightedLabel ?, GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Verification ?, GraphQLScalars.NumericString, _TtCs12_SwiftObject;
 
 @interface GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User : Swift._SwiftObject { // (Swift)
     /* instance variables */
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Avatar ? avatar;
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.ChatPermissions ? chat_permissions;
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Core ? core;
+    GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.DarkAvatar ? dark_avatar;
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.IdentityProfileLabelsHighlightedLabel ? identity_profile_labels_highlighted_label;
     GraphQLScalars.NumericString rest_id;
     GraphQLModels.CalendarSearchPeopleOperationResponse.SearchByRawQuery.XChatUsersTypeahead.TypeaheadUser.UserResults.Result.User.Verification ? verification;

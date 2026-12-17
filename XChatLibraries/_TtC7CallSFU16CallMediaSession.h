@@ -24,6 +24,7 @@
     CallSFU.CallVideoTrackIDStream videoTrackIDs;
     CallMedia.CallVideoLayers videoLayers;
     Swift.Bool isControlChannelEnabled;
+    Swift.Bool isAsyncMediaActivationEnabled;
     CallMedia.CallAudioRedundancy audioRedundancy;
     CallSFU.RtcPollConfiguration pollConfiguration;
     Swift.String? http3Host;
@@ -33,9 +34,12 @@
     CallModels.CallConnectionConfiguration ? boundConfiguration;
     nominal type descriptor for Combine.PassthroughSubject CallMedia.CallMediaEvent nominal type descriptor for Swift.Never eventSubject;
     CallSFU.CallMediaSession.Phase phase;
+    Swift.Bool callEnded;
+    Swift.Bool hasRemoteParticipantJoined;
     CallSFU.CallMediaSession.Negotiation negotiation;
     CallModels.CallConnectionConfiguration ? configuration;
     Swift.Task -> CallSFU.RtcPublisher ? nominal type descriptor for Swift.Never ? preparation;
+    Swift.Task empty-list () nominal type descriptor for Swift.Never ? mediaActivationTask;
     CallSFU.RtcSignalingClient ? client;
     CallSFU.RtcSignalingClient ? rebuiltClient;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? signalingTask;

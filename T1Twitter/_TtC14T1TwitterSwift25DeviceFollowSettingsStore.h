@@ -14,6 +14,7 @@
 
 /* instance methods */
 - (void)listDidUpdate:(id)update;
+- (void)userDidUpdate:(id)update;
 - (id)init;
 
 @end

@@ -8,6 +8,7 @@
 @interface T1TwitterSwift.(ImmersivePlaylistThumbnailView in _2698753E93B51F597B56618FC6B11D07) : UIView { // (Swift)
     /* instance variables */
     NSNumber"16@0:8 *fetchHelper;
+    NSNumber"16@0:8 *videoAspectRatio;
     NSNumber"16@0:8 *isPlaying;
     NSNumber"16@0:8 *imageView;
     NSNumber"16@0:8 *scrimView;

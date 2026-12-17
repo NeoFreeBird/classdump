@@ -28,9 +28,7 @@
     B24@0:8@"NSString"16 awaitingContent;
     B24@0:8@"NSString"16 undeclaredScrollView;
     B24@0:8@"NSString"16 measuredScrollView;
-    B24@0:8@"NSString"16 coverageStamp;
-    B24@0:8@"NSString"16 coverageSettlesAt;
-    B24@0:8@"NSString"16 restingCoverageDueAt;
+    B24@0:8@"NSString"16 coverageSchedule;
     B24@0:8@"NSString"16 $__lazy_storage_$_safeArea;
     B24@0:8@"NSString"16 appliedConfiguration;
     B24@0:8@"NSString"16 columnFABScreen;

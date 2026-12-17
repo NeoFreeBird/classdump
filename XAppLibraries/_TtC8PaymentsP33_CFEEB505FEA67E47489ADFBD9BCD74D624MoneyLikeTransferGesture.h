@@ -9,11 +9,8 @@
     /* instance variables */
     @40@0:8:16@24@32 gestureRecognizer;
     @40@0:8:16@24@32 viewController;
-    @40@0:8:16@24@32 recipient;
-    @40@0:8:16@24@32 sendExperience;
-    @40@0:8:16@24@32 paymentsContext;
-    @40@0:8:16@24@32 onTransferScheduled;
-    @40@0:8:16@24@32 onTransferCanceled;
+    @40@0:8:16@24@32 purpose;
+    @40@0:8:16@24@32 amounts;
     @40@0:8:16@24@32 overlay;
     @40@0:8:16@24@32 initialTouchY;
     @40@0:8:16@24@32 amountLocalMicro;

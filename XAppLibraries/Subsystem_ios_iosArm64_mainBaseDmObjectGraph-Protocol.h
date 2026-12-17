@@ -5,6 +5,7 @@
 
 #include "Subsystem_ios_iosArm64_mainConversationManager-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainConversationMetadataRepo-Protocol.h"
+#include "Subsystem_ios_iosArm64_mainConversationPrefetchRepo-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainConversationPreviewRepo-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainDataUsageSettingsProvider-Protocol.h"
 #include "Subsystem_ios_iosArm64_mainDmConversationDataFetcher-Protocol.h"
@@ -56,6 +57,7 @@
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainDmConversationDataFetcher> conversationDataFetcher;
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainConversationManager> conversationManager;
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainConversationMetadataRepo> conversationMetadataRepo;
+@property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainConversationPrefetchRepo> conversationPrefetchRepo;
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainConversationPreviewRepo> conversationPreviewRepo;
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainDataUsageSettingsProvider> dataUsageSettingsProvider;
 @property (nonatomic, readonly) id <Subsystem_ios_iosArm64_mainDmDebugHelper> debugHelper;

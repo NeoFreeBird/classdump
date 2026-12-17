@@ -29,6 +29,10 @@
     NSNumber"16@0:8 *conversationTimelineViewController;
     NSNumber"16@0:8 *conversationTimelineUpdater;
     NSNumber"16@0:8 *inlineComposer;
+    NSNumber"16@0:8 *sharedPostChatReplyBar;
+    NSNumber"16@0:8 *sharedPostChatReplyPresentation;
+    NSNumber"16@0:8 *sharedPostChatReplyBarFrame;
+    NSNumber"16@0:8 *sharedPostLegacyChatReplyBar;
     NSNumber"16@0:8 *statusNavigationContext;
     NSNumber"16@0:8 *sourceScribeContext;
     NSNumber"16@0:8 *controllerScribeContext;
@@ -65,6 +69,7 @@
     NSNumber"16@0:8 *grokBarButtonItem;
     NSNumber"16@0:8 *lastDisplayedFocalStatusOptions;
     NSNumber"16@0:8 *$__lazy_storage_$_titleView;
+    NSNumber"16@0:8 *$__lazy_storage_$_pinnedTitleView;
     NSNumber"16@0:8 *anatomyFeatures;
     NSNumber"16@0:8 *$__lazy_storage_$_showsOverflowMenuInBar;
     NSNumber"16@0:8 *navigationBarForwarder;

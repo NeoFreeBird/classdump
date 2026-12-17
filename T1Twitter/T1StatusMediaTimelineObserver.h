@@ -27,6 +27,7 @@
 @property (readonly, nonatomic) TFNTwitterAccount *account;
 @property (readonly, weak, nonatomic) TFNDataViewController *dataViewController;
 @property (nonatomic) _Bool trackScrollDirection;
+@property (readonly, nonatomic) id <T1StatusViewModel> lastDisplayedStatus;
 @property (readonly) unsigned long long hash;
 @property (readonly) Class superclass;
 @property (readonly, copy) NSString *description;

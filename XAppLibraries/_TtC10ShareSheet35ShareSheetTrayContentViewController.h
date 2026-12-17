@@ -5,7 +5,7 @@
 
 #include "_TtP10ShareSheet33ShareSheetPreviewProviderDelegate_-Protocol.h"
 
-@class DMUI.UserBadgesImageBuilder, ShareSheet.ConversationTrayListView, ShareSheet.SearchRowView, ShareSheet.ShareSheetActionItem _$s_Si -> _$s12CoreGraphics7CGFloatVMn _$stcSg, ShareSheet.ShareSheetActionTriggerStream, ShareSheet.ShareSheetDismissData ?, ShareSheet.ShareSheetDismissData _$sSgcSg ->, ShareSheet.ShareSheetDismissReason _$s_ -> ShareSheet.ShareSheetStateSnapshot _$s12CoreGraphics7CGFloatVMn _$sSgtcSg, ShareSheet.ShareSheetPreviewProvider ?, ShareSheet.ShareSheetTrayContentViewController.PresentationPhase, ShareSheet.ShareSheetTrayMiddleMode ?, ShareSheet.ShareSheetViewModel, ShareSheet.ShareSheetWorkerPluginPoint, ShareSheet.ShareTrayBottomBarView, Swift.Bool, _$s10TFNUISwift24BadgesImageThemeObserverCMn ?, _$s10TFNUISwift27HostingEnvironmentViewModelCMn, _$s12CoreGraphics7CGFloatVMn ?, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s7SwiftUI19UIHostingControllerCMn _$s7SwiftUI7AnyViewVMn ?, _$sSDySS DMUI.ConversationAvatarUIView, _$sSDySS _$s7Combine14AnyCancellableCMn, _$sSDySSSo6UIViewCG, _$sSDySSSo7UIImageCG, _$sSS, _$sSa -> ShareSheet.ShareSheetTrayContentViewController.ListRowFingerprint ?, _$sSayScTyyt _$ss5NeverOMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineC, _$sSo18NSLayoutConstraintCSg, _$sSo23UIActivityIndicatorViewC, _$sSo6UIViewC, _$sySa -> _$ss5Int64VMn _$sG_SaySSGACtcSg, _$sySi_So7UIImageCSgtcSg, _$syycSg, __C.CGSize _$scSg ->;
+@class DMUI.UserBadgesImageBuilder, ShareSheet.ConversationTrayListView, ShareSheet.SearchRowView, ShareSheet.ShareSheetActionItem _$s_Si -> _$s12CoreGraphics7CGFloatVMn _$stcSg, ShareSheet.ShareSheetActionTriggerStream, ShareSheet.ShareSheetDismissData ?, ShareSheet.ShareSheetDismissData _$sSgcSg ->, ShareSheet.ShareSheetDismissReason _$s_ -> ShareSheet.ShareSheetStateSnapshot _$s12CoreGraphics7CGFloatVMn _$sSgtcSg, ShareSheet.ShareSheetPreviewProvider ?, ShareSheet.ShareSheetTrayContentViewController.ListFingerprint ?, ShareSheet.ShareSheetTrayContentViewController.PresentationPhase, ShareSheet.ShareSheetTrayMiddleMode ?, ShareSheet.ShareSheetViewModel, ShareSheet.ShareSheetWorkerPluginPoint, ShareSheet.ShareTrayAutocompleteResultsPresenter, ShareSheet.ShareTrayBottomBarView, Swift.Bool, _$s10TFNUISwift24BadgesImageThemeObserverCMn ?, _$s10TFNUISwift27HostingEnvironmentViewModelCMn, _$s12CoreGraphics7CGFloatVMn ?, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$s13XAutocomplete23AutocompleteStateStreamCMn, _$s13XAutocomplete28AutocompleteTextUpdateStreamCMn, _$s13XDesignSystem30StackTrayContentViewControllerCN, _$s7SwiftUI19UIHostingControllerCMn _$s7SwiftUI7AnyViewVMn ?, _$sSDySS DMUI.ConversationAvatarUIView, _$sSDySS _$s7Combine14AnyCancellableCMn, _$sSDySSSo6UIViewCG, _$sSDySSSo7UIImageCG, _$sSS, _$sSayScTyyt _$ss5NeverOMn, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo16TIPImagePipelineC, _$sSo18NSLayoutConstraintCSg, _$sSo23UIActivityIndicatorViewC, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sySa -> _$ss5Int64VMn _$sG_SaySSGACtcSg, _$sySi_So7UIImageCSgtcSg, _$syycSg, __C.CGSize _$scSg ->;
 
 @interface ShareSheet.ShareSheetTrayContentViewController : type metadata for XDesignSystem.StackTrayContentViewController <ShareSheet.ShareSheetPreviewProviderDelegate> { // (Swift)
     /* instance variables */
@@ -20,6 +20,9 @@
     (() -> ())? onSearchActivated;
     ShareSheet.ShareSheetDismissReason  first-element-marker  -> ShareSheet.ShareSheetStateSnapshot nominal type descriptor for CoreGraphics.CGFloat _$sSgtcSg onDismissWithoutAction;
     ShareSheet.ShareSheetViewModel viewModel;
+    ShareSheet.ShareTrayAutocompleteResultsPresenter autocompleteResultsPresenter;
+    nominal type descriptor for XAutocomplete.AutocompleteStateStream autocompleteStateStream;
+    nominal type descriptor for XAutocomplete.AutocompleteTextUpdateStream autocompleteTextUpdateStream;
     nominal type descriptor for TFNUISwift.HostingEnvironmentViewModel hostingEnvironmentViewModel;
     ShareSheet.ShareSheetWorkerPluginPoint shareSheetWorkerPluginPoint;
     DMUI.UserBadgesImageBuilder userBadgesImageBuilder;
@@ -40,11 +43,12 @@
     ShareSheet.ShareSheetTrayContentViewController.PresentationPhase presentationPhase;
     Swift.Bool needsUIUpdate;
     ShareSheet.ShareSheetTrayMiddleMode ? currentMiddleMode;
-    Swift.Array -> ShareSheet.ShareSheetTrayContentViewController.ListRowFingerprint ? lastListFingerprints;
+    ShareSheet.ShareSheetTrayContentViewController.ListFingerprint ? lastListFingerprint;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
     Swift.Array empty-list Swift.Task empty-list () nominal type descriptor for Swift.Never subscriptionTasks;
     Swift.Dictionary empty-list Swift.String DMUI.ConversationAvatarUIView avatarViews;
     [Swift.String : __C.UIView] grokBotAvatarViews;
+    __C.UIView? $__lazy_storage_$_inviteFriendsTile;
     [Swift.String : __C.UIImage] badgeImages;
     Swift.Dictionary empty-list Swift.String nominal type descriptor for Combine.AnyCancellable badgeSubscriptions;
     nominal type descriptor for TFNUISwift.BadgesImageThemeObserver ? badgesThemeObserver;

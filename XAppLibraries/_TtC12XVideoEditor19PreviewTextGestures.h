@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class NSObject, Swift.Bool, XVideoEditor.PreviewGestureTarget ?, XVideoEditor.PreviewGestureTarget _$sSgyc, XVideoEditor.PreviewOverlayGestureController, XVideoEditor.PreviewOverlayOutlineView, XVideoEditor.PreviewSnapGuidesView, XVideoEditor.PreviewTextGestures.Event _$scSg ->, XVideoEditor.PreviewTextGestures._HeldOutline ?, XVideoEditor.PreviewTextGestures._Phase, XVideoEditor.PreviewTextInteraction, XVideoEditor.PreviewTextProxy ?, XVideoEditor.PreviewTextTrash ?, XVideoEditor.RecognizerFold XVideoEditor.PreviewGestureRecognizer, XVideoEditor.TextGestureTrackingView, XVideoEditor.TouchDownRecording _$s_So22UIPanGestureRecognizerCXc, XVideoEditor.TouchDownRecording _$s_So24UIPinchGestureRecognizerCXc, XVideoEditor.TouchDownRotationGestureRecognizer, XVideoEditor.VideoEditorTextProcessor ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$sSgyc, _$sSO9processor_ _$s12CoreGraphics7CGFloatVMn canvasWidthAB8perScaleSb11followsFilltSg, _$sSS, _$sSa -> __C.CGRect _$sG XVideoEditor.PreviewGestureTarget _$s_AAtc, _$sSbSa -> __C.CGPoint _$sGc, _$sSi, _$sSo22UITapGestureRecognizerC, _$sSo6UIViewC, _$sySbcSg, _$syyc, _$syyycc, __C.CGPoint, __C.CGPoint _$scSg ->, __C.CGRect _$syc;
+@class NSObject, Swift.Bool, XVideoEditor.PreviewGestureTarget ?, XVideoEditor.PreviewGestureTarget _$sSgyc, XVideoEditor.PreviewOverlayGestureController, XVideoEditor.PreviewOverlayOutlineView, XVideoEditor.PreviewSnapGuidesView, XVideoEditor.PreviewTextGestures.Event _$scSg ->, XVideoEditor.PreviewTextGestures._HeldOutline ?, XVideoEditor.PreviewTextGestures._Phase, XVideoEditor.PreviewTextInteraction, XVideoEditor.PreviewTextProxy ?, XVideoEditor.PreviewTextTrash ?, XVideoEditor.RecognizerFold XVideoEditor.PreviewGestureRecognizer, XVideoEditor.TextGestureTrackingView, XVideoEditor.TextProcessor ?, XVideoEditor.TouchDownRecording _$s_So22UIPanGestureRecognizerCXc, XVideoEditor.TouchDownRecording _$s_So24UIPinchGestureRecognizerCXc, XVideoEditor.TouchDownRotationGestureRecognizer, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$sSgyc, _$sSO9processor_ _$s12CoreGraphics7CGFloatVMn canvasWidthAB8perScaleSb11followsFilltSg, _$sSS, _$sSa -> __C.CGRect _$sG XVideoEditor.PreviewGestureTarget _$s_AAtc, _$sSbSa -> __C.CGPoint _$sGc, _$sSi, _$sSo22UITapGestureRecognizerC, _$sSo6UIViewC, _$sySbcSg, _$syyc, _$syyycc, __C.CGPoint, __C.CGPoint _$scSg ->, __C.CGRect _$syc;
 
 @interface XVideoEditor.PreviewTextGestures : NSObject <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -23,7 +23,7 @@
     XVideoEditor.PreviewTextInteraction interaction;
     Swift.Bool offersTrash;
     ((Swift.Bool) -> ())? onTextReachesBelowCanvasChanged;
-    XVideoEditor.VideoEditorTextProcessor ? restingOutline;
+    XVideoEditor.TextProcessor ? restingOutline;
     __C.UITapGestureRecognizer tap;
     XVideoEditor.TouchDownRecording _$s_So22UIPanGestureRecognizerCXc pan;
     XVideoEditor.TouchDownRecording _$s_So24UIPinchGestureRecognizerCXc pinch;

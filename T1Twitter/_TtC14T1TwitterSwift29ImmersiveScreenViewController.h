@@ -61,6 +61,7 @@
 - (id)scribePage;
 - (id)scribeSection;
 - (_Bool)scribesScreenshots;
+- (_Bool)scribesPageEvents;
 - (void)handleDismissGesture:(id)gesture;
 - (_Bool)gestureRecognizerShouldBegin:(id)begin;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

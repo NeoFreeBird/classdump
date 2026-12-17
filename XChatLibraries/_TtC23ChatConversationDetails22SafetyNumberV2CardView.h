@@ -3,7 +3,7 @@
 #define _TtC23ChatConversationDetails22SafetyNumberV2CardView_h
 @import Foundation;
 
-@class ChatConversationDetails.SafetyNumberV2DigitsView, ChatConversationDetails.SafetyNumberV2QRCodeView, ChatConversationDetails.SafetyNumbers ?, UIView, _$sSo11UIImageViewC, _$sSo23UIActivityIndicatorViewC, _$sySScSg;
+@class ChatConversationDetails.SafetyNumberV2DigitsView, ChatConversationDetails.SafetyNumberV2QRCodeView, ChatConversationDetails.SafetyNumbers ?, UIView, _$sSo11UIImageViewC, _$sSo23UIActivityIndicatorViewC, _$sSo7UILabelC, _$sySScSg;
 
 @interface ChatConversationDetails.SafetyNumberV2CardView : UIView { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     __C.UIActivityIndicatorView activityIndicator;
     ChatConversationDetails.SafetyNumberV2DigitsView digitsView;
     __C.UIImageView errorIconView;
+    __C.UILabel errorLabel;
     ChatConversationDetails.SafetyNumberV2QRCodeView qrCodeView;
     ChatConversationDetails.SafetyNumbers ? safetyNumbers;
 }

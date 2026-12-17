@@ -5,7 +5,7 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class XSports.HockeyRinkView, XSports.SportsGameScoreboardView XSports.NHLGameState, XSports.SportsHeroHighlightsSlot ?, XSports.SportsLastPlayBarView, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSo16TIPImagePipelineCSg, _$sySScSg;
+@class Swift.Bool, XSports.HockeyRinkView, XSports.SportsGameScoreboardView XSports.NHLGameState, XSports.SportsHeroHighlightsSlot ?, XSports.SportsLastPlayBarView, _$s12CoreGraphics7CGFloatVMn, _$sSSSg, _$sSo16TIPImagePipelineCSg, _$sySScSg;
 
 @interface XSports.NHLGameHeroView : XSports.MeasurableView { // (Swift)
     /* instance variables */
@@ -15,7 +15,8 @@
     XSports.HockeyRinkView rinkView;
     XSports.SportsLastPlayBarView lastPlayBarView;
     XSports.SportsHeroHighlightsSlot ? highlights;
-    nominal type descriptor for CoreGraphics.CGFloat minimizeProgress;
+    nominal type descriptor for CoreGraphics.CGFloat coverProgress;
+    Swift.Bool isGameInProgress;
     Swift.String? lastPlayID;
 }
 

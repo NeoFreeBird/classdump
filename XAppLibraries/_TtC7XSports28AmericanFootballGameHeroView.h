@@ -5,13 +5,12 @@
 
 #include "_TtC7XSports14MeasurableView.h"
 
-@class Swift.Bool, XSports.AmericanFootballFieldView, XSports.AmericanFootballGameHeroView.MorphMetrics ?, XSports.AmericanFootballGameHeroView.ScoreData ?, XSports.AmericanFootballImpactPlayAnimationView, XSports.AmericanFootballLastPlayBarView, XSports.NFLGameHeroReminderBarView, XSports.SportsAnimatedScoreLabel, XSports.SportsHeroHighlightsSlot ?, XSports.SportsTeam _$scSg ->, XSports.TeamSideViews, _$s10Foundation3URLVMn ?, _$s10Foundation3URLVMn _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s12CoreGraphics7CGFloatVMn _$s8logoSize_So6UIFontC4fonttSg, _$sSi, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sySbcSg, __C.UIEdgeInsets;
+@class Swift.Bool, XSports.AmericanFootballFieldView, XSports.AmericanFootballGameHeroView.MorphMetrics ?, XSports.AmericanFootballGameHeroView.ScoreData ?, XSports.AmericanFootballImpactPlayAnimationView, XSports.AmericanFootballLastPlayBarView, XSports.SportsAnimatedScoreLabel, XSports.SportsHeroHighlightsSlot ?, XSports.SportsTeam _$scSg ->, XSports.TeamSideViews, _$s10Foundation3URLVMn ?, _$s10Foundation3URLVMn _$scSg ->, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s12CoreGraphics7CGFloatVMn _$s8logoSize_So6UIFontC4fonttSg, _$sSi, _$sSo11UIImageViewC, _$sSo16TIPImagePipelineCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sySbcSg, __C.UIEdgeInsets;
 
 @interface XSports.AmericanFootballGameHeroView : XSports.MeasurableView { // (Swift)
     /* instance variables */
     XSports.AmericanFootballFieldView fieldView;
     XSports.AmericanFootballLastPlayBarView lastPlayBarView;
-    XSports.NFLGameHeroReminderBarView reminderBarView;
     XSports.AmericanFootballImpactPlayAnimationView impactOverlay;
     Swift.Bool showsField;
     XSports.SportsTeam _$scSg -> onSelectTeam;

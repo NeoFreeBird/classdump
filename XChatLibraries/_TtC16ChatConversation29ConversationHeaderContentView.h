@@ -5,7 +5,7 @@
 
 #include "UITextViewDelegate-Protocol.h"
 
-@class ChatConversation.ConversationHeaderViewModel ?, ChatUI.AffiliateBadgeView, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem6ButtonCMn, _$sSa -> ChatConversation.ConversationHeaderCircularActionButton, _$sSo10UITextViewC, _$sSo22UITapGestureRecognizerCSg, _$sSo7UILabelC;
+@class ChatConversation.ConversationHeaderViewModel ?, ChatUI.AffiliateBadgeView, ChatUI.MessageSurfaceStyle, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem6ButtonCMn, _$sSa -> ChatConversation.ConversationHeaderCircularActionButton, _$sSo10UITextViewC, _$sSo22UITapGestureRecognizerCSg, _$sSo7UILabelC;
 
 @interface ChatConversation.ConversationHeaderContentView : UIView <UITextViewDelegate> { // (Swift)
     /* instance variables */
@@ -16,6 +16,7 @@
     ChatUI.AffiliateBadgeView titleBadgeView;
     Swift.Array -> ChatConversation.ConversationHeaderCircularActionButton circularActionViews;
     nominal type descriptor for CoreGraphics.CGFloat lastDescriptionWidth;
+    ChatUI.MessageSurfaceStyle surfaceStyle;
     ChatConversation.ConversationHeaderViewModel ? viewModel;
     __C.UITapGestureRecognizer? $__lazy_storage_$_descriptionTapRecognizer;
 }

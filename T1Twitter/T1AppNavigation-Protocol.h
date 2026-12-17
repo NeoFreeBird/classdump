@@ -174,10 +174,10 @@
 - (void)showContributeToBirdwatchWithTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchContributionFormWithTweetId:(long long)id source:(long long)source;
 - (void)showBirdwatchContributionFormWithTweetId:(long long)id source:(long long)source;
-- (void)showBirdwatchNotesForTweetId:(long long)id source:(long long)source;
-- (void)showBirdwatchNotesForTweetId:(long long)id source:(long long)source;
-- (void)showBirdwatchNoteForNoteId:(long long)id source:(long long)source;
-- (void)showBirdwatchNoteForNoteId:(long long)id source:(long long)source;
+- (void)showBirdwatchNotesForTweetId:(long long)id ratingSource:(id)source source:(long long)source;
+- (void)showBirdwatchNotesForTweetId:(long long)id ratingSource:(id)source source:(long long)source;
+- (void)showBirdwatchNoteForNoteId:(long long)id ratingSource:(id)source source:(long long)source;
+- (void)showBirdwatchNoteForNoteId:(long long)id ratingSource:(id)source source:(long long)source;
 - (void)shouldBirdwatchSuggestionForSuggestionId:(long long)id source:(long long)source;
 - (void)shouldBirdwatchSuggestionForSuggestionId:(long long)id source:(long long)source;
 - (void)showBirdwatchTimelineForTabId:(id)id source:(long long)source;

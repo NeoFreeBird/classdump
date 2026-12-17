@@ -11,6 +11,7 @@
     [Swift.String : Swift.String] contextParams;
     Swift.String? scribeID;
     Swift.Bool didAppear;
+    Swift.Bool isLingerActive;
     [Swift.String : Swift.String]? appearParams;
     [Swift.String : Swift.String]? disappearParams;
     Swift.Array -> JetfuelSDK.ScribeVisibilityTracker.LingerTask lingerTasks;

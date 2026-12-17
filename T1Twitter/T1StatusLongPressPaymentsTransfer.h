@@ -8,6 +8,7 @@
 @interface T1StatusLongPressPaymentsTransfer : NSObject // (Swift)
 
 /* class methods */
++ (void)startObservingPurchaseStorefront;
 + (_Bool)presentFromLikeIfEligibleForStatus:(id)status account:(id)account from:(id)from sourceView:(id)view scribeContext:(id)context;
 + (_Bool)presentFromAvatarIfEligibleForUser:(id)user account:(id)account from:(id)from sourceView:(id)view scribeContext:(id)context;
 + (_Bool)isAvatarLongPressEligibleForAccount:(id)account fromUser:(id)user;

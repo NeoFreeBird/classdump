@@ -37,6 +37,7 @@
 - (id)_tui_resolvedMediaEntityAfterAppearanceChange:(_Bool)change;
 - (void)traitCollectionDidChange:(id)change;
 - (void)didMoveToWindow;
+- (void)_tui_darkVariantsEnabledDidChange:(id)change;
 - (void)tui_fetchHelper:(id)helper didFailToLoadImageWithError:(id)error;
 - (void)currentViewModelWillChange:(id)change;
 - (void)currentViewModelDidChange:(id)change;

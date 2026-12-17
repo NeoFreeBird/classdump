@@ -32,6 +32,7 @@
     Swift.Bool holdsReplacedRowsBack;
     Swift.Bool showsTopPillWhileScrolling;
     Swift.Bool keepsTopPillWhileHidden;
+    Swift.Bool launchClockStartsWhileInactive;
     TwitterHomeFeatureImplementation.TimelineEngineViewportAwareLaunchScribe ? viewportAwareLaunchScribe;
     TwitterHomeFeatureImplementation.TimelineEngineBackgroundFetch ? backgroundFetch;
     Swift.Bool answersHeldRefreshesOnRelease;

@@ -3,7 +3,7 @@
 #define _TtC12XVideoEditor18SongPillMenuButton_h
 @import Foundation;
 
-@class Swift.Bool, UIButton, XVideoEditor.CatalogSongSummary ?, XVideoEditor.CatalogSongSummary _$scSg ->, XVideoEditor.EditorStrings.SongMenu, XVideoEditor.MusicBookmarks, XVideoEditor.SongPillMenuButton._MenuContent ?, XVideoEditor.SongPillView ?, _$s7Combine14AnyCancellableCMn ?, _$sSo16TIPImagePipelineCSg, _$sSo16TIPImagePipelineCyScMYcc, _$sySSScMYcc;
+@class Swift.Bool, UIButton, XVideoEditor.CatalogSongSummary ?, XVideoEditor.CatalogSongSummary _$scSg ->, XVideoEditor.EditorStrings.SongMenu, XVideoEditor.MusicBookmarks, XVideoEditor.MusicCoverLoader ?, XVideoEditor.MusicCoverLoader _$syScMYcc, XVideoEditor.SongPillMenuButton._MenuContent ?, XVideoEditor.SongPillView ?, _$s7Combine14AnyCancellableCMn ?, _$sySSScMYcc;
 
 @interface XVideoEditor.SongPillMenuButton : UIButton { // (Swift)
     /* instance variables */
@@ -13,10 +13,10 @@
     XVideoEditor.MusicBookmarks _bookmarks;
     XVideoEditor.EditorStrings.SongMenu _strings;
     Swift.Bool _customRowAvailable;
-    @Swift.MainActor () -> __C.TIPImagePipeline _makeArtwork;
+    XVideoEditor.MusicCoverLoader _$syScMYcc _makeCovers;
     @Swift.MainActor (Swift.String) -> () _showToast;
     XVideoEditor.SongPillView ? _pill;
-    __C.TIPImagePipeline? $__lazy_storage_$__artwork;
+    XVideoEditor.MusicCoverLoader ? $__lazy_storage_$__covers;
     XVideoEditor.SongPillMenuButton._MenuContent ? _menuContent;
     nominal type descriptor for Combine.AnyCancellable ? _subscription;
 }

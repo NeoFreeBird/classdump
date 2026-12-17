@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift17GlassAudioDockBar_h
 @import Foundation;
 
-@class NSObject, _$s17TwitterLongformUI20AudioPlayerViewModelCMn, _$s17TwitterLongformUI28AudioPlayerViewModelDelegateMp ?, _$s9GlassDock0B10PlayerViewCMn, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo11UIImageViewC, _$sSo6UIViewC;
+@class NSObject, _$s17TwitterLongformUI20AudioPlayerViewModelCMn, _$s17TwitterLongformUI28AudioPlayerViewModelDelegateMp ?, _$s9GlassDock0B10PlayerViewCMn, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo022TUIProfileImageVariantB4ViewC, _$sSo6UIViewC;
 
 @interface T1TwitterSwift.GlassAudioDockBar : NSObject { // (Swift)
     /* instance variables */
@@ -12,7 +12,7 @@
     nominal type descriptor for TwitterLongformUI.AudioPlayerViewModel viewModel;
     Swift.String? authorHandle;
     __C.UIView tileView;
-    __C.UIImageView coverImageView;
+    __C.TUIProfileImageVariantImageView coverImageView;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
 }
 

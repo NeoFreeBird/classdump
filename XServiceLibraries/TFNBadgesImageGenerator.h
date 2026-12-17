@@ -11,6 +11,9 @@
 
 @property (nonatomic, retain) TIPImagePipeline *imagePipeline;
 
+/* class methods */
++ (id)imageVariantsDidChangeNotification;
+
 /* instance methods */
 - (id)imageWithBadges:(id)badges;
 - (id)imageWithBadges:(id)badges onDark:(_Bool)dark;

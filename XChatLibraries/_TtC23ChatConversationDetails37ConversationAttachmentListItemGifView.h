@@ -3,17 +3,18 @@
 #define _TtC23ChatConversationDetails37ConversationAttachmentListItemGifView_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationAttachmentListItemNeedsResolvingView, ChatUI.AttachmentLoadingIndicatorView, ChatUI.AttachmentMediaService ?, ChatUI.MessageAttachmentErrorView, ChatUtilities.AttachmentMediaLoadCoordinator, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC;
+@class ChatConversationDetails.ConversationAttachmentListItemNeedsResolvingView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MediaLoadingView, ChatUI.MessageAttachmentErrorView, ChatUtilities.AttachmentMediaLoadCoordinator, UIView, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC;
 
 @interface ChatConversationDetails.ConversationAttachmentListItemGifView : UIView { // (Swift)
     /* instance variables */
     __C.UIImageView imageView;
     ChatUI.MessageAttachmentErrorView errorView;
     ChatConversationDetails.ConversationAttachmentListItemNeedsResolvingView needsResolvingView;
-    ChatUI.AttachmentLoadingIndicatorView loadingIndicator;
+    ChatUI.MediaLoadingView loadingView;
     ChatUI.AttachmentMediaService ? attachmentMediaService;
     nominal type descriptor for Combine.AnyCancellable ? imageRequest;
     ChatUtilities.AttachmentMediaLoadCoordinator mediaLoadCoordinator;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_mediaFadeIn;
 }
 
 /* instance methods */

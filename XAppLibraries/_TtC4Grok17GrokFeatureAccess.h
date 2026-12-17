@@ -56,6 +56,7 @@
     Swift.Bool? $__lazy_storage_$_isGrokUnifyCodeBlockParityEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyTableParityEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyToolCardsParityEnabled;
+    Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayInlineCitationsEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayImageEditEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayImagineImageGenEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUnifyGatewayImagineVideoGenEnabled;
@@ -87,7 +88,6 @@
     Swift.Bool? $__lazy_storage_$_isGrokUpsellGrokSubscriptionLookupEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUpsellFreeOffersExcludeSuperGrokEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokUpsellGrokAppDeeplinkEnabled;
-    Swift.Bool? $__lazy_storage_$_isUnifiedPaywallEnabled;
     Swift.Bool? $__lazy_storage_$_isGrokMarkdownChirpFontEnabled;
     Swift.Bool? $__lazy_storage_$_isSharedMarkdownRendererEnabled;
     Swift.Bool? $__lazy_storage_$_isVoiceOverConversationVirtualizationEnabled;

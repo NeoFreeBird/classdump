@@ -19,10 +19,17 @@
 + (id)contributionViewControllerWithStatusId:(long long)id account:(id)account;
 + (id)contributionFormViewControllerWithStatusId:(long long)id account:(id)account;
 + (id)requestViewControllerWithStatusId:(long long)id account:(id)account;
++ (id)validatedRatingSource:(id)source;
++ (id)ratingSourceFromURLString:(id)urlstring;
++ (id)_t1_URLByAppendingRatingSource:(id)source toURL:(id)url;
++ (id)tweetConsumptionURLWithStatusId:(long long)id ratingSource:(id)source;
++ (id)noteURLWithNoteId:(long long)id ratingSource:(id)source;
 + (id)tweetConsumptionViewControllerWithStatusId:(long long)id account:(id)account;
++ (id)tweetConsumptionViewControllerWithStatusId:(long long)id ratingSource:(id)source account:(id)account;
 + (id)suggestionViewControllerWithSuggestionId:(long long)id account:(id)account;
 + (id)historyViewControllerWithAlias:(id)alias account:(id)account;
 + (id)noteViewControllerWithNoteId:(long long)id account:(id)account;
++ (id)noteViewControllerWithNoteId:(long long)id ratingSource:(id)source account:(id)account;
 
 /* instance methods */
 - (id)initWithAccount:(id)account rootURL:(id)url;

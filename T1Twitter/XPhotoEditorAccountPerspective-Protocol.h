@@ -3,6 +3,8 @@
 #define XPhotoEditorAccountPerspective_Protocol_h
 @import Foundation;
 
+@class NSArray;
+
 @protocol XPhotoEditorAccountPerspective
 
 @required
@@ -16,6 +18,7 @@
 @property (nonatomic, readonly) _Bool isMediaAllowDownloadSettingAvailable;
 @property (nonatomic, readonly) _Bool isBlockGrokModificationsSettingAvailable;
 @property (nonatomic, readonly) _Bool userCanAccessInAppGrok;
+@property (nonatomic, readonly) NSArray *textFontList;
 
 @optional
 

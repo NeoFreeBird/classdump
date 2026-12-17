@@ -9,7 +9,6 @@
     /* instance variables */
     __C.NSLock lock;
     T1TwitterSwift.ComplatFeatureSwitchSnapshot snapshot;
-    Swift.String? impressedAccountID;
     Swift.String? lastActiveAccountID;
     [__C.NSObject] observerTokens;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? storefrontTask;

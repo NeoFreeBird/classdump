@@ -22,6 +22,7 @@
 @property (nonatomic, readonly) _Bool isVerified;
 @property (nonatomic, readonly) NSString *name;
 @property (nonatomic, readonly) Subsystem_ios_iosArm64_mainUserPcfLabel *parodyCommentaryFanLabel;
+@property (nonatomic, readonly) NSString *profileBackgroundPhotoDarkUrl;
 @property (nonatomic, readonly) NSString *profileBackgroundPhotoUrl;
 @property (nonatomic, readonly) NSString *profileDescription;
 @property (nonatomic, readonly) NSString *profileImageDarkUrl;

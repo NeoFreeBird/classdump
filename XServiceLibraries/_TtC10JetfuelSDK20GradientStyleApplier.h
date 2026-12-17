@@ -8,7 +8,6 @@
 @interface JetfuelSDK.GradientStyleApplier : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String styleType;
-    Swift.String layerName;
 }
 
 @end

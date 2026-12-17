@@ -46,6 +46,7 @@
 - (_Bool)grokBotsInboxAvatarAnimationEnabled;
 - (_Bool)grokBotsRequiresAccountLinkEnabled;
 - (int)grokBotsTranscriptPageSize;
+- (_Bool)groupReactionTargetedNotifyEnabled;
 - (_Bool)groupSeenCountsEnabled;
 - (_Bool)imageAlphaMatteEnabled;
 - (int)inboxConversationEventLimit;
@@ -97,6 +98,7 @@
 - (_Bool)passcodeSingleFieldInputEnabled;
 - (int)peekColdInboxSuggestionsMaxConvos;
 - (_Bool)phoneInviteEnabled;
+- (_Bool)pqDeviceTransferEnabled;
 - (_Bool)readReceiptsSettingEnabled;
 - (_Bool)realmMigrationLocalKeyFallbackEnabled;
 - (int)recentUsernameChangeDays;
@@ -109,6 +111,7 @@
 - (_Bool)sendGifsAsVideos;
 - (int)sendSignatureProtocolVersion;
 - (int)shareSheetLinkPartnerPercent;
+- (double)shareSheetPriorShareWeight;
 - (_Bool)shouldSendAdditionalReplyPreviewValidation;
 - (long long)signatureRequiredAfterSeqNum;
 - (_Bool)thirdPartyAppEnforceBindingSignature;
@@ -119,6 +122,8 @@
 - (_Bool)validatePrivPubOnLoad;
 - (_Bool)verifiedToPremiumEnabled;
 - (_Bool)voiceMessagesTranscriptionEnabled;
+- (_Bool)watermarkWipeIdEnabled;
+- (_Bool)xdsConversationDetailsEnabled;
 
 @optional
 

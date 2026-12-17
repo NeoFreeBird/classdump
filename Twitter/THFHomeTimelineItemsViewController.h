@@ -13,6 +13,7 @@
 #include "THFActiveContentViewControllerDelegate-Protocol.h"
 #include "THFHomePullToRefreshLandingDelegate-Protocol.h"
 #include "THFHomeShimmerCrossfade.h"
+#include "THFHomeTimelineJumpBack.h"
 #include "THFHomeTimelineRefreshFade.h"
 #include "THFHomeTimelineScrollBackOffer.h"
 #include "THFHomeTimelineUndoOffer.h"
@@ -54,6 +55,7 @@
     _Bool _userIsPullingToRefresh;
     THFHomeTimelineUndoOffer *_undoOffer;
     THFHomeTimelineScrollBackOffer *_scrollBackOffer;
+    THFHomeTimelineJumpBack *_jumpBack;
     _Bool _rowsWithoutVerticalSafeArea;
 }
 
@@ -153,6 +155,8 @@
 - (void)scrollViewWillBeginDragging:(id)dragging;
 - (void)scrollViewDidScroll:(id)scroll;
 - (_Bool)scrollViewShouldScrollToTop:(id)top;
+- (_Bool)scrollViewShouldProgrammaticallyScrollToTop:(id)top;
+- (_Bool)scrollsBackOnJumpToTopTapFrom:(long long)from;
 - (void)tfn_contentScrollViewDidScrollToTop:(id)top;
 - (void)scrollViewWillEndDragging:(id)dragging withVelocity:(struct CGPoint { double x0; double x1; })velocity targetContentOffset:(inout struct CGPoint { double x0; double x1; } *)offset;
 - (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;

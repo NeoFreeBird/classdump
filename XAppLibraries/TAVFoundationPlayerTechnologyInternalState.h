@@ -34,6 +34,7 @@
 @property (weak, nonatomic) AVPlayerItem *failureErrorLogItem;
 @property (copy, nonatomic) AVPlayerItemErrorLog *failureErrorLog;
 @property (copy, nonatomic) TAVPerformanceState *performanceStateAtLastRequestCountChange;
+@property (nonatomic) double seekPlaybackStartForwardBufferDuration;
 
 /* instance methods */
 - (id)init;

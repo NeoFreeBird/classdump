@@ -12,6 +12,7 @@
 - (void)viewDidLayoutSubviews;
 - (void)viewWillAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
+- (void)viewDidDisappear:(_Bool)disappear;
 
 @end
 

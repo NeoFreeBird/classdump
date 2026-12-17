@@ -3,12 +3,11 @@
 #define _TtC14TFSTwitterCore21GraphQLTransportCache_h
 @import Foundation;
 
-@class GraphQLActions.GraphQLTransport ?, _$sSo6NSLockC, _TtCs12_SwiftObject;
+@class XUtilities.Atomic GraphQLActions.GraphQLTransport ?, _TtCs12_SwiftObject;
 
 @interface TFSTwitterCore.GraphQLTransportCache : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    __C.NSLock lock;
-    GraphQLActions.GraphQLTransport ? transport;
+    XUtilities.Atomic GraphQLActions.GraphQLTransport ? transport;
 }
 
 @end

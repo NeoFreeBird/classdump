@@ -5,7 +5,7 @@
 
 #include "T1PlayerFactory.h"
 
-@class NSMutableArray, NSMutableDictionary, NSObject, TAVWallTime;
+@class NSMutableArray, NSMutableDictionary, NSObject, TAVPlayer, TAVWallTime, TFNDataViewController;
 
 @interface T1VideoPrecacher : NSObject
 
@@ -14,6 +14,8 @@
 @property (readonly, nonatomic) NSMutableArray *recentlyCachedVideos;
 @property (nonatomic) unsigned long long lastIndex;
 @property (retain, nonatomic) TAVWallTime *playerCreationTimestamp;
+@property (weak, nonatomic) TAVPlayer *lastCreatedPlayer;
+@property (weak, nonatomic) TFNDataViewController *lastDataViewController;
 @property (readonly, nonatomic) unsigned long long precachedPlayerCount;
 
 /* class methods */
@@ -30,7 +32,7 @@
 - (id)_t1_keysOfNotActivePlayers;
 - (_Bool)_t1_precachingEnabledForMediaForwardStatus:(id)status withAccount:(id)account;
 - (_Bool)_t1_precachingEnabledForEntity:(id)entity withAccount:(id)account;
-- (void)precacheVideosForStatuses:(id)statuses withAccount:(id)account withDataViewController:(id)controller;
+- (_Bool)precacheVideosForStatuses:(id)statuses withAccount:(id)account withDataViewController:(id)controller isRerun:(_Bool)rerun deferredStatuses:(id)statuses;
 - (id)_t1_unifiedCardPlayerIdentifiableForStatus:(id)status;
 - (id)_t1_playerSessionProducersForStatus:(id)status account:(id)account;
 - (id)_t1_scribeContextForStatus:(id)status withDataViewController:(id)controller;

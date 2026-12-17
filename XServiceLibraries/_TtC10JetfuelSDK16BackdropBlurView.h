@@ -3,13 +3,14 @@
 #define _TtC10JetfuelSDK16BackdropBlurView_h
 @import Foundation;
 
-@class UIView, _$s12CoreGraphics7CGFloatVMn, _$sSo11UIImageViewC, __C.CGRect;
+@class UIView, _$s12CoreGraphics7CGFloatVMn, _$sSi, _$sSo11UIImageViewC, __C.CGRect;
 
 @interface JetfuelSDK.BackdropBlurView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for CoreGraphics.CGFloat radius;
     __C.UIImageView content;
     __C.CGRect capturedGeometry;
+    Swift.Int captureGeneration;
 }
 
 /* instance methods */

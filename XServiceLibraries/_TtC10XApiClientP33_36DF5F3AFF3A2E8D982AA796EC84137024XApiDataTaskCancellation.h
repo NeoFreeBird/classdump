@@ -7,9 +7,7 @@
 
 @interface XApiClient.(XApiDataTaskCancellation in _36DF5F3AFF3A2E8D982AA796EC841370) : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    B24@0:8@"NSString"16 lock;
-    B24@0:8@"NSString"16 task;
-    B24@0:8@"NSString"16 isCancelled;
+    B24@0:8@"NSString"16 state;
 }
 
 @end

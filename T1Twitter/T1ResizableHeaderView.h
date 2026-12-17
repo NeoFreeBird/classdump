@@ -80,6 +80,7 @@
 - (void)setBannerImage:(id)image animateFadeIn:(_Bool)in;
 - (id)_t1_makeButtonStackView;
 - (void)_t1_rebuildButtonStackViewsIfNeeded;
+- (void)_t1_updateBannerBlurReduceTransparencyStyle;
 - (double)preferredHeightForWidth:(double)width traitCollection:(id)collection;
 - (void)recalculatePreferredSize;
 - (void)updateBannerAccessibility;

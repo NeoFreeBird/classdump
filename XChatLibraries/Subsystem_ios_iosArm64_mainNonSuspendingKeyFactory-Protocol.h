@@ -8,6 +8,10 @@
 @required
 
 /* required instance methods */
+- (id)computePqSharedSecretReceiverPqPrivateKey:(id)key ciphertext:(id)ciphertext;
+- (id)computePqSharedSecretReceiverPqPrivateKey:(id)key ciphertext:(id)ciphertext;
+- (id)computePqSharedSecretSenderPqPublicKey:(id)key;
+- (id)computePqSharedSecretSenderPqPublicKey:(id)key;
 - (id)computeSharedSecretPublicKey:(id)key privateKey:(id)key;
 - (id)computeSharedSecretPublicKey:(id)key privateKey:(id)key;
 - (id)decryptBytesWithPrivateKeyKeyPair:(id)pair pqKeyPair:(id)pair bytes:(id)bytes;
@@ -15,10 +19,13 @@
 - (id)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes;
 - (id)encryptBytesWithPublicKeyPublicKey:(id)key pqPublicKey:(id)key bytes:(id)bytes;
 - (id)generateConversationKey;
+- (id)generateHybridKeyPair;
 - (id)generateKeyPairPurpose:(id)purpose;
 - (id)generateKeyPairPurpose:(id)purpose;
 - (id)getKeyPairFromPrivateKeyBytesPrivateKeyBytes:(id)bytes;
 - (id)getKeyPairFromPrivateKeyBytesPrivateKeyBytes:(id)bytes;
+- (id)getPqKeyPairFromSeedSeed:(id)seed;
+- (id)getPqKeyPairFromSeedSeed:(id)seed;
 - (id)getValidPrivateKeyBytesFromRandomBytesSeed:(id)seed;
 - (id)getValidPrivateKeyBytesFromRandomBytesSeed:(id)seed;
 - (_Bool)isSignatureValidPublicKey:(id)key signature:(id)signature payload:(id)payload;

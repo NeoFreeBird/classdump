@@ -3,7 +3,7 @@
 #define _TtC19ChatMessageComposer35MessageComposerQuickComposerContent_h
 @import Foundation;
 
-@class ChatMessageComposer.ComposerCharacterCountView, ChatMessageComposer.ComposerHeaderView, ChatMessageComposer.ComposerTextView, ChatMessageComposer.MessageComposerQuickComposerVoiceTakeoverView, ChatMessageComposer.MessageComposerViewModel ?, ChatUI.ChatColorProviding, NSObject, QuickComposer.QuickComposerContentID, QuickComposer.QuickComposerContext ?, QuickComposer.QuickComposerMetrics, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSD -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerQuickComposerActionButton, _$sSi, _$sSo17UIDropInteractionC, _$sSo6UIViewC, _$sSo7UIColorCSg, _$syycSg;
+@class ChatMessageComposer.ComposerCharacterCountView, ChatMessageComposer.ComposerHeaderView, ChatMessageComposer.ComposerTextView, ChatMessageComposer.MessageComposerQuickComposerVoiceTakeoverView, ChatMessageComposer.MessageComposerViewModel ?, ChatUI.ChatColorProviding, NSObject, QuickComposer.QuickComposerContentID, QuickComposer.QuickComposerContext ?, QuickComposer.QuickComposerMetrics, Swift.Bool, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sSD -> ChatMessageComposer.MessageComposerActionIdentifier ChatMessageComposer.MessageComposerQuickComposerActionButton, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSi, _$sSo17UIDropInteractionC, _$sSo6UIViewC, _$sSo7UIColorCSg, _$syycSg;
 
 @interface ChatMessageComposer.MessageComposerQuickComposerContent : NSObject { // (Swift)
     /* instance variables */
@@ -26,6 +26,7 @@
     Swift.Bool isFocusPending;
     (() -> ())? whenReady;
     nominal type descriptor for Combine.AnyCancellable ? autocompleteResultsSubscription;
+    Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
     Swift.Bool isShowingAutocompleteResults;
 }
 

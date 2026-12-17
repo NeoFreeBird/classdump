@@ -7,7 +7,7 @@
 #include "UIViewControllerTransitioningDelegate-Protocol.h"
 #include "XDSPresentationSourceReceiving-Protocol.h"
 
-@class NSArray, Swift.Bool, UIViewController, XDesignSystem.PresenterInterfaceStyleAdoption, XDesignSystem.TrayAnchorMorphTransition ?, XDesignSystem.TrayConfiguration, XDesignSystem.TrayContainerView ?, XDesignSystem.TrayContentViewController, XDesignSystem.TrayContextualTransition ?, XDesignSystem.TrayManagerView ?, XDesignSystem.TrayManagerViewController.DismissTrigger ?, XDesignSystem.TrayMorph ?, XDesignSystem.TrayNavigationViewController, _$s12CoreGraphics7CGFloatVMn, _$sSa -> __C.CGRect ?, _$sSo11UIResponderCSgXw, _$sSo12UIScrollViewCSgXw, _$sSo22UIPanGestureRecognizerCSg, _$sSo22UITapGestureRecognizerCSg, _$sSo22UIViewPropertyAnimatorCSg, _$sSo22UIViewPropertyAnimatorCSgXw, _$syycSg, __C.CGAffineTransform, __C.CGPoint ?, __C.CGRect;
+@class NSArray, Swift.Bool, UIViewController, XDesignSystem.PresenterInterfaceStyleAdoption, XDesignSystem.TrayAnchorMorphTransition ?, XDesignSystem.TrayConfiguration, XDesignSystem.TrayContainerView ?, XDesignSystem.TrayContentViewController, XDesignSystem.TrayContextualTransition ?, XDesignSystem.TrayHighFrameRateRequest, XDesignSystem.TrayManagerView ?, XDesignSystem.TrayManagerViewController.DismissTrigger ?, XDesignSystem.TrayMorph ?, XDesignSystem.TrayNavigationViewController, _$s12CoreGraphics7CGFloatVMn, _$sSa -> __C.CGRect ?, _$sSo11UIResponderCSgXw, _$sSo12UIScrollViewCSgXw, _$sSo22UIPanGestureRecognizerCSg, _$sSo22UITapGestureRecognizerCSg, _$sSo22UIViewPropertyAnimatorCSg, _$sSo22UIViewPropertyAnimatorCSgXw, _$syycSg, __C.CGAffineTransform, __C.CGPoint ?, __C.CGRect;
 
 @interface XDesignSystem.TrayManagerViewController : UIViewController <UIViewControllerTransitioningDelegate, XDSPresentationSourceReceiving, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -46,6 +46,7 @@
     Swift.Bool panTouchBeganOnCardDragChrome;
     Swift.Bool panDidDismissKeyboard;
     weak __C.UIScrollView? panLockedScrollRegion;
+    XDesignSystem.TrayHighFrameRateRequest highFrameRateRequest;
     Swift.Bool swipeUpDidCommit;
     __C.CGPoint ? swipeUpCommitGestureVelocity;
     Swift.Bool hasPresented;

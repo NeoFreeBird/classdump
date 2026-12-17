@@ -3,7 +3,7 @@
 #define _TtC7CallSFU18RtcSignalingClient_h
 @import Foundation;
 
-@class Builtin.DefaultActorStorage, CallMedia.CallDiagnosticEvent _$sYbc ->, CallMedia.CallHTTPSessionStore, CallMedia.CallRequestHeaderProvider, CallMedia.CallTransportReporter, CallSFU.RtcPollConfiguration, CallSFU.RtcSignalingMetrics, Swift.Bool, _$s10Foundation3URLVMn, _$s7Combine14AnyCancellableCMn ?, _$sSDySi CallSFU.RtcEvent, _$sSDySiScC -> CallSFU.RtcEvent _$ss5ErrorMp _$sG, _$sSS, _$sSSSg, _$sSa -> CallSFU.RtcSignalingClient.QueuedCommand, _$sScS -> CallSFU.RtcEvent, _$sScS12ContinuationVMn CallSFU.RtcEvent _$s_ ->, _$sScTySDySSypGSg _$ss5ErrorMp ?, _$sScTyyt _$ss5ErrorMp ?, _$sScTyyt _$ss5NeverOMn ?, _$sSi, _$sSo12NSURLSessionCSg, _$syyYbc, _TtCs12_SwiftObject;
+@class Builtin.DefaultActorStorage, CallMedia.CallDiagnosticEvent _$sYbc ->, CallMedia.CallHTTPSessionStore, CallMedia.CallRequestHeaderProvider, CallMedia.CallTransportReporter, CallSFU.RtcPollConfiguration, CallSFU.RtcSignalingMetrics, Swift.Bool, _$s10Foundation3URLVMn, _$s7Combine14AnyCancellableCMn ?, _$sSDySi CallSFU.RtcEvent, _$sSDySiScC -> CallSFU.RtcEvent _$ss5ErrorMp _$sG, _$sSS, _$sSSSg, _$sSa -> CallSFU.RtcSignalingClient.QueuedCommand, _$sScS -> CallSFU.RtcEvent, _$sScS12ContinuationVMn CallSFU.RtcEvent _$s_ ->, _$sScTySDySSypGSg _$ss5ErrorMp ?, _$sScTyyt _$ss5ErrorMp ?, _$sScTyyt _$ss5NeverOMn ?, _$sSi, _$sSo12NSURLSessionCSg, _$sySbYbc, _TtCs12_SwiftObject;
 
 @interface CallSFU.RtcSignalingClient : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -14,7 +14,7 @@
     nominal type descriptor for Foundation.URL baseURL;
     CallMedia.CallRequestHeaderProvider requestHeaderProvider;
     CallSFU.RtcPollConfiguration pollConfiguration;
-    @Sendable () -> () onConnectionLost;
+    @Sendable (Swift.Bool) -> () onConnectionLost;
     CallMedia.CallDiagnosticEvent _$sYbc -> onDiagnostic;
     CallSFU.RtcSignalingMetrics metrics;
     CallMedia.CallTransportReporter transport;
@@ -32,6 +32,7 @@
     Swift.Array -> CallSFU.RtcSignalingClient.QueuedCommand queuedCommands;
     nominal type descriptor for Swift.AsyncStream.Continuation CallSFU.RtcEvent  first-element-marker  -> eventContinuation;
     Swift.Bool isLost;
+    Swift.Bool isCallEnded;
     Swift.Bool hasDeliveredPoll;
     Swift.Int networkChangeGeneration;
     __C.NSURLSession? pollSession;

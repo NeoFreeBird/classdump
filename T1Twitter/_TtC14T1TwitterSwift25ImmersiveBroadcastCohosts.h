@@ -12,6 +12,7 @@
     __C.TFNTwitterAccount account;
     Swift.String broadcastID;
     Swift.Double refreshInterval;
+    Swift.Double onAirRefreshInterval;
     Swift.Int maxGuestFaceCount;
     T1TwitterSwift.ImmersiveBroadcastCohostsSource source;
     () -> Swift.Bool isStillEnabled;
@@ -29,7 +30,10 @@
     Swift.Bool needsReload;
     Swift.Bool hasRead;
     Swift.Bool isShowingHeldRoster;
+    Swift.Bool isLoadingHeldGuests;
     Swift.Bool isSwitchedOff;
+    Swift.Bool allowsEarlyRead;
+    Swift.Double lastReadBeganUptime;
     nominal type descriptor for XDesignSystem.TrayManagerViewController ? liveNowTray;
 }
 

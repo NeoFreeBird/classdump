@@ -22,6 +22,7 @@
     CallSFU.CallSFUMediaSessionStream callSFUMediaSessionStream;
     CallMedia.CallVideoLayers videoLayers;
     Swift.Bool isControlChannelEnabled;
+    Swift.Bool isAsyncMediaActivationEnabled;
     CallMedia.CallAudioRedundancy audioRedundancy;
     CallSFU.RtcPollConfiguration pollConfiguration;
     Swift.String? http3Host;

@@ -3,7 +3,7 @@
 #define _TtC11XNavigation23NavigationBarColumnView_h
 @import Foundation;
 
-@class UIView, XDesignSystem.GlassContainer, XNavigation.NavigationBarMetrics ?, XNavigation.PassProgress ?, _$sSa -> XNavigation.NavigationBarItemGroupView, _$sSi;
+@class Swift.Bool, UIView, XDesignSystem.GlassContainer, XNavigation.NavigationBarMetrics ?, XNavigation.PassProgress ?, _$sSa -> XNavigation.NavigationBarItemGroupView, _$sSi;
 
 @interface XNavigation.NavigationBarColumnView : UIView { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     Swift.Int generation;
     XNavigation.PassProgress ? materials;
     Swift.Array -> XNavigation.NavigationBarItemGroupView leavingViews;
+    Swift.Bool isFaded;
 }
 
 /* instance methods */

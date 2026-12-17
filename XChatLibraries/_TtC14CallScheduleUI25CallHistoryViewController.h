@@ -5,7 +5,7 @@
 
 #include "UITableViewDelegate-Protocol.h"
 
-@class CallModels.CallConversationAvatarViewProviding, CallScheduleUI.CallActivityTrayBuilder, CallScheduleUI.CallHistoryLoadTriggerStream, CallScheduleUI.CallHistorySnapshot ?, CallScheduleUI.CallHistorySnapshotStream, CallScheduleUI.CallHistoryWorkerPluginPoint, CallScheduleUI.ScheduleEmptyStateView, CallScheduleUI.ScheduleListFooterView, Swift.Bool, UIViewController, _$s13XDesignSystem20PullToRefreshControlCMn, _$s5UIKit29UITableViewDiffableDataSourceCMn CallScheduleUI.CallHistorySection CallScheduleUI.CallHistoryItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo11UITableViewC, _$sSo23UIActivityIndicatorViewC, _$sSo6UIViewC;
+@class CallModels.CallConversationAvatarViewProviding, CallScheduleUI.CallActivityTrayBuilder, CallScheduleUI.CallHistoryLoadTriggerStream, CallScheduleUI.CallHistorySkeletonView, CallScheduleUI.CallHistorySnapshot ?, CallScheduleUI.CallHistorySnapshotStream, CallScheduleUI.CallHistoryWorkerPluginPoint, CallScheduleUI.ScheduleEmptyStateView, CallScheduleUI.ScheduleListFooterView, Swift.Bool, UIViewController, _$s13XDesignSystem20PullToRefreshControlCMn, _$s5UIKit29UITableViewDiffableDataSourceCMn CallScheduleUI.CallHistorySection CallScheduleUI.CallHistoryItem ?, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo11UITableViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC;
 
 @interface CallScheduleUI.CallHistoryViewController : UIViewController <UITableViewDelegate> { // (Swift)
     /* instance variables */
@@ -19,7 +19,8 @@
     nominal type descriptor for XDesignSystem.PullToRefreshControl pullToRefreshControl;
     __C.UIView backgroundView;
     CallScheduleUI.ScheduleEmptyStateView emptyStateView;
-    __C.UIActivityIndicatorView loadingIndicator;
+    CallScheduleUI.CallHistorySkeletonView skeletonView;
+    __C.NSLayoutConstraint? $__lazy_storage_$_skeletonTopConstraint;
     CallScheduleUI.ScheduleListFooterView footerView;
     CallScheduleUI.CallHistorySnapshot ? snapshot;
     CallScheduleUI.CallHistorySnapshot ? pendingSnapshot;
@@ -31,6 +32,7 @@
 - (_Bool)tableView:(id)view shouldHighlightRowAtIndexPath:(id)path;
 - (void)tableView:(id)view didSelectRowAtIndexPath:(id)path;
 - (void)scrollViewDidScroll:(id)scroll;
+- (void)scrollViewDidChangeAdjustedContentInset:(id)inset;
 - (void)scrollViewDidEndDragging:(id)dragging willDecelerate:(_Bool)decelerate;
 - (void)scrollViewDidEndDecelerating:(id)decelerating;
 - (id)initWithCoder:(id)coder;

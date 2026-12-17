@@ -22,6 +22,7 @@
     @40@0:8:16@24@32 _createdAtMax;
     @40@0:8:16@24@32 _transactionTypes;
     @40@0:8:16@24@32 _paymentMethodID;
+    @40@0:8:16@24@32 _externalContactID;
 }
 
 @end

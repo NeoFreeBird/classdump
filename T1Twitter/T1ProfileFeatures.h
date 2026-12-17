@@ -5,7 +5,7 @@
 
 #include "TPSFeatureSwitchesAccess-Protocol.h"
 
-@class NSArray, NSObject, NSString;
+@class NSArray, NSObject;
 
 @interface T1ProfileFeatures : NSObject
 
@@ -43,7 +43,6 @@
 @property (readonly, nonatomic) double profileAnalyticsUpsellShowForSeconds;
 @property (readonly, nonatomic) double profileAnalyticsUpsellReappearAfterSeconds;
 @property (readonly, nonatomic) double profileAnalyticsUpsellDismissForSeconds;
-@property (readonly, nonatomic) NSString *profileAnalyticsUpsellWebviewPaywallVariant;
 @property (readonly, nonatomic) _Bool isProfileUpgradeUpsellEnabled;
 @property (readonly, nonatomic) _Bool isProfileVisitorUpsellEnabled;
 @property (readonly, nonatomic) double profileVisitorUpsellDismissForSeconds;

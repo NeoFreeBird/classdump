@@ -12,6 +12,7 @@
 }
 
 /* instance methods */
+- (void)imageVariantsDidChange:(id)change;
 - (void)dynamicColorsDidReload:(id)reload;
 - (id)init;
 

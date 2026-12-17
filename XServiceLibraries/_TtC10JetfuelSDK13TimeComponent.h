@@ -3,14 +3,14 @@
 #define _TtC10JetfuelSDK13TimeComponent_h
 @import Foundation;
 
-@class JetfuelSDK.RenderingDelegate ?, JetfuelSDK.ViewContext, _$sSo7NSTimerCSg, _$ss13OpaquePointerVMn ?, _TtCs12_SwiftObject;
+@class JetfuelSDK.RenderingDelegate ?, JetfuelSDK.TimeTicker, JetfuelSDK.ViewContext, _$ss5Int64VMn ?, _TtCs12_SwiftObject;
 
 @interface JetfuelSDK.TimeComponent : Swift._SwiftObject { // (Swift)
     /* instance variables */
     JetfuelSDK.ViewContext context;
-    nominal type descriptor for Swift.OpaquePointer ? node;
+    nominal type descriptor for Swift.Int64 ? id;
     JetfuelSDK.RenderingDelegate ? renderingDelegate;
-    __C.NSTimer? timer;
+    JetfuelSDK.TimeTicker ticker;
 }
 
 @end

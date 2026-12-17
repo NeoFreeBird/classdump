@@ -5,13 +5,12 @@
 
 #include "UIPopoverPresentationControllerDelegate-Protocol.h"
 
-@class JetfuelSDK.DOM.Element, JetfuelSDK.DOM.Element ?, JetfuelSDK.ModalConfig, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewContext, Swift.Bool, UIViewController, _$sSo22UIPanGestureRecognizerCSg, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sySo6UIViewC_ABtc, __C.CGSize;
+@class JetfuelSDK.DOM.Element ?, JetfuelSDK.ModalConfig, JetfuelSDK.VDOMRenderer, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewContext, Swift.Bool, UIViewController, _$sSo22UIPanGestureRecognizerCSg, _$sSo6UIViewC, _$sSo6UIViewCSg, _$sySo6UIViewC_ABtc, __C.CGSize;
 
 @interface JetfuelSDK.ModalController : UIViewController <UIPopoverPresentationControllerDelegate> { // (Swift)
     /* instance variables */
     __C.UIView host;
-    JetfuelSDK.VDOMRenderer ? $__lazy_storage_$_renderer;
-    JetfuelSDK.DOM.Element contentElement;
+    JetfuelSDK.VDOMRenderer renderer;
     JetfuelSDK.ViewContext context;
     JetfuelSDK.DOM.Element ? backgroundElement;
     JetfuelSDK.DOM.Element ? overlayElement;

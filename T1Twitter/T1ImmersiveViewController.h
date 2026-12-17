@@ -110,6 +110,7 @@
 - (void)viewWillFullyAppear:(_Bool)appear;
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillDisappear:(_Bool)disappear;
+- (void)releaseVideoPlayersOfOtherCards;
 - (void)viewWillFullyDisappear:(_Bool)disappear;
 - (void)viewDidDisappear:(_Bool)disappear;
 - (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;

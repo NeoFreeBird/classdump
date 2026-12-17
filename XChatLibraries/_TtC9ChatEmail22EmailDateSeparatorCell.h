@@ -14,6 +14,7 @@
 /* instance methods */
 - (id)initWithStyle:(long long)style reuseIdentifier:(id)identifier;
 - (id)initWithCoder:(id)coder;
+- (void)fontSizeDidChange;
 
 @end
 

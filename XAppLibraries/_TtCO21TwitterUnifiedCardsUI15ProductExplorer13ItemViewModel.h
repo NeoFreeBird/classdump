@@ -3,14 +3,14 @@
 #define _TtCO21TwitterUnifiedCardsUI15ProductExplorer13ItemViewModel_h
 @import Foundation;
 
-@class NSObject, _$s10Foundation3URLVMn _$s_yAASgcSgtc ->, _$s14TFSTwitterCore18TwitterEntityMediaCMn, _$sSS, _$sSSSgSg;
+@class NSObject, _$s10Foundation3URLVMn _$s_yAASgcSgtScMYcc ->, _$s14TFSTwitterCore18TwitterEntityMediaCMn, _$sSS, _$sSSSgSg;
 
 @interface TwitterUnifiedCardsUI.ProductExplorer.ItemViewModel : NSObject { // (Swift)
     /* instance variables */
     Swift.String shouldHideRotateTooltipKey;
     nominal type descriptor for TFSTwitterCore.TwitterEntityMedia modelMediaEntity;
     nominal type descriptor for TFSTwitterCore.TwitterEntityMedia thumbnailMediaEntity;
-    nominal type descriptor for Foundation.URL _$s_yAASgcSgtc -> fetchModel;
+    nominal type descriptor for Foundation.URL _$s_yAASgcSgtScMYcc -> fetchModel;
     Swift.String?? $__lazy_storage_$_modelURLString;
 }
 

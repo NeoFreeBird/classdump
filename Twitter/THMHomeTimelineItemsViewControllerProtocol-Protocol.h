@@ -20,6 +20,9 @@
 @property (nonatomic, readonly) _Bool isRestoringPersistedScrollPosition;
 @property (nonatomic, retain) GrokImagineTimelineImagePeek *grokImagineTimelineImagePeek;
 
+/* required instance methods */
+- (_Bool)scrollsBackOnJumpToTopTapFrom:(long long)from;
+
 @optional
 
 @end

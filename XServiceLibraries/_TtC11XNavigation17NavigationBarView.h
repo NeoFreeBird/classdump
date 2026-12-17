@@ -5,7 +5,7 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class UIView, XDesignSystem.GlassContainer, XNavigation.FrameDriver, XNavigation.FrameTicker, XNavigation.NavigationBarColumnView ?, XNavigation.NavigationBarMetrics ?, XNavigation.NavigationBarScrollPose, XNavigation.NavigationBarScrollPose ?, XNavigation.NavigationBarState, XNavigation.NavigationBarView.CoverageChase ?, XNavigation.NavigationBarView.CoverageSnap ?, XNavigation.NavigationBarView.Elements, XNavigation.NavigationBarView.Pass ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSa -> _$s12CoreGraphics7CGFloatVMn _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg, _$sSbycSg, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC, _$syycSg;
+@class Swift.Bool, UIView, XDesignSystem.GlassContainer, XNavigation.FrameDriver, XNavigation.FrameTicker, XNavigation.NavigationBarColumnView ?, XNavigation.NavigationBarMetrics ?, XNavigation.NavigationBarScrollPose, XNavigation.NavigationBarScrollPose ?, XNavigation.NavigationBarState, XNavigation.NavigationBarView.CoverageChase ?, XNavigation.NavigationBarView.CoverageSnap ?, XNavigation.NavigationBarView.Elements, XNavigation.NavigationBarView.Pass ?, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn _$scSg ->, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSa -> _$s12CoreGraphics7CGFloatVMn _$sGSgSa -> XNavigation.NavigationBarView.CoverageRegion _$sGcSg, _$sSbycSg, _$sSi, _$sSo22UITapGestureRecognizerCSg, _$sSo6UIViewC, _$syycSg;
 
 @interface XNavigation.NavigationBarView : UIView <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -36,6 +36,7 @@
     XNavigation.FrameDriver poseDriver;
     XNavigation.NavigationBarScrollPose ? poseTarget;
     __C.UITapGestureRecognizer? $__lazy_storage_$_backgroundTapRecognizer;
+    Swift.Bool isFaded;
 }
 
 /* instance methods */

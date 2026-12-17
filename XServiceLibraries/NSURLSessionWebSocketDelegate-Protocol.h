@@ -1,0 +1,22 @@
+//
+#ifndef NSURLSessionWebSocketDelegate_Protocol_h
+#define NSURLSessionWebSocketDelegate_Protocol_h
+@import Foundation;
+
+#include "NSURLSessionTaskDelegate-Protocol.h"
+
+@protocol NSURLSessionWebSocketDelegate <NSURLSessionTaskDelegate>
+
+@required
+
+@optional
+
+/* optional instance methods */
+- (void)URLSession:(id)urlsession webSocketTask:(id)task didOpenWithProtocol:(id)protocol;
+- (void)URLSession:(id)urlsession webSocketTask:(id)task didOpenWithProtocol:(id)protocol;
+- (void)URLSession:(id)urlsession webSocketTask:(id)task didCloseWithCode:(long long)code reason:(id)reason;
+- (void)URLSession:(id)urlsession webSocketTask:(id)task didCloseWithCode:(long long)code reason:(id)reason;
+
+@end
+
+#endif /* NSURLSessionWebSocketDelegate_Protocol_h */

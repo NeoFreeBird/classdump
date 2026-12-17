@@ -8,6 +8,7 @@
 @interface ChatUI.AvatarTitlePillView : UIView { // (Swift)
     /* instance variables */
     __C.UIView avatarShadowView;
+    __C.UIView avatarTransitionView;
     ChatUI.ConversationAvatarView avatarView;
     ChatUI.ChatImageLoading imageLoader;
     ChatUI.PillView pillView;

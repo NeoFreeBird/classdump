@@ -63,6 +63,7 @@
 @property (nonatomic) _Bool followControlHugsAuthor;
 @property (nonatomic) _Bool hidesFullName;
 @property (nonatomic) _Bool hidesFollowControl;
+@property (nonatomic) _Bool hidesUsername;
 @property (readonly, nonatomic) double contentMaxX;
 @property (readonly, nonatomic) TFNButton *promoteButton;
 @property (nonatomic) struct CGSize { double x0; double x1; } scribableTweetClickAuthorViewSize;

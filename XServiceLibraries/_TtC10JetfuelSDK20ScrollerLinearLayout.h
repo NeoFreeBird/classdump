@@ -3,7 +3,7 @@
 #define _TtC10JetfuelSDK20ScrollerLinearLayout_h
 @import Foundation;
 
-@class JetfuelSDK.ScrollerLinearLayout.Axis, JetfuelSDK.ScrollerProps.CrossAlignment, UICollectionViewLayout, _$s12CoreGraphics7CGFloatVMn, _$sSaySo32UICollectionViewLayoutAttributesCG, __C.CGSize, __C.CGSize _$s10Foundation9IndexPathVMn _$scSg;
+@class JetfuelSDK.ScrollerLinearLayout.Axis, JetfuelSDK.ScrollerProps.CrossAlignment, UICollectionViewLayout, _$s12CoreGraphics7CGFloatVMn, _$sSaySiG, _$sSaySo32UICollectionViewLayoutAttributesCG, __C.CGSize, __C.CGSize _$s10Foundation9IndexPathVMn _$scSg;
 
 @interface JetfuelSDK.ScrollerLinearLayout : UICollectionViewLayout { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     __C.CGSize nominal type descriptor for Foundation.IndexPath _$scSg itemSizeProvider;
     JetfuelSDK.ScrollerProps.CrossAlignment crossAlignment;
     [__C.UICollectionViewLayoutAttributes] cachedAttributes;
+    [Swift.Int] sectionStarts;
     __C.CGSize contentSize;
 }
 

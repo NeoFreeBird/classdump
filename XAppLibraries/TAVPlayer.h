@@ -60,8 +60,8 @@
 - (id)sync_createTechControlState;
 - (void)sync_setUpdateTechControlStateNeeded;
 - (void)sync_updateTechControlState;
-- (void)sync_seekWithCursor:(id)cursor;
-- (void)mainThread_seekWithClientInitiatedCursor:(id)cursor;
+- (void)sync_seekWithCursor:(id)cursor toleranceBefore:(struct { long long x0; int x1; unsigned int x2; long long x3; })before toleranceAfter:(struct { long long x0; int x1; unsigned int x2; long long x3; })after playbackStartForwardBufferDuration:(double)duration completion:(id /* block */)completion;
+- (void)mainThread_seekWithClientInitiatedCursor:(id)cursor toleranceBefore:(struct { long long x0; int x1; unsigned int x2; long long x3; })before toleranceAfter:(struct { long long x0; int x1; unsigned int x2; long long x3; })after playbackStartForwardBufferDuration:(double)duration completion:(id /* block */)completion;
 - (void)sync_attemptToRecoverFromError;
 - (void)sync_autoPauseIfNoOutputViewHost;
 - (void)sync_audioSessionInterruptedWithType:(unsigned long long)type options:(unsigned long long)options mainThreadStateAllowsPlayback:(_Bool)playback;
@@ -92,6 +92,7 @@
 - (void)outputViewHostPlaybackDidChangeInPictureInPicture:(_Bool)picture;
 - (void)outputViewHostDidChangeNativePictureInPictureActive:(_Bool)active;
 - (void)seekToTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time;
+- (void)seekToTime:(struct { long long x0; int x1; unsigned int x2; long long x3; })time toleranceBefore:(struct { long long x0; int x1; unsigned int x2; long long x3; })before toleranceAfter:(struct { long long x0; int x1; unsigned int x2; long long x3; })after playbackStartForwardBufferDuration:(double)duration completion:(id /* block */)completion;
 - (void)play;
 - (void)playOrReplay;
 - (void)pause;

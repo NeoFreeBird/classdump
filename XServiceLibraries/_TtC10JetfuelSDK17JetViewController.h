@@ -5,13 +5,14 @@
 
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class JetfuelSDK.DebugOverlayManager ?, JetfuelSDK.DefaultScribeHandler ??, JetfuelSDK.DomVC ?, JetfuelSDK.JetEnv, JetfuelSDK.NavItem, JetfuelSDK.Runtime, Swift.Bool, UIViewController, _$s12CoreGraphics7CGFloatVMn, _$sSa -> JetfuelSDK.JetViewController.ToastInfo, _$sSi, _$sSo22UINavigationControllerCSgXw, _$sSo8NSObject_pSg;
+@class JetfuelSDK.DebugOverlayManager ?, JetfuelSDK.DefaultScribeHandler ??, JetfuelSDK.DomVC ?, JetfuelSDK.JetEnv, JetfuelSDK.NavItem, JetfuelSDK.Runtime, Swift.Bool, UIViewController, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$sSa -> JetfuelSDK.JetViewController.ToastInfo, _$sSi, _$sSo22UINavigationControllerCSgXw, _$sSo8NSObject_pSg;
 
 @interface JetfuelSDK.JetViewController : UIViewController <UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
     JetfuelSDK.Runtime runtime;
     JetfuelSDK.NavItem item;
     JetfuelSDK.JetEnv env;
+    nominal type descriptor for CoreGraphics.CGFloat ? breakpointWidth;
     Swift.Bool isDebug;
     JetfuelSDK.DebugOverlayManager ? debugOverlayManager;
     JetfuelSDK.DomVC ? domRenderingVC;

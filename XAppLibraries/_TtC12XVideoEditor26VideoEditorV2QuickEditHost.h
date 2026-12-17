@@ -17,6 +17,8 @@
     XVideoEditor.QuickEditSongModel ? _shownSong;
     Swift.Bool _fadesTitle;
     Swift.Bool _playButtonIsGlass;
+    Swift.Bool _showsPlayButton;
+    Swift.Bool _isChromeHiddenForZoomTransition;
     XVideoEditor.QuickEditHintPlayer _hintPlayer;
 }
 

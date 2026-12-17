@@ -10,6 +10,7 @@
 /* required instance methods */
 - (id)observeUnreadMessageCount;
 - (id)observeUnreadMessageCountByConversation;
+- (id)observeUnreadMessageCountByConversationState;
 
 @optional
 

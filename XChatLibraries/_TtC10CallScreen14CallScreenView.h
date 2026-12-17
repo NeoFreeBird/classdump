@@ -8,6 +8,7 @@
 @interface CallScreen.CallScreenView : UIView { // (Swift)
     /* instance variables */
     CallUI.CallParticipantGridView gridView;
+    Swift.Bool usesFullBleedVideoWhenImmersive;
     CallUI.CallScreenShareView screenShareView;
     CallUI.CallScreenShareFullScreenButton screenShareFullScreenButton;
     CallUI.CallPassthroughView chromeView;

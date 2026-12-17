@@ -3,9 +3,11 @@
 #define _TtC10JetfuelSDK10ZStackView_h
 @import Foundation;
 
-@class JetfuelSDK.ViewContext, JetfuelSDK.ZStackComponent ?, JetfuelSDK.ZStackComponent.Alignment, UIView;
+#include "_TtC10JetfuelSDK16JetContainerView.h"
 
-@interface JetfuelSDK.ZStackView : UIView { // (Swift)
+@class JetfuelSDK.ViewContext, JetfuelSDK.ZStackComponent ?, JetfuelSDK.ZStackComponent.Alignment;
+
+@interface JetfuelSDK.ZStackView : JetfuelSDK.JetContainerView { // (Swift)
     /* instance variables */
     JetfuelSDK.ViewContext context;
     JetfuelSDK.ZStackComponent ? comp;

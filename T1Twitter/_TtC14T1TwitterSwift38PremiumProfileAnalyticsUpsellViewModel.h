@@ -3,7 +3,7 @@
 #define _TtC14T1TwitterSwift38PremiumProfileAnalyticsUpsellViewModel_h
 @import Foundation;
 
-@class NSObject, T1TwitterSwift.ProfileAnalyticsUpsellView.ViewModel, _$sSo17TFNTwitterAccountC, _$sSo7UIImageCSg, _$syycSg;
+@class NSObject, T1TwitterSwift.ProfileAnalyticsUpsellViewModel, _$sSo17TFNTwitterAccountC, _$sSo7UIImageCSg, _$syycSg;
 
 @interface T1TwitterSwift.PremiumProfileAnalyticsUpsellViewModel : NSObject { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     __C.UIImage? bodyIcon;
     (() -> ())? onAction;
     (() -> ())? onDismiss;
-    T1TwitterSwift.ProfileAnalyticsUpsellView.ViewModel analyticsViewModel;
+    T1TwitterSwift.ProfileAnalyticsUpsellViewModel analyticsViewModel;
 }
 
 /* instance methods */

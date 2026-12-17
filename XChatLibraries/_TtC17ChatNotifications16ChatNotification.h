@@ -17,6 +17,7 @@
 @property (nonatomic, readonly) NSString *customGroupTitle;
 @property (nonatomic, readonly) _Bool isDropped;
 @property (nonatomic, readonly) _Bool isGroup;
+@property (nonatomic, readonly) _Bool isReaction;
 @property (nonatomic, readonly) NSString *senderDisplayName;
 @property (nonatomic, readonly) NSString *subtitle;
 @property (nonatomic, readonly) _Bool isMessageDelete;

@@ -5,7 +5,7 @@
 
 #include "_TtP19XFeatureSwitchesAPI20FeatureSwitchReading_-Protocol.h"
 
-@class NSObject, XFeatureSwitches.FeatureSwitchConfig ?, XFeatureSwitches.FeatureSwitchManifest, XFeatureSwitches.ImpressionTracker, XFeatureSwitchesAPI.UnfairLock, _$s10Foundation3URLVMn, _$sSS;
+@class NSObject, XFeatureSwitches.FeatureSwitchConfig ?, XFeatureSwitches.FeatureSwitchManifest, XFeatureSwitches.ImpressionTracker, XUtilities.UnfairQueue, _$s10Foundation3URLVMn, _$sSS;
 
 @interface XFeatureSwitches.FeatureSwitchStore : NSObject <XFeatureSwitchesAPI.FeatureSwitchReading> { // (Swift)
     /* instance variables */
@@ -13,7 +13,7 @@
     XFeatureSwitches.FeatureSwitchManifest manifest;
     XFeatureSwitches.ImpressionTracker impressionTracker;
     nominal type descriptor for Foundation.URL archiveURL;
-    XFeatureSwitchesAPI.UnfairLock lock;
+    XUtilities.UnfairQueue lock;
     XFeatureSwitches.FeatureSwitchConfig ? activeConfig;
     XFeatureSwitches.FeatureSwitchConfig ? overrideConfig;
     XFeatureSwitches.FeatureSwitchConfig ? pendingConfig;

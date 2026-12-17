@@ -10,6 +10,7 @@
     __C.UIUserInterfaceStyle avatarUserInterfaceStyle;
     ChatUI.AvatarTitlePillView.LayoutStyle layoutStyle;
     __C.UIView avatarContainerView;
+    __C.UIView avatarTransitionView;
     ChatGrokBot.GrokBotAvatarUIView avatarView;
     ChatGrokBot.GrokBotBadgeRowView badgeRowView;
     __C.UIVisualEffectView pillView;

@@ -7,13 +7,14 @@
 #include "UISearchResultsUpdating-Protocol.h"
 #include "_TtC23ChatConversationDetails27ChatThemeListViewController.h"
 
-@class ChatConversationDetails.ConversationDetailsV2AvatarViewCache, ChatConversationDetails.ConversationParticipantListSearchBar, ChatConversationDetails.ParticipantListV2ListItemPluginPoint, ChatConversationDetails.ParticipantListV2StateStream, ChatConversationDetails.ParticipantListV2WorkerPluginPoint, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo18UISearchControllerCSg;
+@class ChatConversationDetails.ConversationDetailsV2AvatarViewCache, ChatConversationDetails.ConversationParticipantListSearchBar, ChatConversationDetails.ParticipantListV2ListItemPluginPoint, ChatConversationDetails.ParticipantListV2SearchTextStream, ChatConversationDetails.ParticipantListV2StateStream, ChatConversationDetails.ParticipantListV2WorkerPluginPoint, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo18UISearchControllerCSg;
 
 @interface ChatConversationDetails.ParticipantListV2ViewController : ChatConversationDetails.ChatThemeListViewController <UISearchBarDelegate, UISearchResultsUpdating> { // (Swift)
     /* instance variables */
     ChatConversationDetails.ConversationDetailsV2AvatarViewCache avatarViewCache;
     ChatConversationDetails.ParticipantListV2ListItemPluginPoint listItemPluginPoint;
     ChatConversationDetails.ConversationParticipantListSearchBar searchBar;
+    ChatConversationDetails.ParticipantListV2SearchTextStream searchTextStream;
     ChatConversationDetails.ParticipantListV2StateStream stateStream;
     ChatConversationDetails.ParticipantListV2WorkerPluginPoint workerPluginPoint;
     __C.UISearchController? $__lazy_storage_$_searchController;

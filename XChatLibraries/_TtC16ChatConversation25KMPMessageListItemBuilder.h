@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation25KMPMessageListItemBuilder_h
 @import Foundation;
 
-@class ChatConversation.ConversationHeaderViewModelBuilder, ChatConversation.InfoListItemBuilder, ChatKotlin.ConversationObjectGraphProvider, ChatKotlin.ObjectGraphProvider, ChatModels.ConversationChatItemsStream, ChatModelsCore.ConversationID, ChatModelsCore.UserID, Swift.Bool, _TtCs12_SwiftObject;
+@class ChatConversation.ConversationHeaderViewModelBuilder, ChatConversation.InfoListItemBuilder, ChatKotlin.ConversationObjectGraphProvider, ChatKotlin.ObjectGraphProvider, ChatModels.ConversationChatItemsStream, ChatModelsCore.ConversationID, ChatModelsCore.UserID, ChatUI.MessageURLDisplay, Swift.Bool, _TtCs12_SwiftObject;
 
 @interface ChatConversation.KMPMessageListItemBuilder : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     Swift.Bool isBookingLinkShareEnabled;
     ChatKotlin.ObjectGraphProvider objectGraphProvider;
     ChatModelsCore.UserID owner;
+    ChatUI.MessageURLDisplay urlDisplay;
 }
 
 @end

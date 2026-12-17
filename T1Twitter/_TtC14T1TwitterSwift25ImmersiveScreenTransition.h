@@ -41,6 +41,7 @@
 
 /* instance methods */
 - (void)prepareSourceForDismissal;
+- (_Bool)resumeSourcePlaybackForDismissal;
 - (id)sourceTransitionView;
 - (id)transitionTopOverlayViews;
 - (id)dismissForegroundOverlayViews;

@@ -3,14 +3,14 @@
 #define _TtC16XFeatureSwitches18RefreshCoordinator_h
 @import Foundation;
 
-@class XFeatureSwitches.FeatureSwitchFetching ?, XFeatureSwitches.FeatureSwitchManifest, XFeatureSwitchesAPI.FeatureSwitchConfiguration, XFeatureSwitchesAPI.UnfairLock, _$sSDySSScTySb _$ss5NeverOMn, _TtCs12_SwiftObject;
+@class XFeatureSwitches.FeatureSwitchFetching ?, XFeatureSwitches.FeatureSwitchManifest, XFeatureSwitchesAPI.FeatureSwitchConfiguration, XUtilities.UnfairQueue, _$sSDySSScTySb _$ss5NeverOMn, _TtCs12_SwiftObject;
 
 @interface XFeatureSwitches.RefreshCoordinator : Swift._SwiftObject { // (Swift)
     /* instance variables */
     XFeatureSwitchesAPI.FeatureSwitchConfiguration configuration;
     XFeatureSwitches.FeatureSwitchManifest manifest;
     XFeatureSwitches.FeatureSwitchFetching ? fetcher;
-    XFeatureSwitchesAPI.UnfairLock taskLock;
+    XUtilities.UnfairQueue taskLock;
     Swift.Dictionary empty-list Swift.StringSwift.Task empty-list Swift.Bool nominal type descriptor for Swift.Never inFlightTasks;
 }
 

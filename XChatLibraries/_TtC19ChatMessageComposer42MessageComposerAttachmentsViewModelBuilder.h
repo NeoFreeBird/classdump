@@ -3,12 +3,11 @@
 #define _TtC19ChatMessageComposer42MessageComposerAttachmentsViewModelBuilder_h
 @import Foundation;
 
-@class ChatFeatureSwitches.ChatFeatures, ChatMessageComposer.MessageComposerAttachmentViewModelBuilder ?, ChatMessageComposer.MessageCompositionStream, ChatModelsCore.ChatHost, ChatUI.ChatNavigationStackFactory, _TtCs12_SwiftObject;
+@class ChatMessageComposer.MessageComposerAttachmentViewModelBuilder ?, ChatMessageComposer.MessageCompositionStream, ChatModelsCore.ChatHost, ChatUI.ChatNavigationStackFactory, _TtCs12_SwiftObject;
 
 @interface ChatMessageComposer.MessageComposerAttachmentsViewModelBuilder : Swift._SwiftObject { // (Swift)
     /* instance variables */
     ChatMessageComposer.MessageComposerAttachmentViewModelBuilder ? $__lazy_storage_$_attachmentViewModelBuilder;
-    ChatFeatureSwitches.ChatFeatures chatFeatures;
     ChatModelsCore.ChatHost chatHost;
     ChatMessageComposer.MessageCompositionStream messageCompositionStream;
     ChatUI.ChatNavigationStackFactory navigationStackFactory;

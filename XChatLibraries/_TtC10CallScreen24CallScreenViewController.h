@@ -3,7 +3,7 @@
 #define _TtC10CallScreen24CallScreenViewController_h
 @import Foundation;
 
-@class CallEngine.CallStream, CallModels.CallAvatarViewProviding, CallModels.CallImageLoading _$sSSc, CallScreen.CallActionTrayAvailabilityStream, CallScreen.CallActionTrayBuilder, CallScreen.CallChatBuilder, CallScreen.CallDebugVisibilityStream, CallScreen.CallImmersionStream, CallScreen.CallParticipantTrayBuilder, CallScreen.CallPictureInPictureCornerStream, CallScreen.CallScreenContentViewController ?, CallScreen.CallScreenShareFullScreenStream, CallScreen.CallScreenTopBarButtonPluginPoint, CallScreen.CallScreenVisibilityStream, CallScreen.CallScreenWorkerPluginPoint, UIViewController, _$s10XUtilities14IdleTimerTokenCMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn;
+@class CallEngine.CallStream, CallFeatureSwitches.CallFeatures _$sSSc, CallModels.CallAvatarViewProviding, CallModels.CallImageLoading _$sSSc, CallScreen.CallActionTrayAvailabilityStream, CallScreen.CallActionTrayBuilder, CallScreen.CallChatBuilder, CallScreen.CallDebugVisibilityStream, CallScreen.CallImmersionStream, CallScreen.CallParticipantTrayBuilder, CallScreen.CallPictureInPictureCornerStream, CallScreen.CallScreenContentViewController ?, CallScreen.CallScreenShareFullScreenStream, CallScreen.CallScreenTopBarButtonPluginPoint, CallScreen.CallScreenVisibilityStream, CallScreen.CallScreenWorkerPluginPoint, UIViewController, _$s10XUtilities14IdleTimerTokenCMn ?, _$sSh -> _$s7Combine14AnyCancellableCMn;
 
 @interface CallScreen.CallScreenViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -21,6 +21,7 @@
     CallScreen.CallParticipantTrayBuilder callParticipantTrayBuilder;
     CallModels.CallImageLoading _$sSSc callImageLoaderProvider;
     CallModels.CallAvatarViewProviding callAvatarViewProvider;
+    CallFeatureSwitches.CallFeatures _$sSSc callFeaturesProvider;
     CallScreen.CallScreenContentViewController ? contentViewController;
     nominal type descriptor for XUtilities.IdleTimerToken ? idleTimerToken;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;

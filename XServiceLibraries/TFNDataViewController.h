@@ -43,6 +43,7 @@
     long long _updateAnimated;
     _Bool _includeCellLayoutsInReload;
     _Bool _hasLoadedInitialData;
+    _Bool _refreshesRelativeTimestampsOnNextAppearance;
     _Bool _needsShowPullToRefreshAnimation;
     UIView *_editingTextInput;
     _Bool _isActivelyMonitoringScroll;
@@ -54,6 +55,7 @@
     NSDictionary *_savedScrollPositionForReload;
     _Bool _asyncUpdatesHeldByWait;
     id /* block */ _contextMenuTabBarRestore;
+    id /* block */ _contextMenuInteractionDidEnd;
     NSMutableSet *_indexPathsForCellSizeUpdate;
     TFNDataViewUpdateImageCache *_updateImageCache;
     TFNEstimatedRowHeightTableViewDelegateProxy *_estimatedRowHeightTableViewDelegateProxy;
@@ -130,6 +132,8 @@
 + (void)setWaitingReloadKeepsScrollEnabled:(_Bool)enabled;
 + (_Bool)isSkippedLayoutMetricsReloadCountEnabled;
 + (void)setSkippedLayoutMetricsReloadCountEnabled:(_Bool)enabled;
++ (_Bool)isTimestampsRefreshWhenListReappearsEnabled;
++ (void)setTimestampsRefreshWhenListReappearsEnabled:(_Bool)enabled;
 + (id)dataViewAccessibilityIdentifierForClass:(Class)_class;
 
 /* instance methods */

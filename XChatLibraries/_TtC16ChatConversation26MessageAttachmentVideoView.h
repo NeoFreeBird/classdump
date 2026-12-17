@@ -5,7 +5,7 @@
 
 #include "TAVUIAutoplayable-Protocol.h"
 
-@class ChatAttachmentViewer.AttachmentVideoPlayerProviding ?, ChatConversation.AttachmentMediaStateObserver, ChatConversation.MediaAttachmentNeedsResolvingView, ChatConversation.MessageAttachmentLoadingView, ChatConversation.MessageInlineVideoView, ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MessageAttachmentErrorView, ChatUI.MessageSurfaceStyle, ChatUI.PlayIconView, ChatUtilities.AttachmentMediaLoadCoordinator, Swift.Bool, UIView, XVideo.AutoplayManager ?, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC;
+@class ChatAttachmentViewer.AttachmentVideoPlayerProviding ?, ChatConversation.AttachmentMediaStateObserver, ChatConversation.MediaAttachmentNeedsResolvingView, ChatConversation.MessageInlineVideoView, ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MediaLoadingView, ChatUI.MessageAttachmentErrorView, ChatUI.MessageSurfaceStyle, ChatUI.PlayIconView, ChatUtilities.AttachmentMediaLoadCoordinator, Swift.Bool, UIView, XVideo.AutoplayManager ?, _$s7Combine14AnyCancellableCMn ?, _$sSo11UIImageViewC;
 
 @interface ChatConversation.MessageAttachmentVideoView : UIView <TAVUIAutoplayable> { // (Swift)
     /* instance variables */
@@ -15,7 +15,7 @@
     ChatUI.AttachmentBorderView borderView;
     ChatUI.MessageAttachmentErrorView errorView;
     ChatConversation.MediaAttachmentNeedsResolvingView needsResolvingView;
-    ChatConversation.MessageAttachmentLoadingView loadingView;
+    ChatUI.MediaLoadingView loadingView;
     Swift.Bool showsPlayIcon;
     Swift.Bool hidesPlayButton;
     ChatUI.MessageSurfaceStyle surfaceStyle;

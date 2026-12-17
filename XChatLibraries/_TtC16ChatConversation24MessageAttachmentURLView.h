@@ -3,13 +3,14 @@
 #define _TtC16ChatConversation24MessageAttachmentURLView_h
 @import Foundation;
 
-@class ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.MediaFadeIn ?, ChatUI.MessageSurfaceStyle, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatModelsCore.AttachmentID ?, ChatUI.AttachmentBorderView, ChatUI.MediaFadeIn ?, ChatUI.MediaLoadingView, ChatUI.MessageSurfaceStyle, UIView, _$s10Foundation3URLVMn ?, _$s7Combine11CancellableMp ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatConversation.MessageAttachmentURLView : UIView { // (Swift)
     /* instance variables */
     __C.UIView containerView;
     __C.UIImageView imageView;
     ChatUI.AttachmentBorderView imageBorderView;
+    ChatUI.MediaLoadingView imageLoadingView;
     __C.UIView contentContainerView;
     __C.UILabel titleLabel;
     __C.UILabel subtitleLabel;

@@ -5,13 +5,12 @@
 
 #include "NSURLSessionTaskDelegate-Protocol.h"
 
-@class NSHTTPURLResponse, NSObject, NSURLRequest, NSURLSession, NSURLSessionTask, _$s10Foundation3URLVMn ?, _$sSo23NSURLSessionTaskMetricsCSg, _$sSo6NSLockC;
+@class NSHTTPURLResponse, NSObject, NSURLRequest, NSURLSession, NSURLSessionTask, XUtilities.Atomic _$sSo23NSURLSessionTaskMetricsCSg, _$s10Foundation3URLVMn ?;
 
 @interface XApiClient.XApiAttemptTaskDelegate : NSObject <NSURLSessionTaskDelegate> { // (Swift)
     /* instance variables */
     nominal type descriptor for Foundation.URL ? origin;
-    __C.NSLock lock;
-    __C.NSURLSessionTaskMetrics? collectedMetrics;
+    XUtilities.Atomic __C.NSURLSessionTaskMetrics? collectedMetrics;
 }
 
 /* instance methods */

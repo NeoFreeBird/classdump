@@ -24,6 +24,7 @@
     nominal type descriptor for CoreGraphics.CGFloat coverage;
     Swift.Bool isMaterialDriven;
     nominal type descriptor for CoreGraphics.CGFloat emphasis;
+    Swift.Bool isFaded;
     nominal type descriptor for CoreGraphics.CGFloat contentScale;
     Swift.Bool isPresent;
     XNavigation.NavigationBarItemGroupView.Emphasis platterEmphasis;

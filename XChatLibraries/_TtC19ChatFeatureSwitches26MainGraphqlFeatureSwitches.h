@@ -14,6 +14,7 @@
 
 /* instance methods */
 - (_Bool)androidImmersiveMediaPlayerPlaylistEnabled;
+- (_Bool)androidProfileDarkImagesFetchEnabled;
 - (_Bool)androidUiNestedQuoteTweetPreviewEnabled;
 - (_Bool)grokEditWithGrokButtonUnderPostIncludeGrokImageAnnotationInGraphql;
 - (_Bool)grokTranslationsAndroidBioAutoTranslationIsEnabled;

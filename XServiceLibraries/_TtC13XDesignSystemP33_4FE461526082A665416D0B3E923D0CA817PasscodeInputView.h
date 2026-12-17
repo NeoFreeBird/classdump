@@ -7,7 +7,9 @@
 
 @interface XDesignSystem.(PasscodeInputView in _4FE461526082A665416D0B3E923D0CA8) : UIView { // (Swift)
     /* instance variables */
+    B24@0:8@"NSString"16 secondaryButton;
     B24@0:8@"NSString"16 slots;
+    B24@0:8@"NSString"16 messageLine;
     B24@0:8@"NSString"16 padView;
 }
 

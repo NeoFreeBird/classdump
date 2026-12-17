@@ -25,6 +25,7 @@
 @property (retain, nonatomic) UIColor *borderColor;
 @property (nonatomic) long long avatarSizeClass;
 @property (nonatomic) _Bool borderHidden;
+@property (nonatomic) _Bool alignsAvatarFramesToPixels;
 @property (nonatomic) long long variant;
 @property (copy, nonatomic) NSArray *avatarViewModels;
 @property (copy, nonatomic) id /* block */ avatarTappedBlock;

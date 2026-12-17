@@ -73,6 +73,7 @@
 @property (nonatomic) _Bool hidesAdLabel;
 @property (nonatomic) _Bool hidesFullName;
 @property (nonatomic) _Bool hidesFollowControl;
+@property (nonatomic) _Bool hidesUsername;
 @property (nonatomic) struct CGSize { double x0; double x1; } size;
 @property (nonatomic) struct CGSize { double x0; double x1; } scribableTweetClickAuthorViewSize;
 

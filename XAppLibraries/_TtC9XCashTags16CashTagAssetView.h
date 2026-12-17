@@ -6,7 +6,7 @@
 #include "TIPImageViewFetchHelperDataSource-Protocol.h"
 #include "TIPImageViewFetchHelperDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, XCashTags.CashTagAssetData ?, XCashTags.CashTagAssetView.ArrowDirection, XCashTags.CashTagAssetViewDelegate ?, XCashTags.CashTagChartInspectData ?, XCashTags.CashTagChartTimeframe ?, XCashTags.CashTagExtendedHoursData ?, XCashTags.CashTagPriceHostingView ?, XCashTags.CashTagViewDisplayStyle, _$s10Foundation3URLVMn ?, _$s10Foundation4DateVMn ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$sSd, _$sSdSg, _$sSo11UIImageViewCSg, _$sSo11UIStackViewCSg, _$sSo13CADisplayLinkCSg, _$sSo16TIPImagePipelineCSg, _$sSo32TFNCustomScreenshotContainerViewCSgSg, _$sSo6UIViewCSg, _$sSo7UIColorC, _$sSo7UIColorCSg, _$sSo7UILabelCSg, _$sSo9TFNButtonCSg;
+@class Swift.Bool, UIView, XCashTags.CashTagAssetData ?, XCashTags.CashTagAssetView.ArrowDirection, XCashTags.CashTagAssetViewDelegate ?, XCashTags.CashTagChartInspectData ?, XCashTags.CashTagChartTimeframe ?, XCashTags.CashTagExtendedHoursData ?, XCashTags.CashTagPriceHostingView ?, XCashTags.CashTagViewDisplayStyle, XCashTags.CashTagWatchlistButton ?, _$s10Foundation3URLVMn ?, _$s10Foundation4DateVMn ?, _$s10TFNUISwift11ShimmerViewCMn ?, _$sSd, _$sSdSg, _$sSo11UIImageViewCSg, _$sSo11UIStackViewCSg, _$sSo13CADisplayLinkCSg, _$sSo16TIPImagePipelineCSg, _$sSo32TFNCustomScreenshotContainerViewCSgSg, _$sSo6UIViewCSg, _$sSo7UIColorC, _$sSo7UIColorCSg, _$sSo7UILabelCSg, _$sSo9TFNButtonCSg;
 
 @interface XCashTags.CashTagAssetView : UIView <TIPImageViewFetchHelperDelegate, TIPImageViewFetchHelperDataSource> { // (Swift)
     /* instance variables */
@@ -79,6 +79,7 @@
     XCashTags.CashTagViewDisplayStyle displayStyle;
     Swift.Bool isActive;
     Swift.Bool contractAddressTapEnabled;
+    XCashTags.CashTagWatchlistButton ? watchlistButton;
 }
 
 /* instance methods */

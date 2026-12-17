@@ -6,7 +6,7 @@
 #include "UICollectionViewDelegate-Protocol.h"
 #include "UIGestureRecognizerDelegate-Protocol.h"
 
-@class CallMedia.CallVideoTileStream, CallMedia.CallVideoTrackStream, CallModels.CallAvatarViewProviding, CallModels.CallImageLoading, CallModels.CallInvitee _$scSg ->, CallModels.CallParticipants, CallModels.RemoteCallParticipant _$scSg ->, CallModels.RemoteCallParticipantID ?, CallUI.CallLocalCameraView, CallUI.CallParticipantGridLayout ?, CallUI.CallParticipantRanking, CallUI.CallParticipantTileView ?, CallUI.CallPictureInPictureCorner, CallUI.CallPictureInPictureCorner _$scSg ->, CallUI.CallScreenShareOrientation, Swift.Bool, UIView, _$s11XFoundation11TimerStreamCMn, _$s5UIKit34UICollectionViewDiffableDataSourceCMn CallUI.CallParticipantGridView.Section CallUI.CallParticipantGridView.TileID ?, _$sSD -> CallUI.CallParticipantGridView.TileID CallUI.CallParticipantGridView.Tile, _$sSS, _$sSa -> CallModels.CallRaisedHand, _$sSa -> CallModels.RemoteCallParticipantID, _$sSa -> CallUI.CallParticipantGridView.TileID, _$sSa -> CallUI.CallParticipantTileView, _$sSa -> CallUI.CallParticipantTileView.Content, _$sSdSg, _$sSh -> CallModels.CallInviteeSource, _$sSh -> CallModels.FeedID, _$sSo16UICollectionViewCSg, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo28UILongPressGestureRecognizerC, _$syycSg, __C.CGVector, __C.UIEdgeInsets;
+@class CallMedia.CallVideoTileStream, CallMedia.CallVideoTrackStream, CallModels.CallAvatarViewProviding, CallModels.CallImageLoading, CallModels.CallInvitee _$scSg ->, CallModels.CallParticipants, CallModels.RemoteCallParticipant _$scSg ->, CallModels.RemoteCallParticipantID ?, CallUI.CallLocalCameraView, CallUI.CallParticipantGridLayout ?, CallUI.CallParticipantGridView.FullTileLayout, CallUI.CallParticipantRanking, CallUI.CallParticipantTileView ?, CallUI.CallPictureInPictureCorner, CallUI.CallPictureInPictureCorner _$scSg ->, CallUI.CallScreenShareOrientation, Swift.Bool, UIView, _$s11XFoundation11TimerStreamCMn, _$s5UIKit34UICollectionViewDiffableDataSourceCMn CallUI.CallParticipantGridView.Section CallUI.CallParticipantGridView.TileID ?, _$sSD -> CallUI.CallParticipantGridView.TileID CallUI.CallParticipantGridView.Tile, _$sSS, _$sSa -> CallModels.CallRaisedHand, _$sSa -> CallModels.RemoteCallParticipantID, _$sSa -> CallUI.CallParticipantGridView.TileID, _$sSa -> CallUI.CallParticipantTileView, _$sSa -> CallUI.CallParticipantTileView.Content, _$sSdSg, _$sSh -> CallModels.CallInviteeSource, _$sSh -> CallModels.FeedID, _$sSo16UICollectionViewCSg, _$sSo22UIPanGestureRecognizerC, _$sSo22UITapGestureRecognizerC, _$sSo22UIViewPropertyAnimatorCSg, _$sSo28UILongPressGestureRecognizerC, _$syycSg, __C.CGVector, __C.UIEdgeInsets;
 
 @interface CallUI.CallParticipantGridView : UIView <UICollectionViewDelegate, UIGestureRecognizerDelegate> { // (Swift)
     /* instance variables */
@@ -14,6 +14,7 @@
     CallUI.CallScreenShareOrientation screenShareOrientation;
     Swift.Array -> CallUI.CallParticipantTileView focalTileViews;
     __C.UIEdgeInsets contentInsets;
+    CallUI.CallParticipantGridView.FullTileLayout fullTileLayout;
     CallUI.CallPictureInPictureCorner pictureInPictureCorner;
     CallUI.CallPictureInPictureCorner _$scSg -> pictureInPictureCornerDidChange;
     (() -> ())? didTapFlipCamera;

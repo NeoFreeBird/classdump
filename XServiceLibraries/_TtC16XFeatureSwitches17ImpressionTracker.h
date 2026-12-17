@@ -3,12 +3,12 @@
 #define _TtC16XFeatureSwitches17ImpressionTracker_h
 @import Foundation;
 
-@class XFeatureSwitchesAPI.FeatureSwitchImpressionLogging ?, XFeatureSwitchesAPI.UnfairLock, _$sSS, _$sSa -> XFeatureSwitches.FeatureSwitchImpression, _$sSh -> XFeatureSwitches.FeatureSwitchImpression, _TtCs12_SwiftObject;
+@class XFeatureSwitchesAPI.FeatureSwitchImpressionLogging ?, XUtilities.UnfairQueue, _$sSS, _$sSa -> XFeatureSwitches.FeatureSwitchImpression, _$sSh -> XFeatureSwitches.FeatureSwitchImpression, _TtCs12_SwiftObject;
 
 @interface XFeatureSwitches.ImpressionTracker : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.String accountID;
-    XFeatureSwitchesAPI.UnfairLock lock;
+    XUtilities.UnfairQueue lock;
     Swift.Set -> XFeatureSwitches.FeatureSwitchImpression loggedImpressions;
     Swift.Array -> XFeatureSwitches.FeatureSwitchImpression bufferedImpressions;
     XFeatureSwitchesAPI.FeatureSwitchImpressionLogging ? logger;

@@ -132,6 +132,9 @@
 - (void)_t1_handleUniversalLinkInPasteboard;
 - (id)_t1_paymentLinkInPasteboard;
 - (_Bool)_t1_openPaymentLinkInPasteboardForMoneyAppStorePageDeepLink:(id)link;
+- (id)_t1_trimmedPasteboardStringAsURL:(id)url;
+- (id)_t1_urlInPasteboard;
+- (_Bool)_t1_openChatInviteLinkInPasteboardForAppStorePageDeepLink:(id)link fallbackContext:(id)context;
 - (void)_t1_restoreComposerStateForAccount:(id)account;
 - (void)_t1_twitterDidLaunchWithOptions:(id)options didLaunchInBackground:(_Bool)background;
 - (void)onApplicationDidTransitionFromSignedOut;

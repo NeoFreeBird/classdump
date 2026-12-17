@@ -15,7 +15,7 @@
     nominal type descriptor for Swift.Int64 openedStatusID;
     T1TwitterSwift.ImmersiveChatReplyBar.DraftSession ? draftSession;
     T1TwitterSwift.ImmersiveChatReplyBarHost ? host;
-    (() -> ())? onDismissRequest;
+    (() -> ())? openMessageConversation;
     T1TwitterSwift.ImmersiveChatReplyBarContent.Appearance ? openedPostAppearance;
     T1TwitterSwift.ImmersiveChatReplyBarContent.Appearance sentPostAppearance;
     Swift.Set<Swift.String> sentReactionEmojis;

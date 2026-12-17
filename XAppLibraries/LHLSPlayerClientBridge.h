@@ -12,11 +12,9 @@
 #include "LHLSiOSCaptionDelegate-Protocol.h"
 
 @class 1, NSDate, NSNumber, NSObject, NSString;
-@protocol OS_dispatch_queue;
 
 @interface LHLSPlayerClientBridge : NSObject <LHLSPlayerClient> {
     /* instance variables */
-    NSObject<OS_dispatch_queue> *_queue;
     struct PlayerClientBridge { void * /* function */ *_vptr$PlayerClientListener; LHLSPlayerClientBridge *_lhlsPlayerClientBridge; struct CallbackLink { struct shared_ptr<LHLS::CallbackLinkBase> { struct CallbackLinkBase *__ptr_; struct __shared_weak_count *__cntrl_; } _base; } _link; } _playerClientBridge;
     struct SyncValue<LHLS::PlayerClient> { struct shared_ptr<LHLS::AsyncValueBase> { struct AsyncValueBase *__ptr_; struct __shared_weak_count *__cntrl_; } _base; struct CallbackLink { struct shared_ptr<LHLS::CallbackLinkBase> { struct CallbackLinkBase *__ptr_; struct __shared_weak_count *__cntrl_; } _base; } _link; } _playerClient;
     struct PlayerClientStatus { struct PlaybackMetrics { struct basic_string<char, std::char_traits<char>, std::allocator<char>> { struct { union __rep { struct __short { signed char __data_[23]; unsigned int __size_:7; unsigned int __is_long_:1; } __s; struct __long { char *__data_; unsigned long long __size_; unsigned long long __cap_:63; unsigned int __is_long_:1; } __l; } __rep_; } x0; } variantURL; double variantIndicatedBitrate; double variantObservedBitrate; double variantAverageAudioBitrate; double variantAverageVideoBitrate; double sessionTransferDuration; double sessionBytesTransferred; int sessionMediaRequestsWWAN; int sessionMediaRequestsWIFI; int sessionDroppedFrames; } _metrics; struct optional<std::chrono::time_point<LHLS::NTPClock, std::chrono::duration<double>>> { union { signed char __null_state_; struct time_point<LHLS::NTPClock, std::chrono::duration<double>> { struct duration<double, std::ratio<1>> { double __rep_; } __d_; } __val_; } x0; _Bool __engaged_; } _currentNTP; struct optional<std::chrono::time_point<LHLS::MediaClock>> { union { signed char __null_state_; struct time_point<LHLS::MediaClock, std::chrono::duration<double>> { struct duration<double, std::ratio<1>> { double __rep_; } __d_; } __val_; } x0; _Bool __engaged_; } _currentMediaTime; struct duration<double, std::ratio<1>> { double __rep_; } _duration; _Bool _isCued; } _playerClientStatus;

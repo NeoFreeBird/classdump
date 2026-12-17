@@ -3,7 +3,7 @@
 #define _TtC16ChatConversation24MessageAttachmentGifView_h
 @import Foundation;
 
-@class ChatConversation.AttachmentMediaStateObserver, ChatConversation.MediaAttachmentNeedsResolvingView, ChatConversation.MessageAttachmentLoadingView, ChatUI.AttachmentBorderView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MessageAttachmentErrorView, ChatUI.MessageSurfaceStyle, ChatUtilities.AttachmentMediaLoadCoordinator, Swift.Bool, UIView, _$s4XGif14GifImageLoaderCMn ?, _$s4XGif26DisplayLinkAnimatedGifViewCMn, _$s7Combine11CancellableMp ?;
+@class ChatConversation.AttachmentMediaStateObserver, ChatConversation.MediaAttachmentNeedsResolvingView, ChatUI.AttachmentBorderView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MediaLoadingView, ChatUI.MessageAttachmentErrorView, ChatUI.MessageSurfaceStyle, ChatUtilities.AttachmentMediaLoadCoordinator, Swift.Bool, UIView, _$s4XGif14GifImageLoaderCMn ?, _$s4XGif26DisplayLinkAnimatedGifViewCMn, _$s7Combine11CancellableMp ?;
 
 @interface ChatConversation.MessageAttachmentGifView : UIView { // (Swift)
     /* instance variables */
@@ -11,7 +11,7 @@
     ChatUI.AttachmentBorderView borderView;
     ChatUI.MessageAttachmentErrorView errorView;
     ChatConversation.MediaAttachmentNeedsResolvingView needsResolvingView;
-    ChatConversation.MessageAttachmentLoadingView loadingView;
+    ChatUI.MediaLoadingView loadingView;
     ChatUI.MessageSurfaceStyle surfaceStyle;
     protocol descriptor for Combine.Cancellable ? loadCancellable;
     nominal type descriptor for XGif.GifImageLoader ? gifImageLoader;

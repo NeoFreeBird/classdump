@@ -23,6 +23,7 @@
 @property (readonly, nonatomic) _Bool isImmersiveSlideshowUpwardPagingEnabled;
 @property (readonly, nonatomic) _Bool isImmersiveVideoResolutionScribeEnabled;
 @property (readonly, nonatomic) _Bool isLiveEventFullscreenReturnKeepsPlaybackEnabled;
+@property (readonly, nonatomic) _Bool isImmersiveHiddenPagesReleasePlayerOutputEnabled;
 @property (readonly, nonatomic) _Bool isOverrideLoadPageVideoRangeValuesEnabled;
 @property (readonly, nonatomic) long long overrideLoadPageVideoRangeValuesLowerBound;
 @property (readonly, nonatomic) long long overrideLoadPageVideoRangeValuesUpperBound;
@@ -33,6 +34,7 @@
 @property (readonly, nonatomic) _Bool isLiveChatFrequentEmojisEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatReportMessageEnabled;
 @property (readonly, nonatomic) _Bool isLiveChatStreamUserInfoEnabled;
+@property (readonly, nonatomic) _Bool isLiveChatEmojiTapFillsInputEnabled;
 @property (readonly, nonatomic) long long liveChatInputMaxCharLimit;
 @property (readonly, nonatomic) double liveChatUserBatchWindowSeconds;
 @property (readonly, nonatomic) _Bool isLiveChatLiveEdgeDisplayEnabled;

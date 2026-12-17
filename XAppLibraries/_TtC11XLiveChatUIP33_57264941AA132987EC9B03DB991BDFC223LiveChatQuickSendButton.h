@@ -8,6 +8,7 @@
 @interface XLiveChatUI.(LiveChatQuickSendButton in _57264941AA132987EC9B03DB991BDFC2) : UIButton { // (Swift)
     /* instance variables */
     @40@0:8:16@24@32 emoji;
+    @40@0:8:16@24@32 fillsInput;
 }
 
 /* instance methods */

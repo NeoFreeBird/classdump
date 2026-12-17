@@ -54,6 +54,9 @@
 
 @optional
 
+/* optional instance methods */
+- (void)refreshRelativeTimestamps;
+
 @end
 
 #endif /* TFNDataViewCell_Protocol_h */

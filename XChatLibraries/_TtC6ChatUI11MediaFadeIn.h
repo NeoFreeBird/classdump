@@ -3,12 +3,12 @@
 #define _TtC6ChatUI11MediaFadeIn_h
 @import Foundation;
 
-@class _$sSdSg, _$sSo6UIViewCSgXw, _$ss11AnyHashableVMn ?, _TtCs12_SwiftObject;
+@class Swift.Bool, _$sSo6UIViewCSgXw, _$ss11AnyHashableVMn ?, _TtCs12_SwiftObject;
 
 @interface ChatUI.MediaFadeIn : Swift._SwiftObject { // (Swift)
     /* instance variables */
     weak __C.UIView? containerView;
-    Swift.Double? awaitStartTime;
+    Swift.Bool isAwaitingMedia;
     nominal type descriptor for Swift.AnyHashable ? mediaID;
 }
 

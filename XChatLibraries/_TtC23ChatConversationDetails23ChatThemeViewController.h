@@ -3,7 +3,7 @@
 #define _TtC23ChatConversationDetails23ChatThemeViewController_h
 @import Foundation;
 
-@class ChatConversationDetails.ChatThemeBlurredBackgroundView, ChatConversationDetails.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, ChatUI.ChatImageLoading, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo7UIColorC;
+@class ChatConversationDetails.ChatThemeBlurredBackgroundView, ChatConversationDetails.ConversationChatThemeStream, ChatConversationServices.ConversationChatThemeTintStream, ChatUI.ChatImageLoading, Swift.Bool, UIViewController, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo7UIColorC;
 
 @interface ChatConversationDetails.ChatThemeViewController : UIViewController { // (Swift)
     /* instance variables */
@@ -13,6 +13,7 @@
     ChatConversationServices.ConversationChatThemeTintStream conversationChatThemeTintStream;
     ChatUI.ChatImageLoading imageLoader;
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable chatThemeSubscriptions;
+    Swift.Bool hasChatTheme;
 }
 
 /* instance methods */

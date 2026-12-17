@@ -145,6 +145,8 @@
 - (void)setNeedsTitleViewUpdate;
 - (_Bool)_hasAuthorizationHeader:(id)header;
 - (void)_openViewControllerForURLParserResult:(id)result;
+- (void)_dismissAndPresentOpenedViewController:(id)controller;
+- (void)_dismissAndPresentOpenedViewController:(id)controller hostViewController:(id)controller animated:(_Bool)animated;
 - (void)didUpdateCurrentURL;
 - (void)tfnPresentedCustomPresentFromViewController:(id)controller animated:(_Bool)animated completion:(id /* block */)completion;
 - (void)viewControllerDidPresent:(id)present;

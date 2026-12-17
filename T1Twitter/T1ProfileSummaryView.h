@@ -104,6 +104,7 @@
 - (void)_t1_updateBottomPositionBadgeTextAttachmentStrings;
 - (void)_t1_applyBottomPositionBadgeTextAttachmentStrings;
 - (void)_t1_dynamicColorsDidReload:(id)reload;
+- (void)_t1_badgeImageVariantsDidChange:(id)change;
 - (void)didMoveToWindow;
 - (void)traitCollectionDidChange:(id)change;
 - (void)_t1_reloadUserBadgesIfSurfaceChanged;

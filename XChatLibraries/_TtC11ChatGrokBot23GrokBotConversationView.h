@@ -8,6 +8,7 @@
 @interface ChatGrokBot.GrokBotConversationView : UIView { // (Swift)
     /* instance variables */
     __C.UIView? contentView;
+    __C.UIView? overlayView;
     [__C.UIView] footerViews;
     __C.UILayoutGuide contentViewLayoutGuide;
     __C.UILayoutGuide footerViewLayoutGuide;

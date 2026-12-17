@@ -3,7 +3,7 @@
 #define _TtC23ChatConversationDetails39ConversationAttachmentListItemVideoView_h
 @import Foundation;
 
-@class ChatConversationDetails.ConversationAttachmentListItemNeedsResolvingView, ChatUI.AttachmentLoadingIndicatorView, ChatUI.AttachmentMediaService ?, ChatUI.MessageAttachmentErrorView, ChatUtilities.AttachmentMediaLoadCoordinator, UIView, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
+@class ChatConversationDetails.ConversationAttachmentListItemNeedsResolvingView, ChatUI.AttachmentMediaService ?, ChatUI.MediaFadeIn ?, ChatUI.MediaLoadingView, ChatUI.MessageAttachmentErrorView, ChatUtilities.AttachmentMediaLoadCoordinator, UIView, _$s12CoreGraphics7CGFloatVMn, _$s7Combine14AnyCancellableCMn ?, _$sScTyyt _$ss5NeverOMn ?, _$sSo11UIImageViewC, _$sSo6UIViewC, _$sSo7UILabelC;
 
 @interface ChatConversationDetails.ConversationAttachmentListItemVideoView : UIView { // (Swift)
     /* instance variables */
@@ -12,12 +12,13 @@
     __C.UILabel durationLabel;
     ChatUI.MessageAttachmentErrorView errorView;
     ChatConversationDetails.ConversationAttachmentListItemNeedsResolvingView needsResolvingView;
-    ChatUI.AttachmentLoadingIndicatorView loadingIndicator;
+    ChatUI.MediaLoadingView loadingView;
     nominal type descriptor for CoreGraphics.CGFloat accessoryTrailingInset;
     ChatUI.AttachmentMediaService ? attachmentMediaService;
     nominal type descriptor for Combine.AnyCancellable ? thumbnailRequest;
     Swift.Task empty-list () nominal type descriptor for Swift.Never ? durationTask;
     ChatUtilities.AttachmentMediaLoadCoordinator mediaLoadCoordinator;
+    ChatUI.MediaFadeIn ? $__lazy_storage_$_mediaFadeIn;
 }
 
 /* instance methods */

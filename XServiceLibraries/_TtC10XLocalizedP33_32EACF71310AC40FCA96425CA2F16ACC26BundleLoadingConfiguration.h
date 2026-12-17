@@ -11,7 +11,6 @@
     B24@0:8@"NSString"16 checkChachesDirectory;
     B24@0:8@"NSString"16 versionedDirectory;
     B24@0:8@"NSString"16 frameworkBundle;
-    B24@0:8@"NSString"16 decoderProvider;
 }
 
 @end

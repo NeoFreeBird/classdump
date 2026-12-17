@@ -18,6 +18,7 @@
 - (void)didShowDynamicAd:(id)ad;
 - (void)invalidateCache;
 - (void)fetchAdForStatusID:(id)id impressionID:(id)id liveEventID:(id)id scribe:(id)scribe displayLocation:(id)location completionHandler:(id /* block */)handler;
+- (_Bool)isAdFetchSettledForVideoAdsTweet:(id)tweet;
 - (void)prefetchDynamicAdsForVideoAdsTweetsIfNeeded:(id)needed withAccountID:(id)id userReference:(id)reference scribe:(id)scribe includeLongVideos:(_Bool)videos auditAllowedUserIDs:(id)ids;
 - (id)_tfn_batchFetchManagerForDisplayLocation:(id)location;
 - (id)_tfn_displayLocationForBatchFetchManagerKey:(id)key;

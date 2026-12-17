@@ -3,10 +3,11 @@
 #define _TtC9ChatEmail20EmailInboxLoadWorker_h
 @import Foundation;
 
-@class ChatEmail.EmailActionTriggerStream, ChatEmail.EmailConnectionStream, ChatEmail.EmailInboxStateStream, ChatEmail.EmailInboxThreadChangeStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRelayProviding, ChatUtilities.UnfairLock, _$s11XFoundation11AsyncWorkerCN, _$sSa -> ChatEmail.EmailAccount ?, _$sSa -> ChatEmail.EmailInboxThreadChange ?, _$sSi;
+@class ChatEmail.EmailAccountFilterStream, ChatEmail.EmailActionTriggerStream, ChatEmail.EmailConnectionStream, ChatEmail.EmailFolder ?, ChatEmail.EmailInboxStateStream, ChatEmail.EmailInboxThreadChangeStream, ChatEmail.EmailRefreshTriggerStream, ChatEmail.EmailRelayProviding, ChatUtilities.UnfairLock, _$s11XFoundation11AsyncWorkerCN, _$sSa -> ChatEmail.EmailAccount ?, _$sSa -> ChatEmail.EmailInboxThreadChange ?, _$sSi;
 
 @interface ChatEmail.EmailInboxLoadWorker : type metadata for XFoundation.AsyncWorker { // (Swift)
     /* instance variables */
+    ChatEmail.EmailAccountFilterStream accountFilterStream;
     ChatEmail.EmailActionTriggerStream actionTriggerStream;
     ChatEmail.EmailConnectionStream connectionStream;
     ChatUtilities.UnfairLock firstPageRequestLock;
@@ -17,6 +18,7 @@
     Swift.Array -> ChatEmail.EmailInboxThreadChange ? firstPageLoadChanges;
     Swift.Int latestFirstPageRequestID;
     Swift.Array -> ChatEmail.EmailAccount ? listedAccounts;
+    ChatEmail.EmailFolder ? listedFolder;
 }
 
 @end

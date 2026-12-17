@@ -3,7 +3,7 @@
 #define _TtC19ChatMessageComposer28MessageComposerContainerView_h
 @import Foundation;
 
-@class ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerView ?, ChatUI.ChatColorProviding, UIView, _$sSo18NSLayoutConstraintCSg, _$sSo7UIColorCSg;
+@class ChatMessageComposer.MediaImageService, ChatMessageComposer.MessageComposerView ?, ChatUI.ChatColorProviding, UIView, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSo18NSLayoutConstraintCSg, _$sSo7UIColorCSg;
 
 @interface ChatMessageComposer.MessageComposerContainerView : UIView { // (Swift)
     /* instance variables */
@@ -12,6 +12,7 @@
     ChatMessageComposer.MediaImageService mediaImageService;
     ChatMessageComposer.MessageComposerView ? $__lazy_storage_$_composerView;
     __C.NSLayoutConstraint? $__lazy_storage_$_minimumHeightConstraint;
+    Swift.Set -> nominal type descriptor for Combine.AnyCancellable subscriptions;
 }
 
 /* instance methods */

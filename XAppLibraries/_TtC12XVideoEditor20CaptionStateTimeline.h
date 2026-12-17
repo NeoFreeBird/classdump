@@ -3,15 +3,14 @@
 #define _TtC12XVideoEditor20CaptionStateTimeline_h
 @import Foundation;
 
-@class XVideoEditor.CaptionStateLookup, XVideoEditor.VideoCaptionResult _$scSg ->, XVideoEditor.VideoCaptionsFontLayout, _$sSa -> XVideoEditor.VideoCaptionResult, _$sSo7UILabelC, _TtCs12_SwiftObject;
+@class XVideoEditor.CaptionLabel, XVideoEditor.CaptionPaginator, XVideoEditor.CaptionStateLookup, _$sSa -> XVideoEditor.VideoCaptionResult, _TtCs12_SwiftObject;
 
 @interface XVideoEditor.CaptionStateTimeline : Swift._SwiftObject { // (Swift)
     /* instance variables */
     Swift.Array -> XVideoEditor.VideoCaptionResult results;
-    XVideoEditor.VideoCaptionsFontLayout fontLayout;
     XVideoEditor.CaptionStateLookup lookup;
-    XVideoEditor.VideoCaptionResult _$scSg -> willBuildSentence;
-    __C.UILabel _label;
+    XVideoEditor.CaptionPaginator paginator;
+    XVideoEditor.CaptionLabel _label;
 }
 
 @end

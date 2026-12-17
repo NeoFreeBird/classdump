@@ -3,7 +3,7 @@
 #define _TtC10JetfuelSDK14JetFrameViewV2_h
 @import Foundation;
 
-@class JetfuelSDK.ComponentManager, JetfuelSDK.JFEnvironmentValues, JetfuelSDK.StaticDOMRenderingViewModel, JetfuelSDK.VDOMRenderer ?, UIView, _$s8Dispatch0A8WorkItemCMn ?, _$sSa -> _$s10Foundation21NSKeyValueObservationCMn, _$sSaySOG, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sySbcSg, __C.CGRect ?;
+@class JetfuelSDK.ComponentManager, JetfuelSDK.JFEnvironmentValues, JetfuelSDK.StaticDOMRenderingViewModel, JetfuelSDK.VDOMRenderer ?, JetfuelSDK.ViewportObserver ?, Swift.Bool, UIView, _$s8Dispatch0A8WorkItemCMn ?, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sySbcSg, __C.CGSize ?;
 
 @interface JetfuelSDK.JetFrameViewV2 : UIView { // (Swift)
     /* instance variables */
@@ -12,11 +12,14 @@
     Swift.Set -> nominal type descriptor for Combine.AnyCancellable cancellables;
     JetfuelSDK.ComponentManager comp;
     JetfuelSDK.JFEnvironmentValues rootEnv;
+    Swift.String? appliedPayload;
     ((Swift.Bool) -> ())? onRelayout;
-    __C.CGRect ? rect;
+    __C.CGSize ? laidOut;
+    __C.CGSize ? measured;
+    __C.CGSize ? lastReportedSize;
+    Swift.Bool pendingLayout;
     nominal type descriptor for Dispatch.DispatchWorkItem ? disappearWorkItem;
-    Swift.Array -> nominal type descriptor for Foundation.NSKeyValueObservation scrollObservations;
-    [Swift.ObjectIdentifier] observedScrollViews;
+    JetfuelSDK.ViewportObserver ? $__lazy_storage_$_viewport;
 }
 
 /* instance methods */

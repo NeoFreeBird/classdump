@@ -10,12 +10,13 @@
     @40@0:8:16@24@32 style;
     @40@0:8:16@24@32 isPlaceholder;
     @40@0:8:16@24@32 iconURL;
+    @40@0:8:16@24@32 profileImageURLs;
     @40@0:8:16@24@32 backgroundView;
     @40@0:8:16@24@32 iconImageView;
     @40@0:8:16@24@32 label;
     @40@0:8:16@24@32 onTap;
     @40@0:8:16@24@32 imageFetchOperation;
-    @40@0:8:16@24@32 hasLoadedImage;
+    @40@0:8:16@24@32 requestedIconURL;
     @40@0:8:16@24@32 imagePipeline;
 }
 
@@ -25,6 +26,8 @@
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
 - (void)layoutSubviews;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
 - (void)handleTap;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 

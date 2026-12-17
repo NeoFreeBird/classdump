@@ -3,14 +3,13 @@
 #define _TtC11ChatGrokBot27GrokBotPlacesListCreditView_h
 @import Foundation;
 
-@class ChatGrokBot.GrokBotPlacesSourceCreditView, UIView, _$s10Foundation3URLVMn ?, _$s10Foundation3URLVMn _$scSg ->, _$sSo11UIImageViewC, _$sSo9UIControlC, __C.CGSize, __C.UIEdgeInsets;
+@class UIView, _$s10Foundation3URLVMn ?, _$s10Foundation3URLVMn _$scSg ->, _$sSo11UIImageViewC, _$sSo9UIControlC, __C.CGSize, __C.UIEdgeInsets;
 
 @interface ChatGrokBot.GrokBotPlacesListCreditView : UIView { // (Swift)
     /* instance variables */
     nominal type descriptor for Foundation.URL _$scSg -> onOpenLink;
     __C.UIControl logoControl;
     __C.UIImageView logoView;
-    ChatGrokBot.GrokBotPlacesSourceCreditView sourceCreditView;
     nominal type descriptor for Foundation.URL ? homeURL;
     __C.CGSize logoSize;
     __C.UIEdgeInsets padding;

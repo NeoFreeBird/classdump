@@ -12,7 +12,7 @@
 #include "TUIUpdateIndicatorDelegate-Protocol.h"
 #include "URTDisplayActionsManagerDelegate-Protocol.h"
 
-@class GrokImagineTimelineImagePeek, NSString, Swift.Bool, TFNItemsDataViewController, TFNTwitterAccount, TFNTwitterHomeTimeline, TUIUpdateIndicator, TwitterHomeFeatureImplementation.HomeShimmerCrossfade, TwitterHomeFeatureImplementation.HomeTimelineRefreshFade, TwitterHomeFeatureImplementation.HomeTimelineScrollBackOffer ?, TwitterHomeFeatureImplementation.HomeTimelineUndoOffer ?, TwitterHomeFeatureImplementation.TimelineEngineEmptyStateScribe, TwitterHomeFeatureImplementation.TimelineEnginePostContextChips, TwitterHomeFeatureImplementation.TimelineEngineRows, TwitterHomeFeatureImplementation.TimelineEngineShimmerScribe, TwitterHomeFeatureImplementation.TimelineEngineStream, TwitterHomeFeatureImplementation.TimelineEngineViewController.Layout, TwitterHomeFeatureImplementation.TimelineEngineViewController.OwnPostPin, TwitterHomeFeatureImplementation.TimelineEngineViewController.Rendering, TwitterHomeFeatureImplementation.TimelineEngineViewController.ScrollRestore, TwitterHomeFeatureImplementation.TimelineEngineViewController.StreamAPIUpdate, UIView, _$s10TwitterURT26SportsPostContextDecisionsCMn, _$s11TwitterHome24URTHoistingDetectionTaskCMn ?, _$s11TwitterHome28GrokImagineTimelineImagePeekCMn ?, _$s14T1TwitterSwift17URTCoverPresenterCMn ?, _$s14T1TwitterSwift20ScrollDistanceLoggerCMn ?, _$s15XTimelineEngine08TimelineB0O7DisplayV10TopSpinnerOMn, _$s15XTimelineEngine08TimelineB0O7RuntimeO11ObservationCMn ?, _$s22TwitterHomePerformance0b10ControllerC7MonitorCMn, _$sSaySSG, _$sSaySo8NSObject_pGSg, _$sSiSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIUpdateIndicatorCSg, _$sSo21TFNMarkAsViewedHelperCSg, _$sSo22T1FleetLineControlling_pSg, _$sSo22TFNTwitterHomeTimelineC, _$sSo26TFNItemsSectionTransformerC, _$syycSg;
+@class GrokImagineTimelineImagePeek, NSString, Swift.Bool, TFNItemsDataViewController, TFNTwitterAccount, TFNTwitterHomeTimeline, TUIUpdateIndicator, TwitterHomeFeatureImplementation.HomeShimmerCrossfade, TwitterHomeFeatureImplementation.HomeTimelineJumpBack ?, TwitterHomeFeatureImplementation.HomeTimelineRefreshFade, TwitterHomeFeatureImplementation.HomeTimelineScrollBackOffer ?, TwitterHomeFeatureImplementation.HomeTimelineUndoOffer ?, TwitterHomeFeatureImplementation.TimelineEngineEmptyStateScribe, TwitterHomeFeatureImplementation.TimelineEnginePostContextChips, TwitterHomeFeatureImplementation.TimelineEngineRows, TwitterHomeFeatureImplementation.TimelineEngineShimmerScribe, TwitterHomeFeatureImplementation.TimelineEngineStream, TwitterHomeFeatureImplementation.TimelineEngineViewController.Layout, TwitterHomeFeatureImplementation.TimelineEngineViewController.OwnPostPin, TwitterHomeFeatureImplementation.TimelineEngineViewController.Rendering, TwitterHomeFeatureImplementation.TimelineEngineViewController.ScrollRestore, TwitterHomeFeatureImplementation.TimelineEngineViewController.StreamAPIUpdate, UIView, _$s10TwitterURT26SportsPostContextDecisionsCMn, _$s11TwitterHome24URTHoistingDetectionTaskCMn ?, _$s11TwitterHome28GrokImagineTimelineImagePeekCMn ?, _$s14T1TwitterSwift17URTCoverPresenterCMn ?, _$s14T1TwitterSwift20ScrollDistanceLoggerCMn ?, _$s15XTimelineEngine08TimelineB0O7DisplayV10TopSpinnerOMn, _$s15XTimelineEngine08TimelineB0O7RuntimeO11ObservationCMn ?, _$s22TwitterHomePerformance0b10ControllerC7MonitorCMn, _$sSaySSG, _$sSaySo8NSObject_pGSg, _$sSiSg, _$sSo17TFNTwitterAccountC, _$sSo18TUIUpdateIndicatorCSg, _$sSo21TFNMarkAsViewedHelperCSg, _$sSo22T1FleetLineControlling_pSg, _$sSo22TFNTwitterHomeTimelineC, _$sSo26TFNItemsSectionTransformerC, _$syycSg;
 
 @interface TwitterHomeFeatureImplementation.TimelineEngineViewController : TFNItemsDataViewController <HUIGraduatedAccessUserPromptDelegate, TUIErrorDataViewAdapterDelegate, T1TimelineDismissedItemDelegate, T1FeedbackActionProvider, URTDisplayActionsManagerDelegate, TUIUpdateIndicatorDelegate, TFNMarkAsViewedDelegate, THMHomeTimelineItemsViewControllerProtocol> { // (Swift)
     /* instance variables */
@@ -36,6 +36,7 @@
     nominal type descriptor for T1TwitterSwift.ScrollDistanceLogger ? scrollDistanceLogger;
     TwitterHomeFeatureImplementation.HomeTimelineUndoOffer ? undoOffer;
     TwitterHomeFeatureImplementation.HomeTimelineScrollBackOffer ? scrollBackOffer;
+    TwitterHomeFeatureImplementation.HomeTimelineJumpBack ? jumpBack;
     __C.T1FleetLineControlling? fleetsController;
     nominal type descriptor for XTimelineEngine.TimelineEngine.Runtime.Observation ? observation;
     TwitterHomeFeatureImplementation.TimelineEngineViewController.Rendering rendering;
@@ -104,10 +105,12 @@
 - (void)didEndDisplayingCell:(id)cell forItem:(id)item atIndexPath:(id)path inDataViewController:(id)controller withPreviousDataViewAdapter:(id)adapter options:(id)options;
 - (void)scrollViewDidScroll:(id)scroll;
 - (_Bool)scrollViewShouldScrollToTop:(id)top;
+- (_Bool)scrollViewShouldProgrammaticallyScrollToTop:(id)top;
 - (void)tfn_contentScrollViewDidScrollToTop:(id)top;
 - (id)scrollPositionIdentifierForElementAtIndexPath:(id)path inView:(id)view;
 - (void)launchClockMayStart:(id)start;
 - (void)applicationWillEnterForegroundFromBackground:(id)background;
+- (_Bool)scrollsBackOnJumpToTopTapFrom:(long long)from;
 - (void)streamDidUpdateFromAPI:(id)api;
 - (void)streamPlaceholdersDidChange:(id)change;
 - (void)outboxChanged:(id)changed;

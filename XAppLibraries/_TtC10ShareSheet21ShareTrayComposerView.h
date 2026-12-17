@@ -5,12 +5,13 @@
 
 #include "UITextViewDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XDesignSystem4BlurCMn, _$s13XDesignSystem6ButtonCMn, _$sSo10UITextViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sySScSg, _$syycSg;
+@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$s13XAutocomplete22AutocompleteTextUpdateVMn _$scSg ->, _$s13XDesignSystem4BlurCMn, _$s13XDesignSystem6ButtonCMn, _$sSo10UITextViewC, _$sSo18NSLayoutConstraintCSg, _$sSo6UIViewC, _$sSo7UILabelC, _$sySScSg, _$syycSg;
 
 @interface ShareSheet.ShareTrayComposerView : UIView <UITextViewDelegate> { // (Swift)
     /* instance variables */
     (() -> ())? didTapSend;
     ((Swift.String) -> ())? didChangeText;
+    nominal type descriptor for XAutocomplete.AutocompleteTextUpdate _$scSg -> didChangeTextSelection;
     Swift.Bool hasOpaqueBackground;
     __C.UIView inputPillView;
     nominal type descriptor for XDesignSystem.Blur inputBlurView;
@@ -26,6 +27,8 @@
 
 /* instance methods */
 - (void)textViewDidChange:(id)change;
+- (void)textViewDidChangeSelection:(id)selection;
+- (void)textViewDidEndEditing:(id)editing;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 - (id)initWithCoder:(id)coder;
 - (void)layoutSubviews;

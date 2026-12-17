@@ -6,7 +6,7 @@
 #include "UICollectionViewDataSource-Protocol.h"
 #include "UICollectionViewDelegate-Protocol.h"
 
-@class JetfuelSDK.GridCollectionViewLayout, JetfuelSDK.JFEdgeInsets ?, JetfuelSDK.ViewContext, NSObject, Swift.Bool, _$s7Combine14AnyCancellableCMn ?, _$sSa -> JetfuelSDK.GridRowModel, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSi, _$sSo16UICollectionViewCSg;
+@class JetfuelSDK.GridCollectionViewLayout, JetfuelSDK.JFEdgeInsets ?, JetfuelSDK.ViewContext, NSObject, Swift.Bool, _$s7Combine14AnyCancellableCMn ?, _$sSa -> JetfuelSDK.GridComponent.GridProps.ResolvedGridRow ?, _$sSa -> JetfuelSDK.GridRowModel, _$sSa -> _$s12CoreGraphics7CGFloatVMn, _$sSi, _$sSo16UICollectionViewCSg;
 
 @interface JetfuelSDK.GridComponent : NSObject <UICollectionViewDataSource, UICollectionViewDelegate> { // (Swift)
     /* instance variables */
@@ -16,7 +16,7 @@
     Swift.Array -> JetfuelSDK.GridRowModel rows;
     Swift.Array -> nominal type descriptor for CoreGraphics.CGFloat columnWidths;
     Swift.Int totalColumns;
-    Swift.Int prevChildrenHash;
+    Swift.Array -> JetfuelSDK.GridComponent.GridProps.ResolvedGridRow ? prevResolvedRows;
     Swift.Bool subscribeToEnv;
     nominal type descriptor for Combine.AnyCancellable ? envCancellable;
     nominal type descriptor for Combine.AnyCancellable ? safeAreaCancellable;

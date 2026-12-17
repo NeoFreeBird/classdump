@@ -3,17 +3,22 @@
 #define _TtC10JetfuelSDK18RichText2Component_h
 @import Foundation;
 
-#include "UIPopoverPresentationControllerDelegate-Protocol.h"
+@class JetfuelSDK.Deps JetfuelSDK.RichText2Component.Props ?, JetfuelSDK.IdentifiableTask _$sySa -> JetfuelSDK.RichText2Component.IconLoadKey _$sGGSg, JetfuelSDK.RenderingDelegate ?, JetfuelSDK.RichTextTooltipOverlay ?, JetfuelSDK.TextDisplayView ?, JetfuelSDK.ViewContext, NSObject, _$s10Foundation4UUIDVMn ?, _$sSD -> JetfuelSDK.RichText2Component.IconLoadKey _$sSo7UIImageC;
 
-@class JetfuelSDK.ViewContext, NSObject;
-
-@interface JetfuelSDK.RichText2Component : NSObject <UIPopoverPresentationControllerDelegate> { // (Swift)
+@interface JetfuelSDK.RichText2Component : NSObject { // (Swift)
     /* instance variables */
     JetfuelSDK.ViewContext context;
+    JetfuelSDK.RenderingDelegate ? renderingDelegate;
+    JetfuelSDK.IdentifiableTask  empty-list Swift.Array -> JetfuelSDK.RichText2Component.IconLoadKey _$sGGSg iconLoadTask;
+    nominal type descriptor for Foundation.UUID ? currentRequestId;
+    Swift.Dictionary -> JetfuelSDK.RichText2Component.IconLoadKey __C.UIImage loadedIcons;
+    JetfuelSDK.TextDisplayView ? currentView;
+    JetfuelSDK.Deps JetfuelSDK.RichText2Component.Props ? latestDeps;
+    JetfuelSDK.RichTextTooltipOverlay ? tooltip;
 }
 
 /* instance methods */
-- (long long)adaptivePresentationStyleForPresentationController:(id)controller;
+- (void)dealloc;
 - (id)init;
 
 @end

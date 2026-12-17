@@ -15,6 +15,7 @@
     /* instance variables */
     T1TwitterSwift.ImmersiveCardViewDelegate ? delegate;
     Swift.Bool canAutoplay;
+    Swift.Bool hostsPlayerOutput;
     T1TwitterSwift.ImmersiveCardViewPlayability playability;
     T1TwitterSwift.ImmersiveVideoTimelineView ? $__lazy_storage_$_videoTimelineView;
     T1TwitterSwift.VideoSettingsCoordinator ? $__lazy_storage_$_videoSettingsCoordinator;

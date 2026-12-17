@@ -6,21 +6,20 @@
 #include "UICollectionViewDataSourcePrefetching-Protocol.h"
 #include "UICollectionViewDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, _$s5UIKit34UICollectionViewDiffableDataSourceCMn _$ss11AnyHashableVMn _$sABGSg ->, _$sSD -> _$ss11AnyHashableVMn Any, _$sSD -> _$ss11AnyHashableVMn XDiffableCollection.AnySupplementaryRegistration, _$sSD -> _$ss11AnyHashableVMn XDiffableCollection.InsertionAnimation, _$sSD -> _$ss11AnyHashableVMn XDiffableCollection.ItemHandlers, _$sSD -> _$ss11AnyHashableVMn XDiffableCollection.Section, _$sSDySO XDiffableCollection.AnyCellRegistration, _$sSDySOSo20UICollectionViewCellCG, _$sSa -> _$ss11AnyHashableVMn, _$sShySSG, _$sSo11NSHashTableCySo20UICollectionViewCellCG, _$sSo16UICollectionViewCSg, _$sSo20UIScrollViewDelegate_pSgXw;
+@class Swift.Bool, UIView, _$s5UIKit34UICollectionViewDiffableDataSourceCMn XDiffableCollection.DiffableID _$sABGSg ->, _$sSD -> XDiffableCollection.DiffableID XDiffableCollection.AnyItem, _$sSD -> XDiffableCollection.DiffableID XDiffableCollection.AnySupplementaryRegistration, _$sSD -> XDiffableCollection.DiffableID XDiffableCollection.InsertionAnimation, _$sSD -> XDiffableCollection.DiffableID XDiffableCollection.Section, _$sSDySO XDiffableCollection.AnyCellRegistration, _$sSDySOSo20UICollectionViewCellCG, _$sSa -> XDiffableCollection.DiffableID, _$sShySSG, _$sSo11NSHashTableCySo20UICollectionViewCellCG, _$sSo16UICollectionViewCSg, _$sSo20UIScrollViewDelegate_pSgXw;
 
 @interface XDiffableCollection.DiffableView : UIView <UICollectionViewDataSourcePrefetching, UICollectionViewDelegate> { // (Swift)
     /* instance variables */
     __C.UICollectionView? $__lazy_storage_$_collectionView;
-    nominal type descriptor for UIKit.UICollectionViewDiffableDataSource nominal type descriptor for Swift.AnyHashable _$sABGSg -> $__lazy_storage_$_dataSource;
-    Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable XDiffableCollection.ItemHandlers handlersByID;
-    Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable Any contentByID;
+    nominal type descriptor for UIKit.UICollectionViewDiffableDataSource XDiffableCollection.DiffableID _$sABGSg -> $__lazy_storage_$_dataSource;
+    Swift.Dictionary -> XDiffableCollection.DiffableID XDiffableCollection.AnyItem itemsByID;
     Swift.Dictionary empty-list Swift.ObjectIdentifier XDiffableCollection.AnyCellRegistration registrationByCellType;
-    Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable XDiffableCollection.Section sectionByID;
-    Swift.Array -> nominal type descriptor for Swift.AnyHashable sectionOrder;
+    Swift.Dictionary -> XDiffableCollection.DiffableID XDiffableCollection.Section sectionByID;
+    Swift.Array -> XDiffableCollection.DiffableID sectionOrder;
     Swift.Set<Swift.String> registeredBackgroundKinds;
-    Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable XDiffableCollection.AnySupplementaryRegistration supplementaryRegistrationBySection;
+    Swift.Dictionary -> XDiffableCollection.DiffableID XDiffableCollection.AnySupplementaryRegistration supplementaryRegistrationBySection;
     Swift.Bool hasAppliedOnce;
-    Swift.Dictionary -> nominal type descriptor for Swift.AnyHashable XDiffableCollection.InsertionAnimation pendingInsertionAnimationsByID;
+    Swift.Dictionary -> XDiffableCollection.DiffableID XDiffableCollection.InsertionAnimation pendingInsertionAnimationsByID;
     __C.NSHashTable<__C.UICollectionViewCell> insertionAnimatingCells;
     [Swift.ObjectIdentifier : __C.UICollectionViewCell] templateCellsByType;
     weak __C.UIScrollViewDelegate? scrollViewDelegate;

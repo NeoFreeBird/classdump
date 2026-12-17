@@ -3,7 +3,7 @@
 #define _TtC13XDesignSystem19ScrollEdgeTreatment_h
 @import Foundation;
 
-@class UIView, XDesignSystem.ScrollEdgeFadeMask, XDesignSystem.ScrollEdgeTreatment.Configuration, _$s7Combine14AnyCancellableCMn ?, _$sSD -> XDesignSystem.ScrollEdgeTreatment.Side Swift.Bool, _$sSD -> XDesignSystem.ScrollEdgeTreatment.Side XDesignSystem.ScrollEdgeTreatment.Overlay, _$sSa -> _$s10Foundation21NSKeyValueObservationCMn, _$sSo12UIScrollViewCSgXw;
+@class Swift.Bool, UIView, XDesignSystem.ScrollEdgeFadeMask, XDesignSystem.ScrollEdgeTreatment.Configuration, _$s7Combine14AnyCancellableCMn ?, _$sSD -> XDesignSystem.ScrollEdgeTreatment.Side Swift.Bool, _$sSD -> XDesignSystem.ScrollEdgeTreatment.Side XDesignSystem.ScrollEdgeTreatment.Overlay, _$sSa -> _$s10Foundation21NSKeyValueObservationCMn, _$sSo12UIScrollViewCSgXw;
 
 @interface XDesignSystem.ScrollEdgeTreatment : UIView { // (Swift)
     /* instance variables */
@@ -11,6 +11,7 @@
     weak __C.UIScrollView? scrollView;
     Swift.Array -> nominal type descriptor for Foundation.NSKeyValueObservation observations;
     Swift.Dictionary -> XDesignSystem.ScrollEdgeTreatment.Side XDesignSystem.ScrollEdgeTreatment.Overlay overlays;
+    Swift.Bool isRightToLeft;
     Swift.Dictionary -> XDesignSystem.ScrollEdgeTreatment.Side Swift.Bool gateVerdicts;
     nominal type descriptor for Combine.AnyCancellable ? accessibilityCancellable;
     XDesignSystem.ScrollEdgeFadeMask fadeMask;

@@ -35,6 +35,7 @@
 - (id)initWithUniformRadius:(double)radius tint:(id)tint;
 - (id)initWithUniformRadius:(double)radius tint:(id)tint blursUnderInvertColors:(_Bool)colors;
 - (void)setUniformRadius:(double)radius tint:(id)tint;
+- (void)setReduceTransparencyEffectStyle:(long long)style;
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
 - (void)layoutSubviews;

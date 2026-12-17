@@ -102,7 +102,7 @@
 - (void)viewDidAppear:(_Bool)appear;
 - (void)viewWillLayoutSubviews;
 - (void)viewDidLayoutSubviews;
-- (void)handleAudioRouteChange:(id)change;
+- (void)handleAudioRouteChange;
 - (void)viewWillDisappear:(_Bool)disappear;
 - (void)viewWillTransitionToSize:(struct CGSize { double x0; double x1; })size withTransitionCoordinator:(id)coordinator;
 - (id)initWithNibName:(id)name bundle:(id)bundle;

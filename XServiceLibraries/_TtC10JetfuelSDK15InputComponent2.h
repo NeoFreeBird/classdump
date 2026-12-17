@@ -5,7 +5,7 @@
 
 #include "UITextFieldDelegate-Protocol.h"
 
-@class JetfuelSDK.DOM.Element ?, JetfuelSDK.InputComponent2.Props ?, JetfuelSDK.JetfuelFormController, JetfuelSDK.ModConfig ?, JetfuelSDK.ViewContext, NSObject, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSiSg, _$syycSg;
+@class JetfuelSDK.DOM.Element ?, JetfuelSDK.InputComponent2.Props ?, JetfuelSDK.JetfuelFormController, JetfuelSDK.ModConfig ?, JetfuelSDK.RegexFullMatcher, JetfuelSDK.ViewContext, NSObject, _$sSSSg, _$sSh -> _$s7Combine14AnyCancellableCMn, _$sSiSg, _$syycSg;
 
 @interface JetfuelSDK.InputComponent2 : NSObject <UITextFieldDelegate> { // (Swift)
     /* instance variables */
@@ -18,6 +18,7 @@
     Swift.Int? minLength;
     Swift.Int? maxLength;
     Swift.String? regex;
+    JetfuelSDK.RegexFullMatcher regexMatcher;
     JetfuelSDK.JetfuelFormController formController;
     (() -> ())? autofocusAction;
 }

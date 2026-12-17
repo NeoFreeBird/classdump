@@ -30,6 +30,7 @@
 - (id)initWithStyle:(long long)style reuseIdentifier:(id)identifier;
 - (void)layoutSubviews;
 - (void)prepareForReuse;
+- (void)refreshRelativeTimestamps;
 - (void)layoutMetricsDidChange:(id)change to:(id)to;
 - (void)_t1_setupQuotedStatusView;
 - (double)_t1_maxWidthForQuotedStatusViewWithLayoutMetrics:(id)metrics;

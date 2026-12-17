@@ -15,7 +15,11 @@
 
 /* instance methods */
 - (id)computeSharedSecretPublicKey:(id)key privateKey:(id)key;
+- (id)computePqSharedSecretSenderPqPublicKey:(id)key;
+- (id)computePqSharedSecretReceiverPqPrivateKey:(id)key ciphertext:(id)ciphertext;
 - (id)generateKeyPairPurpose:(id)purpose;
+- (id)generateHybridKeyPair;
+- (id)getPqKeyPairFromSeedSeed:(id)seed;
 - (id)generateConversationKey;
 - (id)getKeyPairFromPrivateKeyBytesPrivateKeyBytes:(id)bytes;
 - (id)getValidPrivateKeyBytesFromRandomBytesSeed:(id)seed;

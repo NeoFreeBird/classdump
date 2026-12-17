@@ -20,6 +20,7 @@
 }
 
 /* instance methods */
+- (void)badgeImageVariantsDidChange:(id)change;
 - (void)dynamicColorsDidReload:(id)reload;
 - (id)init;
 

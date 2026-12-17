@@ -3,7 +3,7 @@
 #define _TtC19ChatMessageComposer31MessageComposerViewModelBuilder_h
 @import Foundation;
 
-@class ChatFeatureSwitches.ChatFeatures, ChatMessageComposer.MessageComposerActionTriggerStream, ChatMessageComposer.MessageComposerActionsViewModelBuilder ?, ChatMessageComposer.MessageComposerHeaderViewModelBuilder ?, ChatMessageComposer.MessageComposerKeyboardStream, ChatMessageComposer.MessageComposerPasteActionHandlerPluginPoint, ChatMessageComposer.MessageComposerQuickActionsViewModelBuilder ?, ChatMessageComposer.MessageComposerTextViewModelBuilder ?, ChatMessageComposer.MessageComposerVoiceViewModelBuilder ?, ChatMessageComposer.MessageCompositionStream, ChatModels.AudioPlaybackStream, ChatModels.ComplatPlanNameProviding, ChatModelsCore.ChatHost, ChatUI.ChatNavigationStackFactory, _$sSo014Subsystem_ios_B30Arm64_mainXChatFeatureSwitches_p, _TtCs12_SwiftObject;
+@class ChatMessageComposer.MessageComposerActionTriggerStream, ChatMessageComposer.MessageComposerActionsViewModelBuilder ?, ChatMessageComposer.MessageComposerHeaderViewModelBuilder ?, ChatMessageComposer.MessageComposerKeyboardStream, ChatMessageComposer.MessageComposerPasteActionHandlerPluginPoint, ChatMessageComposer.MessageComposerQuickActionsViewModelBuilder ?, ChatMessageComposer.MessageComposerTextViewModelBuilder ?, ChatMessageComposer.MessageComposerVoiceViewModelBuilder ?, ChatMessageComposer.MessageCompositionStream, ChatModels.AudioPlaybackStream, ChatModels.ComplatPlanNameProviding, ChatModelsCore.ChatHost, ChatUI.ChatNavigationStackFactory, _$sSo014Subsystem_ios_B30Arm64_mainXChatFeatureSwitches_p, _TtCs12_SwiftObject;
 
 @interface ChatMessageComposer.MessageComposerViewModelBuilder : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -13,7 +13,6 @@
     ChatMessageComposer.MessageComposerTextViewModelBuilder ? $__lazy_storage_$_textViewModelBuilder;
     ChatMessageComposer.MessageComposerVoiceViewModelBuilder ? $__lazy_storage_$_voiceViewModelBuilder;
     ChatModels.AudioPlaybackStream audioPlaybackStream;
-    ChatFeatureSwitches.ChatFeatures chatFeatures;
     ChatModelsCore.ChatHost chatHost;
     ChatModels.ComplatPlanNameProviding complatPlanNames;
     __C.Subsystem_ios_iosArm64_mainXChatFeatureSwitches featureSwitches;

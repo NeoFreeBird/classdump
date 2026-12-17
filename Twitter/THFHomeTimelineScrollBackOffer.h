@@ -32,6 +32,7 @@
 - (void)viewControllerViewDidFullyDisappear:(id)disappear;
 - (id)initWithList:(id)list stream:(id)stream;
 - (void)newPostsPillTookListToPost;
+- (void)listJumpedBackFrom:(long long)from;
 - (void)performIfListRestsAtTop:(id /* block */)top;
 - (void)streamDidUpdateFromAPI:(id)api;
 - (void)applicationDidEnterBackground;

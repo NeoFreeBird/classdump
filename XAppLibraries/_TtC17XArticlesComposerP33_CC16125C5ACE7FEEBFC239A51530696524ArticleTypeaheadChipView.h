@@ -10,6 +10,8 @@
     @40@0:8:16@24@32 avatarView;
     @40@0:8:16@24@32 titleLabel;
     @40@0:8:16@24@32 subtitleLabel;
+    @40@0:8:16@24@32 avatar;
+    @40@0:8:16@24@32 avatarInterfaceStyle;
     @40@0:8:16@24@32 avatarTask;
 }
 
@@ -19,6 +21,9 @@
 - (_Bool)isHighlighted;
 - (id)initWithCoder:(id)coder;
 - (void)dealloc;
+- (void)didMoveToWindow;
+- (void)traitCollectionDidChange:(id)change;
+- (void)avatarDidChange;
 - (id)initWithFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })frame;
 
 @end

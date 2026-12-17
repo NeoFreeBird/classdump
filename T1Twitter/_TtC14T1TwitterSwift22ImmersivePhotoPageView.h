@@ -7,7 +7,7 @@
 #include "T1ImageDisplayViewDownloadDelegate-Protocol.h"
 #include "T1ZoomableImageViewZoomDelegate-Protocol.h"
 
-@class Swift.Bool, UIView, _$s12CoreGraphics7CGFloatVMn, _$s8MediaTab18PhotoTextSelectionVMn, _$s8MediaTab20PhotoTextTranslationVMn, _$sScTyyt _$ss5NeverOMn ?, _$sSo12CAShapeLayerC, _$sSo17TFNTwitterAccountC, _$sSo18T1ImageDisplayViewC, _$sSo24TIPImageFetchTransformer_pSg, _$sySbcSg, _$sySo18T1ImageDisplayViewC_ __C.CGPoint _$stcSg, _$syycSg, __C.CGSize;
+@class Swift.Bool, T1TwitterSwift.ImmersivePhotoPageView.TextEvent _$scSg ->, UIView, _$s12CoreGraphics7CGFloatVMn, _$s8MediaTab18PhotoTextSelectionVMn, _$s8MediaTab20PhotoTextTranslationVMn, _$sScTyyt _$ss5NeverOMn ?, _$sSo12CAShapeLayerC, _$sSo17TFNTwitterAccountC, _$sSo18T1ImageDisplayViewC, _$sSo24TIPImageFetchTransformer_pSg, _$sySbcSg, _$sySo18T1ImageDisplayViewC_ __C.CGPoint _$stcSg, _$syycSg, __C.CGSize;
 
 @interface T1TwitterSwift.ImmersivePhotoPageView : UIView <T1ZoomableImageViewZoomDelegate, T1ImageDisplayViewDelegate, T1ImageDisplayViewDownloadDelegate> { // (Swift)
     /* instance variables */
@@ -15,6 +15,7 @@
     ((Swift.Bool) -> ())? onZoomEnded;
      empty-list __C.T1ImageDisplayView first-element-marker  __C.CGPoint _$stcSg onLongPress;
     (() -> ())? onInitialLoadSettled;
+    T1TwitterSwift.ImmersivePhotoPageView.TextEvent _$scSg -> onTextEvent;
     Swift.Bool hasSettledInitialLoad;
     Swift.Bool isZooming;
     Swift.Bool allowsAutomaticTextTranslation;

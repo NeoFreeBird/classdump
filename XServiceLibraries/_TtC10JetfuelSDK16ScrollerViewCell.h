@@ -3,12 +3,13 @@
 #define _TtC10JetfuelSDK16ScrollerViewCell_h
 @import Foundation;
 
-@class JetfuelSDK.VDOMRenderer ?, UICollectionViewCell, _$ss5Int64VMn ?, _$syycSg;
+@class JetfuelSDK.VDOMRenderer ?, UICollectionViewCell, _$ss5Int64VMn ?, _$syycSg, __C.CGSize ?;
 
 @interface JetfuelSDK.ScrollerViewCell : UICollectionViewCell { // (Swift)
     /* instance variables */
     JetfuelSDK.VDOMRenderer ? renderer;
     nominal type descriptor for Swift.Int64 ? itemId;
+    __C.CGSize ? lastNotifiedSize;
     (() -> ())? onMeasuredSizeChange;
 }
 

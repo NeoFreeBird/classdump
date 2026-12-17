@@ -32,6 +32,7 @@
 - (_Bool)mediaOriginShowsStatusWithID:(long long)id;
 - (void)notifyWillReceivePlayerHandoff;
 - (void)notifyDidReceivePlayerHandoff;
+- (_Bool)resumeMediaOriginPlaybackTakingOutputBy:(id /* block */)by;
 - (void)notifyDismissDidComplete;
 - (id)currentTransitionOverlayViews;
 - (id)currentDismissForegroundViews;

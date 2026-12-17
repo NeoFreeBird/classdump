@@ -21,7 +21,8 @@
     Swift.Set<Swift.String> checkedGameIDs;
     Swift.Dictionary empty-list Swift.String nominal type descriptor for Swift.Int64 authorCounts;
     Swift.Set<Swift.String> lastRefreshedGameIDs;
-    nominal type descriptor for Foundation.Date lastRefreshDate;
+    nominal type descriptor for Foundation.Date nextRefreshDate;
+    Swift.Bool didRetryFailedCounts;
 }
 
 @end

@@ -3,23 +3,20 @@
 #define _TtC16HealthFoundation19AppReinstallTracker_h
 @import Foundation;
 
-@class NSObject, Swift.Bool, _$s2os6LoggerVMn, _$sSi, _$sSo11TFSKeychainC, _$sSo14NSUserDefaultsC;
+@class NSObject, _$s10XUtilities6AtomicCMn HealthFoundation.AppReinstallTracker.State, _$s2os6LoggerVMn;
 
 @interface HealthFoundation.AppReinstallTracker : NSObject { // (Swift)
     /* instance variables */
-    __C.NSUserDefaults userDefaults;
-    __C.TFSKeychain keychain;
     nominal type descriptor for os.Logger logger;
-    Swift.Bool isFirstLaunchAfterReinstall;
-    Swift.Int currentReinstallCount;
+    nominal type descriptor for XUtilities.Atomic HealthFoundation.AppReinstallTracker.State state;
 }
 
 /* class methods */
 + (id)shared;
 
 /* instance methods */
-- (void)appDidLaunchNotifyOnReinstallDetected:(id /* block */)detected;
 - (id)init;
+- (void)appDidLaunchNotifyOnReinstallDetected:(id /* block */)detected;
 
 @end
 

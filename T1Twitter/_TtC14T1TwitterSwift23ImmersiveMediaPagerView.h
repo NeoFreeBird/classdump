@@ -29,6 +29,8 @@
     T1TwitterSwift.ImmersiveMediaPagerView.PageScrubState pageScrubState;
     Swift.Bool? lastSyncedCanPlay;
     Swift.Bool? lastObservedIsPrimary;
+    Swift.Bool releasesPlayerOutputWhileHidden;
+    Swift.Bool hostsPlayerOutput;
     T1TwitterSwift.ImmersiveSensitiveOverlayController sensitiveOverlayController;
     nominal type descriptor for CoreGraphics.CGFloat videoBottomBarInset;
     T1TwitterSwift.ImmersiveVideoScaling ? videoScaling;

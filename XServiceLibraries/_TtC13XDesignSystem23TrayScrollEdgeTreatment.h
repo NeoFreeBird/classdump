@@ -3,7 +3,7 @@
 #define _TtC13XDesignSystem23TrayScrollEdgeTreatment_h
 @import Foundation;
 
-@class Swift.Bool, XDesignSystem.TrayInterruptibleTransition, XDesignSystem.TrayScrollEdgeFadeView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn top_AA6bottomtSg, _$sSa -> _$s10Foundation21NSKeyValueObservationCMn, _$sSo12UIScrollViewCSgXw, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _TtCs12_SwiftObject;
+@class Swift.Bool, XDesignSystem.TrayInterruptibleTransition, XDesignSystem.TrayScrollEdgeFadeView, _$s12CoreGraphics7CGFloatVMn, _$s12CoreGraphics7CGFloatVMn ?, _$s12CoreGraphics7CGFloatVMn top_AA6bottomtSg, _$sSa -> _$s10Foundation21NSKeyValueObservationCMn, _$sSo12UIScrollViewCSgXw, _$sSo15CAGradientLayerC, _$sSo6UIViewC, _TtCs12_SwiftObject;
 
 @interface XDesignSystem.TrayScrollEdgeTreatment : Swift._SwiftObject { // (Swift)
     /* instance variables */
@@ -12,6 +12,8 @@
     __C.UIView gapBackingView;
     __C.UIView bottomEdgeView;
     XDesignSystem.TrayInterruptibleTransition bottomEdgeReveal;
+    XDesignSystem.TrayInterruptibleTransition gapBackingHold;
+    nominal type descriptor for CoreGraphics.CGFloat ? lastBottomAnchorY;
     Swift.Bool isBottomEdgeSuspended;
     Swift.Bool usesMaskFades;
     Swift.Bool hangsTopFadeFromRegion;

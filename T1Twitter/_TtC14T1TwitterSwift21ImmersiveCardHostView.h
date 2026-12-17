@@ -27,6 +27,7 @@
     nominal type descriptor for CoreGraphics.CGFloat lastFractionalPageIndex;
     Swift.Bool positionsNewCardsAtPageOffset;
     Swift.Bool scrollsToPage;
+    Swift.Bool hostsPlayerOutput;
 }
 
 /* instance methods */

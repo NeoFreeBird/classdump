@@ -3,11 +3,11 @@
 #define _TtC12XVideoEditor12LiveCaptions_h
 @import Foundation;
 
-@class Swift.Bool, XVideoEditor.CaptionsPosition ?, XVideoEditor.LiveCaptions._TrackingView, XVideoEditor.PixelBufferPool, XVideoEditor.VideoEditorCaptionsProcessor, _$syycSg, _TtCs12_SwiftObject, __C.CGSize;
+@class Swift.Bool, XVideoEditor.CaptionsPosition ?, XVideoEditor.CaptionsProcessor, XVideoEditor.LiveCaptions._TrackingView, XVideoEditor.PixelBufferPool, _$syycSg, _TtCs12_SwiftObject, __C.CGSize;
 
 @interface XVideoEditor.LiveCaptions : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XVideoEditor.VideoEditorCaptionsProcessor processor;
+    XVideoEditor.CaptionsProcessor processor;
     __C.CGSize renderSize;
     (() -> ())? onAskedFrameDrawn;
     XVideoEditor.PixelBufferPool _pool;

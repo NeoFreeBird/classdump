@@ -3,13 +3,11 @@
 #define _TtC22XFeatureSwitchesSystem20FeatureSwitchMetrics_h
 @import Foundation;
 
-@class XFeatureSwitchesAPI.UnfairLock, _$sSi, _TtCs12_SwiftObject;
+@class XUtilities.Atomic XFeatureSwitchesSystem.FeatureSwitchMetrics.Counts, _TtCs12_SwiftObject;
 
 @interface XFeatureSwitchesSystem.FeatureSwitchMetrics : Swift._SwiftObject { // (Swift)
     /* instance variables */
-    XFeatureSwitchesAPI.UnfairLock lock;
-    Swift.Int refreshCount;
-    Swift.Int errorCount;
+    XUtilities.Atomic XFeatureSwitchesSystem.FeatureSwitchMetrics.Counts counts;
 }
 
 @end
